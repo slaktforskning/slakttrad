@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Släktträd · Släkten Sandblom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css?v=23" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== FLOATING TOP BAR ==================== -->
+    <header class="hud-top">
+      <div class="hud-top-left">
+        <div class="dropdown-wrap" id="titleMenuWrap">
+          <button class="pill pill-brand" id="titleMenuBtn" type="button" aria-haspopup="true" aria-expanded="false">
+            <span class="brand-serif" id="brandTitleText">Släktträd</span>
+            <svg class="icon-chevron" viewBox="0 0 16 16" width="14" height="14"><path d="M4.2 6.2 8 10l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu" id="titleMenu" hidden>
+            <div class="dropdown-section-label">Släkten Sandblom · upp till 41 led</div>
+            <button class="dropdown-item" data-menu-action="toggle-myth" type="button">
+              <span>Visa obekräftad släktmyt</span>
+              <span class="toggle-chip" id="mythToggleChip">Av</span>
+            </button>
+            <button class="dropdown-item" data-menu-action="open-critique" type="button">
+              <span>Källkritik &amp; olåsta spår</span>
+              <span class="dropdown-meta">7 + 4</span>
+            </button>
+            <div class="dropdown-divider"></div>
+            <button class="dropdown-item" data-menu-action="export-json" type="button">
+              <span>Exportera family.json</span>
+            </button>
+            <button class="dropdown-item" data-menu-action="import-json" type="button">
+              <span>Importera JSON-fil…</span>
+            </button>
+            <button class="dropdown-item dropdown-item-muted" data-menu-action="reset-data" type="button">
+              <span>Återställ originaldata</span>
+            </button>
+          </div>
+        </div>
+        <div class="root-indicator pill pill-subtle" id="rootIndicator" hidden>
+          <span id="rootIndicatorLabel"></span>
+          <button class="icon-btn-xs" id="resetRootBtn" type="button" title="Tillbaka till utgångspersonen">×</button>
+        </div>
+      </div>
+
+      <!-- Contextual center toggle (Arkiv: Galleri/Index, Tidslinje: Berättelser/Alla händelser) -->
+      <div class="hud-top-center" id="topCenterControls"></div>
+
+      <div class="hud-top-right">
+        <button class="pill pill-search" id="searchBtn" type="button">
+          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="9" r="5.5"/><path d="M13.5 13.5 17 17" stroke-linecap="round"/></svg>
+          <span>Sök</span>
+          <kbd class="kbd-hint">⌘K</kbd>
+        </button>
+        <button class="pill pill-icon" id="addBtn" type="button" title="Lägg till person eller arkivdokument" aria-label="Lägg till">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M10 4.5v11M4.5 10h11"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN STAGE ==================== -->
+    <main class="stage" id="stage">
+      <!-- VIEW 1: TREE -->
+      <section class="view view-tree active" id="view-tree" aria-label="Släktträd">
+        <canvas id="fanCanvas"></canvas>
+        <div id="pedigreeContainer" class="pedigree-container" hidden></div>
+        <div id="fanTooltip" class="fan-tooltip" hidden></div>
+        <div class="tree-legend" id="treeLegend">
+          <span class="legend-item"><i style="background:#CBBBA8"></i>Farfar · Sandblom</span>
+          <span class="legend-item"><i style="background:#BAC6B2"></i>Farmor · Tjörn &amp; Månesköld</span>
+          <span class="legend-item"><i style="background:#CFC2A5"></i>Hypotetisk medeltid · Everstein &amp; Piast</span>
+          <span class="legend-item"><i style="background:#B3BFC9"></i>Morfar · Nordjylland</span>
+          <span class="legend-item"><i style="background:#CAB2B5"></i>Mormor · Västanfjärd</span>
+        </div>
+      </section>
+
+      <!-- VIEW 2: ARTIFACTS -->
+      <section class="view view-artifacts" id="view-artifacts" aria-label="Arkiv" hidden>
+        <div class="artifacts-viewport" id="artifactsViewport">
+          <div class="artifacts-gallery" id="artifactsGallery"></div>
+          <div class="artifacts-index" id="artifactsIndex" hidden></div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: TIMELINE -->
+      <section class="view view-timeline" id="view-timeline" aria-label="Tidslinje" hidden>
+        <div class="timeline-scroll" id="timelineScroll">
+          <div class="timeline-container" id="timelineContainer"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: PLACES -->
+      <section class="view view-places" id="view-places" aria-label="Platser" hidden>
+        <div id="placesMap" class="places-map"></div>
+        <div id="placesSvgFallback" class="places-svg-fallback" hidden></div>
+        <div class="map-attribution">Esri World Light Gray · Natural Earth · Släktarkiv</div>
+      </section>
+
+      <!-- VIEW 5: SUMMARY (KRÖNIKA) -->
+      <section class="view view-summary" id="view-summary" aria-label="Krönika" hidden>
+        <nav class="summary-progress" id="summaryProgress" aria-label="Kapitel"></nav>
+        <div class="summary-scroll" id="summaryScroll">
+          <article class="summary-book" id="summaryBook"></article>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FLOATING BOTTOM BAR ==================== -->
+    <footer class="hud-bottom">
+      <nav class="pill pill-nav" id="mainNav" aria-label="Huvudvyer">
+        <button class="nav-tab active" data-view="tree" type="button">Träd</button>
+        <button class="nav-tab" data-view="artifacts" type="button">Arkiv</button>
+        <button class="nav-tab" data-view="timeline" type="button">Tidslinje</button>
+        <button class="nav-tab" data-view="places" type="button">Platser</button>
+        <button class="nav-tab" data-view="summary" type="button">Krönika</button>
+      </nav>
+      <div class="hud-bottom-right" id="bottomRightControls"></div>
+    </footer>
+
+    <!-- ==================== RIGHT FLOATING DRAWER (PERSON / PLACE) ==================== -->
+    <aside class="drawer" id="detailDrawer" aria-hidden="true">
+      <div class="drawer-inner" id="drawerContent"></div>
+    </aside>
+
+    <!-- ==================== DARK FULLSCREEN ARTIFACT LIGHTBOX ==================== -->
+    <div class="lightbox" id="artifactLightbox" hidden aria-modal="true" role="dialog">
+      <div class="lightbox-top">
+        <div class="lightbox-counter" id="lightboxCounter">001 / 009</div>
+        <div class="lightbox-actions">
+          <button class="lb-btn" id="lbCompareCloseBtn" type="button" hidden>Avsluta jämförelse</button>
+          <button class="lb-btn lb-icon-btn" id="lbInfoBtn" type="button" title="Visa detaljer och hotspots">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7.5"/><path d="M10 9v4.5M10 6.5h.01" stroke-linecap="round"/></svg>
+          </button>
+          <button class="lb-btn lb-icon-btn" id="lbCloseBtn" type="button" title="Stäng (Esc)">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 10"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lightbox-canvas-area" id="lbCanvasArea">
+          <button class="lb-nav-arrow lb-prev" id="lbPrevBtn" type="button" aria-label="Föregående">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>
+          </button>
+
+          <div class="lb-stage" id="lbStage">
+            <div class="lb-panzoom" id="lbPanZoom"></div>
+          </div>
+
+          <div class="lb-compare-pane" id="lbComparePane" hidden></div>
+
+          <button class="lb-nav-arrow lb-next" id="lbNextBtn" type="button" aria-label="Nästa">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg>
+          </button>
+
+          <div class="lightbox-caption-bar">
+            <div class="lb-caption-text">
+              <div class="lb-caption-title" id="lbCaptionTitle"></div>
+              <div class="lb-caption-sub" id="lbCaptionSub"></div>
+            </div>
+            <div class="lb-zoom-pill">
+              <button type="button" id="lbZoomOut">−</button>
+              <span id="lbZoomPct">100%</span>
+              <button type="button" id="lbZoomIn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lightbox-panel" id="lbPanel" hidden></aside>
+      </div>
+    </div>
+
+    <!-- ==================== COMMAND-K SEARCH MODAL ==================== -->
+    <div class="modal-backdrop" id="searchModal" hidden>
+      <div class="modal-card modal-search" role="dialog" aria-modal="true" aria-label="Sök i släktträdet">
+        <div class="search-input-row">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="9" r="5.5"/><path d="M13.5 13.5 17 17" stroke-linecap="round"/></svg>
+          <input type="text" id="globalSearchInput" placeholder="Sök efter person, plats, årtal, dokument eller berättelse…" autocomplete="off" />
+          <kbd class="kbd-hint">Esc</kbd>
+        </div>
+        <div class="search-results" id="globalSearchResults"></div>
+      </div>
+    </div>
+
+    <!-- ==================== ADD / EDIT MODAL ==================== -->
+    <div class="modal-backdrop" id="editorModal" hidden>
+      <div class="modal-card modal-editor" role="dialog" aria-modal="true" id="editorModalContent"></div>
+    </div>
+
+    <!-- Hidden file input for JSON import -->
+    <input type="file" id="jsonImportInput" accept=".json,application/json" hidden />
+
+    <!-- Subtle toast notification -->
+    <div class="toast" id="toast" hidden></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/family.js?v=23"></script>
+  <script src="js/store.js?v=23"></script>
+  <script src="js/facsimile.js?v=23"></script>
+  <script src="js/tree.js?v=23"></script>
+  <script src="js/personDrawer.js?v=23"></script>
+  <script src="js/artifacts.js?v=23"></script>
+  <script src="js/timeline.js?v=23"></script>
+  <script src="js/places.js?v=23"></script>
+  <script src="js/summary.js?v=23"></script>
+  <script src="js/modals.js?v=23"></script>
+  <script src="js/app.js?v=23"></script>
+</body>
+</html>
