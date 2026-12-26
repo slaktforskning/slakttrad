@@ -8691,6 +8691,29 @@ window.FAMILY_DATA_DEFAULT = {
         sv: "SKOGSKYRKOGÅRDEN — STOCKHOLM\n\nEn av världens mest kända kyrkogårdar, upptagen på UNESCO:s världsarvslista 1994 — samma år som Herder Natanael Sandblom gick bort i Stockholm (29 november 1994).",
         notes: "Markerar steget i farfars släktgren från Sörbygden i Bohuslän till Stockholm."
       }
+    },
+    {
+      id: "art-bagge-av-berga-vapen",
+      title: "Ätten Bagge af Berga · Sparre över blad",
+      category: "heraldry",
+      type: "Adligt släktvapen · Nr 118",
+      date: "Ca 1390 (Abjörnssönernas ätt)",
+      year: 1390,
+      imageUrl: "assets/images/bagge-av-berga-vapen.png",
+      archiveRef: "Äldre svenska frälsesläkter · Adliga ätten Bagge af Berga nr 118",
+      credit: "Dan Koehl / Wikimedia Commons · CC BY 3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:COA_family_sv-Bagge_af_Berga.png",
+      summary: "Vapenbilden \"sparre över blad\" för Abjörnssönernas ätt (senare adliga ätten Bagge af Berga nr 118). Stamfadern Abjörn Nockesson (Gen 21, 1340-talet) förde ursprungligen en sexuddig stjärna i sitt vaxsigill, men sonen Jöns Abjörnsson övertog omkring 1390 sin mors vapen — sparre över blad.",
+      peopleIds: ["abjorn-nockesson", "jons-abjornsson", "abjorn-jonsson", "marta-abjornsdotter"],
+      placeId: "finnveden",
+      compareWith: ["art-krumme-vapen", "art-maneskold-vapen"],
+      hotspots: [
+        { id: "h1", label: "Sparre över blad", x: 0.50, y: 0.52, zoom: 2.1, note: "Övertaget ca 1390 av Jöns Abjörnsson från hans mor Ragnhild Lindormsdotter (Lindormssönernas ätt), efter att fadern Abjörn Nockesson tidigare fört en sexuddig stjärna i sitt sigill." }
+      ],
+      parsedText: {
+        sv: "ABJÖRNSSÖNERNAS ÄTT / BAGGE AF BERGA — SPARRE ÖVER BLAD\n\n• Abjörn Nockesson (Gen 21, nämnd 1340-talet): Förde en sexuddig stjärna i sitt personliga vaxsigill.\n• Jöns Abjörnsson (Gen 20): Förde först faderns stjärna, men bytte omkring 1390 till sin mors släktvapen — en sparre över ett blad.\n• Ättlingen Märta Abjörnsdotter (Gen 18) gifte sig med Nils Svensson Krumme och förde därmed in denna 100 % källbelagda medeltidsätt i släktträdet.",
+        notes: "Källbelagt i Äldre svenska frälsesläkter (ÄSF)."
+      }
     }
   ],
 
