@@ -34,7 +34,7 @@
       window.addEventListener("resize", () => this.resize());
       this.bindEvents();
       this.rebuild();
-      this.fitToScreen(false);
+      this.focusStartView(false);
     },
 
     resize() {
@@ -188,6 +188,26 @@
       const g = Math.round(((a >> 8) & 255) * (1 - t) + ((b >> 8) & 255) * t);
       const bl = Math.round((a & 255) * (1 - t) + (b & 255) * t);
       return `rgb(${r}, ${g}, ${bl})`;
+    },
+
+    focusStartView(animate = true) {
+      const isMobile = this.width < 640;
+      const r = isMobile ? 250 : 350; // Gen 1–4 on mobile, Gen 1–5 on desktop
+      const margin = isMobile ? 20 : 80;
+      const availW = Math.max(260, this.width - margin * 2);
+      const availH = Math.max(280, this.height - 150);
+      const worldW = r * 2.02;
+      const worldH = r * 1.38;
+      const scale = Math.min(availW / worldW, availH / worldH, 1.25);
+      const target = { x: 0, y: r * 0.36, scale };
+      if (animate) {
+        this.animateTo(target);
+      } else {
+        this.cam = { ...target };
+        this.targetCam = { ...target };
+        this.syncZoomReadout();
+        this.render();
+      }
     },
 
     fitToScreen(animate = true) {

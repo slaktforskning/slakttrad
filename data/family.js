@@ -2564,7 +2564,7 @@ window.FAMILY_DATA_DEFAULT = {
       branch: "fm",
       isProbable: true,
       summary: "KÄLLKRITISK NYCKELLÄNK: Enligt Danmarks Adels Aarbog (1892 & 1895) var Jens Grubbes hustru dotter till riddaren Peder Ludvigsen von Eberstein. Hennes förnamn är dock okänt i bevarade primärbrev — därför markeras hela linjen vidare upp till Everstein och Polen ärligt som \"Hypotetisk medeltidslinje\".",
-      notes: "Stämmer väl överens med godsinnehavet kring Tybjerg på Själland, men eftersom förnamnet saknas i samtida diplom bör forskare behandla länken som trolig snarare än absolut bevisad.",
+      notes: "Stämmer väl överens med godsinnehavet kring Tybjerg på Själland, men eftersom förnamnet saknas i samtida diplom bör forskare behandla länken som hypotetisk snarare än bevisad.",
       sources: ["Danmarks Adels Aarbog 1892 (Eberstein) & 1895 (Grubbe)", "Finn Holbeks databas"],
       artifacts: ["art-eberstein-vapen"],
       events: []
@@ -3128,8 +3128,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       isProbable: true,
-      summary: "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — och via den troliga Everstein/Richeza-linjen från Kerstin Dufva en möjlig förfader 33 generationer bakåt.",
-      notes: "Kom ihåg: De första 19–21 leden är starkt källbelagda, medan övergången från 1300-talets Danmark via N.N. Eberstein och 1100-talets Richeza av Polen är en välkänd men trolig medeltida rekonstruktion (inte samma sak som pärmens avfärdade Birger Jarl-myt, men inte heller 100 % diplombevisad i varje led).",
+      summary: "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — och via den hypotetiska Everstein/Richeza-linjen från Kerstin Dufva en möjlig förfader 33 generationer bakåt.",
+      notes: "Kom ihåg: De första 19–21 leden är starkt källbelagda, medan övergången från 1300-talets Danmark via N.N. Eberstein och 1100-talets Richeza av Polen är en välkänd men hypotetisk medeltida rekonstruktion (inte samma sak som pärmens avfärdade Birger Jarl-myt, men inte heller diplombevisad i varje led).",
       sources: ["Piast-dynastins kungalängd", "Hans Dobbertin 1957 (sekundärreferens – ej kontrollerad i original)", "Schwennicke: Europäische Stammtafeln XVII (sekundärreferens – ej kontrollerad i original)"],
       artifacts: ["art-boleslaw-i"],
       events: [
@@ -5715,7 +5715,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       isProbable: true,
-      summary: "Generation 41 — Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Peterskyrkan i Rom på juldagen år 800! Känd som \"Europas fader\" (Pater Europae) och slutpunkten i den 1 250 år långa troliga medeltidslinjen via Kejsar Henrik IV, Richeza av Polen och Everstein.",
+      summary: "Generation 41 — Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Peterskyrkan i Rom på juldagen år 800! Känd som \"Europas fader\" (Pater Europae) och slutpunkten i den 1 250 år långa hypotetiska medeltidslinjen via Kejsar Henrik IV, Richeza av Polen och Everstein.",
       notes: "Källkritik: Kedjan från Henrik IV (1050) tillbaka till Karl den store (814) är 100 % oomtvistad lärobokshistoria. Men hela linjen vilar på att de medeltida länkarna betydligt längre ner (N.N. Eberstein på 1300-talet samt Dobbertins Richeza-rekonstruktion på 1100-talet) håller — därför markerad som 'Hypotetisk medeltidslinje'.",
       sources: ["Einhard: Vita Karoli Magni", "MedLands / Europäische Stammtafeln"],
       artifacts: ["art-karl-den-store"],
@@ -7540,7 +7540,7 @@ window.FAMILY_DATA_DEFAULT = {
       lat: 55.2711,
       lng: 14.7562,
       yearSpan: "1319",
-      description: "Nordeuropas största borgruin — erövrad år 1319 av den danske riksmarsken Ludvig Albertsen von Eberstein (trolig medeltidslinje via Inger Present).",
+      description: "Nordeuropas största borgruin — erövrad år 1319 av den danske riksmarsken Ludvig Albertsen von Eberstein (hypotetisk medeltidslinje via Inger Present).",
       peopleIds: ["ludvig-albertsen-eberstein", "peder-ludvigsen-eberstein"],
       artifactIds: ["art-hammershus", "art-eberstein-vapen"]
     },
@@ -7595,7 +7595,7 @@ window.FAMILY_DATA_DEFAULT = {
       lat: 50.0647,
       lng: 19.9450,
       yearSpan: "966 – 1159",
-      description: "Polens medeltida kungasäte för ätten Piast — från Mieszko I och Polens förste krönte kung Bolesław I den tappre (1025) till storhertig Władysław II och dottern Richeza av Polen (trolig medeltidslinje).",
+      description: "Polens medeltida kungasäte för ätten Piast — från Mieszko I och Polens förste krönte kung Bolesław I den tappre (1025) till storhertig Władysław II och dottern Richeza av Polen (hypotetisk medeltidslinje).",
       peopleIds: ["boleslaw-i-polen", "mieszko-i-polen", "mieszko-ii-polen", "kasimir-i-polen", "wladyslaw-i-herman", "boleslaw-iii-polen", "wladyslaw-ii-polen", "richeza-av-polen"],
       artifactIds: ["art-boleslaw-i", "art-wladyslaw-ii"]
     },
@@ -7606,7 +7606,7 @@ window.FAMILY_DATA_DEFAULT = {
       lat: 59.6172,
       lng: 17.7235,
       yearSpan: "ca 995 – 1022",
-      description: "Här lät Olof Skötkonung prägla Sveriges allra första silvermynt ca 995 och här växte prinsessan Ingegerd Olofsdotter upp före sin färd till Kievriket (trolig medeltidslinje).",
+      description: "Här lät Olof Skötkonung prägla Sveriges allra första silvermynt ca 995 och här växte prinsessan Ingegerd Olofsdotter upp före sin färd till Kievriket (hypotetisk medeltidslinje).",
       peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter"],
       artifactIds: ["art-olof-skotkonung-mynt"]
     },
@@ -7864,7 +7864,7 @@ window.FAMILY_DATA_DEFAULT = {
       placeId: "krakow",
       compareWith: ["art-wladyslaw-ii", "art-eberstein-vapen"],
       hotspots: [
-        { id: "h1", label: "Polens första kungakrona · 1025", x: 0.52, y: 0.22, zoom: 2.2, note: "Krönt till Polens förste kung år 1025 — 33 generationer före utgångspersonen via den troliga Everstein/Piast-linjen." },
+        { id: "h1", label: "Polens första kungakrona · 1025", x: 0.52, y: 0.22, zoom: 2.2, note: "Krönt till Polens förste kung år 1025 — 33 generationer före utgångspersonen via den hypotetiska Everstein/Piast-linjen." },
         { id: "h2", label: "S:t Mauritius lans", x: 0.25, y: 0.42, zoom: 2.3, note: "Överlämnad av kejsar Otto III vid mötet i Gniezno år 1000." }
       ],
       parsedText: {
@@ -7963,7 +7963,7 @@ window.FAMILY_DATA_DEFAULT = {
         { id: "h2", label: "Omskriften · OLFA REX", x: 0.24, y: 0.30, zoom: 2.5, note: "Präglat med text som anger Olof som kung i Sigtuna." }
       ],
       parsedText: {
-        sv: "OLOF SKÖTKONUNG — SVERIGES FÖRSTA MYNT (SIGTUNA CA 995)\n\nKedjan från Kievriket till vikingatidens Sverige (trolig medeltidslinje via Everstein/Richeza):\nWładysław II av Polen ← Zbyslava av Kiev ← Svjatopolk II ← Izjaslav I ← Jaroslav den vise & Ingegerd Olofsdotter ← Olof Skötkonung ← Erik Segersäll.",
+        sv: "OLOF SKÖTKONUNG — SVERIGES FÖRSTA MYNT (SIGTUNA CA 995)\n\nKedjan från Kievriket till vikingatidens Sverige (hypotetisk medeltidslinje via Everstein/Richeza):\nWładysław II av Polen ← Zbyslava av Kiev ← Svjatopolk II ← Izjaslav I ← Jaroslav den vise & Ingegerd Olofsdotter ← Olof Skötkonung ← Erik Segersäll.",
         notes: "Äkta vikingatida myntfynd, Public domain."
       }
     },
@@ -8645,6 +8645,52 @@ window.FAMILY_DATA_DEFAULT = {
         sv: "PANTBREVET PÅ SUNNA — 30 JANUARI 1633 (SAMMANFATTNING)\n\nKnut Pedersson Månesköld till Olsnäs pantsatte Sunna, Rössmet, Sumpen samt Steffansholmen för summan 166 danska silverdaler.\n\nEfterdyning: Panten kom att bli en följetong över fyra generationer och löstes slutgiltigt tillbaka först omkring 130 år senare, varefter Rutger Olsson (f. 1749) åter bosatte sig på Sunna Östergård.",
         notes: "Visar hur en enda ekonomisk kris 1633 formade familjens historia ända in på 1800-talet."
       }
+    },
+    {
+      id: "art-krokstads-kyrka",
+      title: "Krokstads kyrka · Hedekas, Bohuslän",
+      category: "places",
+      type: "Historiskt fotografi · Riksantikvarieämbetet",
+      date: "Krokstad socken (släktens hembygd 1730–1949)",
+      year: 1880,
+      imageUrl: "assets/images/krokstads-kyrka.jpg",
+      archiveRef: "Riksantikvarieämbetet · Kulturmiljöbild (KMB 16000200006828)",
+      credit: "Riksantikvarieämbetet / KMB · Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Krokstads_kyrka_-_KMB_-_16000200006828.jpg",
+      summary: "Krokstads kyrka i Hedekas (Sörbygden, Munkedals kommun) — sockenkyrkan för farfars släktgren Sandblom under över tvåhundra år. Här döptes och vigdes generationer från rusthållaren Rasmus Svensson Siman (ca 1730) och soldaten Edvin Tobiasson Sandblom (f. 1866) till Herder Natanael Sandblom (f. 1925).",
+      peopleIds: ["herder-natanael-sandblom", "anders-ragnar-sandblom", "edvin-tobiasson-sandblom", "rasmus-svensson-siman"],
+      placeId: "krokstad",
+      compareWith: ["art-skogskyrkogarden"],
+      hotspots: [
+        { id: "h1", label: "Krokstads kyrka · Sörbygden", x: 0.50, y: 0.45, zoom: 2.0, note: "Sockenkyrka för gårdarna Röd Lilla, Hoffoss, Ältnäs och Långekärr i Hedekas där Sandblom-grenen levde i över 200 år." }
+      ],
+      parsedText: {
+        sv: "KROKSTADS KYRKA — HEDEKAS, BOHUSLÄN\n\nKyrkan ligger i hjärtat av Sörbygden i mellersta Bohuslän och var församlingscentrum för farfars släkt från åtminstone 1730-talet fram till 1900-talets mitt.\n\nI Krokstads kyrkböcker återfinns bl.a. soldaten Edvin Tobiasson (f. 1866 på Hoffoss) som tog släktnamnet Sandblom på 1880-talet, samt sonen Anders Ragnar (1901–1991) och sonsonen Herder Natanael (f. 1925 på Röd Lilla).",
+        notes: "Historiskt fotografi ur Riksantikvarieämbetets arkiv (Kulturmiljöbild)."
+      }
+    },
+    {
+      id: "art-skogskyrkogarden",
+      title: "Skogskyrkogården · Stockholm",
+      category: "places",
+      type: "Fotografi · Världsarv",
+      date: "2006 (Herder Sandbloms viloplats 1994)",
+      year: 1994,
+      imageUrl: "assets/images/skogskyrkogarden.jpg",
+      archiveRef: "Skogskyrkogården, Enskede · UNESCO världsarv",
+      credit: "Wikimedia Commons · CC BY-SA 3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Skogskyrk_Grav_2006.jpg",
+      summary: "Skogskyrkogården i södra Stockholm, ritad av Gunnar Asplund och Sigurd Lewerentz. Här vilar farfars far Herder Natanael Sandblom (1925–1994), som flyttade från Hedekas i Bohuslän till Stockholm.",
+      peopleIds: ["herder-natanael-sandblom", "tommy-sandblom"],
+      placeId: "stockholm-skogskyrkogarden",
+      compareWith: ["art-krokstads-kyrka"],
+      hotspots: [
+        { id: "h1", label: "Skogskyrkogården · Stockholm", x: 0.50, y: 0.50, zoom: 2.0, note: "Viloplats för Herder Natanael Sandblom (1925–1994) efter flytten från Bohuslän till huvudstaden." }
+      ],
+      parsedText: {
+        sv: "SKOGSKYRKOGÅRDEN — STOCKHOLM\n\nEn av världens mest kända kyrkogårdar, upptagen på UNESCO:s världsarvslista 1994 — samma år som Herder Natanael Sandblom gick bort i Stockholm (29 november 1994).",
+        notes: "Markerar steget i farfars släktgren från Sörbygden i Bohuslän till Stockholm."
+      }
     }
   ],
 
@@ -8654,8 +8700,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0800",
       yearLabel: "800",
       year: 800,
-      title: "Kejsar Karl den store i Rom (trolig linje · Gen 41)",
-      text: "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Från din troliga förfader kejsar Henrik IV löper tio historiskt helt oomtvistade led via Gisela av Schwaben och karolingerna direkt tillbaka till honom — 41 generationer och över 1 200 år före dig.",
+      title: "Kejsar Karl den store i Rom (hypotetisk linje · Gen 41)",
+      text: "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Från din hypotetiska förfader kejsar Henrik IV löper tio historiskt helt oomtvistade led via Gisela av Schwaben och karolingerna direkt tillbaka till honom — 41 generationer och över 1 200 år före dig.",
       peopleIds: ["karl-den-store", "ludvig-i-fromme", "gisela-av-schwaben", "kejsar-henrik-iv"],
       artifactId: "art-karl-den-store",
       icon: "crown"
@@ -8664,8 +8710,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0965",
       yearLabel: "965",
       year: 965,
-      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (trolig linje)",
-      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, kung Valdemar I den store och hans dotterdotterdotter Adela von Gleichen (g.m. Ludwig I von Everstein) grenar det danska vikingakungahuset in i samma troliga medeltidslinje.",
+      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (hypotetisk linje)",
+      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, kung Valdemar I den store och hans dotterdotterdotter Adela von Gleichen (g.m. Ludwig I von Everstein) grenar det danska vikingakungahuset in i samma hypotetiska medeltidslinje.",
       peopleIds: ["gorm-den-gamle", "harald-blatand", "sven-tveskagg", "valdemar-i-danmark", "adela-von-gleichen"],
       artifactId: "art-jelling-runesten",
       icon: "crown"
@@ -8674,7 +8720,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-995",
       yearLabel: "ca 995",
       year: 995,
-      title: "Sveriges första mynt i Sigtuna (trolig linje)",
+      title: "Sveriges första mynt i Sigtuna (hypotetisk linje)",
       text: "Kung Olof Skötkonung låter prägla Sveriges allra första silvermynt i Sigtuna. Hans dotter Ingegerd gifter sig 1019 med Jaroslav den vise i Kievriket — en oväntad vikingatida bro tillbaka till Sverige via Richeza av Polen.",
       peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter"],
       artifactId: "art-olof-skotkonung-mynt",
@@ -8684,7 +8730,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1019",
       yearLabel: "1019",
       year: 1019,
-      title: "Svenska prinsessan på Kievs tron (trolig linje)",
+      title: "Svenska prinsessan på Kievs tron (hypotetisk linje)",
       text: "Ingegerd Olofsdotter seglar österut och gifter sig med storfursten Jaroslav den vise i Novgorod och Kiev. Hon vördas än idag som S:ta Anna och blev anmoder till Zbyslava av Kiev och storhertig Władysław II av Polen.",
       peopleIds: ["ingegerd-olofsdotter", "jaroslav-den-vise", "izjaslav-i-kiev"],
       artifactId: "art-jaroslav-ingegerd-fresk",
@@ -8694,8 +8740,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1025",
       yearLabel: "1025",
       year: 1025,
-      title: "Polens förste krönte kung (trolig linje)",
-      text: "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via hans sonsonssons sonsons dotter Richeza av Polen (6 led) och grevarna von Everstein/Eberstein löper en trolig men välkänd europeisk adelslinje hela vägen ner till Inger Present och Kerstin Dufva på Tjörn.",
+      title: "Polens förste krönte kung (hypotetisk linje)",
+      text: "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via hans sonsonssons sonsons dotter Richeza av Polen (6 led) och grevarna von Everstein/Eberstein löper en hypotetisk men välkänd europeisk adelslinje hela vägen ner till Inger Present och Kerstin Dufva på Tjörn.",
       peopleIds: ["boleslaw-i-polen", "wladyslaw-ii-polen", "richeza-av-polen"],
       artifactId: "art-boleslaw-i",
       icon: "crown"
@@ -8704,7 +8750,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1077",
       yearLabel: "1077",
       year: 1077,
-      title: "Kejsar Henrik IV:s Canossavandring (trolig linje)",
+      title: "Kejsar Henrik IV:s Canossavandring (hypotetisk linje)",
       text: "I januari 1077 knäböjer tysk-romerske kejsaren Henrik IV i snön utanför borgen Canossa i Italien. Hans dotter Agnes gifte sig med Österrikes skyddshelgon Sankt Leopold III — morföräldrar till Richeza av Polen.",
       peopleIds: ["kejsar-henrik-iv", "agnes-av-waiblingen", "leopold-iii-osterrike", "agnes-av-babenberg"],
       artifactId: "art-henrik-iv-canossa",
