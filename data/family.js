@@ -9713,7 +9713,7 @@ window.FAMILY_DATA_DEFAULT = {
       placeId: "hastings",
       compareWith: ["art-valdemar-ii-sejr", "art-boleslaw-i"],
       hotspots: [
-        { id: "h1", label: "HAROLD REX INTERFECTUS EST", x: 0.45, y: 0.22, zoom: 2.3, note: ""Kung Harald är dräpt" — broderat i ull på linne bara något årtionde efter slaget vid Hastings 1066." }
+        { id: "h1", label: "HAROLD REX INTERFECTUS EST", x: 0.45, y: 0.22, zoom: 2.3, note: "\"Kung Harald är dräpt\" — broderat i ull på linne bara något årtionde efter slaget vid Hastings 1066." }
       ],
       parsedText: {
         sv: "BAYEUX-TAPETEN, SCEN 57 — SLAGET VID HASTINGS (14 OKTOBER 1066)\n\nInskription: HAROLD REX INTERFECTUS EST (\"Kung Harald är dräpt\").\n\nEfter slaget flydde Haralds dotter Gytha av Wessex till Skandinavien och giftes bort med Vladimir Monomach av Kiev. Deras son Mstislav I (i Norden kallad Harald efter sin morfar!) blev far till Ingeborg av Kiev — mor till kung Valdemar I den store.",
