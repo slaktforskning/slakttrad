@@ -5324,7 +5324,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Danmarks berömde kung (1157–1182), som avslutade inbördeskrigen och inledde \"Valdemarstiden\" — Danmarks medeltida storhetstid tillsammans med ärkebiskop Absalon. Född bara en vecka efter mordet på sin far Knud Lavard! Far till Sofia Valdemarsdotter.",
-      notes: "Ingår i den hypotetiska medeltidslinjen (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
+      notes: "Ingår i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
       sources: ["Saxo Grammaticus: Gesta Danorum", "Dansk Biografisk Leksikon"],
       events: [
         { date: "1157", year: 1157, type: "Kröning", title: "Kung av Danmark — Valdemarstiden börjar", placeId: "jelling", place: "Danmark / Ringsted", description: "Blev ensam kung över Danmark 1157 efter slaget på Grathe Hede." }
@@ -5455,7 +5455,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Vikingakungen som enade Danmark, lät kristna danskarna och reste den berömda stora Jellingstenen ca 965 (\"Danmarks dopattest\"). Tusen år senare fick den trådlösa tekniken Bluetooth både sitt namn och sin logotyp (runorna ᚼ och ᛒ) efter honom!",
-      notes: "Ingår i den hypotetiska medeltidslinjen (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
+      notes: "Ingår i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
       sources: ["Stora Jellingstenen (ca 965)", "Adam av Bremen", "Dansk Biografisk Leksikon"],
       artifacts: ["art-jelling-runesten"],
       events: [
@@ -5481,7 +5481,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Danmarks äldste historiskt säkrade kung (regerade från Jelling på 930–950-talet) och stamfar till Nordens äldsta kungahus! Reste lilla Jellingstenen över sin hustru drottning Thyra (\"Danmarks bot\") — det äldsta belägget för namnet Danmark inom landets egna gränser.",
-      notes: "Generation 36 från utgångspersonen i den hypotetiska medeltidslinjen (obevisad i mellanleden) (via Adela von Gleichen & N.N. Eberstein).",
+      notes: "Generation 36 från utgångspersonen i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) (via Adela von Gleichen & N.N. Eberstein).",
       sources: ["Lilla & stora Jellingstenen (950–965)", "Adam av Bremen"],
       artifacts: ["art-jelling-runesten"],
       events: [
@@ -9332,8 +9332,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0965",
       yearLabel: "965",
       year: 965,
-      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (hypotetisk linje)",
-      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, kung Valdemar I den store och hans dotterdotterdotter Adela von Gleichen (g.m. Ludwig I von Everstein) grenar det danska vikingakungahuset in i samma hypotetiska medeltidslinje.",
+      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (~95 % via Valdemar Sejr)",
+      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (~95 %) hela vägen ner till Kerstin Dufva på Tjörn.",
       peopleIds: ["gorm-den-gamle", "harald-blatand", "sven-tveskagg", "valdemar-i-danmark", "adela-von-gleichen"],
       artifactId: "art-jelling-runesten",
       icon: "crown"
