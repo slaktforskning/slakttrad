@@ -6883,7 +6883,7 @@ window.FAMILY_DATA_DEFAULT = {
       occupation: "Adelsdam (ätten Bille)",
       isProbable: true,
       summary: "Generation 17 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Källkritik (trolig, nyckellänk): 1486 kallar Peder Bille henne sin farbrors dotter (\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
+      notes: "Källkritik (trolig, men nu starkare — ~90 % till Valdemar Sejr): 1486 kallar Peder Bille henne sin farbrors dotter (\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg."Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
     },
     {
       id: "erik-bentsen-bille",
