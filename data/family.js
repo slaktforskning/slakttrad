@@ -6864,7 +6864,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Riddare till Vollerup",
-      isProbable: true,
       summary: "Generation 17 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr (utan att behöva passera Eberstein).",
       notes: "Källor: Danmarks Adels Aarbog (1893, 1916) & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6. Märkt som trolig tills originalbrev kontrollerats."
     },
@@ -6881,9 +6880,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-bentsen-bille",
       motherId: null,
       occupation: "Adelsdam (ätten Bille)",
-      isProbable: true,
       summary: "Generation 17 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Källkritik (trolig, men nu starkare — ~90 % till Valdemar Sejr): 1486 kallar Peder Bille henne sin farbrors dotter (\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg."Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
+      notes: "Diplombelagd (drygt 90 % hela vägen till Valdemar Sejr!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152)."Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg."Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
     },
     {
       id: "erik-bentsen-bille",
