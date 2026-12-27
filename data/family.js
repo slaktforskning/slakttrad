@@ -1894,18 +1894,19 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1882,
       "birthDate": "29 december 1882",
       "birthPlace": "Tolleby, Stenkyrka socken, Tjörn",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1946,
+      "deathDate": "13 september 1946",
       "fatherId": "johan-nilsson",
       "motherId": "anna-gustava-samuelsdotter",
       "spouses": [
         "anna-tolleby"
       ],
       "branch": "fm",
-      "summary": "Jordbrukare i Tolleby, Stenkyrka socken på Tjörn (pärmens led 13). Yngre bror till släktpärmens utgångsperson Niklas Albin Johansson. Gift med Anna och far till bland andra Gustav Johansson.",
+      "summary": "Hemmansägare på Tolleby mellangård i Stenkyrka socken på Tjörn (pärmens led 13), yngre bror till släktpärmens utgångsperson Niklas Albin Johansson. Gift 14 september 1915 i Valla kyrka med Anna Matilda Ottilia Olausson Roy (1886–1934) och far till bl.a. Gustav Johansson (1927–2016). Efter Annas tidiga bortgång 1934 levde Axel Ivar kvar på Tolleby tills han avled 13 september 1946 vid 63 års ålder; vilar i familjegraven ST 06 49 på Stenkyrka kyrkogård.",
       "notes": "Axel Ivars sex syskon:\n• Niklas Albin (1880–1942): Sjöman, jordbrukare i Bö, kommunalman, stångad av tjur. Pärmens utgångsperson.\n• Selma (1885–1976): Gift m. Anders Johan Lundberg i Tolleby (4 barn).\n• John (1888–1973): Jordbrukare i Tolleby, gift m. Augusta Berntsson (5 barn).\n• Henrietta (f. 1891): Gift m. handlaren/redaren Axel Bernhard Nilsson i Nordvik (11 barn).\n• Alfrida Nicolina (f. 1894): Gift m. Oskar Olsson i Törreby Övra, Jörlanda (5 barn).\n• Rut (f. 1901): Gift m. skepparen Göran Nilsson i Nordvik (1 dotter, Gertrud). Kyrkboksbekräftad: Stenkyrka kyrkoarkiv, Födelse- och dopböcker SE/GLA/13501/C/7 (1876–1893), nr 105 (bild A0019453_00100). Född 29 december 1882 och döpt 6 januari 1883 i Tolleby; föräldrar hemmansägare Johan Nilsson och hustru Anna Gustava Samuelsdotter.",
       "sources": [
-        "Niklas Albin Johanssons släktpärm (led 13)"
+        "Niklas Albin Johanssons släktpärm (led 13)",
+        "Gravar.se (Tjörns pastorat): Stenkyrka kyrkogård, familjegrav ST 06 49 (d. 13 sep 1946, gravsatt 20 sep 1946)"
       ],
       "artifacts": [
         "art-slaktparmen"
@@ -1930,10 +1931,20 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Valla, Tjörn",
           "description": "Vigd 14 september 1915 i Valla kyrka med Anna Matilda Ottilia Olausson Roy från Efja.",
           "artifactId": "art-vigsel-1915"
+        },
+        {
+          "date": "13 september 1946",
+          "year": 1946,
+          "type": "Död",
+          "title": "Avled på Tolleby · Stenkyrka kyrkogård (ST 06 49)",
+          "placeId": "stenkyrka",
+          "place": "Tolleby, Stenkyrka, Tjörn",
+          "description": "Avled 13 september 1946 och gravsattes 20 september 1946 i släktgraven ST 06 49 bredvid hustrun Anna, barnen Brita Gustafa, Agnes och Nils samt föräldrarna Johan Nilsson och Anna Gustava."
         }
       ],
       "photoUrl": "assets/images/axel-ivar-dop-1882.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "deathPlace": "Tolleby, Stenkyrka, Tjörn"
     },
     {
       "id": "anna-tolleby",
@@ -1945,8 +1956,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthDate": "1 september 1886",
       "birthPlaceId": "masthugget",
       "birthPlace": "Masthugget, Göteborg (senare Tjörn)",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1934,
+      "deathDate": "15 juli 1934",
       "fatherId": "karl-olausson-roy",
       "motherId": "josefina-matilda-svensdotter",
       "spouses": [
@@ -1954,13 +1965,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "isOpenLead": false,
-      "summary": "Gift med jordbrukaren Axel Ivar Johansson i Tolleby på Tjörn. Mor till Agnes, Gustav, Johan, Nils, Anders och Arne.",
-      "notes": "Kyrkboksbekräftad: Född 1 september 1886 i Göteborgs Masthugg (SCB SE/RA/420401/01/H 1 AA/867, nr 432, bild A0036366_00462). Bodde 1900 hemma i Masthugget med föräldrar och fem syskon, 1910 som fosterdotter hos sin faster Ingegärd Kristina på Efja (Ävja) i Valla på Tjörn. Vigsel med Axel Ivar Johansson september 1915 i Valla (nr 4, SCB SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097). 1930 bosatta på Tolleby mellangård med sex barn.",
+      "summary": "Född 1 september 1886 i Göteborgs Masthugg (dotter till målaren Karl Olausson Roy & Josefina Matilda Svensdotter), bodde 1910 som fosterdotter på sin fasters gård Efja i Valla och vigdes 14 september 1915 i Valla kyrka med Axel Ivar Johansson på Tolleby mellangård. Mor till bl.a. Agnes (1917–1935), Nils (1918–2007), Brita Gustafa (1921–1925), Gustav (1927–2016), Johan, Anders och Arne. Avled den 15 juli 1934 — bara 47 år gammal, när Gustav var 7 år — och vilar i familjegraven ST 06 49 på Stenkyrka kyrkogård.",
+      "notes": "Kyrkboksbekräftad: Född 1 september 1886 i Göteborgs Masthugg (SCB SE/RA/420401/01/H 1 AA/867, nr 432, bild A0036366_00462). Bodde 1900 hemma i Masthugget med föräldrar och fem syskon, 1910 som fosterdotter hos sin faster Ingegärd Kristina på Efja (Ävja) i Valla på Tjörn. Vigsel med Axel Ivar Johansson september 1915 i Valla (nr 4, SCB SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097). 1930 bosatta på Tolleby mellangård med sex barn. Gravar.se (Stenkyrka kyrkogård, ST 06 49) anger dödsdatum 15 juli 1934 och gravsättning 25 juli 1934 (i det digitala gravregistret har födelseåret råkat knappas in som 1884-09-01 i stället för 1886-09-01, men dagen 1 sep, initialerna Anna M. O. Johansson och familjegraven bekräftar identiteten).",
       "sources": [
         "SCB Göteborgs Masthugg födda 1886 nr 432 (SE/RA/420401/01/H 1 AA/867, bild A0036366_00462)",
         "SCB Valla vigda september 1915 nr 4 (SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097)",
         "Folkräkningarna 1900, 1910 & 1930 (Riksarkivet)",
-        "Niklas Albin Johanssons släktpärm"
+        "Niklas Albin Johanssons släktpärm",
+        "Gravar.se (Tjörns pastorat): Stenkyrka kyrkogård, familjegrav ST 06 49 (d. 15 juli 1934, gravsatt 25 juli 1934)"
       ],
       "events": [
         {
@@ -1991,10 +2003,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "valla-tjorn",
           "description": "Vigd i Valla församling (nr 4) med hemmansägaren Axel Ivar Johansson i Tolleby.",
           "artifactId": "art-vigsel-1915"
+        },
+        {
+          "date": "15 juli 1934",
+          "year": 1934,
+          "type": "Död",
+          "title": "Avled vid 47 års ålder · Stenkyrka kyrkogård (ST 06 49)",
+          "placeId": "stenkyrka",
+          "place": "Tolleby, Stenkyrka, Tjörn",
+          "description": "Avled den 15 juli 1934 och gravsattes 25 juli 1934 i familjegraven ST 06 49 på Stenkyrka kyrkogård."
         }
       ],
       "photoUrl": "assets/images/masthugget-goteborg.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "deathPlace": "Tolleby, Stenkyrka, Tjörn"
     },
     {
       "id": "niklas-albin-johansson",
@@ -6927,23 +6949,25 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "NL",
       "gender": "M",
       "birthYear": 1813,
-      "birthDate": "ca 1812–1814",
+      "birthDate": "25 december 1813",
       "birthPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
       "deathYear": 1902,
       "deathDate": "24 oktober 1902",
       "deathPlace": "Thisted Sygehus (begravd i Tved), Danmark",
       "fatherId": "lars-christensen-kettrup",
-      "motherId": null,
+      "motherId": "maren-jeppesdatter-kettrup",
       "spouses": [
         "ane-jensdatter-kollerup"
       ],
       "branch": "mf",
-      "summary": "Bonde från Kettrup (med gårdsnamnet Kjeldgaard) som gifte sig 1843 i Kollerup Kirke med Ane Jensdatter och blev far till Jeppe Larsen Nielsen (f. 1847). Uppnådde närmare 90 års ålder och avled 1902.",
+      "summary": "Född 25 december 1813 i Kettrup sogn (konfirmerad 1828) som son till fästebonden Lars Christensen och Maren Jeppesdatter. Bonde i Fjerritslev i Kollerup sogn (med gårdsnamnet Kjeldgaard), gift 1843 i Kollerup Kirke med Ane Jensdatter — paret tog över svärföräldrarnas gård i Fjerritslev och fick minst sex barn: Marie Kirstine (1844), Jeppe Larsen (1847), Christen (1849), Lars Christian (1851), Jensine Kirstine (1854) och Anne (1856). Avled 24 oktober 1902 vid nästan 89 års ålder.",
       "notes": "Följd genom folkräkningarna FT 1845, 1850, 1860 och 1880 samt dödboken i Tved 1902.",
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095951)",
         "Tved Døde 1902 (pa/11-983840)",
-        "FT 1845, 1850, 1860 & 1880"
+        "FT 1845, 1850, 1860 & 1880",
+        "Kettrup konfirmation 1828 (https://link-lives.dk/en/#/pa/14-7127171/related-people)",
+        "Rigsarkivet: FT 1845, 1850 & 1860 Fjerritslev, Kollerup (https://link-lives.dk/en/#/life-course/3.0-681029)"
       ],
       "artifacts": [
         "art-kollerup-kirke"
@@ -6958,6 +6982,15 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kollerup Kirke, Danmark",
           "description": "Vigdes i Kollerup Kirke; son till Lars Christensen.",
           "artifactId": "art-kollerup-kirke"
+        },
+        {
+          "date": "1845–1860",
+          "year": 1850,
+          "type": "Folkräkning",
+          "title": "Gårdman Kjeldgaard i Fjerritslev (FT 1845–1860)",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Bodde i Fjerritslev (husstand 36) med hustrun Ane, sex barn samt svärföräldrarna på undantag 1845."
         },
         {
           "date": "24 okt 1902",
@@ -6982,16 +7015,17 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": "jens-christensen-kollerup",
-      "motherId": null,
+      "motherId": "kirsten-nielsdatter-kollerup",
       "spouses": [
         "niels-christian-larsen"
       ],
       "branch": "mf",
-      "summary": "Född i Kollerup sogn som dotter till Jens Christensen, gift 1843 med Niels Christian Larsen (Kjeldgaard) och mor till Jeppe Larsen Nielsen (f. 1847).",
+      "summary": "Född ca 1813–1814 i Fjerritslev i Kollerup sogn som dotter till gårdmannen Jens Christensen och Kirsten Nielsdatter. Gift 1843 i Kollerup Kirke med Niels Christian Larsen Kjeldgaard från grannsocknen Kettrup; paret brukade hennes föräldrars gård i Fjerritslev och fick minst sex barn, bl.a. Jeppe Larsen Nielsen (1847).",
       "notes": "",
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095951)",
-        "FT 1850 (pa/5-1154405) & FT 1860 (pa/6-1375591)"
+        "FT 1850 (pa/5-1154405) & FT 1860 (pa/6-1375591)",
+        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/4-1163765/related-people)"
       ],
       "events": []
     },
@@ -7013,13 +7047,23 @@ window.FAMILY_DATA_DEFAULT = {
         "elisabeth-madsdatter"
       ],
       "branch": "mf",
-      "summary": "Bosatt i Kjæret i kustsocknen Lild vid Jammerbugten på Nordjylland, gift med Elisabeth Madsdatter och far till Nikoline Jensen (f. 1864). Avled 1893 vid 78 års ålder.",
+      "summary": "Född ca 1811–1815 i Hillerslev sogn i Thisted amt; verksam som smed i Kjæret och Vesten Bjerget i kustsocknen Lild vid Jammerbugten. Var änkling i FT 1850 med tre barn (Søren 1841, Peder 1843, Kirstine 1847) och gifte sig mellan 1850 och 1855 med Elisabeth Madsdatter från Tømmerby — tillsammans fick de bl.a. Nikoline Jensen (1864). Avled 27 mars 1893 i Lild vid 78 års ålder.",
       "notes": "Tidigare gift 1836 i Lild med Mette Katrine Pedersdatter. Begravd 4 april 1893 i Lild.",
       "sources": [
         "Lild Døde 1893 (Link-Lives pa/11-1772481)",
-        "FT 1860 & FT 1880 Lild (pa/7-1586180)"
+        "FT 1860 & FT 1880 Lild (pa/7-1586180)",
+        "Rigsarkivet / Link-Lives: FT 1850, 1855 & 1860 Lild samt dödsnotis 1893 (https://link-lives.dk/en/#/life-course/3.0-1648520)"
       ],
       "events": [
+        {
+          "date": "1850–1860",
+          "year": 1850,
+          "type": "Yrke",
+          "title": "Smed i Kjæret & Vesten Bjerget, Lild (FT 1850–1860)",
+          "placeId": "lild",
+          "place": "Kjæret, Lild sogn, Thisted amt",
+          "description": "Antecknad som 'husfader, smed' i Kjæret (änkling 1850, omgift före 1855 med Elisabeth Madsdatter)."
+        },
         {
           "date": "27 mar 1893",
           "year": 1893,
@@ -7086,20 +7130,22 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1836,
       "birthDate": "20 februari 1836",
       "birthPlace": "Horsens sogn, Kær herred, Ålborg amt, Danmark",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1911,
+      "deathDate": "12 mars 1911",
       "fatherId": "jorgen-sorensen-horsens",
       "motherId": "maren-jensdatter-horsens",
       "spouses": [
         "marie-jensdatter-bronderslev"
       ],
       "branch": "mf",
-      "summary": "Född i Horsens sogn norr om Ålborg och bosatt i Allerup i Hellevad sogn, där han 1870 blev far till gårdsägaren Jakob Jørgensen. Fanns fortfarande i hushållet i Allerup vid folkräkningen 1901.",
+      "summary": "Född 20 februari 1836 i Horsens sogn norr om Ålborg och bosatt i Allerup i Hellevad sogn, där han med hustrun Marie Jensdatter (f. 1826 i Øster Brønderslev) fick sönerna Jens Peter (1864), Jørgen Peter (1868) och gårdsägaren Jakob Jørgensen (1870). I FT 1901 bodde båda makarna på undantag hos sonen Jakob i Allerup; Lars Peter avled där som änkling den 12 mars 1911 vid 75 års ålder.",
       "notes": "Döpt 4 april 1836 i Horsens Kirke (Kær herred, Ålborg amt).",
       "sources": [
         "Horsens Fødte 1836 (Link-Lives pa/12-45509)",
         "FT 1840 Horsens (pa/3-1170614)",
-        "FT 1901 Allerup (pa/9-167624)"
+        "FT 1901 Allerup (pa/9-167624)",
+        "Rigsarkivet: Dödsnotis 12 mar 1911 Allerup (https://cs.rigsarkivet.dk/picture/view-values/1842759?highlight_post_id=0)",
+        "Rigsarkivet / Link-Lives: FT 1880, 1890 & 1901 Hellevad (https://link-lives.dk/en/#/pa/9-167625/related-people)"
       ],
       "events": [
         {
@@ -7110,8 +7156,18 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hals",
           "place": "Horsens sogn, Kær herred",
           "description": "Son till Jørgen Sørensen och Maren Jensdatter."
+        },
+        {
+          "date": "12 mars 1911",
+          "year": 1911,
+          "type": "Död",
+          "title": "Avled i Allerup vid 75 års ålder",
+          "placeId": "hellevad",
+          "place": "Allerup, Hellevad sogn",
+          "description": "Avled den 12 mars 1911 i Allerup som änkling och undantagsman ('Enkemand, Aftægtsmand')."
         }
-      ]
+      ],
+      "deathPlace": "Allerup, Hellevad sogn, Hjørring amt, Danmark"
     },
     {
       "id": "marie-jensdatter-bronderslev",
@@ -7130,11 +7186,12 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-peter-jorgensen"
       ],
       "branch": "mf",
-      "summary": "Född i Øster Brønderslev på Nordjylland, gift med Lars Peter Jørgensen i Allerup (Hellevad sogn) och mor till Jakob Jørgensen (f. 1870).",
-      "notes": "",
+      "summary": "Född 1826 i Øster Brønderslev sogn (Hjørring amt), gift med Lars Peter Jørgensen i Allerup (Hellevad sogn) och mor till Jens Peter (1864), Jørgen Peter (1868) och Jakob Jørgensen (1870). Levde ännu i FT 1901 tillsammans med maken på undantag hos sonen Jakob i Allerup, och var avliden före makens död 1911.",
+      "notes": "I Øster Brønderslevs FT 1834 finns exakt två flickor födda 1826 med passande namn: (1) Maria/Marie Jensdatter (dotter till husmannen Jens Jacobsen f. 1774 & Zidsel Marieanne Hansdatter f. 1787) och (2) Anne Marie Jensdatter (dotter till husmannen Jens Laurssen f. 1799 & Maren Christensdatter f. 1795). Vigselnotisen behövs för att säkert avgöra vilken av dem som är din anmoder.",
       "sources": [
         "FT 1901 Allerup, Hellevad (Link-Lives pa/9-167624)",
-        "Hellevad Ægteviede 1892 (pa/13-1037885)"
+        "Hellevad Ægteviede 1892 (pa/13-1037885)",
+        "Rigsarkivet / Link-Lives: FT 1901 Hellevad & Jakobs konfirmation 1884 (https://link-lives.dk/en/#/pa/9-167625/related-people)"
       ],
       "events": []
     },
@@ -7254,21 +7311,34 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Lars Christensen",
       "initials": "LC",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1780-tal",
+      "birthYear": 1773,
+      "birthDate": "ca 1773",
       "birthPlace": "Vester Han herred, Nordjylland, Danmark",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "maren-jeppesdatter-kettrup"
+      ],
       "branch": "mf",
-      "summary": "Far till Niels Christian Larsen (Kjeldgaard), nämnd vid sonens vigsel i Kollerup Kirke 1843.",
+      "summary": "Fästebonde ('Fæstegaardmand') i Kettrup sogn i Vester Han Herred, född ca 1773 (troligen den 27-årige ogifte drängen Laurs Christensen i Kiættrup Bye i FT 1801). Gift med Maren Jeppesdatter (f. ca 1781) och far till Niels Christian Larsen Kjeldgaard (f. 25 dec 1813), morfars raka fädernelinje!",
       "notes": "",
       "sources": [
-        "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095952)"
+        "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095952)",
+        "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1834",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Fästebonde i Kettrup (FT 1834)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Fæstegaardmand i Kettrup med hustrun Maren Jeppesdatter (f. ca 1781) och sonen Niels Christian (f. 1813)."
+        }
+      ]
     },
     {
       "id": "jens-christensen-kollerup",
@@ -7276,21 +7346,34 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Jens Christensen",
       "initials": "JC",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1780-tal",
+      "birthYear": 1765,
+      "birthDate": "ca 1765–1773",
       "birthPlace": "Kollerup sogn, Nordjylland, Danmark",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "kirsten-nielsdatter-kollerup"
+      ],
       "branch": "mf",
-      "summary": "Bosatt i Kollerup socken i Vester Han Herred på Nordjylland under början av 1800-talet. Far till Ane Jensdatter i Kollerup — belagd vid dotterns vigsel i Kollerup Kirke år 1843 med Niels Christian Larsen (Kjeldgaard).",
+      "summary": "Gårdman i Fjerritslev i Kollerup sogn (Vester Han herred, Thisted amt), gift med Kirsten Nielsdatter (f. ca 1775–1780). Far till Ane Jensdatter (f. ca 1813–1814), som tillsammans med maken Niels Christian Larsen Kjeldgaard tog över gården medan Jens och Kirsten bodde kvar på undantag ('aftægtsfolk') i FT 1845.",
       "notes": "",
       "sources": [
-        "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095954)"
+        "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095954)",
+        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/2-905353/related-people)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1834–1845",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Gårdman & undantagsman i Fjerritslev",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Gårdman i Fjerritslev (FT 1834) och undantagsman hos dottern Ane och mågen Niels Christian 1845."
+        }
+      ]
     },
     {
       "id": "mads-pedersen-frandsen",
@@ -7298,8 +7381,8 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Mads Frandsen",
       "initials": "MF",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1790-tal",
+      "birthYear": 1791,
+      "birthDate": "ca 1791",
       "birthPlace": "Tømmerby sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
@@ -7309,13 +7392,24 @@ window.FAMILY_DATA_DEFAULT = {
         "anne-kirstine-madsdatter"
       ],
       "branch": "mf",
-      "summary": "Bosatt i Tømmerby socken i Vester Han Herred vid Jammerbugten på Nordjylland. Far till Elisabeth Madsdatter (1824–1892), som gifte sig med Jens Christian Sørensen och blev mormor till Martin Andersen Nielsen.",
+      "summary": "Gårdman i Tømmerby Bye i Vester Han Herred, född ca 1791 (redan antecknad som 10-årig 'Konens brodersøn' i Tømmerby i FT 1801; kallad 'Mads Pedersen Frendsen' 49 år i FT 1840). Gift första gången med Anne Kirstine Madsdatter (d. 1827), mor till bl.a. Karen (1819), Mads Christian (1823) och din anmoder Elisabeth Madsdatter (f. 27 okt 1824); därefter omgift med Anne Nielsdatter (f. ca 1805).",
       "notes": "",
       "sources": [
         "Tømmerby Konfirmerede 1839 (Link-Lives pa/14-6972712)",
-        "Lild Døde 1892 (pa/11-1772977)"
+        "Lild Døde 1892 (pa/11-1772977)",
+        "Rigsarkivet / Link-Lives: FT 1801, FT 1834 & FT 1840 Tømmerby sogn (https://link-lives.dk/en/#/pa/2-906014/related-people)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1834–1840",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Gårdman i Tømmerby Bye (FT 1834 & 1840)",
+          "placeId": "lild",
+          "place": "Tømmerby sogn, Thisted amt",
+          "description": "Antecknad som gårdman med sex barn, däribland Elisabeth Madsdatter (f. 1824), i Tømmerby Bye."
+        }
+      ]
     },
     {
       "id": "anne-kirstine-madsdatter",
@@ -7326,21 +7420,23 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": null,
       "birthDate": "1790-tal",
       "birthPlace": "Tømmerby sogn, Thisted amt, Danmark",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1827,
+      "deathDate": "1827",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "mads-pedersen-frandsen"
       ],
       "branch": "mf",
-      "summary": "Hustru till Mads Pedersen Frandsen och mor till Elisabeth Madsdatter (1824–1892) i Tømmerby.",
+      "summary": "Första hustru till gårdmannen Mads Pedersen Frandsen i Tømmerby Bye (Vester Han herred, Thisted amt) och mor till Karen (1819), Mads Christian (1823) och Elisabeth Madsdatter (f. 27 okt 1824). Avled tidigt år 1827 när dottern Elisabeth bara var två–tre år gammal, varefter maken gifte om sig med Anne Nielsdatter.",
       "notes": "",
       "sources": [
         "Tømmerby Konfirmerede 1839 (Link-Lives pa/14-6972712)",
-        "Lild Døde 1892 (pa/11-1772977)"
+        "Lild Døde 1892 (pa/11-1772977)",
+        "Link-Lives: Tømmerby sogn dödsregister 1827 & FT 1834 (https://link-lives.dk/en/#/pa/2-906014/related-people)"
       ],
-      "events": []
+      "events": [],
+      "deathPlace": "Tømmerby sogn, Thisted amt, Danmark"
     },
     {
       "id": "jorgen-sorensen-horsens",
@@ -7412,8 +7508,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1798,
       "birthDate": "ca 1798",
       "birthPlace": "Syndre Skovhuus, Hals sogn, Ålborg amt, Danmark",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1834,
+      "deathDate": "före 1834",
       "fatherId": "espen-pedersen-hals",
       "motherId": "kiersten-jensdatter-hals",
       "spouses": [
@@ -7425,7 +7521,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "FT 1801 Syndre Skovhuus, Hals (Link-Lives pa/1-879365)",
         "Hals Ægteviede 1824 (pa/13-39066)",
-        "Hals Døde 1912 (pa/11-3846772)"
+        "Hals Døde 1912 (pa/11-3846772)",
+        "Rigsarkivet / Link-Lives: FT 1801 & FT 1834 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)"
       ],
       "artifacts": [
         "art-hals-kirke"
@@ -7441,7 +7538,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Gifte sig i Hals och fick sonen Lars Espen 1827.",
           "artifactId": "art-hals-kirke"
         }
-      ]
+      ],
+      "deathPlace": "Hals sogn, Ålborg amt, Danmark"
     },
     {
       "id": "ingeborg-madsdatter-hals",
@@ -7455,18 +7553,29 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
-      "motherId": null,
+      "motherId": "karen-larsdatter-hals",
       "spouses": [
         "anders-espensen-hals"
       ],
       "branch": "mf",
-      "summary": "Hustru till Anders Espensen i Hals (gifta 1824) och mor till Lars Espen Andersen (1827–1912).",
+      "summary": "Född ca 1798 i Hals Bye som dotter till den jordlösa huskvinnan Karen Larsdatter (f. ca 1757). Gift med skogvaktarsonen Anders Espensen — som gick bort tidigt redan före 1834! Som ung änka med fem barn (Peder 1825, Lars Espen 1827, Ane Magrethe 1829, Madsine Cathrine 1832 och Anders 1834) kämpade hon ensam i Hals: 1834 och 1845–1850 försörjde hon familjen genom handarbete ('lever af hænders gerninger') och ägde sitt eget lilla hus, med tillfälligt fattigunderstöd 1840.",
       "notes": "",
       "sources": [
         "Hals Ægteviede 1824 (Link-Lives pa/13-39066)",
-        "Hals Døde 1912 (pa/11-3846772)"
+        "Hals Døde 1912 (pa/11-3846772)",
+        "Rigsarkivet / Link-Lives: FT 1801, 1834, 1840, 1845 & 1850 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1834–1850",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Ung änka med fem barn i Hals (FT 1834–1850)",
+          "placeId": "hals",
+          "place": "Hals Bye, Ålborg amt",
+          "description": "Redan änka 1834; försörjde barnen genom handarbete i sitt eget hus i Hals Bye."
+        }
+      ]
     },
     {
       "id": "hans-hansen-dronninglund",
@@ -7562,12 +7671,23 @@ window.FAMILY_DATA_DEFAULT = {
         "anne-christensdatter-kinderup"
       ],
       "branch": "mf",
-      "summary": "Jordlös husman och daglönare i Kinderup by i Horsens sogn (Kær herred, Ålborg amt) enligt 1801 års folkräkning. Far till Jørgen Sørensen.",
-      "notes": "",
+      "summary": "Bonde i Kinderup i Horsens sogn (Kær herred, Ålborg amt), född ca 1743–1747. Fick den 29 maj 1782 fäste på en gård i Vester Kinderup under Langholt Gods och stod i FT 1787 som 40-årig 'Bonde og gaardmand' med hustrun Anne Christensdatter och tre tjänstefolk. År 1801 hade levnadsvillkoren hårdnat — då stod han i Kinderup som 58-årig 'jordløs huusmand og gaar i dagleje' med hustrun och den 11-årige sonen Jørgen Sørensen.",
+      "notes": "Källkritik: Äldre sökutdrag förväxlade ibland grannhushållets änka Else Jørgensdatter ('Konens moder') med Søren Jørgensens familj — Rigsarkivets originalavskrifter FT 1787 & FT 1801 visar tydligt att Else Jørgensdatter var svärmor till grannen Peder Pedersen (gift med Kirsten Nielsdatter), inte till Søren Jørgensen.",
       "sources": [
-        "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, s. 118, fam. 84)"
+        "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, s. 118, fam. 84)",
+        "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Kinderup, Horsens sogn (https://link-lives.dk/en/#/pa/0-795991/related-people)",
+        "Langholt Godsarkiv: Fästebrev 29 maj 1782 (Vester Kinderup)"
       ],
       "events": [
+        {
+          "date": "1787–1801",
+          "year": 1787,
+          "type": "Folkräkning",
+          "title": "Från gårdman (1787) till jordlös husman (1801) i Kinderup",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn, Ålborg amt",
+          "description": "Gårdman med tre tjänstefolk 1787; 1801 jordlös daglönare med hustrun Anne Christensdatter och sonen Jørgen (11)."
+        },
         {
           "date": "1801",
           "year": 1801,
@@ -7613,19 +7733,20 @@ window.FAMILY_DATA_DEFAULT = {
       "birthDate": "ca 1758–1759",
       "birthPlace": "Nordjylland, Danmark",
       "deathYear": 1826,
-      "deathDate": "24 december 1826",
-      "deathPlace": "Hals sogn, Ålborg amt, Danmark",
+      "deathDate": "1826",
+      "deathPlace": "Hals sogn, Kær herred, Ålborg amt, Danmark",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "kiersten-jensdatter-hals"
       ],
       "branch": "mf",
-      "summary": "Skogvaktare ('Skovfoged') i Syndre Skovhuus i Hals sogn vid Limfjordens mynning (FT 1801). Avled på själva julafton den 24 december 1826 vid 68 års ålder. Far till Anders Espensen och namngivare till sonsonen Lars Espen Andersen.",
+      "summary": "Skogvaktare ('Skovfoged') bosatt på 'Syndre Skovhuus' (Södra Skogshuset) i Hals sogn vid Limfjordens mynning på Nordjylland, född ca 1758–1759 och avliden i Hals år 1826. I FT 1801 bodde han i Syndre Skovhuus med hustrun Kiersten Jensdatter (f. ca 1760) och fem söner: Peder (1785), Niels (1789), Laurs (1795), din anfar Anders Espensen (1798) och Christen (1800).",
       "notes": "Begravd den 30 december 1826 på Hals kyrkogård.",
       "sources": [
         "Folketælling 1801 Syndre Skovhuus, Hals (Link-Lives pa/1-879365, s. 78, fam. 166)",
-        "Hals Døde 1826 (pa/11-90984)"
+        "Hals Døde 1826 (pa/11-90984)",
+        "Rigsarkivet / Link-Lives: FT 1801 Syndre Skovhuus, Hals sogn & dödsregister 1826 (https://link-lives.dk/en/#/pa/1-871458/related-people)"
       ],
       "artifacts": [
         "art-hals-kirke"
@@ -12976,6 +13097,112 @@ window.FAMILY_DATA_DEFAULT = {
         "Geni.com (profil 6000000032973344619, ej verifierad i originalkyrkbok)"
       ],
       "events": []
+    },
+    {
+      "id": "maren-jeppesdatter-kettrup",
+      "name": "Maren Jeppesdatter (Kettrup)",
+      "shortName": "Maren Jeppesdatter",
+      "initials": "MJ",
+      "gender": "F",
+      "birthYear": 1781,
+      "birthDate": "ca 1781",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lars-christensen-kettrup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 6 på morfars raka fäderne! Gift med fästebonden Lars Christensen i Kettrup (Vester Han herred, Thisted amt) och mor till Niels Christian Larsen Kjeldgaard (f. 25 dec 1813). Det är troligen efter hennes far Jeppe som sonsonen Jeppe Larsen Nielsen (f. 1847 i Fjerritslev) fick sitt namn!",
+      "notes": "Bekräftad både vid sonen Niels Christians konfirmation i Kettrup 1828 och i FT 1834 för Kettrup sogn.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)",
+        "Kettrup kyrkbok, konfirmation 1828 (https://link-lives.dk/en/#/pa/14-7127171/related-people)"
+      ],
+      "events": [
+        {
+          "date": "1834",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Fästebondehustru i Kettrup (FT 1834)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Bosatt med maken, fästebonden Lars Christensen (f. ca 1773), och sonen Niels Christian Larsen (f. 25 dec 1813)."
+        }
+      ]
+    },
+    {
+      "id": "kirsten-nielsdatter-kollerup",
+      "name": "Kirsten Nielsdatter (Fjerritslev, Kollerup)",
+      "shortName": "Kirsten Nielsdatter",
+      "initials": "KN",
+      "gender": "F",
+      "birthYear": 1775,
+      "birthDate": "ca 1775–1780",
+      "birthPlace": "Kollerup sogn, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-christensen-kollerup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 6 på morfars danska sida! Gift med gårdmannen Jens Christensen i Fjerritslev (Kollerup sogn) och mor till Ane Jensdatter (f. ca 1813–1814). I 1845 års folkräkning bodde både Kirsten och Jens kvar på undantag ('aftægtsfolk') i dotterns och mågen Niels Christian Larsens gårdshushåll i Fjerritslev!",
+      "notes": "Åldersuppgiften skiftar något mellan FT 1834 (59 år -> f. ca 1775) och FT 1845 (65 år -> f. ca 1780), vanligt i äldre danska folkräkningar.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: FT 1834 Fjerritslev, Kollerup sogn (https://link-lives.dk/en/#/pa/2-905353/related-people)",
+        "Rigsarkivet / Link-Lives: FT 1845 Fjerritslev husstand 36, Kollerup sogn (https://link-lives.dk/en/#/pa/4-1163765/related-people)"
+      ],
+      "events": [
+        {
+          "date": "1834–1845",
+          "year": 1845,
+          "type": "Folkräkning",
+          "title": "Gårdmanshustru & undantagsfolk i Fjerritslev",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Överlät gården i Fjerritslev till dottern Ane Jensdatter och mågen Niels Christian Larsen, hos vilka hon och maken Jens bodde på undantag 1845."
+        }
+      ]
+    },
+    {
+      "id": "karen-larsdatter-hals",
+      "name": "Karen Larsdatter (Hals Bye)",
+      "shortName": "Karen Larsdatter",
+      "initials": "KL",
+      "gender": "F",
+      "birthYear": 1757,
+      "birthDate": "ca 1757",
+      "birthPlace": "Hals-trakten, Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mf",
+      "summary": "Generation 7 på morfars danska sida! I 1801 års folkräkning för Hals Bye vid Limfjordens mynning antecknad som 'Jordløs huuskone' (f. ca 1757) med de tre barnen Peder Madsen (1788), Niels Madsen (1796) och din anmoder Ingeborg Madsdatter (3 år, f. ca 1798).",
+      "notes": "Makens förnamn var Mads (enligt barnens patronymikon), men han är ej upptagen i hushållet 1801.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: FT 1801 Hals Bye, Kær herred (https://link-lives.dk/en/#/pa/1-884151/related-people)",
+        "Rigsarkivet: FT 1801 Hals bildpost 22820133 (https://cs.rigsarkivet.dk/picture/view-values/9844351?highlight_post_id=22820133)"
+      ],
+      "events": [
+        {
+          "date": "1801",
+          "year": 1801,
+          "type": "Folkräkning",
+          "title": "Jordlös huskvinna i Hals Bye (FT 1801)",
+          "placeId": "hals",
+          "place": "Hals Bye, Ålborg amt",
+          "description": "Antecknad i Hals Bye med barnen Peder (13), Niels (5) och Ingeborg Madsdatter (3)."
+        }
+      ]
     }
   ],
   "places": [
@@ -13634,7 +13861,9 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-christian-larsen",
         "ane-jensdatter-kollerup",
         "lars-christensen-kettrup",
-        "jens-christensen-kollerup"
+        "jens-christensen-kollerup",
+        "maren-jeppesdatter-kettrup",
+        "kirsten-nielsdatter-kollerup"
       ],
       "artifactIds": [
         "art-kollerup-kirke"
@@ -13700,7 +13929,8 @@ window.FAMILY_DATA_DEFAULT = {
         "jorgen-sorensen-horsens",
         "maren-jensdatter-horsens",
         "soren-jorgensen-kinderup",
-        "anne-christensdatter-kinderup"
+        "anne-christensdatter-kinderup",
+        "karen-larsdatter-hals"
       ],
       "artifactIds": [
         "art-hals-kirke"
@@ -18553,6 +18783,9 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 bland syskonen Julie Margrethe, Ingemand, Jenny, Inger, Poul Hermand samt ett yngre syskon. Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
+        },
+        {
+          "text": "Genom danska Rigsarkivets folkräkningar 1787–1901 har även flera av morfars fastlandsrötter på Nordjylland nu klivit rakt ut ur arkiven med tydliga människoöden. På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1781) — troligen namngivaren bakom sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]]! När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog paret över hennes föräldrars — [[jens-christensen-kollerup|Jens Christensens]] och [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]] — gård, där svärföräldrarna bodde kvar på undantag. Samtidigt visar folkräkningarna 1801–1850 i Hals hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus med fem söner, hur hans svärdotter [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till den jordlösa huskvinnan [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn redan före 1834 och slet med handarbete för att behålla sitt hus i Hals — samt hur smeden [[jens-christian-sorensen|Jens Christian Sørensen]] i Kjæret i Lild gifte sig med den morlösa gårdmansdottern [[elisabeth-madsdatter|Elisabeth Madsdatter]] från Tømmerby!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
