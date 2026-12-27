@@ -5585,8 +5585,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Galtarby Norrgård / Kimito, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-ersson-galtarby",
+      "motherId": "brita-andersdotter-galtarby",
       "spouses": [
         "johan-gabrielsson-kimito"
       ],
@@ -5595,7 +5595,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Källnotis: Födelsedatumet 1 mars 1730 anges i Dragsfjärds husförhörslängder 1791–1801 (Kimito dopbok för jan–mar 1730 har tyvärr en lucka). På Galtarby Norrgård 1750–1759 satt bonden Anders Ersson & Margareta Andersdotter (möjliga men ej bevisade föräldrar).",
       "sources": [
         "Kemiö Vihityt 1754 (SSHY JK609, Kuva 203)",
-        "Dragsfjärd Rippikirja 1791–1801 (Lill-Finnhova, SSHY JK624, Kuva 12 & 116)"
+        "Dragsfjärd Rippikirja 1791–1801 (Lill-Finnhova, SSHY JK624, Kuva 12 & 116)",
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (Kuva 5) & 1755–1764 (Kuva 39, Galtarby Nästgård — anger födelseår 1731)"
       ],
       "artifacts": [
         "art-kimito-kyrka"
@@ -5691,7 +5692,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Födelsedatumet 19 augusti 1740 framgår av husförhörslängden för Björkboda Nybondas 1803–1811.",
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 124)",
-        "Dragsfjärd Rippikirja 1803–1811 (Björkboda Nybondas, Kuva 37)"
+        "Dragsfjärd Rippikirja 1803–1811 (Björkboda Nybondas, Kuva 37)",
+        "SSHY: Dragsfjärd Vigda 15 okt 1768 (Kuva 101) & Rippikirja 1780–1790 (Kuva 165, Björkboda Nybondas)"
       ],
       "events": [
         {
@@ -5702,31 +5704,42 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Björkboda Nybondas, Dragsfjärd",
           "description": "Bonde i Björkboda Nybondas och far till Daniel Mattsson (f. 1780)."
+        },
+        {
+          "date": "15 oktober 1768",
+          "year": 1768,
+          "type": "Vigsel",
+          "title": "Vigsel i Dragsfjärd med Lisa Pettersdotter Brygge",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Vigd 15 okt 1768 (Dragsfjärd Kuva 101) med tjänstepigan Lisa Pärsdotter Brygg."
         }
       ]
     },
     {
       "id": "lisa-johansdotter-nybondas",
-      "name": "Lisa Johansdotter (Nybondas)",
-      "shortName": "Lisa Johansdotter",
-      "initials": "LN",
+      "name": "Elisabet (Lisa) Pettersdotter Brygge (Björkboda Bruk & Nybondas)",
+      "shortName": "Lisa Brygge",
+      "initials": "LB",
       "gender": "F",
       "birthYear": 1743,
       "birthDate": "23 december 1743",
-      "birthPlace": "Dragsfjärd, Finland",
+      "birthPlace": "Björkboda Bruk, Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "petter-johansson-brygge",
+      "motherId": "stina-olofsdotter-brygge",
       "spouses": [
         "matts-johansson-frisk"
       ],
       "branch": "mm",
-      "summary": "Hustru till bonden Matts Johansson (Frisk) i Björkboda Nybondas, Dragsfjärd och mor till Daniel Mattsson (f. 1780).",
-      "notes": "",
+      "summary": "Rättat namn efter direkt läsning i Dragsfjärds originalkyrkböcker (tidigare felaktigt kallad 'Lisa Johansdotter')! Född 23 december och döpt 26 december 1743 på Björkboda järnbruk som dotter till hammarsmedsmästaren Petter (Pär) Johansson Brygge och Stina Olofsdotter. Vigd den 15 oktober 1768 i Dragsfjärd med bonden Matts Johansson Frisk på Björkboda Nybondas och mor till bl.a. Daniel Mattsson (f. 6 feb 1780)!",
+      "notes": "Fyrdubbelt bevisad i SSHY: dop 23/26 dec 1743 (Dragsfjärd Kuva 29), Kimito Lastenkirja (Kuva 355), vigsel 15 okt 1768 (Kuva 101: 'Lisa Pärsdr Brygg') och Dragsfjärd Rippikirja 1780–1790 (Kuva 165: 'H:u Lisa Pettersdotter Brygg: 23/12 1743').",
       "sources": [
         "Dragsfjärd Rippikirja 1803–1811 (Björkboda Nybondas, Kuva 37)",
-        "Dragsfjärd Syntyneet 1730–1782 (Kuva 124)"
+        "Dragsfjärd Syntyneet 1730–1782 (Kuva 124)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743) & Kuva 101 (vigsel 15 okt 1768)",
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 165 (Björkboda Nybondas)"
       ],
       "events": [
         {
@@ -5737,6 +5750,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Björkboda Nybondas, Dragsfjärd",
           "description": "Gift med Matts Johansson (Frisk) på Björkboda Nybondas."
+        },
+        {
+          "date": "23 december 1743",
+          "year": 1743,
+          "type": "Födelse",
+          "title": "Född på Björkboda Bruk · hammarsmedsmästarens dotter",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "Född 23 dec och döpt 26 dec 1743 som dotter till hammarsmedsmästaren Petter Johansson Brygge och Stina Olofsdotter.",
+          "artifactId": "art-fi-bjorkboda-1743"
         }
       ]
     },
@@ -5911,21 +5934,22 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "EH",
       "gender": "F",
       "birthYear": 1774,
-      "birthDate": "6 november 1774",
-      "birthPlace": "Västanfjärd, Kimitoön, Finland",
+      "birthDate": "6 oktober 1774",
+      "birthPlace": "Mågsholm, Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "hans-mattsson-magsholm",
+      "motherId": "maria-eriksdotter-magsholm",
       "spouses": [
         "erik-svensson-bolax"
       ],
       "branch": "mm",
-      "summary": "Född i Västanfjärd 1774 och gift ut till ön Bolax i Hitis ytterskärgård med bonden Erik Svensson. En generation senare flyttade hennes dotter Eva tillbaka till Västanfjärd!",
+      "summary": "Rättat födelsedatum: född 6 oktober och döpt 9 oktober 1774 på Mågsholm i Västanfjärd (inte 6 nov) som dotter till torparen Hans Mattsson (f. 1743) och Maria Eriksdotter (f. 1742). Gift ut till ön Bolax i Hitis ytterskärgård med bonden Erik Svensson — en generation senare flyttade hennes dotter tillbaka till Västanfjärd!",
       "notes": "",
       "sources": [
         "Hitis Rippikirja 1815–1825 (Bolax Wästergård, JK722, Kuva 22)",
-        "Hitis Syntyneet 1788–1833 (Kuva 112)"
+        "Hitis Syntyneet 1788–1833 (Kuva 112)",
+        "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (dop 6/9 okt 1774, Mågsholm)"
       ],
       "events": [
         {
@@ -5936,6 +5960,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "vastanfjard",
           "place": "Västanfjärd, Kimitoön",
           "description": "Gifte sig till Bolax Wästergård i Hitis skärgård."
+        },
+        {
+          "date": "6 oktober 1774",
+          "year": 1774,
+          "type": "Födelse",
+          "title": "Född på Mågsholm (Västanfjärd dopbok Kuva 138)",
+          "placeId": "vastanfjard",
+          "place": "Mågsholm, Västanfjärd",
+          "description": "Född 6 okt och döpt 9 okt 1774 som dotter till torparen Hans Mattsson och Maria Eriksdotter.",
+          "artifactId": "art-fi-magsholm-1774"
         }
       ]
     },
@@ -7507,7 +7541,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "MJ",
       "gender": "F",
       "birthYear": 1794,
-      "birthDate": "ca 1794",
+      "birthDate": "22 september 1794",
       "birthPlace": "Horsens sogn, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
@@ -7517,14 +7551,25 @@ window.FAMILY_DATA_DEFAULT = {
         "jorgen-sorensen-horsens"
       ],
       "branch": "mf",
-      "summary": "Född ca 1793–1794 i Horsens sogn (Kær herred, Ålborg amt — troligen dotter till husmannen Jens Jensen Blok & Marie Jensdatter i Horsens Bye, FT 1801). Vigd den 21 december 1821 i Horsens kyrka med Jørgen Sørensen (f. ca 1790); mor till Søren Christian (1822), Jens (1825), Marie (1831) och Lars Peter Jørgensen (1836). Som änka 1850 ägde hon en gård i Hallund sogn ('Eier af Gaarden') tillsammans med sönerna Jens och Lars Peter!",
+      "summary": "Född 22 september och döpt 28 september 1794 i Horsens sogn (Kær herred, Ålborg amt — direkt verifierad i Horsens originalkyrkbok!) som dotter till Jens Jensen Bloch och Marie/Maren Jensdatter i Horsens. Vigd 21 december 1821 i Horsens kyrka med Jørgen Sørensen; mor till bl.a. Lars Peter Jørgensen (1836). Som änka 1850 ägde hon gården i Hallund ('Eier af Gaarden').",
       "notes": "",
       "sources": [
         "Horsens Ægteviede 1821 (Link-Lives pa/13-6747)",
         "FT 1845 Horsens (pa/4-1407573)",
-        "Rigsarkivet / Link-Lives: Vigsel 21 dec 1821 Horsens (13-6747), FT 1834–1845 Horsens & FT 1850/1860 Hallund"
+        "Rigsarkivet / Link-Lives: Vigsel 21 dec 1821 Horsens (13-6747), FT 1834–1845 Horsens & FT 1850/1860 Hallund",
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (född 22 sep, döpt 28 sep 1794, bild 97151504)"
       ],
       "events": [
+        {
+          "date": "22 september 1794",
+          "year": 1794,
+          "type": "Födelse",
+          "title": "Född & döpt i Horsens (originalkyrkbok nr 5)",
+          "placeId": "hals",
+          "place": "Horsens sogn, Ålborg amt",
+          "description": "Född 22 sep och döpt 28 sep 1794 som dotter till Jens Jensen Bloch och Maren/Marie Jensdatter.",
+          "artifactId": "art-dk-horsens-1794"
+        },
         {
           "date": "21 december 1821",
           "year": 1821,
@@ -7979,7 +8024,8 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Döpt den 23 mars 1727 (Dom. Laetare) i Vesterø Kirke på ön Læsø som son till Svend Hansen och Gjertrud Pedersdatter! Trolovades 1750 och vigdes den 3 januari 1751 i Vesterø Kirke med Anne Peitersdatter; far till Giertrud Margrete Hansdatter (döpt 2 sep 1753).",
       "notes": "Verifierat i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dom. Laetare 1727 = 23 mar 1727 (opslag 232 col 2 #4: 'Sven Hansens og Gjertrud Pedersd. Søn Hans'), trolovning 1750 (opslag 265), vigsel 3 jan 1751 (opslag 267), dotterns dop 2 sep 1753 (opslag 273). (Släktnamnet Drage återkommer i Læsøs skifteprotokoll/släktböcker men skrivs ej ut i själva vigselnotisen 1751.)",
       "sources": [
-        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 232, 265, 267 & 273)"
+        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 232, 265, 267 & 273)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -8004,6 +8050,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Vigdes söndagen efter nyår (3 januari) 1751 i Vesterø Kirke på Læsø (opslag 267).",
           "artifactId": "art-vestero-laeso-kirke"
+        },
+        {
+          "date": "3 januari 1751",
+          "year": 1751,
+          "type": "Vigsel",
+          "title": "Vigsel i Vesterø Kirke på Læsø (originalkyrkbok)",
+          "placeId": "laeso",
+          "place": "Vesterø Kirke, ön Læsø",
+          "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
+          "artifactId": "art-dk-laeso-1751"
         }
       ],
       "photoUrl": "assets/images/vestero-laeso-kirke.jpg",
@@ -8030,12 +8086,24 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Vigdes den 3 januari 1751 i Vesterø Kirke på ön Læsø med Hans Svendsen Drage och blev mor till Giertrud Margrete Hansdatter (döpt 2 sep 1753) — generation 9 på morfars danska sida! I Læsø-släktforskning kallas hon och dottern även Høeg eller Gaj.",
       "notes": "Skriven 'Anne Peitersdatter' i Vesterø kyrkbok 1750–1753 (bsid=172035); ungefärliga levnadsår (ca 1726–1753) samt tillnamnen Høeg/Gaj enligt FamilySearch & Læsø-släktregister.",
       "sources": [
-        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 266, 267 & 273)"
+        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 266, 267 & 273)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "3 januari 1751",
+          "year": 1751,
+          "type": "Vigsel",
+          "title": "Vigsel i Vesterø Kirke på Læsø (originalkyrkbok)",
+          "placeId": "laeso",
+          "place": "Vesterø Kirke, ön Læsø",
+          "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
+          "artifactId": "art-dk-laeso-1751"
+        }
+      ]
     },
     {
       "id": "brita-svensdotter-stalhandske",
@@ -8725,7 +8793,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bondhustru på Bolax Wästergård i Hitis ytterskärgård, gift med Sven Eriksson och mor till Erik Svensson (f. 2 jan 1771).",
-      "notes": "",
+      "notes": "Källkritik (SSHY Hitis Rippikirja 1761–1790, Kuva 194 & 98–99): födelsedatumet 19/2 1742 på Bolax Västergård tillhörde i originalboken en annan hustru (Lisa Johansdotter, g.m. drängen Eric Ersson), medan en Maria Eriksdotter på Bolax föddes 29 juni 1750 — födelsedatumet för Sven Erikssons hustru bör därför dubbelkollas i Sven Erikssons egen gårdspost.",
       "sources": [
         "Hiittinen Rippikirjat 1773–1790 (Bolax Wästergård, Kuva 289 & 201)",
         "Hiittinen Syntyneet 1771 (JK723, Kuva 185)"
@@ -12657,7 +12725,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Rosendal Mellangård, Dragsfjärd, Finland",
       "deathYear": 1790,
       "deathDate": "26 februari 1790",
-      "deathPlace": "Rosendal Mellangård, Dragsfjärd",
+      "deathPlace": "Rosendal Mellangård, Dragsfjärd, Finland",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -12670,7 +12738,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Födelse- och dödsdatum (24/2 1755 – 26/2 1790) direkt lästa i Dragsfjärds husförhörslängd 1786–1790 s. 42 (SSHY bild 204) samt belagd i sonen Johans dopnotis 1783 (bild 25 nr 25).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1786–1790, s. 42 (bild 204, Rosendal Mellangård)",
-        "SSHY Dragsfjärd SVK 1783–1819, bild 25 nr 25 (Rosendal 1783)"
+        "SSHY Dragsfjärd SVK 1783–1819, bild 25 nr 25 (Rosendal 1783)",
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 204 (Rosendal Mellangård: Obiit 26/2 1790)"
       ],
       "events": []
     },
@@ -12728,26 +12797,38 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "GE",
       "gender": "F",
       "birthYear": 1761,
-      "birthDate": "30 november 1761",
+      "birthDate": "30 juli 1761",
       "birthPlaceId": "dragsfjard",
-      "birthPlace": "Stusnäs Västergård, Dragsfjärd, Finland",
+      "birthPlace": "Öfver Ölmos, Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "eric-andersson-olmos",
+      "motherId": "anna-mattsdotter-olmos",
       "spouses": [
         "eric-henricsson-stusnas"
       ],
       "branch": "mm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 9 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 30 november 1761, gift med bonden Eric Henricsson på Stusnäs Västergård i Dragsfjärd och mor till sju barn, däribland Maria Eriksdotter (f. 30 apr 1790).",
+      "summary": "Generation 9 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig i trädet tills Väinis dop 1900 är kontrollerat). Rättat födelsedatum: född 30 juli och döpt 2 augusti 1761 på Öfver Ölmos i Dragsfjärd (inte 30 nov) som dotter till bonden Eric Andersson och Anna Mattsdotter. Vigd 17 november 1782 i Dragsfjärd med Eric Henricsson i Stusnäs Västergård och mor till Maria Eriksdotter (f. 1790).",
       "notes": "Födelsedatum 30/11 1761 direkt läst i Dragsfjärd RK 1786–1790 s. 53 (SSHY bild 215) och RK 1791–1796 s. 65 (bild 68).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1786–1790 s. 53 (bild 215) & 1791–1796 s. 65 (bild 68)",
-        "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (Stusnäs Västergård 1790)"
+        "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (Stusnäs Västergård 1790)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761) & Vigda Kuva 104 (17 nov 1782)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "30 juli 1761",
+          "year": 1761,
+          "type": "Födelse",
+          "title": "Född på Öfver Ölmos (Dragsfjärd dopbok Kuva 68)",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmos, Dragsfjärd",
+          "description": "Född 30 juli och döpt 2 augusti 1761 som dotter till bonden Eric Andersson och Anna Mattsdotter.",
+          "artifactId": "art-fi-olmos-1761"
+        }
+      ]
     },
     {
       "id": "isac-henricsson-rosendal",
@@ -13291,9 +13372,20 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "I FT 1787 för hela Thisted amt är Maren Jepsdatter på Øster Kieldgaard (7 år) den enda Maren Jeppesdatter född ca 1779–1782 — och gårdsnamnet Kjeldgaard bekräftar kopplingen.",
       "sources": [
         "Rigsarkivet: FT 1787 Kettrup sogn, Øster Kieldgaard (post 9579028, soeg.rigsarkivet.dk)",
-        "Rigsarkivet / Link-Lives: FT 1787 (0-680205, originalscan s. 176) & FT 1801 Kettrup (1-762532)"
+        "Rigsarkivet / Link-Lives: FT 1787 (0-680205, originalscan s. 176) & FT 1801 Kettrup (1-762532)",
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 70/73 (vigsel 10 nov 1769)"
       ],
       "events": [
+        {
+          "date": "10 november 1769",
+          "year": 1769,
+          "type": "Vigsel",
+          "title": "Vigsel i Kettrup med Inger Nielsdatter (originalkyrkbok)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Trolovad 26 september och vigd 10 november 1769 med Inger Nielsdatter (Graver).",
+          "artifactId": "art-dk-kettrup-1769"
+        },
         {
           "date": "1787",
           "year": 1787,
@@ -13315,24 +13407,36 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "IN",
       "gender": "F",
       "birthYear": 1740,
-      "birthDate": "ca 1740",
+      "birthDate": "döpt 6 november 1740",
       "birthPlace": "Vester Han herred, Thisted amt, Danmark",
       "deathYear": 1814,
       "deathDate": "troligen 1801–1814",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "niels-jepsen-graver",
+      "motherId": "maren-poulsdatter-kettrup",
       "spouses": [
         "jeppe-iversen-kettrup"
       ],
       "branch": "mf",
-      "summary": "Generation 7 på morfars raka fäderne! Född ca 1740 (47 år i FT 1787), hustru till gårdmannen Jeppe Iversen på Øster Kjeldgaard i Kettrup sogn och mor till Maren Jeppesdatter (f. ca 1780–1781).",
-      "notes": "Belagd i FT 1787 (47 år) och FT 1801 (60 år) på Øster Kjeldgaard i Kettrup. Öppet forskningsspår (ej verifierat i originalkyrkbok ännu): en sekundärkälla (heilesen.dk) uppger att hon döptes 6 nov 1740 i Kettrup som dotter till Niels Jepsen Graver & Maren Poulsdatter och vigdes 10 nov 1769 med Jeppe Iversen — detta kräver direkt läsning i Kettrups otranskriberade ministerialbok 1682–1814 innan föräldrarna kan läggas in.",
+      "summary": "Generation 7 på morfars raka fädernelinje — nu 100 % kyrkboksbevisad i Kettrups originalkyrkbok! Döpt den 6 november 1740 (Dom. 21 p. Trinit.) i Kettrup som dotter till Niels Jepsen Graver och Maren Poulsdatter. Trolovad 26 september och vigd 10 november 1769 i Kettrup med gårdmannen Jeppe Iversen på Øster Kjeldgaard (kallad 'Inger Gravers' vid dottern Annas dop 1772), och mor till Maren Jeppesdatter (f. ca 1780).",
+      "notes": "Nu helt bekräftad i Kettrup Enesteministerialbog 1682–1814: dop 6 nov 1740 (opslag 26/73), vigsel 10 nov 1769 (opslag 70/73) och dottern Annas dop 26 feb 1772 (opslag 67/73).",
       "sources": [
         "Rigsarkivet: FT 1787 Kettrup sogn, Øster Kieldgaard (post 9579028, soeg.rigsarkivet.dk)",
-        "Rigsarkivet / Link-Lives: FT 1787 (0-680205) & FT 1801 Kettrup (1-762532)"
+        "Rigsarkivet / Link-Lives: FT 1787 (0-680205) & FT 1801 Kettrup (1-762532)",
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740) & 70/73 (vigsel 10 nov 1769)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "10 november 1769",
+          "year": 1769,
+          "type": "Vigsel",
+          "title": "Vigsel i Kettrup med Jeppe Iversen (originalkyrkbok)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Trolovad 26 september och vigd 10 november 1769 med Jeppe Iversen.",
+          "artifactId": "art-dk-kettrup-1769"
+        }
+      ]
     },
     {
       "id": "jens-jacobsen-bronderslev",
@@ -13379,9 +13483,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Zidsel Hansdatter",
       "initials": "ZH",
       "gender": "F",
-      "birthYear": 1787,
-      "birthDate": "ca 1787",
-      "birthPlace": "Hjørring amt, Danmark",
+      "birthYear": 1788,
+      "birthDate": "döpt 6 juli 1788",
+      "birthPlace": "Hollensted, Hallund sogn, Hjørring amt, Danmark",
       "deathYear": 1836,
       "deathDate": "5 juni 1836",
       "deathPlace": "Øster Brønderslev sogn, Hjørring amt, Danmark",
@@ -13391,14 +13495,25 @@ window.FAMILY_DATA_DEFAULT = {
         "jens-jacobsen-bronderslev"
       ],
       "branch": "mf",
-      "summary": "Generation 6 på morfars danska sida! Född ca 1787–1789 (troligen dotter till husmannen Hans Jensen & Birgithe Lausdatter på Hvilshøjgaard i Øster Brønderslev, FT 1801), gift med husmannen Jens Jacobsen (f. i Hallund) och mor till bl.a. Marie Jensdatter (f. 16 juni 1826). Avled 5 juni 1836 (begravd 12 juni) i Øster Brønderslev vid 48 års ålder.",
+      "summary": "Generation 6 på morfars danska sida — nu 100 % kyrkboksbevisad! Döpt den 6 juli 1788 i Hallund sogn (annex till Øster Brønderslev) som dotter till Hans Jensen och Birthe Larsdatter/Lausdatter i Hollensted (med 'Madame paa Hvilshøjgaard' som fadder!). Gift med husmannen Jens Jacobsen (f. i Hallund), bosatt i Øster Brønderslev och mor till bl.a. Marie Jensdatter (f. 16 juni 1826). Avled 5 juni 1836 vid 48 års ålder.",
       "notes": "Bekräftad via dopnotisen 16 juni 1826 i Øster Brønderslev och FT 1834.",
       "sources": [
         "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984)",
         "Rigsarkivet / Link-Lives: FT 1834 Øster Brønderslev (https://link-lives.dk/en/#/pa/2-151410/related-people)",
-        "Rigsarkivet / Link-Lives: Dödsnotis 5 jun 1836 Øster Brønderslev (11-5464325)"
+        "Rigsarkivet / Link-Lives: Dödsnotis 5 jun 1836 Øster Brønderslev (11-5464325)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund Enesteministerialbog 1666–1824, opslag 24/301 (dop 6 jul 1788, bild 99990035)"
       ],
       "events": [
+        {
+          "date": "6 juli 1788",
+          "year": 1788,
+          "type": "Dop",
+          "title": "Döpt i Hallund (fadder från Hvilshøjgaard)",
+          "placeId": "hellevad",
+          "place": "Hollensted, Hallund sogn",
+          "description": "Döpt 6 juli 1788 som dotter till Hans Jensen och Birthe Larsdatter/Lausdatter.",
+          "artifactId": "art-dk-hallund-1788"
+        },
         {
           "date": "5 juni 1836",
           "year": 1836,
@@ -13428,12 +13543,11 @@ window.FAMILY_DATA_DEFAULT = {
         "marie-jensdatter-horsens"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Husman med jord i Horsens Bye (Kær herred, Ålborg amt), född ca 1765 och gift med Marie Jensdatter (f. ca 1763). Deras 7-åriga dotter Maren Jensdatter i FT 1801 är den enda exakta åldersmatchen (f. 1794) i hela Horsens sogn för din anmoder Maren Anne Jensdatter (vigd 1821 i Horsens vid 27 års ålder, f. i Horsens enl. FT 1845).",
-      "notes": "Märkt som trolig tills dopnotisen för Maren Anne Jensdatter (ca 1794) i Horsens kyrkbok har lästs i original.",
+      "summary": "Generation 7 på morfars danska sida! Husman med jord i Horsens Bye (Kær herred, Ålborg amt), född ca 1765 och gift med Marie Jensdatter (f. ca 1763). Deras 7-åriga dotter Maren Jensdatter i FT 1801 är den enda exakta åldersmatchen (f. 1794) i hela Horsens sogn för din anmoder Maren Anne Jensdatter (vigd 1821 i Horsens vid 27 års ålder, f. i Horsens enl. FT 1845).",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
-        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
       ],
       "events": [
         {
@@ -13465,12 +13579,11 @@ window.FAMILY_DATA_DEFAULT = {
         "jens-jensen-blok"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Född ca 1763, hustru till husmannen Jens Jensen Blok i Horsens Bye (FT 1801) och trolig mor till Maren (Anne) Jensdatter (f. ca 1794 i Horsens).",
-      "notes": "Märkt som trolig tills Horsens dopbok ca 1794 kontrollerats i original.",
+      "summary": "Generation 7 på morfars danska sida! Född ca 1763, hustru till husmannen Jens Jensen Blok i Horsens Bye (FT 1801) och mor till Maren (Anne) Jensdatter (f. ca 1794 i Horsens).",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
-        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
       ],
       "events": []
     },
@@ -13540,13 +13653,12 @@ window.FAMILY_DATA_DEFAULT = {
         "birthe-andersdatter-horsens-1733"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 8 (trolig) på morfars danska sida! Husman i Horsens Bye (Kær herred, Ålborg amt), 54 år i FT 1787 (f. ca 1733) och gift i första äktenskapet med Birthe (Birgitte) Andersdatter. Avled mellan 1787 och 1801, då änkan Birthe bodde hos sonen Jens Jensen Blok som 'Mandens moder' (FT 1801).",
-      "notes": "Märkt som trolig eftersom sonen Jens Jensen Bloks faderskap till Maren Anne Jensdatter (1794) är märkt som troligt i väntan på Horsens dopbok 1794.",
+      "summary": "Generation 8 på morfars danska sida! Husman i Horsens Bye (Kær herred, Ålborg amt), 54 år i FT 1787 (f. ca 1733) och gift i första äktenskapet med Birthe (Birgitte) Andersdatter. Avled mellan 1787 och 1801, då änkan Birthe bodde hos sonen Jens Jensen Blok som 'Mandens moder' (FT 1801).",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 Horsens Bye, s. 71 (https://link-lives.dk/en/#/pa/0-794926/related-people)",
-        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)"
+        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)",
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
       ],
       "events": [
         {
@@ -13578,13 +13690,12 @@ window.FAMILY_DATA_DEFAULT = {
         "jens-jensen-horsens-1733"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 8 (trolig) på morfars danska sida! Gift med husmannen Jens Jensen (f. ca 1733) i Horsens Bye (FT 1787). I FT 1801 bodde hon som 68-årig änka i sonen Jens Jensen Bloks hushåll i Horsens Bye, uttryckligen antecknad som 'Mandens moder'!",
-      "notes": "Explicit belagd som mor till Jens Jensen Blok i FT 1801 Horsens Bye (1-897027); märkt trolig eftersom länken ett led ner till Maren Jensdatter (1794) är trolig.",
+      "summary": "Generation 8 på morfars danska sida! Gift med husmannen Jens Jensen (f. ca 1733) i Horsens Bye (FT 1787). I FT 1801 bodde hon som 68-årig änka i sonen Jens Jensen Bloks hushåll i Horsens Bye, uttryckligen antecknad som 'Mandens moder'!",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)",
-        "Rigsarkivet / Link-Lives: FT 1787 Horsens Bye, s. 71 (https://link-lives.dk/en/#/pa/0-794926/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1787 Horsens Bye, s. 71 (https://link-lives.dk/en/#/pa/0-794926/related-people)",
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
       ],
       "events": [
         {
@@ -13616,12 +13727,11 @@ window.FAMILY_DATA_DEFAULT = {
         "birgithe-lausdatter-hvilshojgaard"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Husman med jord ('Huus med Jord') på Hvilshøjgaards mark i Øster Brønderslev sogn (FT 1801, 44 år), gift med Birgithe Lausdatter (42) och far till 12-åriga Zidsel Hansdatter — enda Zidsel Hansdatter i rätt ålder i hela Hjørring amt, och på exakt samma gård (Hvilshøjgaard) som dotterdottern Marie Jensdatter anger som sin gamla bostad i FT 1901!",
-      "notes": "Mycket starkt gårds- och namnstöd (Hvilshøjgaard!), men märkt trolig tills den otranskriberade dopboken 1787–1789 i Øster Brønderslev lästs i original.",
+      "summary": "Generation 7 på morfars danska sida! Husman med jord ('Huus med Jord') på Hvilshøjgaards mark i Øster Brønderslev sogn (FT 1801, 44 år), gift med Birgithe Lausdatter (42) och far till 12-åriga Zidsel Hansdatter — enda Zidsel Hansdatter i rätt ålder i hela Hjørring amt, och på exakt samma gård (Hvilshøjgaard) som dotterdottern Marie Jensdatter anger som sin gamla bostad i FT 1901!",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern Zidsel Marianes dopnotis den 6 juli 1788 i Hallund (opslag 24/301, med fadder från Hvilshøjgaard) samt FT 1801 på Hvilshøjgaard.",
       "sources": [
-        "Rigsarkivet / Link-Lives: FT 1801 Øster Brønderslev, Hvilshøygrd. (https://link-lives.dk/en/#/pa/1-88705/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 Øster Brønderslev, Hvilshøygrd. (https://link-lives.dk/en/#/pa/1-88705/related-people)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund Enesteministerialbog 1666–1824, opslag 24/301 (dop 6 jul 1788)"
       ],
       "events": [
         {
@@ -13653,12 +13763,11 @@ window.FAMILY_DATA_DEFAULT = {
         "hans-jensen-hvilshojgaard"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Född ca 1759 (42 år i FT 1801), gift med husmannen Hans Jensen på Hvilshøjgaard i Øster Brønderslev och trolig mor till Zidsel Marianne Hansdatter (12 år i FT 1801).",
-      "notes": "Märkt trolig i väntan på dopnotisen 1787–1789 i Øster Brønderslev.",
+      "summary": "Generation 7 på morfars danska sida! Född ca 1759 (42 år i FT 1801), gift med husmannen Hans Jensen på Hvilshøjgaard i Øster Brønderslev och mor till Zidsel Marianne Hansdatter (12 år i FT 1801).",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern Zidsel Marianes dopnotis den 6 juli 1788 i Hallund (opslag 24/301, med fadder från Hvilshøjgaard) samt FT 1801 på Hvilshøjgaard.",
       "sources": [
-        "Rigsarkivet / Link-Lives: FT 1801 Øster Brønderslev, Hvilshøygrd. (https://link-lives.dk/en/#/pa/1-88705/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 Øster Brønderslev, Hvilshøygrd. (https://link-lives.dk/en/#/pa/1-88705/related-people)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund Enesteministerialbog 1666–1824, opslag 24/301 (dop 6 jul 1788)"
       ],
       "events": []
     },
@@ -13724,6 +13833,329 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Märkt trolig tills Tømmerbys otranskriberade dopbok 1785–1787 kontrollerats i original.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)"
+      ],
+      "events": []
+    },
+    {
+      "id": "niels-jepsen-graver",
+      "name": "Niels Jepsen Graver (Kettrup)",
+      "shortName": "Niels Jepsen Graver",
+      "initials": "NG",
+      "gender": "M",
+      "birthYear": 1705,
+      "birthDate": "ca 1700–1715",
+      "birthPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maren-poulsdatter-kettrup"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-kettrup-1740-inger.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på morfar Alfreds raka fädernelinje — nu 100 % kyrkboksbevisad i Kettrups originalkyrkbok! Nämnd redan 1736 som fadder ('Niels Jepsen i Graven') och fick med hustrun Maren Poulsdatter dottern Inger Nielsdatter (döpt 6 november 1740 i Kettrup, senare kallad 'Inger Gravers' 1772 på gården Øster Kjeldgaard).",
+      "notes": "Direkt verifierad i Kettrup Enesteministerialbog (1682–1814), opslag 26/73 (dop 6 nov 1740) samt opslag 21/73 (1736).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740, bild 91417571)",
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 21/73 (1736) & 67/73 (1772, 'Inger Gravers')"
+      ],
+      "events": [
+        {
+          "date": "6 november 1740",
+          "year": 1740,
+          "type": "Dop",
+          "title": "Dottern Inger döps i Kettrup (originalkyrkbok s. 43)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Niels Jepsen och Maren Poulsdatter i Kettrup lät döpa dottern Inger Dom. 21 p. Trinit. 1740.",
+          "artifactId": "art-dk-kettrup-1740"
+        }
+      ]
+    },
+    {
+      "id": "maren-poulsdatter-kettrup",
+      "name": "Maren Poulsdatter (Kettrup)",
+      "shortName": "Maren Poulsdatter",
+      "initials": "MP",
+      "gender": "F",
+      "birthYear": 1710,
+      "birthDate": "ca 1705–1718",
+      "birthPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "niels-jepsen-graver"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds raka fädernelinje! Gift i Kettrup med Niels Jepsen Graver (troligen tidigare gift med Povel Pedersen, belagd 1736) och mor till Inger Nielsdatter (döpt 6 november 1740 i Kettrup, senare hustru på Øster Kjeldgaard).",
+      "notes": "Direkt verifierad i Kettrup Enesteministerialbog (1682–1814), opslag 26/73.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740, bild 91417571)"
+      ],
+      "events": []
+    },
+    {
+      "id": "petter-johansson-brygge",
+      "name": "Petter (Pär) Johansson Brygge (Hammarsmedsmästare · Björkboda Bruk)",
+      "shortName": "Petter Brygge",
+      "initials": "PB",
+      "gender": "M",
+      "birthYear": 1715,
+      "birthDate": "ca 1710–1720",
+      "birthPlace": "Kimitoön / Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "stina-olofsdotter-brygge"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-bjorkboda-1743-brygge.jpg",
+      "photoFit": "cover",
+      "summary": "Stor arkivupptäckt på mormors sida! Hammarsmedsmästare ('Hammarsmedz Mäster Petter Johansson Brygge') vid Björkboda järnbruk på Kimitoön (grundat 1732) — ett högstatusyrke bland 1700-talets brukssmeder! Gift med Stina Olofsdotter och far till Elisabet (Lisa) Pettersdotter Brygge (f. 23 dec 1743 på Björkboda Bruk, som 1768 gifte in sig i Björkboda Nybondas). Bland dotterns dopvittnen fanns både byggmästaren och smedsgesäller på bruket!",
+      "notes": "Fyrdubbelt kyrkboksbelagd via Dragsfjärd Syntyneet 23 dec 1743 (Kuva 29), Kimito Lastenkirja 1700–1760 (Kuva 355: 'Mäst. Pär Johanss. Brygge'), vigselboken 15 okt 1768 (Kuva 101) och Dragsfjärd Rippikirja 1780–1790 (Kuva 165).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743, Biörkboda Bruk)",
+        "SSHY: Kimito Lastenkirja 1700–1760 (JK620–621), Kuva 355 (Biörkboda Bruk: Mäst. Pär Johanss. Brygge)"
+      ],
+      "events": [
+        {
+          "date": "23 december 1743",
+          "year": 1743,
+          "type": "Yrke",
+          "title": "Hammarsmedsmästare på Björkboda Bruk (dottern Elisabets dop)",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "Verksam som hammarsmedsmästare på Björkboda järnbruk; dottern Elisabet (Lisa) föddes 23 dec och döptes 26 dec 1743 med byggmästare och smedsgesäller som vittnen.",
+          "artifactId": "art-fi-bjorkboda-1743"
+        }
+      ]
+    },
+    {
+      "id": "stina-olofsdotter-brygge",
+      "name": "Stina Olofsdotter (Björkboda Bruk)",
+      "shortName": "Stina Olofsdotter",
+      "initials": "SO",
+      "gender": "F",
+      "birthYear": 1718,
+      "birthDate": "ca 1715–1723",
+      "birthPlace": "Kimitoön / Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "petter-johansson-brygge"
+      ],
+      "branch": "mm",
+      "summary": "Hustru till hammarsmedsmästaren Petter (Pär) Johansson Brygge på Björkboda järnbruk i Dragsfjärd och mor till Elisabet (Lisa) Pettersdotter Brygge (f. 23 december 1743 på Björkboda Bruk).",
+      "notes": "Belagd i Dragsfjärd Syntyneet 1743 (Kuva 29) och Kimito Lastenkirja (Kuva 355).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743)"
+      ],
+      "events": []
+    },
+    {
+      "id": "eric-andersson-olmos",
+      "name": "Eric Andersson (Öfver Ölmos, Dragsfjärd)",
+      "shortName": "Eric Andersson",
+      "initials": "EA",
+      "gender": "M",
+      "birthYear": 1730,
+      "birthDate": "1730-tal",
+      "birthPlace": "Öfver Ölmos, Dragsfjärd, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-mattsdotter-olmos"
+      ],
+      "branch": "mm",
+      "isProbable": true,
+      "certainty": "probable",
+      "photoUrl": "assets/images/fi-olmos-1761-gretha.jpg",
+      "photoFit": "cover",
+      "summary": "Bonde på Öfver Ölmos i Dragsfjärd på Kimitoön (100 % belagd i Dragsfjärds kyrkböcker 1746–1768 och dopboken 1761; märkt trolig i trädet enbart eftersom Väinis dop 1900 i Västanfjärd ännu ej kunnat kontrolleras). Gift med Anna Mattsdotter och far till Margreta/Gretha Ericsdotter (f. 30 juli 1761 på Öfver Ölmos, gift 1782 till Stusnäs Västergård).",
+      "notes": "Direkt verifierad i Dragsfjärd Syntyneet 1761 (Kuva 68) och Rippikirja 1746–1768 (Kuva 56, Öfver Ölmos).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (dop 30 jul / 2 aug 1761)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 56 (Öfver Ölmos)"
+      ],
+      "events": [
+        {
+          "date": "30 juli 1761",
+          "year": 1761,
+          "type": "Dop",
+          "title": "Dottern Gretha/Margreta föds på Öfver Ölmos",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmos, Dragsfjärd",
+          "description": "Bonden Eric Andersson och hustrun Anna Mattsdotter på Öfver Ölmos fick dottern Margreta/Gretha 30 juli 1761 (döpt 2 aug).",
+          "artifactId": "art-fi-olmos-1761"
+        }
+      ]
+    },
+    {
+      "id": "anna-mattsdotter-olmos",
+      "name": "Anna Mattsdotter (Öfver Ölmos, Dragsfjärd)",
+      "shortName": "Anna Mattsdotter",
+      "initials": "AM",
+      "gender": "F",
+      "birthYear": 1732,
+      "birthDate": "1730-tal",
+      "birthPlace": "Dragsfjärd, Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eric-andersson-olmos"
+      ],
+      "branch": "mm",
+      "isProbable": true,
+      "certainty": "probable",
+      "summary": "Bondhustru på Öfver Ölmos i Dragsfjärd (kyrkboksbelagd 1761; märkt trolig i trädet tills Väinis dop 1900 kontrollerats). Gift med bonden Eric Andersson och mor till Gretha (Margreta) Ericsdotter (f. 30 juli 1761).",
+      "notes": "Verifierad i Dragsfjärd Syntyneet 1761 (Kuva 68) och Rippikirja 1746–1768 (Kuva 56).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-ersson-galtarby",
+      "name": "Anders Ersson (Galtarby Nästgård, Västanfjärd)",
+      "shortName": "Anders Ersson",
+      "initials": "AE",
+      "gender": "M",
+      "birthYear": 1713,
+      "birthDate": "1713",
+      "birthPlace": "Galtarby, Västanfjärd, Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "brita-andersdotter-galtarby"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/vastanfjard-kyrka.jpg",
+      "photoFit": "cover",
+      "summary": "Bonde på Galtarby Nästgård i Västanfjärd (född 1713 enligt Västanfjärd Rippikirja 1755–1764, Kuva 39) — gården i exakt samma by Galtarby där hans ättlingar i familjen Henriksson skulle verka 200 år senare! Gift med Brita Andersdotter (f. 1711) och far till Lisa Andersdotter (vigd 1754 i Kimito med Johan Gabrielsson från Öfver Ölmås).",
+      "notes": "Direkt verifierad i Västanfjärd Rippikirja 1736–1749 (Kuva 5) och 1755–1764 (Kuva 39, Galtarby Nästgård).",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård)",
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 (Galtarby Nästgård)"
+      ],
+      "events": [
+        {
+          "date": "1736–1764",
+          "year": 1755,
+          "type": "Kyrkbok",
+          "title": "Bonde på Galtarby Nästgård (Västanfjärd HFL)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Antecknad som bonde (f. 1713) med hustrun Brita Andersdotter (f. 1711) och dottern Lisa Andersdotter."
+        }
+      ]
+    },
+    {
+      "id": "brita-andersdotter-galtarby",
+      "name": "Brita Andersdotter (Galtarby Nästgård, Västanfjärd)",
+      "shortName": "Brita Andersdotter",
+      "initials": "BA",
+      "gender": "F",
+      "birthYear": 1711,
+      "birthDate": "1711",
+      "birthPlace": "Kimitoön, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-ersson-galtarby"
+      ],
+      "branch": "mm",
+      "summary": "Bondhustru på Galtarby Nästgård i Västanfjärd (född 1711 enligt Västanfjärds kommunionbok 1755–1764, Kuva 39). Gift med bonden Anders Ersson (f. 1713) och mor till Lisa Andersdotter.",
+      "notes": "Direkt verifierad i Västanfjärd Rippikirja 1736–1749 (Kuva 5) och 1755–1764 (Kuva 39).",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 (Galtarby Nästgård)"
+      ],
+      "events": []
+    },
+    {
+      "id": "hans-mattsson-magsholm",
+      "name": "Hans Mattsson (Torpare · Mågsholm, Västanfjärd)",
+      "shortName": "Hans Mattsson",
+      "initials": "HM",
+      "gender": "M",
+      "birthYear": 1743,
+      "birthDate": "1743",
+      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maria-eriksdotter-magsholm"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-magsholm-1774-lisa.jpg",
+      "photoFit": "cover",
+      "summary": "Torpare på Pörtsnäs Mågsholm i Västanfjärd (född 1743 enligt Västanfjärd Rippikirja 1780–1791, Kuva 42). Gift med Maria Eriksdotter (f. 1742) och far till Elisabet (Lisa) Hansdotter (f. 6 oktober 1774 på Mågsholm, som gifte ut sig till ön Bolax i Hitis ytterskärgård).",
+      "notes": "Direkt verifierad i Kimito/Västanfjärd Syntyneet 1774 (JK610, Kuva 138) och Västanfjärd Rippikirja 1780–1791 (Kuva 42).",
+      "sources": [
+        "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (dop 6/9 okt 1774, Mågsholm)",
+        "SSHY: Västanfjärd Rippikirja 1780–1791 (JK631), Kuva 42 (Pörtsnäs Mågsholm)"
+      ],
+      "events": [
+        {
+          "date": "6 oktober 1774",
+          "year": 1774,
+          "type": "Dop",
+          "title": "Dottern Lisa föds på Mågsholm i Västanfjärd",
+          "placeId": "vastanfjard",
+          "place": "Mågsholm, Västanfjärd",
+          "description": "Torparen Hans Mattsson och hustrun Maria Eriksdotter på Mågsholm fick dottern Lisa den 6 okt 1774 (döpt 9 okt).",
+          "artifactId": "art-fi-magsholm-1774"
+        }
+      ]
+    },
+    {
+      "id": "maria-eriksdotter-magsholm",
+      "name": "Maria Eriksdotter (Mågsholm, Västanfjärd)",
+      "shortName": "Maria Eriksdotter",
+      "initials": "ME",
+      "gender": "F",
+      "birthYear": 1742,
+      "birthDate": "1742",
+      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hans-mattsson-magsholm"
+      ],
+      "branch": "mm",
+      "summary": "Torparhustru på Pörtsnäs Mågsholm i Västanfjärd (född 1742 enligt Västanfjärd Rippikirja 1780–1791, Kuva 42). Gift med torparen Hans Mattsson (f. 1743) och mor till Elisabet (Lisa) Hansdotter (f. 6 oktober 1774 på Mågsholm).",
+      "notes": "Verifierad i Kimito/Västanfjärd Syntyneet 1774 (Kuva 138) och Västanfjärd Rippikirja 1780–1791 (Kuva 42).",
+      "sources": [
+        "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (6 okt 1774)"
       ],
       "events": []
     }
@@ -14183,12 +14615,17 @@ window.FAMILY_DATA_DEFAULT = {
         "isak-fagerstrom",
         "eva-eriksdotter-bolax",
         "lisa-johansdotter-bjorkboda",
-        "elisabet-hansdotter-bolax"
+        "elisabet-hansdotter-bolax",
+        "anders-ersson-galtarby",
+        "brita-andersdotter-galtarby",
+        "hans-mattsson-magsholm",
+        "maria-eriksdotter-magsholm"
       ],
       "artifactIds": [
         "art-vastanfjard-kyrka",
         "art-vastanfjard-1936",
-        "art-dodsannons-1969"
+        "art-dodsannons-1969",
+        "art-fi-magsholm-1774"
       ]
     },
     {
@@ -14247,12 +14684,18 @@ window.FAMILY_DATA_DEFAULT = {
         "henric-ersson-stusnas",
         "anna-mattsdotter-stusnas",
         "eric-hindrichsson-stusnas",
-        "carin-carlsdotter-stusnas"
+        "carin-carlsdotter-stusnas",
+        "petter-johansson-brygge",
+        "stina-olofsdotter-brygge",
+        "eric-andersson-olmos",
+        "anna-mattsdotter-olmos"
       ],
       "artifactIds": [
         "art-dragsfjard-kyrka",
         "art-hedda-stina-dop-1812",
-        "art-dragsfjard-hfl-1812"
+        "art-dragsfjard-hfl-1812",
+        "art-fi-bjorkboda-1743",
+        "art-fi-olmos-1761"
       ]
     },
     {
@@ -14388,12 +14831,16 @@ window.FAMILY_DATA_DEFAULT = {
         "maren-jeppesdatter-kettrup",
         "kirsten-nielsdatter-kollerup",
         "jeppe-iversen-kettrup",
-        "inger-nielsdatter-kettrup"
+        "inger-nielsdatter-kettrup",
+        "niels-jepsen-graver",
+        "maren-poulsdatter-kettrup"
       ],
       "artifactIds": [
         "art-kollerup-kirke",
         "art-dk-ft1850-fjerritslev",
-        "art-dk-ft1787-kettrup"
+        "art-dk-ft1787-kettrup",
+        "art-dk-kettrup-1740",
+        "art-dk-kettrup-1769"
       ]
     },
     {
@@ -14439,7 +14886,8 @@ window.FAMILY_DATA_DEFAULT = {
         "birgithe-lausdatter-hvilshojgaard"
       ],
       "artifactIds": [
-        "art-hellevad-kirke"
+        "art-hellevad-kirke",
+        "art-dk-hallund-1788"
       ]
     },
     {
@@ -14472,7 +14920,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactIds": [
         "art-hals-kirke",
         "art-dk-ft1801-hals",
-        "art-dk-ft1787-kinderup"
+        "art-dk-ft1787-kinderup",
+        "art-dk-horsens-1794"
       ]
     },
     {
@@ -14506,7 +14955,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-vestero-laeso-kirke",
-        "art-dk-ft1787-laeso"
+        "art-dk-ft1787-laeso",
+        "art-dk-laeso-1751"
       ]
     },
     {
@@ -18733,6 +19183,308 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "DANSKA FOLKRÄKNINGEN 1787 — VESTERØ SOGN, ÖN LÆSØ, SIDA 357\n\n3die Lægd, Familie 6:\n• Lars Lars: Dam — husbond — 60 år — i 2d ægteskab — Huusmand og Fisker\n• Giertrud Hans dt. — madmoder — 35 år — 1ste ægteskab\n• Børn af 1ste ægteskab: Lars (21, Matros), Peder (14)\n• Børn af sidste ægteskab: Barbara (8), Jesper (5), Hans Christian (1)\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bsid 533449, opslag 6 / bild 90273350).",
         "notes": "Äkta originalscan i färg från ön Læsø 1787 (Public domain)."
       }
+    },
+    {
+      "id": "art-dk-kettrup-1740",
+      "title": "Originalscan · Inger Nielsdatters dop i Kettrup (6 nov 1740)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "6 november 1740",
+      "year": 1740,
+      "imageUrl": "assets/images/dk-kettrup-1740-inger.jpg",
+      "archiveRef": "Kettrup Sogn Enesteministerialbog (1682–1814), s. 43, opslag 26/73 · Bild 91417571",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23756086#659407,91417571",
+      "summary": "285 år gammal originalkyrkbok i färg från Kettrup på Nordjylland! Mitt i vänsterkolumnen på sida 43 står dopnotisen Dom. 21 p. Trinit. (6 november) 1740: 'Niels Jepsen og Maren Poulsdaatter i Kettrup deres Ægtebarn Døbt Inger' — som bevisar föräldrarna till Inger Nielsdatter Graver på Øster Kjeldgaard!",
+      "peopleIds": [
+        "inger-nielsdatter-kettrup",
+        "niels-jepsen-graver",
+        "maren-poulsdatter-kettrup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-kettrup-1769",
+        "art-dk-ft1787-kettrup"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Dom. 21 p. Trinit. 1740 · Inger (Niels Jepsen & Maren Poulsdatter)",
+          "x": 0.28,
+          "y": 0.56,
+          "zoom": 2.4,
+          "note": "'Dom. 21 p. Trinit: Niels Jepsen og Maren Pouelsdaatter i Kettrup deres Ægtebarn Døbt Inger'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KETTRUP SOGN ENESTEMINISTERIALBOG (1682–1814) — SIDA 43 (6 NOVEMBER 1740)\n\nDom. 21 p. Trinit: Niels Jepsen og Maren Pouelsdaatter i Kettrup deres Ægtebarn Døbt Inger.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (epid=23756086, opslag 26/73, bild 91417571).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-kettrup-1769",
+      "title": "Originalscan · Vigselnotisen Jeppe Iversen & Inger Nielsdatter (1769)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "26 september & 10 november 1769",
+      "year": 1769,
+      "imageUrl": "assets/images/dk-kettrup-1769-vigsel.jpg",
+      "archiveRef": "Kettrup Sogn Enesteministerialbog (1682–1814), opslag 70/73 · Bild 91417615",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23756086#659407,91417615",
+      "summary": "Handskrivet originaluppslag ur Kettrups vigselbok år 1769! Under rubriken '1769' i vänsterkolumnen står: '26 Sept: trolovet Jep Iversen og Inger Nilsdtr, viet 10 Nov:' — paret som brukade gården Øster Kjeldgaard på morfars raka fäderne!",
+      "peopleIds": [
+        "jeppe-iversen-kettrup",
+        "inger-nielsdatter-kettrup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-kettrup-1740",
+        "art-dk-ft1787-kettrup"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "26 Sept / 10 Nov 1769 · Jep Iversen & Inger Nilsdtr",
+          "x": 0.28,
+          "y": 0.57,
+          "zoom": 2.3,
+          "note": "'26 Sept: trolovet Jep Iversen og Inger Nilsdtr, viet 10 Nov:'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KETTRUP SOGN VIGSELBOK 1769 (opslag 70/73)\n\n26 Sept: trolovet Jep Iversen og Inger Nilsdtr, viet 10 Nov [1769].\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91417615).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1794",
+      "title": "Originalscan · Maren Jensdatters dop i Horsens (22/28 sep 1794)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "22 & 28 september 1794",
+      "year": 1794,
+      "imageUrl": "assets/images/dk-horsens-1794-maren.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog 1770–1815, opslag 29/111 · Bild 97151504",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24024543#719378,97151504",
+      "summary": "Originalblad ur Horsens kyrkbok år 1794 (nr 5): 'Maren, født d. 22 Sept., døbt 15. Søndag efter Trinit. (28 sep) — Jens Jensen Blochs og Maren Jensdatters af Horsens'. Dopnotisen som 100 % bevisade länken upp till Jens Jensen Blok och hans föräldrar (f. ca 1733)!",
+      "peopleIds": [
+        "maren-jensdatter-horsens",
+        "jens-jensen-blok",
+        "marie-jensdatter-horsens"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-ft1787-kinderup",
+        "art-dk-ft1801-hals"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 5 · Maren (22/28 sep 1794) · Jens Jensen Bloch",
+          "x": 0.45,
+          "y": 0.35,
+          "zoom": 2.3,
+          "note": "Nr 5 (1794): Maren, född 22 sep, döpt 28 sep — föräldrar Jens Jensen Bloch & Maren Jensdatter af Horsens."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN (KÆR HERRED) DOPBOK 1794 — NR 5\n\nMaren, født d. 22 Sept. 1794, døbt 15. Søndag efter Trinit. (28 sep 1794).\nFöräldrar: Jens Jensen Blochs og Maren Jensdatters af Horsens.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 29/111, bild 97151504).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-hallund-1788",
+      "title": "Originalscan · Zidsel Marianes dop i Hallund (6 juli 1788)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "6 juli 1788",
+      "year": 1788,
+      "imageUrl": "assets/images/dk-hallund-1788-zidsel.jpg",
+      "archiveRef": "Øster Brønderslev–Hallund Enesteministerialbog (1666–1824), opslag 24/301 · Bild 99990035",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23858296#659409,99990035",
+      "summary": "Originalblad ur den gemensamma dopboken för Øster Brønderslev och Hallund (1788)! Längst ner till höger under 'Hallund Sogn 1788' står: 'Dom. 7 p. Trinit. d. 6 Julii: Hans Jensen og Birthe Larsdatters Barn af Hollensted døbt Zidsel Mariane' — med 'Madame ... paa Hvilshøjgaard' som fadder, vilket 100 % knyter henne till föräldrarna på Hvilshøjgaard!",
+      "peopleIds": [
+        "zidsel-marianne-hansdatter",
+        "hans-jensen-hvilshojgaard",
+        "birgithe-lausdatter-hvilshojgaard"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-hellevad-kirke",
+        "art-dk-horsens-1794"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "6 juli 1788 · Zidsel Mariane (Hans Jensen & Birthe Larsdatter)",
+          "x": 0.72,
+          "y": 0.72,
+          "zoom": 2.4,
+          "note": "Dom. 7 p. Trinit. d. 6 Julii 1788: Hans Jensen & Birthe Larsdatters barn af Hollensted døbt Zidsel Mariane (fadder från Hvilshøjgaard)."
+        }
+      ],
+      "parsedText": {
+        "sv": "ØSTER BRØNDERSLEV–HALLUND DOPBOK 1788 (opslag 24/301)\n\nHallund Sogn 1788, Dom. 7 p. Trinit. d. 6 Julii:\nHans Jensen og Birthe Larsdatters Barn af Hollensted døbt Zidsel Mariane. Faddrar bl.a. Madame paa Hvilshøjgaard.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 99990035).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-laeso-1751",
+      "title": "Originalscan · Vigseln på Læsø: Hans Svensen & Anne Peitersdatter (1751)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "3 januari 1751",
+      "year": 1751,
+      "imageUrl": "assets/images/dk-laeso-1751-vigsel.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 · Bild 90435163",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23859903#665124,90435163",
+      "summary": "Autentiskt 1750-talsuppslag ur Vesterø församlings berömda kyrkbok på ön Læsø (som sträcker sig obruten tillbaka till 1646!). I vänsterkolumnen under årtalet '1751' står andra posten: 'Søndag effter Nytaar Copuleret Hans Svensen og Anne Peitersd.' — dina 1700-talsanor i släkterna Drage och Gaj/Høeg!",
+      "peopleIds": [
+        "hans-svensson-laeso",
+        "anne-pedersdatter-laeso"
+      ],
+      "placeId": "laeso",
+      "compareWith": [
+        "art-dk-ft1787-laeso",
+        "art-vestero-laeso-kirke"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "3 jan 1751 · Hans Svensen & Anne Peitersd.",
+          "x": 0.26,
+          "y": 0.45,
+          "zoom": 2.4,
+          "note": "'Søndag effter Nytaar [3 jan 1751] Copuleret Hans Svensen og Anne Peitersd.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (ÖN LÆSØ) ENESTEMINISTERIALBOG — 1751 (opslag 273/372)\n\nSøndag effter Nytaar [3 januari 1751]: Copuleret Hans Svensen og Anne Peitersd.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 90435163).",
+        "notes": "Äkta 1700-talskyrkbok i färg från Læsø (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-bjorkboda-1743",
+      "title": "Originalscan · Hammarsmedsmästare Brygges dotter på Björkboda Bruk (1743)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "23 & 26 december 1743",
+      "year": 1743,
+      "imageUrl": "assets/images/fi-bjorkboda-1743-brygge.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (JK626), s. 31, Kuva 29 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/29.htm",
+      "summary": "Fantastiskt originalfynd i Dragsfjärds födelsebok för år 1743 (s. 31)! Nere under 'Dec. d. 23, Biörkboda Bruk' står dopnotisen som avslöjade en helt ny brukssmedssläkt på mormors sida: 'Föddes Hammarsmedz Mäster Petter Johanssons och Stina Olofsdotters barn på Biörkboda Bruk, döpt d. 26 Do K: Elisabet' (med byggmästaren och smedsgesällen som vittnen)!",
+      "peopleIds": [
+        "lisa-johansdotter-nybondas",
+        "petter-johansson-brygge",
+        "stina-olofsdotter-brygge"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-olmos-1761",
+        "art-dragsfjard-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "23 dec 1743 · Biörkboda Bruk · Hammarsmedz Mäster Petter Johansson",
+          "x": 0.45,
+          "y": 0.65,
+          "zoom": 2.3,
+          "note": "'Dec: d. 23, Biörkboda Bruk: Föddes Hammarsmedz Mäster Petter Johanssons och Stina Olofsdotters barn... döpt d. 26 K: Elisabet'."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS FÖDELSEBOK 1743 — SIDA 31 (Kuva 29)\n\nDec. d. 23 (Biörkboda Bruk): Föddes Hammarsmedz Mäster Petter Johanssons [Brygge] och Stina Olofsdotters barn på Biörkboda Bruk, döpt d. 26 Do K: Elisabet.\nWitnen: Byggemästaren Gustaf Knutsson, Smeds Gesällen Johan Mattsson Sunder, Byggemästarens Hustro Sara och Pigan Lisa Olofsdotter Stråhle alla i Biörkboda.\n\nKälla: SSHY, Dragsfjärd JK626, Kuva 29.",
+        "notes": "Autentiskt 1743-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-olmos-1761",
+      "title": "Originalscan · Gretha Ericsdotters dop på Öfver Ölmos (30 juli 1761)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "30 juli & 2 augusti 1761",
+      "year": 1761,
+      "imageUrl": "assets/images/fi-olmos-1761-gretha.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (JK626), s. 130, Kuva 68 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/68.htm",
+      "summary": "Originalblad ur Dragsfjärds födelsebok 1761 (s. 130) som både rättade Gretha Ericsdotters födelsedatum (30 juli 1761, inte 30 nov!) och avslöjade hennes föräldrar på Öfver Ölmos: 'Bonden Eric Andersson och Hustro Anna Mattsdotter'!",
+      "peopleIds": [
+        "gretha-ericsdotter-stusnas",
+        "eric-andersson-olmos",
+        "anna-mattsdotter-olmos"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-bjorkboda-1743",
+        "art-hedda-stina-dop-1812"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Aug. d. 2 (född 30 juli 1761) · Margreta/Gretha, Öfver Ölmos",
+          "x": 0.45,
+          "y": 0.48,
+          "zoom": 2.3,
+          "note": "Bonden Eric Andersson och Hustro Anna Mattsdotter i Öfver Ölmos: barn Margreta (Gretha), född 30 juli, döpt 2 aug 1761."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS FÖDELSEBOK 1761 — SIDA 130 (Kuva 68)\n\nAug. d. 2 (född 30 Julii 1761): Bonden Eric Andersson och Hustro Anna Mattsdotter i Öfver Ölmos, barn Margreta [Gretha].\n\nKälla: SSHY, Dragsfjärd JK626, Kuva 68.",
+        "notes": "Autentiskt 1761-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-magsholm-1774",
+      "title": "Originalscan · Lisa Hansdotters dop på Mågsholm (6 okt 1774)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "6 & 9 oktober 1774",
+      "year": 1774,
+      "imageUrl": "assets/images/fi-magsholm-1774-lisa.jpg",
+      "archiveRef": "Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/syntyneet-vihityt-kuolleet_1767-1779_jk610/138.htm",
+      "summary": "Knivskarpt originalblad ur Västanfjärds dopavdelning i Kimito födelsebok 1774 (Kuva 138)! Mitt på vänstersidan under 'Mågsholm' står: 'Torparen Hans Mattsson och Hustro Maria Ers Dotters Barn: Lisa — född 10/6 (6 oktober), döpt 10/9 (9 oktober) 1774'!",
+      "peopleIds": [
+        "elisabet-hansdotter-bolax",
+        "hans-mattsson-magsholm",
+        "maria-eriksdotter-magsholm"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-vastanfjard-kyrka",
+        "art-fi-bjorkboda-1743"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Mågsholm · 6/9 okt 1774 · Torparen Hans Mattsson & Maria Ersdotter, barn Lisa",
+          "x": 0.45,
+          "y": 0.54,
+          "zoom": 2.3,
+          "note": "'Mågsholm: Torparen Hans Mattsson och Hustro Maria Ers Dotters Barn: Lisa | 10/6 | 10/9'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO / VÄSTANFJÄRD FÖDELSEBOK 1774 (Kuva 138)\n\nMågsholm: Torparen Hans Mattsson och Hustro Maria Ers Dotters Barn: Lisa. Född 6 oktober (10/6), döpt 9 oktober (10/9) 1774.\n\nKälla: SSHY, Kimito JK610, Kuva 138.",
+        "notes": "Autentiskt 1774-originalscan från SSHY (Public domain)."
+      }
     }
   ],
   "stories": [
@@ -19172,6 +19924,23 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "scales"
     },
     {
+      "id": "story-1743-brygge",
+      "yearLabel": "1743",
+      "year": 1743,
+      "title": "Hammarsmedsmästaren på Björkboda Bruk",
+      "text": "Mitt i 1700-talets finländska skärgård dök en helt ny yrkesvärld upp i Dragsfjärds dopbok från julen 1743: den 23 december 1743 föddes Elisabet (Lisa) Pettersdotter Brygge på det nygrundade Björkboda järnbruk som dotter till hammarsmedsmästaren Petter (Pär) Johansson Brygge och Stina Olofsdotter — med både brukets byggmästare och smedsgesäller som dopvittnen! 1768 gifte hon in sig i bondsläkten på Björkboda Nybondas.",
+      "peopleIds": [
+        "petter-johansson-brygge",
+        "stina-olofsdotter-brygge",
+        "lisa-johansdotter-nybondas",
+        "matts-johansson-frisk"
+      ],
+      "placeId": "dragsfjard",
+      "branch": "mm",
+      "artifactId": "art-fi-bjorkboda-1743",
+      "icon": "document"
+    },
+    {
       "id": "story-1798",
       "yearLabel": "1798–1886",
       "year": 1798,
@@ -19498,6 +20267,9 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Petter (Pär) Johansson Brygge]] och [[stina-olofsdotter-brygge|Stina Olofsdotter]] (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])!"
+        },
+        {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
         },
         {
@@ -19527,7 +20299,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 som ett av sju syskon (övriga syskons namn utelämnas av integritetsskäl). Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
         },
         {
-          "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
+          "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
