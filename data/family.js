@@ -8136,7 +8136,7 @@ window.FAMILY_DATA_DEFAULT = {
       branch: "ff",
       description: "Kärnsocknen för farfar Sandbloms släkt i hela åtta generationer (ca 1730–2022)! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (1775) i Österbön, via Elin Engelbrechtsdotter (1803) på Gjörben & Ältnäs och torparen Tobias Andersson (1833) på Hoffoss, till indelte soldaten Edvin Tobiasson Sandblom (1866–1950, som tog soldatnamnet Sandblom på 1880-talet!), Anders Ragnar Sandblom (1901–1991) på Röd Lilla, Herder Natanael Sandblom (1925–1994) och farfar Tommy Sandblom (1949–2022)!",
       peopleIds: ["rasmus-svensson-siman", "elin-andersdotter-osterbon", "engelbrecht-rasmusson", "catharina-jacobsdotter-krokstad", "elin-engelbrechtsdotter", "tobias-andersson-krokstad", "maja-nilsdotter-krokstad", "carl-nilsson-krokstad", "johanna-andersdotter-krokstad", "johannes-olofsson-krokstad", "maja-stina-sanne", "anders-andersson-mo", "anna-lisa-johannesdotter-krokstad", "edvin-tobiasson-sandblom", "augusta-carlsdotter-sandblom", "anders-ragnar-sandblom", "hulda-emilia-andersson", "herder-sandblom", "farfar-sandblom"],
-      artifactIds: []
+      artifactIds: ["art-krokstads-kyrka"]
     },
     {
       id: "stockholm-skogskyrkogarden",
@@ -8148,7 +8148,7 @@ window.FAMILY_DATA_DEFAULT = {
       branch: "ff",
       description: "Hemort under senare år för farfars far Herder Natanael Sandblom (1925–1994, Maria Magdalena församling), gravsatt på Skogskyrkogården i december 1994.",
       peopleIds: ["herder-sandblom"],
-      artifactIds: []
+      artifactIds: ["art-skogskyrkogarden"]
     },
     {
       id: "bohus",
@@ -8225,7 +8225,7 @@ window.FAMILY_DATA_DEFAULT = {
       yearSpan: "ca 1320 – 1485",
       description: "Äldsta källbelagda hembygden i hela släktträdet! Här verkade Sven Bäk d.ä. (tidigt 1300-tal), Nils Krumme (1362–1414) och väpnaren Nils Svensson Krumme i Hjälmaryd.",
       peopleIds: ["sven-bak-da", "nils-krumme", "gunhild-svensdotter", "sven-bak-nilsson", "botild-apellegard", "nils-svensson-krumme", "marta-abjornsdotter"],
-      artifactIds: ["art-krumme-1362"]
+      artifactIds: ["art-krumme-1362", "art-bagge-av-berga-vapen"]
     },
     {
       id: "hjalmaryd",
@@ -8412,11 +8412,11 @@ window.FAMILY_DATA_DEFAULT = {
       yearSpan: "1388 – 1598",
       description: "Stamgods för de danska högadelsätterna Daa (Claus Daa till Ravnstrup), Ravensberg och Beck. I Førslev Kirke ligger ännu rentemestern Joachim Becks (stamfar för Beck-Friis) och Anne Ravensbergs gravsten.",
       peopleIds: ["henrik-daa", "claus-daa", "soren-daa", "erik-sorensen-daa", "jorgen-eriksen-daa", "peder-mogensen-ravensberg", "margrethe-ravensberg", "joachim-beck", "anne-ravensberg"],
-      artifactIds: ["art-beck-friis-vapen", "art-daa-vapen", "art-grubbe-vapen"]
+      artifactIds: ["art-beck-friis-vapen", "art-daa-vapen", "art-grubbe-vapen", "art-ulfeldt-vapen"]
     },
     {
       id: "kopenhamn",
-      name: "Köpenhamn / Dragsholm",
+      name: "Dragsholms slott, Själland",
       region: "Själland, Danmark",
       lat: 55.7710,
       lng: 11.3910,
@@ -8521,7 +8521,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 19.9450,
       yearSpan: "966 – 1159",
       description: "Polens medeltida kungasäte för ätten Piast — från Mieszko I och Polens förste krönte kung Bolesław I den tappre (1025) till Bolesław III och dottern Richeza av Polen, drottning av Sverige (trolig linje via Valdemar II Sejr).",
-      peopleIds: ["boleslaw-i-polen", "mieszko-i-polen", "mieszko-ii-polen", "kasimir-i-polen", "wladyslaw-i-herman", "boleslaw-iii-polen", "wladyslaw-ii-polen", "richeza-av-polen"],
+      peopleIds: ["boleslaw-i-polen", "mieszko-i-polen", "mieszko-ii-polen", "kasimir-i-polen", "wladyslaw-i-herman", "boleslaw-iii-polen", "wladyslaw-ii-polen", "richeza-av-polen", "richeza-av-polen-drottning"],
       artifactIds: ["art-boleslaw-i", "art-wladyslaw-ii"]
     },
     {
@@ -8532,7 +8532,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 17.7235,
       yearSpan: "ca 995 – 1022",
       description: "Här lät Olof Skötkonung prägla Sveriges allra första silvermynt ca 995, och här verkade även kung Inge den äldre — båda i den troliga linjen via Ingeborg av Kiev och Valdemar Sejr.",
-      peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter"],
+      peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter", "inge-den-aldre", "kristina-ingesdotter"],
       artifactIds: ["art-olof-skotkonung-mynt"]
     },
     {
@@ -8543,7 +8543,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 30.5144,
       yearSpan: "1019 – 1114",
       description: "Huvudstad i det mäktiga Kievriket, där storfursten Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter regerade och uppförde Sofiakatedralen. Deras barnbarnsbarn Zbyslava gifte sig med Polens hertig Bolesław III.",
-      peopleIds: ["jaroslav-den-vise", "ingegerd-olofsdotter", "izjaslav-i-kiev", "svjatopolk-ii-kiev", "zbyslava-av-kiev"],
+      peopleIds: ["jaroslav-den-vise", "ingegerd-olofsdotter", "izjaslav-i-kiev", "svjatopolk-ii-kiev", "zbyslava-av-kiev", "ingeborg-av-kiev", "mstislav-i-av-kiev", "vladimir-monomach", "vsevolod-i-av-kiev"],
       artifactIds: ["art-jaroslav-ingegerd-fresk"]
     },
     {
@@ -8565,7 +8565,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 11.3540,
       yearSpan: "1170 – 1432",
       description: "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (~95 %) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
-      peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm", "erik-barnumsen-skarsholm", "kirstine-eriksdatter-skarsholm", "bent-jonsen-bille", "inger-torbensdatter-galen", "erik-bentsen-bille"],
+      peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm", "erik-barnumsen-skarsholm", "kirstine-eriksdatter-skarsholm", "bent-jonsen-bille", "inger-torbensdatter-galen", "erik-bentsen-bille", "sofia-av-minsk"],
       artifactIds: ["art-valdemar-ii-sejr", "art-valdemar-sejr-karta"]
     },
     {
@@ -8598,7 +8598,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 11.7154,
       yearSpan: "1794 – 1915",
       description: "Valla socken på östra Tjörn — hembygd för Anna Matilda Ottilia Olausson Roys släktgren på Efja (Ävja), Övre Bråland, Mellby mark och Munkerholm, inklusive båtsmannen Johan Svanberg (1798). Här vigdes Anna med Axel Ivar Johansson i september 1915.",
-      peopleIds: ["anna-tolleby", "karl-olausson-roy", "olaus-johansson-efja", "britta-maria-jonasdotter-efja", "johannes-johansson-mellby", "johan-svanberg"],
+      peopleIds: ["anna-tolleby", "karl-olausson-roy", "olaus-johansson-efja", "britta-maria-jonasdotter-efja", "johannes-johansson-mellby", "johan-svanberg", "britta-olsdotter-mellby", "jonas-mattsson-braland", "christina-andersdotter-braland", "cecilia-torbjornsdotter", "olof-svensson-odegardet", "borta-andersdotter-odegardet", "mathis-christensson-braland", "borta-persdotter-braland", "anders-christiansson-lind", "margareta-svensdotter-lind"],
       artifactIds: ["art-valla-kyrka"]
     },
     {
@@ -8611,6 +8611,17 @@ window.FAMILY_DATA_DEFAULT = {
       description: "Göteborgsstadsdelen Masthugget, där målaren Karl Olausson Roy och Josefina Matilda Svensdotter bodde med sina sex barn — och där farmors farmor Anna Matilda Ottilia Olausson Roy föddes den 1 september 1886.",
       peopleIds: ["anna-tolleby", "karl-olausson-roy", "josefina-matilda-svensdotter"],
       artifactIds: ["art-masthugget"]
+    },
+    {
+      id: "pusula",
+      name: "Pusula (Hirvijoki Knapi)",
+      region: "Nyland, Finland",
+      lat: 60.4730,
+      lng: 23.9830,
+      yearSpan: "ca 1750 – 1857",
+      description: "Socknen Pusula i Nyland, Finland — hembygd för mormors mors (Väini Juliana Holmströms) troliga morslinje via släkterna Pusulin, Händell och Knapi (sekundärkälla via Geni, inväntar kyrkbokskontroll).",
+      peopleIds: ["henrik-johan-pusulin", "henrik-henriksson-pusula", "margareta-pusulin", "maria-simonsdotter-pusulin", "simon-jacobsson-handell", "anna-ericsdotter-knapi"],
+      artifactIds: []
     }
   ],
 
@@ -9638,7 +9649,7 @@ window.FAMILY_DATA_DEFAULT = {
       credit: "Riksantikvarieämbetet / KMB · Public domain",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Krokstads_kyrka_-_KMB_-_16000200006828.jpg",
       summary: "Krokstads kyrka i Hedekas (Sörbygden, Munkedals kommun) — sockenkyrkan för farfars släktgren Sandblom under över tvåhundra år. Här döptes och vigdes generationer från rusthållaren Rasmus Svensson Siman (ca 1730) och soldaten Edvin Tobiasson Sandblom (f. 1866) till Herder Natanael Sandblom (f. 1925).",
-      peopleIds: ["herder-natanael-sandblom", "anders-ragnar-sandblom", "edvin-tobiasson-sandblom", "rasmus-svensson-siman"],
+      peopleIds: ["herder-sandblom", "anders-ragnar-sandblom", "edvin-tobiasson-sandblom", "rasmus-svensson-siman"],
       placeId: "krokstad",
       compareWith: ["art-skogskyrkogarden"],
       hotspots: [
@@ -9662,7 +9673,7 @@ window.FAMILY_DATA_DEFAULT = {
       credit: "Wikimedia Commons · CC BY-SA 3.0",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Skogskyrk_Grav_2006.jpg",
       summary: "Skogskyrkogården i södra Stockholm, ritad av Gunnar Asplund och Sigurd Lewerentz. Här vilar farfars far Herder Natanael Sandblom (1925–1994), som flyttade från Hedekas i Bohuslän till Stockholm.",
-      peopleIds: ["herder-natanael-sandblom", "anders-ragnar-sandblom"],
+      peopleIds: ["herder-sandblom", "anders-ragnar-sandblom"],
       placeId: "stockholm-skogskyrkogarden",
       compareWith: ["art-krokstads-kyrka"],
       hotspots: [
@@ -9687,7 +9698,7 @@ window.FAMILY_DATA_DEFAULT = {
       summary: "Vapenbilden \"sparre över blad\" för Abjörnssönernas ätt (senare adliga ätten Bagge af Berga nr 118). Stamfadern Abjörn Nockesson (Gen 21, 1340-talet) förde ursprungligen en sexuddig stjärna i sitt vaxsigill, men sonen Jöns Abjörnsson övertog omkring 1390 sin mors vapen — sparre över blad.",
       peopleIds: ["abjorn-nockesson", "jons-abjornsson", "abjorn-jonsson", "marta-abjornsdotter"],
       placeId: "finnveden",
-      compareWith: ["art-krumme-vapen", "art-maneskold-vapen"],
+      compareWith: ["art-krumme-1362", "art-maneskold-vapen"],
       hotspots: [
         { id: "h1", label: "Sparre över blad", x: 0.50, y: 0.52, zoom: 2.1, note: "Övertaget ca 1390 av Jöns Abjörnsson från hans mor Ragnhild Lindormsdotter (Lindormssönernas ätt), efter att fadern Abjörn Nockesson tidigare fört en sexuddig stjärna i sitt sigill." }
       ],
@@ -9783,7 +9794,7 @@ window.FAMILY_DATA_DEFAULT = {
       summary: "Historiskt glasplåtsfotografi av Valla kyrka på Tjörn — sockenkyrkan för farmors farmor Anna Matilda Ottilia Olausson Roys bohuslänska anor på Efja (Ävja), Övre Bråland, Mellby mark och Munkerholm (inkl. båtsman Johan Svanberg 1798). Här vigdes Anna med Axel Ivar Johansson i september 1915.",
       peopleIds: ["anna-tolleby", "karl-olausson-roy", "olaus-johansson-efja", "britta-maria-jonasdotter-efja", "johan-svanberg"],
       placeId: "valla-tjorn",
-      compareWith: ["art-stenkyrka-gravkor", "art-krokstads-kyrka"],
+      compareWith: ["art-maneskold-vapen", "art-krokstads-kyrka"],
       hotspots: [
         { id: "h1", label: "Valla kyrka · Tjörn", x: 0.50, y: 0.45, zoom: 2.0, note: "Sockenkyrka för Efja, Bråland och Mellby — kyrkböckerna här (SE/GLA/13608) bekräftar fyra generationer ner till 1794." }
       ],
