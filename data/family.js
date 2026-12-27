@@ -5337,9 +5337,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Lisa Johansdotter",
       "initials": "LJ",
       "gender": "F",
-      "birthYear": 1774,
-      "birthDate": "11 mars 1774",
-      "birthPlace": "Västanfjärd, Finland",
+      "birthYear": 1779,
+      "birthDate": "11 mars 1779 (även skriven 3/5 1779)",
+      "birthPlace": "Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -5349,9 +5349,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Född i Västanfjärd 1774, gift med landbonden Daniel Mattsson i Björkboda Nybondas i Dragsfjärd. Födde dottern Lovisa vid 44 års ålder 1818.",
-      "notes": "Födelsedatum och socken (11/3 1774 Västanfjärd) framgår av Dragsfjärds husförhörslängder 1803–1822.",
+      "notes": "Rättelse från originalhusförhörslängderna i Dragsfjärd (Björkboda Nybondas): alla tre böcker (1803–1811 JK624 Kuva 37, 1812–1822 JK624 Kuva 18 och 1832–1845 JK625 Kuva 88) ger konsekvent födelseåret 1779 (inte 1774!), födelseort Västanfjärd, inflyttad till Björkboda Nybondas 1807 (nr 23/25) och avliden mellan 1832 och 1845. Hennes dopnotis har ännu inte hittats i Kemiö/Västanfjärd 1779.",
       "sources": [
-        "Dragsfjärd Rippikirjat 1803–1822 (Björkboda Nybondas, Kuva 18 & 37)"
+        "Dragsfjärd Rippikirjat 1803–1822 (Björkboda Nybondas, Kuva 18 & 37)",
+        "SSHY: Dragsfjärd Rippikirja 1803–1811 (JK624, Kuva 37), 1812–1822 (JK624, Kuva 18) & 1832–1845 (JK625, Kuva 88)"
       ],
       "events": [
         {
@@ -5407,20 +5408,23 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AA",
       "gender": "F",
       "birthYear": 1809,
-      "birthDate": "1 mars 1809",
-      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "birthDate": "12 maj 1809",
+      "birthPlace": "Vänoxa Mellangård, Hitis, Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-hindsson-venoxa",
+      "motherId": "anna-svensdotter-venoxa",
       "spouses": [
         "johan-abrahamsson-tynglax"
       ],
       "branch": "mm",
-      "summary": "Hustru till landbonden Johan Abrahamsson på Tynglax Westergård i Dragsfjärd och mor till Johan Johansson (f. 1837). Uppges i husförhörslängden vara född i skärgårdssocknen Hitis.",
+      "summary": "Generation 7 på mormor Eiras sida — nu 100 % spårad till skärgårdsön Vänoxa i Hitis! Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson (f. 3 dec 1769) och Anna Svensdotter. Flyttade 1831 från Hitis till Tynglax Westergård i Dragsfjärd och gifte sig med bondsonen Johan Abrahamsson. (Tidigare angivet datum '1 mars 1809' visade sig vara en prästfelskrivning i Dragsfjärds senare husförhörslängd — inflyttningslängden 1831 och Hitis födelsebok bevisar exakt 12 maj 1809!)",
       "notes": "Källnotis: Dragsfjärds rippikirja 1854–1860 anger 1 mars 1809 i Hitis, men någon födelsenotis på exakt detta datum återfanns inte i Hitis dopbok (möjligen född i grannförsamling eller annat datum 1808–1809).",
       "sources": [
-        "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)"
+        "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)",
+        "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård, f. 12 maj, döpt 14 maj 1809)",
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 & 1826–1840 (Kuva 26: flyttar till Dragsfjärd 1831)",
+        "SSHY: Dragsfjärd Muuttaneet 1803–1862 (JK627), Kuva 59 (1831 nr 15: inflyttad från Hitis, f. 12/5 1809)"
       ],
       "events": [
         {
@@ -5431,8 +5435,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hitis",
           "place": "Hitis, Åbolands skärgård",
           "description": "Enligt Dragsfjärds husförhörslängd född 1 mars 1809 i Hitis."
+        },
+        {
+          "date": "12 maj 1809",
+          "year": 1809,
+          "type": "Födelse",
+          "title": "Född på Vänoxa Mellangård i Hitis skärgård",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Född 12 maj och döpt 14 maj 1809 som dotter till bonden Anders Hindsson och Anna Svensdotter på Vänoxa Mellangård.",
+          "artifactId": "art-fi-venoxa-1809"
         }
-      ]
+      ],
+      "photoUrl": "assets/images/fi-venoxa-1809-anna.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "isak-fagerstrom",
@@ -5680,8 +5696,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1740,
       "birthDate": "19 augusti 1740",
       "birthPlace": "Dragsfjärd, Finland",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1809,
+      "deathDate": "14 augusti 1809",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -5689,11 +5705,12 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bonde i Björkboda Nybondas i Dragsfjärd; i sonen Daniels dopnotis 1780 kallas han 'Dräng: Matths Frisk' (ett klassiskt soldat- eller båtsmansnamn i Åboland).",
-      "notes": "Födelsedatumet 19 augusti 1740 framgår av husförhörslängden för Björkboda Nybondas 1803–1811.",
+      "notes": "Exakt dödsnotis i Dragsfjärd Kuolleet 1809 (JK626, Kuva 198, nr 33): 'Björkboda Nybondas gl. B:n Matts Frisk, af Lungsot', död 14 augusti och begravd 18 augusti 1809, ålder '68 år, 11 mån., 25 dag.' — vilket på dagen bekräftar hans födelsedatum 19 augusti 1740! (Ej återfunnen i Dragsfjärds, Kemiös eller Hitis dopböcker för aug 1740, så han kan vara inflyttad från en grannsocken.)",
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 124)",
         "Dragsfjärd Rippikirja 1803–1811 (Björkboda Nybondas, Kuva 37)",
-        "SSHY: Dragsfjärd Vigda 15 okt 1768 (Kuva 101) & Rippikirja 1780–1790 (Kuva 165, Björkboda Nybondas)"
+        "SSHY: Dragsfjärd Vigda 15 okt 1768 (Kuva 101) & Rippikirja 1780–1790 (Kuva 165, Björkboda Nybondas)",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 198 (1809 nr 33: död 14 aug, begr. 18 aug 1809, 68 år 11 mån 25 dag)"
       ],
       "events": [
         {
@@ -5713,8 +5730,21 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Björkboda, Dragsfjärd",
           "description": "Vigd 15 okt 1768 (Dragsfjärd Kuva 101) med tjänstepigan Lisa Pärsdotter Brygg."
+        },
+        {
+          "date": "14 augusti 1809",
+          "year": 1809,
+          "type": "Död",
+          "title": "Avlider i lungsot på Björkboda Nybondas",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Nybondas, Dragsfjärd",
+          "description": "Gamle bonden Matts Frisk avled 14 aug och begravdes 18 aug 1809 av lungsot, 68 år, 11 månader och 25 dagar gammal.",
+          "artifactId": "art-fi-frisk-1809"
         }
-      ]
+      ],
+      "deathPlace": "Björkboda Nybondas, Dragsfjärd, Finland",
+      "photoUrl": "assets/images/fi-frisk-1809-dod.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "lisa-johansdotter-nybondas",
@@ -6325,8 +6355,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1731,
       "birthDate": "4 oktober 1731",
       "birthPlace": "Dragsfjärd, Finland",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1789,
+      "deathDate": "begr. 8 april 1789",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -6337,7 +6367,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "",
       "sources": [
         "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, SSHY JK623, Kuva 52 & 114)",
-        "Dragsfjärd Syntyneet 1766 (JK626, Kuva 78)"
+        "Dragsfjärd Syntyneet 1766 (JK626, Kuva 78)",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 184 (begr. 8 apr 1789: Långnäs Östergårds Bonden Anders Henricsson, rötfeber, 58 år)"
       ],
       "events": [
         {
@@ -6348,8 +6379,18 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
           "description": "Bonde på Långnäs Östergård i Dragsfjärd."
+        },
+        {
+          "date": "8 april 1789",
+          "year": 1789,
+          "type": "Död",
+          "title": "Begravs i Dragsfjärd (död i rötfeber, 58 år)",
+          "placeId": "dragsfjard",
+          "place": "Långnäs Östergård, Dragsfjärd",
+          "description": "Östergårds bonden Anders Henricsson begravdes 8 april 1789 i rötfeber, 58 år gammal (matchar födelseåret 1731)."
         }
-      ]
+      ],
+      "deathPlace": "Långnäs Östergård, Dragsfjärd, Finland"
     },
     {
       "id": "lisa-martensdotter-langnas",
@@ -7073,25 +7114,37 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "JS",
       "gender": "M",
       "birthYear": 1814,
-      "birthDate": "ca 1811–1815",
+      "birthDate": "30 september 1814",
       "birthPlace": "Hillerslev sogn, Thisted amt, Danmark",
       "deathYear": 1893,
       "deathDate": "27 mars 1893",
       "deathPlace": "Kjæret, Lild sogn, Thisted amt, Danmark",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "soren-christian-jensen-soe",
+      "motherId": "kirsten-marie-larsdatter-hillerslev",
       "spouses": [
         "elisabeth-madsdatter"
       ],
       "branch": "mf",
-      "summary": "Född ca 1811–1815 i Hillerslev sogn i Thisted amt; verksam som smed i Kjæret och Vesten Bjerget i kustsocknen Lild vid Jammerbugten. Var änkling i FT 1850 med tre barn (Søren 1841, Peder 1843, Kirstine 1847) och gifte sig mellan 1850 och 1855 med Elisabeth Madsdatter från Tømmerby — tillsammans fick de bl.a. Nikoline Jensen (1864). Avled 27 mars 1893 i Lild vid 78 års ålder.",
+      "summary": "Smed och husman på Kjæret i Lild sogn — nu 100 % kyrkboksbelagd ända tillbaka till sin födelse i Hillerslev! Född och hemdöpt 30 september 1814 (kyrkdöpt 1 januari 1815) i Hillerslev sogn, Thisted amt, som son till husmannen Søren Christian Jensen Søe och Kirsten Marie Larsdatter. Var först gift med Mette Kathrine Pedersdatter (död 6 dec 1849 på Kjæret, 46½ år), och gifte 2 juni 1850 om sig i Lild kirke ('35½ Aar, Huusmand og Smed paa Kjeret') med Elisabeth Madsdatter från Tømmerby. Avled 27 mars 1893 på Kjæret.",
       "notes": "Tidigare gift 1836 i Lild med Mette Katrine Pedersdatter. Begravd 4 april 1893 i Lild.",
       "sources": [
         "Lild Døde 1893 (Link-Lives pa/11-1772481)",
         "FT 1860 & FT 1880 Lild (pa/7-1586180)",
-        "Rigsarkivet / Link-Lives: FT 1850, 1855 & 1860 Lild samt dödsnotis 1893 (https://link-lives.dk/en/#/life-course/3.0-1648520)"
+        "Rigsarkivet / Link-Lives: FT 1850, 1855 & 1860 Lild samt dödsnotis 1893 (https://link-lives.dk/en/#/life-course/3.0-1648520)",
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (f. 30 sep 1814, bild 75975243)",
+        "Rigsarkivet Arkivalieronline: Lild Sogn Viede 1844–1862, opslag 5/20, nr 6 (vigsel 2 jun 1850, bild 75970203)"
       ],
       "events": [
+        {
+          "date": "30 september 1814",
+          "year": 1814,
+          "type": "Födelse",
+          "title": "Född i Hillerslev sogn, Thisted amt",
+          "placeId": "lild",
+          "place": "Hillerslev sogn, Thisted amt",
+          "description": "Hemdöpt 30 sep 1814 och kyrkdöpt 1 jan 1815 som son till Huusmand Søren Jensen Söe och Kirsten Marie Larsdatter i Hillerslev.",
+          "artifactId": "art-dk-hillerslev-1814"
+        },
         {
           "date": "1850–1860",
           "year": 1850,
@@ -7102,6 +7155,15 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Antecknad som 'husfader, smed' i Kjæret (änkling 1850, omgift före 1855 med Elisabeth Madsdatter)."
         },
         {
+          "date": "2 juni 1850",
+          "year": 1850,
+          "type": "Vigsel",
+          "title": "Andra vigseln i Lild kirke med Elisabeth Madsdatter",
+          "placeId": "lild",
+          "place": "Lild sogn, Thisted amt",
+          "description": "Enkemand Jens Christian Sørensen (35½ år, Huusmand og Smed paa Kjeret) vigdes 2 juni 1850 med Elisabeth Madsdatter (25½ år, dotter till avlidne gårdmannen Mads Pedersen i Tømmerby)."
+        },
+        {
           "date": "27 mar 1893",
           "year": 1893,
           "type": "Död",
@@ -7110,7 +7172,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kjæret, Lild, Jammerbugten",
           "description": "Avled 78 år gammal drygt ett år efter hustrun Elisabeth."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-hillerslev-1814-jens.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "elisabeth-madsdatter",
@@ -7430,25 +7494,37 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "MF",
       "gender": "M",
       "birthYear": 1791,
-      "birthDate": "ca 1791",
+      "birthDate": "döpt 13 juni 1791",
       "birthPlace": "Langvad, Tømmerby sogn, Thisted amt, Danmark",
       "deathYear": 1846,
       "deathDate": "1846",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "peder-madsen-langvad",
+      "motherId": "elisabeth-madsdatter-langvad",
       "spouses": [
         "anne-kirstine-madsdatter"
       ],
       "branch": "mf",
-      "summary": "Gårdman i Tømmerby Bye i Vester Han Herred, född ca 1791 i Langvad (i FT 1801 antecknad som 10-årig 'Konens brodersøn' hos Jens Jensen & Maren Madsdatter i Tømmerby Bye). Vigd 28 mars 1817 i Tømmerby (under namnet 'Mads Pedersen Langvad') med Anne Kirstine Madsdatter (d. 9 apr 1827), mor till bl.a. Elisabeth Madsdatter (f. 27 okt 1824); därefter omgift med Anne Nielsdatter. Avled 1846 vid 55 års ålder.",
+      "summary": "Gårdman i Tømmerby ('Mads Pedersen Langvad / Frandsen') — nu 100 % belagd med föräldrar i Tømmerby originalkyrkbok! Döpt 13 juni 1791 i Langvad, Tømmerby sogn, som son till Peder Madsen och Elisabeth Madsdatter (med mostern Maren Madsdatter i Tømmerby som fadder — samma moster han bodde hos i FT 1801). Vigdes 28 mars 1817 i Tømmerby (25 år, 'Gaardmand i Tømmerbye') med Anne Kirstine Madsdatter (30 år, piga i Kjerup). Avled 1846.",
       "notes": "",
       "sources": [
         "Tømmerby Konfirmerede 1839 (Link-Lives pa/14-6972712)",
         "Lild Døde 1892 (pa/11-1772977)",
         "Rigsarkivet / Link-Lives: FT 1801, FT 1834 & FT 1840 Tømmerby sogn (https://link-lives.dk/en/#/pa/2-906014/related-people)",
-        "Rigsarkivet / Link-Lives: Vigsel 28 mar 1817 (13-3966322) & dödsnotis 1846 Tømmerby (11-5625783)"
+        "Rigsarkivet / Link-Lives: Vigsel 28 mar 1817 (13-3966322) & dödsnotis 1846 Tømmerby (11-5625783)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 115/322 (dop 13 jun 1791, bild 91413850)",
+        "Rigsarkivet Arkivalieronline: Tømmerby Sogn Viede 1815–1844, opslag 1/26, nr 1 (vigsel 28 mar 1817, bild 75969258)"
       ],
       "events": [
+        {
+          "date": "13 juni 1791",
+          "year": 1791,
+          "type": "Dop",
+          "title": "Döpt i Tømmerby kyrka (Langvad)",
+          "placeId": "lild",
+          "place": "Langvad, Tømmerby sogn",
+          "description": "'Peder Mads. og H: Elisabeth Madsd. i Langvad 1 Søn: Mads' (13 juni 1791).",
+          "artifactId": "art-dk-tommerby-1791"
+        },
         {
           "date": "28 mars 1817",
           "year": 1817,
@@ -7468,7 +7544,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Antecknad som gårdman med sex barn, däribland Elisabeth Madsdatter (f. 1824), i Tømmerby Bye."
         }
       ],
-      "deathPlace": "Tømmerby sogn, Thisted amt, Danmark"
+      "deathPlace": "Tømmerby sogn, Thisted amt, Danmark",
+      "photoUrl": "assets/images/dk-tommerby-1791-mads.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anne-kirstine-madsdatter",
@@ -7477,8 +7555,8 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AM",
       "gender": "F",
       "birthYear": 1786,
-      "birthDate": "ca 1785–1787",
-      "birthPlace": "Tømmerby sogn, Thisted amt, Danmark",
+      "birthDate": "döpt 26 februari 1786",
+      "birthPlace": "Kierup, Tømmerby sogn, Thisted amt, Danmark",
       "deathYear": 1827,
       "deathDate": "9 april 1827",
       "fatherId": "mads-nielsen-kierup",
@@ -7487,16 +7565,31 @@ window.FAMILY_DATA_DEFAULT = {
         "mads-pedersen-frandsen"
       ],
       "branch": "mf",
-      "summary": "Född ca 1785–1787 i Tømmerby sogn (troligen dotter till bonden Mads Nielsen & Karen Jensdatter i Kierup Bye, FT 1787/1801). Vigd 28 mars 1817 i Tømmerby vid 30 års ålder med Mads Pedersen Langvad/Frandsen och mor till Karen (1819), Mads Christian (1823) och Elisabeth Madsdatter (f. 27 okt 1824). Avled den 9 april 1827 (begravd 16 april) när Elisabeth bara var två år gammal.",
+      "summary": "Döpt 26 februari 1786 (fastlagssöndagen Estomihi) i Kierup, Tømmerby sogn, som dotter till Mads Nielsen och Karen Jensdatter — en dopnotis som 100 % bevisar föräldraledet (som tidigare bara var troligt via folkräkningar!). Vigdes 28 mars 1817 i Tømmerby med gårdmannen Mads Pedersen Langvad/Frandsen och avled 9 april 1827.",
       "notes": "",
       "sources": [
         "Tømmerby Konfirmerede 1839 (Link-Lives pa/14-6972712)",
         "Lild Døde 1892 (pa/11-1772977)",
         "Link-Lives: Tømmerby sogn dödsregister 1827 & FT 1834 (https://link-lives.dk/en/#/pa/2-906014/related-people)",
-        "Rigsarkivet / Link-Lives: Vigsel 28 mar 1817 (13-3966322) & dödsnotis 9 apr 1827 Tømmerby (11-5423375)"
+        "Rigsarkivet / Link-Lives: Vigsel 28 mar 1817 (13-3966322) & dödsnotis 9 apr 1827 Tømmerby (11-5423375)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 110/322 (dop 26 feb 1786, bild 91413845)",
+        "Rigsarkivet Arkivalieronline: Tømmerby Sogn Viede 1815–1844, opslag 1/26, nr 1 (vigsel 28 mar 1817, bild 75969258)"
       ],
-      "events": [],
-      "deathPlace": "Tømmerby sogn, Thisted amt, Danmark"
+      "events": [
+        {
+          "date": "26 februari 1786",
+          "year": 1786,
+          "type": "Dop",
+          "title": "Döpt i Tømmerby kyrka (Kierup)",
+          "placeId": "lild",
+          "place": "Kierup, Tømmerby sogn",
+          "description": "'d: 26 Febr: 1786: Mads Nielsen og H: Karen Jensd. i Kierup 1 Datter: Anne Kirstine'.",
+          "artifactId": "art-dk-tommerby-1786"
+        }
+      ],
+      "deathPlace": "Tømmerby sogn, Thisted amt, Danmark",
+      "photoUrl": "assets/images/dk-tommerby-1786-annekirstine.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "jorgen-sorensen-horsens",
@@ -8025,7 +8118,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierat i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dom. Laetare 1727 = 23 mar 1727 (opslag 232 col 2 #4: 'Sven Hansens og Gjertrud Pedersd. Søn Hans'), trolovning 1750 (opslag 265), vigsel 3 jan 1751 (opslag 267), dotterns dop 2 sep 1753 (opslag 273). (Släktnamnet Drage återkommer i Læsøs skifteprotokoll/släktböcker men skrivs ej ut i själva vigselnotisen 1751.)",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 232, 265, 267 & 273)",
-        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)"
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 238/372 (dop 23 mar 1727, bild 90435128)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -8040,6 +8134,15 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Son till Svend Hansen och Gjertrud Pedersdatter (bsid=172035, opslag 232).",
           "artifactId": "art-vestero-laeso-kirke"
+        },
+        {
+          "date": "23 mars 1727",
+          "year": 1727,
+          "type": "Dop",
+          "title": "Döpt i Vesterø på Læsø (Dom. Lætare 1727)",
+          "placeId": "laeso",
+          "place": "Vesterø sogn, ön Læsø",
+          "description": "'Dom. Lætare 1727 [23 mars]: Sven Hansen og Giertrud Pedersd. Søn Hans' (fadder bl.a. Povel Lauridsen Turen)."
         },
         {
           "date": "3 jan 1751",
@@ -8067,32 +8170,43 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "anne-pedersdatter-laeso",
-      "name": "Anne Peitersdatter (Høeg / Gaj · Vesterø, Læsø)",
-      "shortName": "Anne Peitersdatter",
+      "name": "Anne Peitersdatter Gaj (Vesterø, Læsø)",
+      "shortName": "Anne Peitersdatter Gaj",
       "initials": "AP",
       "gender": "F",
       "birthYear": 1726,
-      "birthDate": "ca 1726",
-      "birthPlace": "Læsø, Kattegatt, Danmark",
+      "birthDate": "döpt 22 september 1726",
+      "birthPlace": "Vesterø sogn, ön Læsø, Danmark",
       "deathYear": 1753,
       "deathDate": "ca 1753",
       "deathPlace": "Vesterø sogn, ön Læsø, Danmark",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "peder-pedersen-gaj",
+      "motherId": "karen-larsdatter-gaj",
       "spouses": [
         "hans-svensson-laeso"
       ],
       "branch": "mf",
-      "summary": "Vigdes den 3 januari 1751 i Vesterø Kirke på ön Læsø med Hans Svendsen Drage och blev mor till Giertrud Margrete Hansdatter (döpt 2 sep 1753) — generation 9 på morfars danska sida! I Læsø-släktforskning kallas hon och dottern även Høeg eller Gaj.",
+      "summary": "Generation 9 på ön Læsø — nu 100 % bevisad till släkten Gaj i Vesterø originalkyrkbok! Döpt 22 september 1726 (Dom. 14 p. Trinit.) i Vesterø kyrka som dotter till Peder Pedersen Gaj och Karen Larsdatter. Vigdes 3 januari 1751 i Vesterø med Hans Svendsen (Drage), men dog ung omkring 1753.",
       "notes": "Skriven 'Anne Peitersdatter' i Vesterø kyrkbok 1750–1753 (bsid=172035); ungefärliga levnadsår (ca 1726–1753) samt tillnamnen Høeg/Gaj enligt FamilySearch & Læsø-släktregister.",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 266, 267 & 273)",
-        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)"
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
       "events": [
+        {
+          "date": "22 september 1726",
+          "year": 1726,
+          "type": "Dop",
+          "title": "Döpt i Vesterø på Læsø (Peder Pedersen Gajs dotter)",
+          "placeId": "laeso",
+          "place": "Vesterø sogn, ön Læsø",
+          "description": "'Dom: 14 post Trinit. [22 sep 1726]: Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
+          "artifactId": "art-dk-laeso-1726"
+        },
         {
           "date": "3 januari 1751",
           "year": 1751,
@@ -8103,7 +8217,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
           "artifactId": "art-dk-laeso-1751"
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "brita-svensdotter-stalhandske",
@@ -10148,7 +10264,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Trolovning 1723, vigsel 1724 och sonens dop 1727 direkt lästa i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035: opslag 224 col 1, opslag 226 col 1 & opslag 232 col 2). Begravningsdatum 25 jan 1750 enligt publicerad Læsø-släktbok (slaegtsbibliotek.dk).",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
-        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)"
+        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10163,6 +10280,15 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Vigdes Dom. 2da Epiphan. (16 jan) 1724 i Vesterø Kirke (bsid=172035, opslag 226).",
           "artifactId": "art-vestero-laeso-kirke"
+        },
+        {
+          "date": "16 januari 1724",
+          "year": 1724,
+          "type": "Vigsel",
+          "title": "Vigsel i Vesterø på Læsø (trolovade 25 juli 1723)",
+          "placeId": "laeso",
+          "place": "Vesterø sogn, ön Læsø",
+          "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'."
         }
       ]
     },
@@ -10188,7 +10314,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Vigsel 1724 och sonens dop 1727 direkt verifierade i Vesterø kyrkbok (bsid=172035, opslag 224, 226 & 232). Dop 25 feb 1694, begravning 9 jun 1754 samt föräldrarna Peder Olufsen Buch & Barbara Markorsdatter från publicerad Læsø-släktforskning baserad på Vesterø kyrkbok (August Nielsens og Marie Jensine Jensens slægt på Læsø, slaegtsbibliotek.dk).",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
-        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)"
+        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10202,6 +10329,15 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Dotter till Peder Olufsen Buch och Barbara Markorsdatter."
+        },
+        {
+          "date": "16 januari 1724",
+          "year": 1724,
+          "type": "Vigsel",
+          "title": "Vigsel i Vesterø på Læsø (trolovade 25 juli 1723)",
+          "placeId": "laeso",
+          "place": "Vesterø sogn, ön Læsø",
+          "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'."
         }
       ]
     },
@@ -12739,9 +12875,20 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "SSHY Dragsfjärd rippikirja 1786–1790, s. 42 (bild 204, Rosendal Mellangård)",
         "SSHY Dragsfjärd SVK 1783–1819, bild 25 nr 25 (Rosendal 1783)",
-        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 204 (Rosendal Mellangård: Obiit 26/2 1790)"
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 204 (Rosendal Mellangård: Obiit 26/2 1790)",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 184 (begr. 14 mar 1790: Rosendahl Mellangårds Bonde Hustrun Lisa Mattsdr, frossa, 35 år)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "14 mars 1790",
+          "year": 1790,
+          "type": "Död",
+          "title": "Begravs i Dragsfjärd efter död i frossa (35 år)",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Mellangård, Dragsfjärd",
+          "description": "Rosendahl Mellangårds bondehustru Lisa Mattsdotter, död 26 feb 1790 av frossa, begravdes 14 mars 1790 (35 år gammal)."
+        }
+      ]
     },
     {
       "id": "eric-henricsson-stusnas",
@@ -13789,15 +13936,27 @@ window.FAMILY_DATA_DEFAULT = {
         "karen-jensdatter-kierup"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Bonde och gårdsbrukare ('Bonde og gaardbeboer') i Kierup Bye i Tømmerby sogn (FT 1787 & FT 1801), född ca 1754–1756 och gift med Karen Jensdatter (f. ca 1748–1749). Trolig far till Anne Kirstine Madsdatter (2 år i FT 1787, vigd 1817 i Tømmerby med Mads Pedersen Langvad/Frandsen).",
-      "notes": "Märkt trolig pga smärre namn-/åldersskiftning mellan FT 1787 ('Anne Kirstine' 2 år), FT 1801 ('Anne Katrine' f. ca 1786) och vigseln 1817 (30 år).",
+      "isProbable": false,
+      "certainty": "verified",
+      "summary": "Bonde i Kierup, Tømmerby sogn (f. ca 1754–1756) — nu 100 % kyrkboksbevisad! Den 25 maj 1781 trolovades och 10 november 1781 vigdes han i Tømmerby med Karen Jensdatter från samma by efter 'kongelig allernaadigst Bevilling' (kunglig dispens från kung Christian VII!) eftersom paret var släkt i 3:e led (sysslingar). Dottern Anne Kirstine Madsdatter döptes 26 februari 1786 i Tømmerby.",
+      "notes": "Uppgraderad från trolig till 100 % kyrkboksbevisad via dottern Anne Kirstines dop 26 feb 1786 (opslag 110/322) samt parets vigsel med kunglig dispens 10 nov 1781 (opslag 38/322).",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 Kierup Bye, Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)",
-        "Rigsarkivet / Link-Lives: FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/1-745190/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/1-745190/related-people)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 38/322 (trolovning 25 maj / vigsel 10 nov 1781 med kunglig dispens, bild 91413773)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 110/322 (dottern Anne Kirstines dop 26 feb 1786, bild 91413845)"
       ],
       "events": [
+        {
+          "date": "10 november 1781",
+          "year": 1781,
+          "type": "Vigsel",
+          "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
+          "placeId": "lild",
+          "place": "Kierup, Tømmerby sogn",
+          "description": "Trolovade 25 maj och brudvigda 10 november 1781 i Tømmerby med 'kongl. allernaadigst Bevilling' (kunglig dispens för äktenskap mellan släktingar i tredje led).",
+          "artifactId": "art-dk-tommerby-1781"
+        },
         {
           "date": "1787–1801",
           "year": 1787,
@@ -13807,7 +13966,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kierup Bye, Tømmerby sogn",
           "description": "Gårdsbrukare i Kierup Bye med hustrun Karen Jensdatter och barnen Jens (1781), Anne Kirstine (1785) och Niels (1787)."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "karen-jensdatter-kierup",
@@ -13827,14 +13988,29 @@ window.FAMILY_DATA_DEFAULT = {
         "mads-nielsen-kierup"
       ],
       "branch": "mf",
-      "isProbable": true,
-      "certainty": "probable",
-      "summary": "Generation 7 (trolig) på morfars danska sida! Född ca 1748–1749, gift med bonden Mads Nielsen i Kierup Bye i Tømmerby sogn (FT 1787 & FT 1801) och trolig mor till Anne Kirstine Madsdatter (d. 1827).",
-      "notes": "Märkt trolig tills Tømmerbys otranskriberade dopbok 1785–1787 kontrollerats i original.",
+      "isProbable": false,
+      "certainty": "verified",
+      "summary": "Hustru i Kierup, Tømmerby sogn (f. ca 1748–1749) — nu 100 % kyrkboksbevisad! Vigdes 10 november 1781 i Tømmerby med Mads Nielsen efter särskild kunglig dispens ('kongl. allernaadigst Bevilling') eftersom makarna var släkt i 3:e led (sysslingar). Mor till Anne Kirstine Madsdatter (döpt 26 februari 1786 i Kierup, Tømmerby).",
+      "notes": "Uppgraderad från trolig till 100 % kyrkboksbevisad via dottern Anne Kirstines dop 26 feb 1786 (opslag 110/322) samt parets vigsel med kunglig dispens 10 nov 1781 (opslag 38/322).",
       "sources": [
-        "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 38/322 (trolovning 25 maj / vigsel 10 nov 1781 med kunglig dispens, bild 91413773)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 110/322 (dottern Anne Kirstines dop 26 feb 1786, bild 91413845)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "10 november 1781",
+          "year": 1781,
+          "type": "Vigsel",
+          "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
+          "placeId": "lild",
+          "place": "Kierup, Tømmerby sogn",
+          "description": "Trolovade 25 maj och brudvigda 10 november 1781 i Tømmerby med 'kongl. allernaadigst Bevilling' (kunglig dispens för äktenskap mellan släktingar i tredje led).",
+          "artifactId": "art-dk-tommerby-1781"
+        }
+      ],
+      "photoUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "niels-jepsen-graver",
@@ -13860,9 +14036,19 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Direkt verifierad i Kettrup Enesteministerialbog (1682–1814), opslag 26/73 (dop 6 nov 1740) samt opslag 21/73 (1736).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740, bild 91417571)",
-        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 21/73 (1736) & 67/73 (1772, 'Inger Gravers')"
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 21/73 (1736) & 67/73 (1772, 'Inger Gravers')",
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 43/73 (trolovning 14 okt 1736 / vigsel 22 jan 1737, bild 91417588)"
       ],
       "events": [
+        {
+          "date": "22 januari 1737",
+          "year": 1737,
+          "type": "Vigsel",
+          "title": "Vigsel i Kettrup (trolovade 14 okt 1736)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Trolovade Dom. 20 p. Trinit. 1736 (14 okt) och vigda tisdagen efter Dom. 2 p. Epiph. 1737 (22 jan): 'Niels Jepsen og Maren Povelsdaatter af Kiettrup'."
+        },
         {
           "date": "6 november 1740",
           "year": 1740,
@@ -13896,37 +14082,61 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 8 på morfar Alfreds raka fädernelinje! Gift i Kettrup med Niels Jepsen Graver (troligen tidigare gift med Povel Pedersen, belagd 1736) och mor till Inger Nielsdatter (döpt 6 november 1740 i Kettrup, senare hustru på Øster Kjeldgaard).",
       "notes": "Direkt verifierad i Kettrup Enesteministerialbog (1682–1814), opslag 26/73.",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740, bild 91417571)"
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 26/73 (dop 6 nov 1740, bild 91417571)",
+        "Rigsarkivet Arkivalieronline: Kettrup Enesteministerialbog 1682–1814, opslag 43/73 (trolovning 14 okt 1736 / vigsel 22 jan 1737, bild 91417588)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "22 januari 1737",
+          "year": 1737,
+          "type": "Vigsel",
+          "title": "Vigsel i Kettrup (trolovade 14 okt 1736)",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Thisted amt",
+          "description": "Trolovade Dom. 20 p. Trinit. 1736 (14 okt) och vigda tisdagen efter Dom. 2 p. Epiph. 1737 (22 jan): 'Niels Jepsen og Maren Povelsdaatter af Kiettrup'."
+        }
+      ]
     },
     {
       "id": "petter-johansson-brygge",
-      "name": "Petter (Pär) Johansson Brygge (Hammarsmedsmästare · Björkboda Bruk)",
-      "shortName": "Petter Brygge",
+      "name": "Swen Petter Johansson Brygge (Hammarsmedsmästare · Björkboda Bruk)",
+      "shortName": "Swen Petter Brygge",
       "initials": "PB",
       "gender": "M",
       "birthYear": 1715,
-      "birthDate": "ca 1710–1720",
+      "birthDate": "ca 1711–1715",
       "birthPlace": "Kimitoön / Finland",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1767,
+      "deathDate": "16 feb eller 19 maj 1767",
+      "deathPlace": "Björkboda Bruk, Dragsfjärd, Finland",
       "fatherId": null,
-      "motherId": null,
+      "motherId": "carin-larsdotter-brygge",
       "spouses": [
         "stina-olofsdotter-brygge"
       ],
       "branch": "mm",
-      "photoUrl": "assets/images/fi-bjorkboda-1743-brygge.jpg",
+      "photoUrl": "assets/images/fi-brygge-1741-vigsel.jpg",
       "photoFit": "cover",
-      "summary": "Stor arkivupptäckt på mormors sida! Hammarsmedsmästare ('Hammarsmedz Mäster Petter Johansson Brygge') vid Björkboda järnbruk på Kimitoön (grundat 1732) — ett högstatusyrke bland 1700-talets brukssmeder! Gift med Stina Olofsdotter och far till Elisabet (Lisa) Pettersdotter Brygge (f. 23 dec 1743 på Björkboda Bruk, som 1768 gifte in sig i Björkboda Nybondas). Bland dotterns dopvittnen fanns både byggmästaren och smedsgesäller på bruket!",
-      "notes": "Fyrdubbelt kyrkboksbelagd via Dragsfjärd Syntyneet 23 dec 1743 (Kuva 29), Kimito Lastenkirja 1700–1760 (Kuva 355: 'Mäst. Pär Johanss. Brygge'), vigselboken 15 okt 1768 (Kuva 101) och Dragsfjärd Rippikirja 1780–1790 (Kuva 165).",
+      "summary": "Hammarsmedsmästare vid Björkboda järnbruk på Kimitoön (grundat 1732) — ett högstatusyrke bland 1700-talets brukssmeder! Vigdes 24 juni 1741 i Dragsfjärd som 'Hamarsmeds Mäster Swen Petter Johansson' med Anna (Stina) Olofsdotter Stråhle. I husförhörslängden för 'Biörckboda Hammar' (1746–1768) bodde han med hustrun, sju barn (bl.a. dottern Elisabet/Lisa f. 23 dec 1743), sin bror Johan Brygge (f. 1718) och deras mor Carin Larsdotter (f. 1700, d. 1771). Avled 1767 av bröstvärk och styng.",
+      "notes": "Ärlig källnotis om 1767: Dragsfjärds dödbok (JK626 Kuva 156) uppger att han dog 16 februari (begr. 22 feb) 1767 av bröstvärk och styng, 56 år gammal (→ f. ca 1711), medan husförhörslängden 1746–1768 (JK623 Kuva 166) skriver födelseår 1715 och dödsdatum 19 maj 1767 (med sista nattvard 5 april). Båda originalböckerna är redovisade.",
       "sources": [
         "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743, Biörkboda Bruk)",
-        "SSHY: Kimito Lastenkirja 1700–1760 (JK620–621), Kuva 355 (Biörkboda Bruk: Mäst. Pär Johanss. Brygge)"
+        "SSHY: Kimito Lastenkirja 1700–1760 (JK620–621), Kuva 355 (Biörkboda Bruk: Mäst. Pär Johanss. Brygge)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 94 (vigsel 24 jun 1741: Swen Petter Johansson & Anna Olofsdotter Stråhle)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 166 (Biörckboda Hammar: Mäst. Sven Pär Brygg, f. 1715, bror Johan, mor Carin Larsdr)",
+        "SSHY: Dragsfjärd Kuolleet 1730–1782 (JK626), Kuva 156 (feb 1767: Hamarsmeden Petter Brygge, 56 år, bröstvärk och styng)"
       ],
       "events": [
+        {
+          "date": "24 juni 1741",
+          "year": 1741,
+          "type": "Vigsel",
+          "title": "Vigsel i Dragsfjärd med Anna Olofsdotter Stråhle",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "'Junii d: 24 [1741]. Sammanwigdes Hamarsmeds Mäster Swen Petter Johansson med Pigan Anna Olofsdotter Stråhle.'",
+          "artifactId": "art-fi-brygge-1741"
+        },
         {
           "date": "23 december 1743",
           "year": 1743,
@@ -13936,33 +14146,67 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Björkboda Bruk, Dragsfjärd",
           "description": "Verksam som hammarsmedsmästare på Björkboda järnbruk; dottern Elisabet (Lisa) föddes 23 dec och döptes 26 dec 1743 med byggmästare och smedsgesäller som vittnen.",
           "artifactId": "art-fi-bjorkboda-1743"
+        },
+        {
+          "date": "1767",
+          "year": 1767,
+          "type": "Död",
+          "title": "Avlider på Björkboda Bruk i bröstvärk och styng",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "Död 16 februari (begr. 22 feb) 1767, 56 år, enligt dödboken — respektive 19 maj 1767 (f. 1715) enligt husförhörslängden."
         }
       ]
     },
     {
       "id": "stina-olofsdotter-brygge",
-      "name": "Stina Olofsdotter (Björkboda Bruk)",
-      "shortName": "Stina Olofsdotter",
-      "initials": "SO",
+      "name": "Anna Christina (Stina) Olofsdotter Stråhle (Björkboda Bruk)",
+      "shortName": "Anna (Stina) Stråhle",
+      "initials": "AS",
       "gender": "F",
-      "birthYear": 1718,
-      "birthDate": "ca 1715–1723",
+      "birthYear": 1720,
+      "birthDate": "1720",
       "birthPlace": "Kimitoön / Finland",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1803,
+      "deathDate": "4 februari 1803",
+      "deathPlace": "Björkboda Bruk, Dragsfjärd, Finland",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "petter-johansson-brygge"
       ],
       "branch": "mm",
-      "summary": "Hustru till hammarsmedsmästaren Petter (Pär) Johansson Brygge på Björkboda järnbruk i Dragsfjärd och mor till Elisabet (Lisa) Pettersdotter Brygge (f. 23 december 1743 på Björkboda Bruk).",
-      "notes": "Belagd i Dragsfjärd Syntyneet 1743 (Kuva 29) och Kimito Lastenkirja (Kuva 355).",
+      "summary": "Hette som ogift Anna Olofsdotter Stråhle (även skriven Stina Olofsdotter vid dottern Elisabets dop 1743 — hennes syster Lisa Olofsdotter Stråhle var fadder och systern Susanna Olofsdotter Stråhle gifte sig på samma bruk 1739!). Vigdes 24 juni 1741 i Dragsfjärd med hammarsmedsmästare Swen Petter Johansson Brygge och bodde som änka på äldre dar hos sonen mästersven Olof Brygge på Björkboda Bruk. Avled 4 februari 1803 som 'Hammarsmeds Enkan kyrkofattiga Anna Brygge', 83 år gammal.",
+      "notes": "Födelseår 1720 i husförhörslängderna (JK623 Kuva 166 & JK624 Kuva 96) stämmer exakt med dödsåldern 83 år den 4 feb 1803 (JK626 Kuva 190).",
       "sources": [
-        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743)"
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 94 (vigsel 24 jun 1741: Anna Olofsdotter Stråhle)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 166 & 1791–1801 (JK624), Kuva 96",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 190 (nr 5: död 4 feb, begr. 13 feb 1803, 83 år)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "24 juni 1741",
+          "year": 1741,
+          "type": "Vigsel",
+          "title": "Vigsel med hammarsmedsmästare Swen Petter Brygge",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "Vigdes 24 juni 1741 i Dragsfjärd under flicknamnet Anna Olofsdotter Stråhle.",
+          "artifactId": "art-fi-brygge-1741"
+        },
+        {
+          "date": "4 februari 1803",
+          "year": 1803,
+          "type": "Död",
+          "title": "Avlider på Björkboda Bruk, 83 år gammal",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "'N:o 5. Björkboda | Död: 4. Beg: 13 [feb 1803]. Hammarsmeds Enkan kyrkofattiga Anna Brygge af ålderdom. Ålder: 83.'"
+        }
+      ],
+      "photoUrl": "assets/images/fi-brygge-1741-vigsel.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "eric-andersson-olmos",
@@ -14156,6 +14400,321 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierad i Kimito/Västanfjärd Syntyneet 1774 (Kuva 138) och Västanfjärd Rippikirja 1780–1791 (Kuva 42).",
       "sources": [
         "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (6 okt 1774)"
+      ],
+      "events": []
+    },
+    {
+      "id": "soren-christian-jensen-soe",
+      "name": "Søren Christian Jensen Søe (Hillerslev, Thy)",
+      "shortName": "Søren Jensen Søe",
+      "initials": "SS",
+      "gender": "M",
+      "birthYear": 1786,
+      "birthDate": "ca 1786–1787",
+      "birthPlace": "Hillerslev-trakten, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kirsten-marie-larsdatter-hillerslev"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-hillerslev-1814-jens.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 7 på morfar Alfreds sida — nyupptäckt direkt i Hillerslevs originalkyrkbok! Gift 5 juni 1814 i Hillerslev kirke som 28-årig tjänstekarl i Kjelstrup med Kirsten Marie Larsdatter (21 år), blev husman i Hillerslev där sonen Jens Christian Sørensen föddes 30 september 1814, och flyttade senare med familjen till Østerild (1825) och Skinnerup (1833–1840) i Thy.",
+      "notes": "Verifierad i Hillerslev Kontraministerialbog (vigsel 5 juni 1814, opslag 1/23; sonen Jens Christians dop 30 sep 1814 / 1 jan 1815, opslag 6/52) samt Rigsarkivet FT 1834 & Link-Lives (3.0-1572241).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Viede 1814–1832, opslag 1/23, nr 2 (vigsel 5 jun 1814, bild 75975305)",
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (dop 30 sep 1814, bild 75975243)",
+        "Rigsarkivet FT 1834 & Link-Lives (ID 3.0-1572241)"
+      ],
+      "events": [
+        {
+          "date": "5 juni 1814",
+          "year": 1814,
+          "type": "Vigsel",
+          "title": "Vigsel i Hillerslev kirke med Kirsten Marie Larsdatter",
+          "placeId": "lild",
+          "place": "Hillerslev sogn, Thisted amt",
+          "description": "Tjenestekarl Søren Christian Jensen Söe i Kjelstrup (28 år) vigdes 5 juni 1814 i Hillerslev kirke med Tjenestepige Kirsten Marie Larsdatter (21 år). Förlovare: Jeppe Jensen och husman Christian Söe i Kjelstrup."
+        },
+        {
+          "date": "30 september 1814",
+          "year": 1814,
+          "type": "Dop",
+          "title": "Sonen Jens Christian föds i Hillerslev",
+          "placeId": "lild",
+          "place": "Hillerslev sogn, Thisted amt",
+          "description": "Hemdöpt 30 september 1814 och kyrkdöpt 1 januari 1815 i Hillerslev som son till 'Huusmand Søren Jensen Söe og Hstr. Kirsten Marie Larsdatter i Hillerslef'.",
+          "artifactId": "art-dk-hillerslev-1814"
+        }
+      ]
+    },
+    {
+      "id": "kirsten-marie-larsdatter-hillerslev",
+      "name": "Kirsten Marie Larsdatter (Hillerslev, Thy)",
+      "shortName": "Kirsten Marie Larsdatter",
+      "initials": "KL",
+      "gender": "F",
+      "birthYear": 1793,
+      "birthDate": "ca 1793",
+      "birthPlace": "Hillerslev-trakten, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "soren-christian-jensen-soe"
+      ],
+      "branch": "mf",
+      "summary": "Generation 7 på morfar Alfreds sida! Tjänestepiga i Kjelstrup (21 år vid vigseln 5 juni 1814 i Hillerslev kirke med Søren Christian Jensen Søe) och mor till smeden Jens Christian Sørensen (f. 30 september 1814 i Hillerslev). Följde maken vidare till Østerild (1825) och Skinnerup i Thy.",
+      "notes": "Verifierad i Hillerslev Kontraministerialbog (vigsel 5 juni 1814, opslag 1/23; sonens dop 30 sep 1814, opslag 6/52).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Viede 1814–1832, opslag 1/23, nr 2 (5 jun 1814, bild 75975305)",
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (30 sep 1814, bild 75975243)"
+      ],
+      "events": [
+        {
+          "date": "5 juni 1814",
+          "year": 1814,
+          "type": "Vigsel",
+          "title": "Vigsel i Hillerslev kirke med Søren Christian Jensen Søe",
+          "placeId": "lild",
+          "place": "Hillerslev sogn, Thisted amt",
+          "description": "Vigdes 5 juni 1814 i Hillerslev kirke (21 år gammal, tjänestepiga i Kjelstrup)."
+        }
+      ]
+    },
+    {
+      "id": "peder-madsen-langvad",
+      "name": "Peder Madsen (Langvad, Tømmerby)",
+      "shortName": "Peder Madsen",
+      "initials": "PM",
+      "gender": "M",
+      "birthYear": 1738,
+      "birthDate": "ca 1737–1738",
+      "birthPlace": "Tømmerby-trakten, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "elisabeth-madsdatter-langvad"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-tommerby-1791-mads.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonde i byn Langvad, Tømmerby sogn i Vester Han herred (belagd i både FT 1787 och FT 1801) och gift med Elisabeth Madsdatter. I Tømmerby kyrkbok 13 juni 1791 döptes deras son Mads Pedersen (Langvad/Frandsen), och 9 juni 1786 dottern Malene.",
+      "notes": "Verifierad i Tømmerby og Lild Sogne Enesteministerialbog (1728–1810), opslag 115/322 (dop 13 jun 1791) samt FT 1787 & FT 1801 för Langvad Bye, Tømmerby.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 115/322 (dop 13 jun 1791, bild 91413850)",
+        "Rigsarkivet FT 1787 & FT 1801: Langvad Bye, Tømmerby sogn, Thisted amt"
+      ],
+      "events": [
+        {
+          "date": "13 juni 1791",
+          "year": 1791,
+          "type": "Dop",
+          "title": "Sonen Mads döps i Tømmerby (Langvad)",
+          "placeId": "lild",
+          "place": "Langvad, Tømmerby sogn",
+          "description": "'Peder Mads. og H: Elisabeth Madsd. i Langvad 1 Søn: Mads' (13 juni 1791). Bland faddrarna fanns mostern Maren Madsdatter i Tømmerby.",
+          "artifactId": "art-dk-tommerby-1791"
+        }
+      ]
+    },
+    {
+      "id": "elisabeth-madsdatter-langvad",
+      "name": "Elisabeth Madsdatter (Langvad, Tømmerby)",
+      "shortName": "Elisabeth Madsdatter",
+      "initials": "EM",
+      "gender": "F",
+      "birthYear": 1754,
+      "birthDate": "ca 1754",
+      "birthPlace": "Tømmerby-trakten, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "peder-madsen-langvad"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds sida! Hustru till Peder Madsen i Langvad, Tømmerby sogn (belagd i FT 1787 och FT 1801) och mor till Mads Pedersen Langvad/Frandsen (döpt 13 juni 1791). Hennes syster Maren Madsdatter i Tømmerby stod fadder vid dopet 1791 — vilket löser gåtan varför sonen Mads 1801 bodde hos Maren som 'Konens brodersøn'!",
+      "notes": "Verifierad i Tømmerby og Lild Sogne Enesteministerialbog (1728–1810), opslag 115/322 (dop 13 jun 1791) och opslag 110/322 (dottern Malene 9 jun 1786).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 115/322 (dop 13 jun 1791, bild 91413850)",
+        "Rigsarkivet FT 1787 & FT 1801: Langvad Bye, Tømmerby sogn"
+      ],
+      "events": []
+    },
+    {
+      "id": "peder-pedersen-gaj",
+      "name": "Peder Pedersen Gaj (Vesterø, Læsø)",
+      "shortName": "Peder Pedersen Gaj",
+      "initials": "PG",
+      "gender": "M",
+      "birthYear": 1695,
+      "birthDate": "ca 1690–1702",
+      "birthPlace": "Vesterø sogn, ön Læsø, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "karen-larsdatter-gaj"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på ön Læsø i Kattegatt! Tillhörde den gamla Læsø-släkten Gaj i Vesterø sogn (med släktingarna Ole Gaj och Anders Gaj som faddrar) och var gift med Karen Larsdatter. Den 22 september 1726 (Dom. 14 p. Trinit.) döptes deras dotter Anne Peitersdatter Gaj i Vesterø kyrka!",
+      "notes": "Direkt verifierad i Vesterø Sogn Enesteministerialbog (1646–1813), opslag 237/372 (bild 90435127).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
+      ],
+      "events": [
+        {
+          "date": "22 september 1726",
+          "year": 1726,
+          "type": "Dop",
+          "title": "Dottern Anne döps i Vesterø på Læsø",
+          "placeId": "laeso",
+          "place": "Vesterø sogn, ön Læsø",
+          "description": "'Dom: 14 post Trinit. [22 sep 1726]: Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.' Faddrar bl.a. Ole Gajs qvinde och Anders Gaj.",
+          "artifactId": "art-dk-laeso-1726"
+        }
+      ]
+    },
+    {
+      "id": "karen-larsdatter-gaj",
+      "name": "Karen Larsdatter (Gaj · Vesterø, Læsø)",
+      "shortName": "Karen Larsdatter",
+      "initials": "KG",
+      "gender": "F",
+      "birthYear": 1698,
+      "birthDate": "ca 1692–1705",
+      "birthPlace": "Vesterø sogn, ön Læsø, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "peder-pedersen-gaj"
+      ],
+      "branch": "mf",
+      "summary": "Generation 10 på ön Læsø! Gift med Peder Pedersen Gaj i Vesterø sogn och mor till Anne Peitersdatter Gaj (döpt 22 september 1726 i Vesterø, gift 1751 med Hans Svendsen Drage).",
+      "notes": "Direkt verifierad i Vesterø Sogn Enesteministerialbog (1646–1813), opslag 237/372 (bild 90435127).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
+      ],
+      "events": []
+    },
+    {
+      "id": "carin-larsdotter-brygge",
+      "name": "Carin Larsdotter (Björkboda Bruk)",
+      "shortName": "Carin Larsdotter",
+      "initials": "CL",
+      "gender": "F",
+      "birthYear": 1700,
+      "birthDate": "1700",
+      "birthPlace": "Finland / Sverige",
+      "deathYear": 1771,
+      "deathDate": "29 november 1771",
+      "deathPlace": "Björkboda Bruk, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-brygge-1746-hfl.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida — stammoder till smedssläkten Brygge vid Björkboda järnbruk! I Dragsfjärds husförhörslängd 1746–1768 för 'Biörckboda Hammar' står hon inskriven som 'Mod: Carin Larsdr, f. 1700' tillsammans med sina söner hammarsmedsmästare Swen Petter Johansson Brygge (f. ca 1711–1715) och Johan Brygge (f. 1718). Hon avled som änka på Björkboda Bruk den 29 november 1771, 71 år gammal ('af ålderdom').",
+      "notes": "Hennes makes förnamn var Johan (utifrån sönernas patronymikon Johansson), men han har ännu inte hittats i Dragsfjärds böcker före 1741. Verifierad i Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 166) & Kuolleet 1771 (JK626, Kuva 158).",
+      "sources": [
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 166 (Biörckboda Hammar: Mod: Carin Larsdr 1700, d. 29/11 1771)",
+        "SSHY: Dragsfjärd Kuolleet 1730–1782 (JK626), Kuva 158 (1 dec 1771: Biörkboda Enkan Carin Larsdr 71 åhr, död d 29 Nov)"
+      ],
+      "events": [
+        {
+          "date": "29 november 1771",
+          "year": 1771,
+          "type": "Död",
+          "title": "Avlider på Björkboda Bruk, 71 år gammal",
+          "placeId": "dragsfjard",
+          "place": "Björkboda Bruk, Dragsfjärd",
+          "description": "'Dec: 1. Biörkboda Enkan Carin Larsdr 71 åhr, död d 29 Nov: af ålderd.' (matchar exakt födelseåret 1700 i husförhörslängden).",
+          "artifactId": "art-fi-brygge-1746-hfl"
+        }
+      ]
+    },
+    {
+      "id": "anders-hindsson-venoxa",
+      "name": "Anders Hindsson (Vänoxa Mellangård, Hitis)",
+      "shortName": "Anders Hindsson",
+      "initials": "AH",
+      "gender": "M",
+      "birthYear": 1769,
+      "birthDate": "3 december 1769",
+      "birthPlace": "Vänoxa, Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-svensdotter-venoxa"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-venoxa-1809-anna.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på mormor Eiras sida — 100 % kyrkboksbevisat fynd på skärgårdsön Vänoxa i Hitis! Bonde på Vänoxa Mellangård (född 3 december 1769 på Vänoxa) och i sitt första äktenskap gift med Anna Svensdotter; deras dotter Anna Andersdotter föddes där 12 maj 1809 (och flyttade 1831 till Tynglax Westergård i Dragsfjärd). Anmärkningsvärt nog är Vänoxa Mellangård exakt samma gård där mormors andra skärgårdslinje (Eva Laxell, f. 1839) möts trettio år senare!",
+      "notes": "Obruten kedja via Hitis Syntyneet 1809 (JK723, Kuva 111), Hitis Rippikirja 1815–1825 (JK722, Kuva 28: 'Bond. And. Hindsson 17 3/12 69'), Hitis Rippikirja 1826–1840 (Kuva 26) och Dragsfjärd Muuttaneet 1831 (JK627, Kuva 59). Gift 2:o med Lisa Ericsdotter (f. 3 aug 1792 i Bolax).",
+      "sources": [
+        "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangd Bonden Anders Hindsson & Anna Svensdotter)",
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård: Bond. And. Hindsson 3/12 1769)"
+      ],
+      "events": [
+        {
+          "date": "12 maj 1809",
+          "year": 1809,
+          "type": "Dop",
+          "title": "Dottern Anna föds på Vänoxa Mellangård i Hitis",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson och hustrun Anna Svensdotter.",
+          "artifactId": "art-fi-venoxa-1809"
+        }
+      ]
+    },
+    {
+      "id": "anna-svensdotter-venoxa",
+      "name": "Anna Svensdotter (Vänoxa Mellangård, Hitis)",
+      "shortName": "Anna Svensdotter",
+      "initials": "AS",
+      "gender": "F",
+      "birthYear": 1775,
+      "birthDate": "1770-tal",
+      "birthPlace": "Hitis skärgård, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "ca 1809–1815",
+      "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-hindsson-venoxa"
+      ],
+      "branch": "mm",
+      "summary": "Generation 8 på mormor Eiras sida! Första hustru till bonden Anders Hindsson på Vänoxa Mellangård i Hitis skärgård och mor till döttrarna Lisa (f. 1800) och Anna Andersdotter (f. 12 maj 1809 på Vänoxa Mellangård). Hon avled före 1815, då maken gifte om sig med Lisa Ericsdotter från Bolax.",
+      "notes": "Verifierad som mor vid dottern Annas dop 12/14 maj 1809 i Hitis Syntyneet (JK723, Kuva 111) samt indirekt i Hitis Rippikirja 1815–1825 (Kuva 28) där döttrarna står som styvdöttrar ('St. dr') till Anders Hindssons andra hustru.",
+      "sources": [
+        "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård)",
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård)"
       ],
       "events": []
     }
@@ -14688,14 +15247,18 @@ window.FAMILY_DATA_DEFAULT = {
         "petter-johansson-brygge",
         "stina-olofsdotter-brygge",
         "eric-andersson-olmos",
-        "anna-mattsdotter-olmos"
+        "anna-mattsdotter-olmos",
+        "carin-larsdotter-brygge"
       ],
       "artifactIds": [
         "art-dragsfjard-kyrka",
         "art-hedda-stina-dop-1812",
         "art-dragsfjard-hfl-1812",
         "art-fi-bjorkboda-1743",
-        "art-fi-olmos-1761"
+        "art-fi-olmos-1761",
+        "art-fi-brygge-1741",
+        "art-fi-brygge-1746-hfl",
+        "art-fi-frisk-1809"
       ]
     },
     {
@@ -14755,11 +15318,14 @@ window.FAMILY_DATA_DEFAULT = {
         "erik-mattsson-bolax",
         "brita-nilsdotter-bolax",
         "nils-henriksson-bolax",
-        "kirstin-bolax"
+        "kirstin-bolax",
+        "anders-hindsson-venoxa",
+        "anna-svensdotter-venoxa"
       ],
       "artifactIds": [
         "art-hitis-kyrka",
-        "art-eva-dop-1839"
+        "art-eva-dop-1839",
+        "art-fi-venoxa-1809"
       ]
     },
     {
@@ -14858,9 +15424,18 @@ window.FAMILY_DATA_DEFAULT = {
         "mads-pedersen-frandsen",
         "anne-kirstine-madsdatter",
         "mads-nielsen-kierup",
-        "karen-jensdatter-kierup"
+        "karen-jensdatter-kierup",
+        "soren-christian-jensen-soe",
+        "kirsten-marie-larsdatter-hillerslev",
+        "peder-madsen-langvad",
+        "elisabeth-madsdatter-langvad"
       ],
-      "artifactIds": []
+      "artifactIds": [
+        "art-dk-hillerslev-1814",
+        "art-dk-tommerby-1791",
+        "art-dk-tommerby-1786",
+        "art-dk-tommerby-1781"
+      ]
     },
     {
       "id": "hellevad",
@@ -14951,12 +15526,15 @@ window.FAMILY_DATA_DEFAULT = {
         "anne-pedersdatter-laeso",
         "lars-larsen-dam",
         "giertrud-hansdatter-laeso",
-        "barbara-larsdatter-laeso"
+        "barbara-larsdatter-laeso",
+        "peder-pedersen-gaj",
+        "karen-larsdatter-gaj"
       ],
       "artifactIds": [
         "art-vestero-laeso-kirke",
         "art-dk-ft1787-laeso",
-        "art-dk-laeso-1751"
+        "art-dk-laeso-1751",
+        "art-dk-laeso-1726"
       ]
     },
     {
@@ -19485,6 +20063,354 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "KIMITO / VÄSTANFJÄRD FÖDELSEBOK 1774 (Kuva 138)\n\nMågsholm: Torparen Hans Mattsson och Hustro Maria Ers Dotters Barn: Lisa. Född 6 oktober (10/6), döpt 9 oktober (10/9) 1774.\n\nKälla: SSHY, Kimito JK610, Kuva 138.",
         "notes": "Autentiskt 1774-originalscan från SSHY (Public domain)."
       }
+    },
+    {
+      "id": "art-dk-hillerslev-1814",
+      "title": "Originalscan · Jens Christian Sørensens dop i Hillerslev (30 sep 1814)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "30 september 1814 / 1 januari 1815",
+      "year": 1814,
+      "imageUrl": "assets/images/dk-hillerslev-1814-jens.jpg",
+      "archiveRef": "Hillerslev Sogn (Thisted Amt) Kontraministerialbog 1814–1832, opslag 6/52, nr 8 · Bild 75975243",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21696003#412422,75975243",
+      "summary": "Översta raden (nr 8) i Hillerslevs kyrkbok 1814/15 som löste den sista luckan i generation 6 på morfar Alfreds danska sida! 'Septembr: 30te 1814 — Jens Christjan — Huusmand Søren Jensen Söe og Hstr. Kirsten Marie Larsdatter i Hillerslef — Hjemme Septbr: 30te, I Kirke Januarii 1ste 1815'.",
+      "peopleIds": [
+        "jens-christian-sorensen",
+        "soren-christian-jensen-soe",
+        "kirsten-marie-larsdatter-hillerslev"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1791",
+        "art-dk-tommerby-1786"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 8 · 30 sep 1814 · Jens Christjan (Søren Jensen Söe & Kirsten Marie Larsdatter)",
+          "x": 0.35,
+          "y": 0.3,
+          "zoom": 2.3,
+          "note": "'8 | 1814 Septembr: 30te | Jens Christjan | Huusmand Søren Jensen Söe og Hstr. Kirsten Marie Larsdatter i Hillerslef'."
+        }
+      ],
+      "parsedText": {
+        "sv": "HILLERSLEV SOGN (THISTED AMT) FØDTE MANDKIØN 1814–1815 — NR 8\n\n1814 Septembr: 30te: Jens Christjan.\nFöräldrar: Huusmand Søren Jensen Söe og Hstr. Kirsten Marie Larsdatter i Hillerslef.\nDop: Hjemme Septbr: 30te [1814], I Kirke Januarii 1ste 1815.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 6/52, bild 75975243).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-tommerby-1791",
+      "title": "Originalscan · Mads Pedersen Langvads dop i Tømmerby (13 jun 1791)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "13 juni 1791",
+      "year": 1791,
+      "imageUrl": "assets/images/dk-tommerby-1791-mads.jpg",
+      "archiveRef": "Tømmerby og Lild Sogne Enesteministerialbog 1728–1810, opslag 115/322 · Bild 91413850",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393567#582917,91413850",
+      "summary": "Fjärde posten (d: 13 Junii 1791) i Tømmerby originalkyrkbok som bevisar föräldrarna till Mads Pedersen Langvad/Frandsen: 'Peder Mads. og H: Elisabeth Madsd. i Langvad 1 Søn: Mads' — med mostern Maren Madsdatter i Tømmerby som fadder!",
+      "peopleIds": [
+        "mads-pedersen-frandsen",
+        "peder-madsen-langvad",
+        "elisabeth-madsdatter-langvad"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1786",
+        "art-dk-tommerby-1781"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "13 juni 1791 · Mads (Peder Madsen & Elisabeth Madsdatter i Langvad)",
+          "x": 0.45,
+          "y": 0.34,
+          "zoom": 2.3,
+          "note": "'d: 13 Junii | Peder Mads. og H: Elisabeth Madsd. i Langvad 1 Søn | Mads'."
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY OG LILD SOGNE ENESTEMINISTERIALBOG 1791 (opslag 115/322)\n\nd: 13 Junii 1791: Peder Mads. og H: Elisabeth Madsd. i Langvad 1 Søn: Mads.\nFaddrar bl.a. Maren Mads Daatter i Tømmerbye och Helvig Pedersd. Langvad.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91413850).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-tommerby-1786",
+      "title": "Originalscan · Anne Kirstine Madsdatters dop i Tømmerby (26 feb 1786)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "26 februari 1786",
+      "year": 1786,
+      "imageUrl": "assets/images/dk-tommerby-1786-annekirstine.jpg",
+      "archiveRef": "Tømmerby og Lild Sogne Enesteministerialbog 1728–1810, opslag 110/322 · Bild 91413845",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393567#582917,91413845",
+      "summary": "Andra posten överst (d: 26 Febr: 1786) i Tømmerby dopbok: 'Mads Nielsen og H: Karen Jensd. i Kierup 1 Datter: Anne Kirstine' — dopnotisen som uppgraderade de två sista troliga danska anorna till 100 % kyrkboksbevisade! (Längst ner på exakt samma sida döps dessutom hennes blivande svägerska Malene i Langvad!)",
+      "peopleIds": [
+        "anne-kirstine-madsdatter",
+        "mads-nielsen-kierup",
+        "karen-jensdatter-kierup"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1781",
+        "art-dk-tommerby-1791"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "26 feb 1786 · Anne Kirstine (Mads Nielsen & Karen Jensdatter i Kierup)",
+          "x": 0.48,
+          "y": 0.19,
+          "zoom": 2.3,
+          "note": "'d: 26 Febr: 1786 | Mads Nielsen og H: Karen Jensd. i Kierup 1 Datter | Anne Kirstine'."
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY OG LILD SOGNE ENESTEMINISTERIALBOG 1786 (opslag 110/322)\n\nd: 26 Febr: 1786: Mads Nielsen og H: Karen Jensd. i Kierup 1 Datter: Anne Kirstine.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91413845).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-tommerby-1781",
+      "title": "Originalscan · Vigsel med kunglig dispens i Tømmerby (10 nov 1781)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "25 maj & 10 november 1781",
+      "year": 1781,
+      "imageUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
+      "archiveRef": "Tømmerby og Lild Sogne Enesteministerialbog 1728–1810, opslag 38/322 · Bild 91413773",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393567#582917,91413773",
+      "summary": "En unik 1700-talsdetalj ur Tømmerby vigselbok år 1781! I andra stycket skriver prästen att 'Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling, at maae samles i Ægteskab' — dina anor var alltså sysslingar och fick särskild kunglig dispens från Köpenhamn för att få gifta sig den 10 november 1781!",
+      "peopleIds": [
+        "mads-nielsen-kierup",
+        "karen-jensdatter-kierup"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1786",
+        "art-dk-tommerby-1791"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1781 · Kunglig dispens ('3die Led beslægtede efter kongl. allernaadigst Bevilling')",
+          "x": 0.45,
+          "y": 0.36,
+          "zoom": 2.3,
+          "note": "'at Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling... Trolovede den 25 Maji, Brudeviede den 10 Novbr [1781].'"
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY OG LILD SOGNE VIGSELBOK 1781 (opslag 38/322)\n\n'...at Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling, at maae samles i Ægteskab... Trolovede den 25 Maji | Brudeviede den 10 Novbr [1781].'\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91413773).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-laeso-1726",
+      "title": "Originalscan · Anne Peitersdatter Gajs dop på Læsø (22 sep 1726)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "22 september 1726",
+      "year": 1726,
+      "imageUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 · Bild 90435127",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23859903#665124,90435127",
+      "summary": "300 år gammalt originalblad ur Vesterø kyrkbok på ön Læsø (1726)! Under rubriken '1726. Ægte Börn döbte' står andra posten: 'Dom: 14 post Trinit. [22 sep 1726] — Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne' — med Ole Gajs hustru och Anders Gaj bland faddrarna!",
+      "peopleIds": [
+        "anne-pedersdatter-laeso",
+        "peder-pedersen-gaj",
+        "karen-larsdatter-gaj"
+      ],
+      "placeId": "laeso",
+      "compareWith": [
+        "art-dk-laeso-1751",
+        "art-dk-ft1787-laeso"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "22 sep 1726 · Anne (Peder Pedersen Gaj & Karen Larsdatter)",
+          "x": 0.5,
+          "y": 0.34,
+          "zoom": 2.3,
+          "note": "'Dom: 14 post Trinit. — Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (ÖN LÆSØ) DOPBOK 1726 (opslag 237/372)\n\n1726. Ægte Börn döbte:\nDom: 14 post Trinit. [22 september 1726]: Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.\nFaddere: Ole Gajs qvinde, Kirsten Bertilsd., Maren Pedersd., Biörn Laursen, og Svend Sön Biörn, Anders Gaj.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 90435127).",
+        "notes": "300 år gammal originalkyrkbok i färg från Læsø (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-brygge-1741",
+      "title": "Originalscan · Hammarsmedsmästare Brygges & Anna Stråhles vigsel (1741)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "24 juni 1741",
+      "year": 1741,
+      "imageUrl": "assets/images/fi-brygge-1741-vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 94 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/94.htm",
+      "summary": "Vigselnotisen från midsommardagen den 24 juni 1741 i Dragsfjärd som avslöjade både hammarsmedsmästarens fullständiga förnamn och hustruns flicknamn: 'Junii d: 24. Sammanwigdes Hamarsmeds Mäster Swen Petter Johansson med Pigan Anna Olofsdotter Stråhle'!",
+      "peopleIds": [
+        "petter-johansson-brygge",
+        "stina-olofsdotter-brygge"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-bjorkboda-1743",
+        "art-fi-brygge-1746-hfl"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "24 juni 1741 · Swen Petter Johansson & Anna Olofsdotter Stråhle",
+          "x": 0.45,
+          "y": 0.54,
+          "zoom": 2.3,
+          "note": "'Junii d: 24 [1741]. Sammanwigdes Hamarsmeds Mäster Swen Petter Johansson med Pigan Anna Olofsdotter Stråhle.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS VIGSELBOK 1741 (JK626, Kuva 94)\n\nAnno 1741, Junii d: 24:\nSammanwigdes Hamarsmeds Mäster Swen Petter Johansson [Brygge] med Pigan Anna Olofsdotter Stråhle.\n\nKälla: SSHY, Dragsfjärd JK626, Kuva 94.",
+        "notes": "Autentiskt 1741-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-brygge-1746-hfl",
+      "title": "Originalscan · Husförhörslängd för Biörckboda Hammar (1746–1768)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalhusförhörslängd · SSHY Finland",
+      "date": "1746–1768",
+      "year": 1763,
+      "imageUrl": "assets/images/fi-brygge-1746-hfl.jpg",
+      "archiveRef": "Dragsfjärd Rippikirja 1746–1768 (JK623), s. 90, Kuva 166 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1746-1768_jk623/166.htm",
+      "summary": "Hela smedsfamiljen Brygge samlad på ett uppslag under rubriken 'Biörckboda Hammar' (s. 90)! Överst står 'Mäst. Sven Pär Brygg (1715)' och 'H:o Anna Olofsdot. (1720)' med sju barn (bl.a. din anmoder 'Dot: Lisa Pärsdotter 1743 23/12'), och strax nedanför hans bror Johan Brygge (1718) och deras mor — din nya Generation 10-ana 'Mod: Carin Larsdr (1700, d. 29/11 1771)'!",
+      "peopleIds": [
+        "petter-johansson-brygge",
+        "stina-olofsdotter-brygge",
+        "lisa-johansdotter-nybondas",
+        "carin-larsdotter-brygge"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-bjorkboda-1743",
+        "art-fi-brygge-1741"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Mäst. Sven Pär Brygg (1715) & H:o Anna Olofsdot. (1720)",
+          "x": 0.12,
+          "y": 0.28,
+          "zoom": 2.3,
+          "note": "Överst under Biörckboda Hammar: Mäst. Sven Pär Brygg, H:o Anna Olofsdot., Dot: Lisa Pärsdotter (1743 23/12)."
+        },
+        {
+          "id": "h2",
+          "label": "Mod: Carin Larsdr (f. 1700, d. 29/11 1771)",
+          "x": 0.12,
+          "y": 0.8,
+          "zoom": 2.3,
+          "note": "Strax under brodern Johan Brygge (1718) står modern 'Mod: Carin Larsdr | 1700 | 11/29 1771'."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD RIPPIKIRJA 1746–1768 (JK623, Kuva 166) — SIDA 90: BIÖRCKBODA HAMMAR\n\nMäst. Sven Pär Brygg | 1715 | d. 5/19 1767\nH:o Anna Olofsdot. | 1720\nDot: Lisa Pärsdotter | 23/12 1743\nBr. Johan Brygge | 1718\nMod: Carin Larsdr | 1700 | d. 11/29 1771\n\nKälla: SSHY, Dragsfjärd JK623, Kuva 166.",
+        "notes": "Autentisk 1700-talshusförhörslängd från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-venoxa-1809",
+      "title": "Originalscan · Anna Andersdotters dop på Vänoxa Mellangård (12 maj 1809)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "12 & 14 maj 1809",
+      "year": 1809,
+      "imageUrl": "assets/images/fi-venoxa-1809-anna.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet 1788–1833 (JK723), Kuva 111, nr 3 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1788-1833_jk723/111.htm",
+      "summary": "Gen 7-genombrott i Hitis ytterskärgård under det dramatiska krigsåret 1809! Post nr 3 under 'Wenoxa': 'Mellangd Bonden Anders Hindsson, Hustru Anna Svensdottars lilla dotter Anna född Majj d. 12, döpt d. 14' — exakt samma skärgårdsgård (Vänoxa Mellangård) där mormors andra gren (Eva Laxell) dök upp 30 år senare!",
+      "peopleIds": [
+        "anna-andersdotter-hitis",
+        "anders-hindsson-venoxa",
+        "anna-svensdotter-venoxa"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-eva-laxell-dop-1839",
+        "art-hitis-skargard"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "N:o 3 · Wenoxa Mellangård · 12/14 maj 1809 · Anna",
+          "x": 0.48,
+          "y": 0.56,
+          "zoom": 2.3,
+          "note": "'Wenoxa Mellangd Bonden Anders Hindsson, Hustru Anna Svensdottars lilla dotter Anna född Majj d. 12. döpt d. 14.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1809 (JK723, Kuva 111) — N:O 3\n\nWenoxa Mellangd: Bonden Anders Hindsson, Hustru Anna Svensdottars lilla dotter Anna född Majj d. 12, döpt d. 14 [1809].\nTestes: Westergård Eric Ericsson, Hustru Lena Jacobsdotter, Östergårds Enkan Anna Andersdotter, Mellangds Son Daniel Andersson alla ifrån Wenoxa.\n\nKälla: SSHY, Hitis JK723, Kuva 111.",
+        "notes": "Autentiskt 1809-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-frisk-1809",
+      "title": "Originalscan · Dödsnotisen för Matts Johansson Frisk (14 aug 1809)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "14 & 18 augusti 1809",
+      "year": 1809,
+      "imageUrl": "assets/images/fi-frisk-1809-dod.jpg",
+      "archiveRef": "Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 198, nr 33 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1783-1819_jk626/198.htm",
+      "summary": "Dödboken för Dragsfjärd i augusti 1809 (nr 33): 'Död 14, Beg. 18 — Björkboda Nybondas gl. B:n Matts Frisk, af Lungsot — 68 år, 11 mån., 25 dag.' Räknar man baklänges på dagen från 14 augusti 1809 hamnar man på exakt 19 augusti 1740!",
+      "peopleIds": [
+        "matts-johansson-frisk",
+        "lisa-johansdotter-nybondas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-bjorkboda-1743",
+        "art-fi-brygge-1746-hfl"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "N:o 33 · 14/18 aug 1809 · gl. B:n Matts Frisk (68 år 11 mån 25 dag)",
+          "x": 0.46,
+          "y": 0.36,
+          "zoom": 2.3,
+          "note": "'N:o 33. 14. 18. Björkboda Nybondas gl. B:n Matts Frisk, af Lungsot. 68. 11. 25.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS DÖDBOK 1809 (JK626, Kuva 198) — AUGUSTI N:O 33\n\nDöd: 14, Beg: 18 [Augusti 1809].\nBjörkboda Nybondas gl. B:n Matts Frisk, af Lungsot. Ålder: 68 år, 11 mån., 25 dag.\n\nKälla: SSHY, Dragsfjärd JK626, Kuva 198.",
+        "notes": "Autentiskt 1809-originalscan från SSHY (Public domain)."
+      }
     }
   ],
   "stories": [
@@ -19941,6 +20867,22 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "document"
     },
     {
+      "id": "story-1781-kunglig-dispens",
+      "yearLabel": "1781",
+      "year": 1781,
+      "title": "Kunglig dispens i Tømmerby 1781",
+      "text": "I Tømmerby kyrkbok på Nordjylland gömde sig en oväntad 1700-talsdetalj om morfar Alfreds anor i Kierup: när Mads Nielsen och Karen Jensdatter skulle gifta sig den 10 november 1781 antecknade prästen att de var 'i 3die Led beslægtede' (sysslingar) — och därför först behövde skaffa 'kongelig allernaadigst Bevilling', alltså särskild kunglig dispens från Köpenhamn, för att få vigas!",
+      "peopleIds": [
+        "mads-nielsen-kierup",
+        "karen-jensdatter-kierup",
+        "anne-kirstine-madsdatter"
+      ],
+      "placeId": "lild",
+      "branch": "mf",
+      "artifactId": "art-dk-tommerby-1781",
+      "icon": "document"
+    },
+    {
       "id": "story-1798",
       "yearLabel": "1798–1886",
       "year": 1798,
@@ -20267,7 +21209,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Petter (Pär) Johansson Brygge]] och [[stina-olofsdotter-brygge|Stina Olofsdotter]] (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])!"
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare!"
         },
         {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
@@ -20300,6 +21242,9 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
+        },
+        {
+          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. Därmed är samtliga sjuttio danska anor i trädet nu 100 % kyrkboks- eller folkräkningsbelagda!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",

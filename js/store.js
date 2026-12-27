@@ -1,6 +1,6 @@
 // LocalStorage-backed state & genealogy helper store
 (function () {
-  const STORAGE_KEY = "sandblom_slakttrad_v66";
+  const STORAGE_KEY = "sandblom_slakttrad_v67";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));
@@ -17,6 +17,7 @@
       }
       // Migrate any user-uploaded artifacts from previous versions
       const oldRaw =
+        localStorage.getItem("sandblom_slakttrad_v66") ||
         localStorage.getItem("sandblom_slakttrad_v65") ||
         localStorage.getItem("sandblom_slakttrad_v64") ||
         localStorage.getItem("sandblom_slakttrad_v63") ||
