@@ -626,7 +626,7 @@ window.FAMILY_DATA_DEFAULT = {
     // ==================== GEN 4 (FARMOR, MORFAR, MORMOR) ====================
     {
       id: "gustav-johansson",
-      name: "Gustav Johansson",
+      name: "Gustav Adolf Valdemar Johansson",
       shortName: "Gustav",
       initials: "GJ",
       gender: "M",
@@ -640,7 +640,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["gammelfarmor-johansson"],
       branch: "fm",
       summary: "Utgångspersonens farmors far (1927–2016, pärmens led 14). Född på Tjörn med noteringen Hedekas, Brattöns gård. Son till jordbrukaren Axel Ivar Johansson i Tolleby och brorson till släktpärmens utgångsperson Niklas Albin Johansson.",
-      notes: "Syskon: Agnes (f. 20 januari 1917), Johan, Nils, Anders och Arne. (Not: I äldre avskrift förekommer felstavningen 'Brattåns' istället för det verkliga gårdsnamnet Brattöns gård i Hedekas, Munkedal.)",
+      notes: "Syskon: Agnes (f. 20 januari 1917), Johan, Nils, Anders och Arne. (Not: I äldre avskrift förekommer felstavningen 'Brattåns' istället för det verkliga gårdsnamnet Brattöns gård i Hedekas, Munkedal.) Kyrkboksbekräftad: SCB:s utdrag för Stenkyrka 1927 (SE/RA/420401/01/H 1 AA/2584, nr 11, bild A0032423_00177). Fullständigt namn: Gustav Adolf Valdemar, född 24 februari 1927 i Stenkyrka; föräldrar hemmansägare Axel Ivar Johansson (f. 29/12 1882) och Anna Clausson (f. 1/9 1886, gifta 14/9 1915). Hela kedjan 1927–1749 är nu kyrkboksbekräftad!",
       sources: ["Niklas Albin Johanssons släktpärm (led 14)"],
       artifacts: ["art-slaktparmen"],
       events: [
@@ -795,12 +795,12 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       id: "anna-tolleby",
-      name: "Anna (g.m. Axel Ivar Johansson)",
+      name: "Anna Clausson (trol. Matilda Otilia)",
       shortName: "Anna",
       initials: "A",
       gender: "F",
-      birthYear: null,
-      birthDate: "",
+      birthYear: 1886,
+      birthDate: "1 september 1886",
       birthPlace: "Tjörn",
       deathYear: null,
       deathDate: "",
@@ -810,7 +810,7 @@ window.FAMILY_DATA_DEFAULT = {
       branch: "fm",
       isOpenLead: true,
       summary: "Gift med jordbrukaren Axel Ivar Johansson i Tolleby på Tjörn. Mor till Agnes, Gustav, Johan, Nils, Anders och Arne.",
-      notes: "Öppet spår: Efternamn, födelseår och föräldrar är ännu ej utforskade.",
+      notes: "Öppet spår: Efternamn, födelseår och föräldrar är ännu ej utforskade. Kyrkboksbekräftad via sonen Gustavs födelsenotis 1927 (SCB Stenkyrka SE/RA/420401/01/H 1 AA/2584, nr 11, bild A0032423_00177): född Clausson 1 september 1886, gift 14 september 1915 med Axel Ivar Johansson. Mellannamnen svårlästa (troligen Matilda Otilia). Född utanför Stenkyrka — helt ny gren att forska vidare på!",
       sources: ["Niklas Albin Johanssons släktpärm"],
       events: []
     },
