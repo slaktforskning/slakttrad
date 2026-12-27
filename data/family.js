@@ -1009,7 +1009,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["malena-hansdotter"],
       branch: "fm",
       summary: "Jordbrukare på Tjörn (pärmens led 11). En hårt drabbad generation: två av tre barn dog späda (Anna Helena 1858–1859 och Herman 1864–1864), och själv dog han knappt 40 år gammal 1865, två år före sin hustru.",
-      notes: "",
+      notes: " Kyrkboksbekräftad: Stenkyrka kyrkoarkiv, Födelse- och dopböcker SE/GLA/13501/C/2 (1809–1827), s. 305 (bild C0042275_00169), född och döpt 10 maj 1825 i Hovlanda; föräldrar åbo Gabriel Hansson och hustru Anna Rutgersdotter; första fadder Olof Rutgersson i Sunna (Annas bror).",
       sources: ["Niklas Albin Johanssons släktpärm (led 11)"],
       events: [
         { date: "10 maj 1825", year: 1825, type: "Födelse", title: "Född på Tjörn", placeId: "hovlanda", place: "Hovlanda / Tjörn", description: "Son till Gabriel Hansson och Anna Rutgersdotter." },
@@ -1083,7 +1083,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["gabriel-hansson"],
       branch: "fm",
       summary: "Dotter till Rutger Olsson och Helena Persdotter på Sunna Östergård (pärmens led 10). Gifte sig 1820 med Gabriel Hansson från Hovlanda.",
-      notes: "Syskon: Olov Rutgersson (1796–1884), Mätta, Petronella (f. 1782) och Annika (f. 1789).",
+      notes: "Syskon: Olov Rutgersson (1796–1884), Mätta, Petronella (f. 1782) och Annika (f. 1789). Källnotis (Stenkyrka C/2, s. 305, 10 maj 1825): Vid sonen Anders Samuels dop anges moderns ålder till 36 år (dvs. född ca 1789 snarare än 1792 som i släktpärmen), men första faddern Olof Rutgersson i Sunna bekräftar kopplingen till Rutger Olsson.",
       sources: ["Niklas Albin Johanssons släktpärm (led 10)"],
       events: []
     },
