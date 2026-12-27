@@ -5743,7 +5743,11 @@ window.FAMILY_DATA_DEFAULT = {
       certainty: "probable",
       summary: "Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Rom på juldagen år 800 (\"Europas fader\"). Nu knuten till ditt träd via en mycket trolig väg genom Bolesław III, Böhmen, Schweinfurt och grevarna av Vermandois (40 generationer — helt utan den obevisade Everstein-linjen)!",
       notes: "Mycket trolig (fem möjliga vägar utan Everstein — ingen enskild är helt bevisad; Everstein står kvar som obevisad ca 5 %). Huvudvägen inlagd led för led: Bolesław III → Judit av Böhmen → Vratislav II → Judit av Schweinfurt → Gerberga → Heribert i Kinziggau (omstridd) → N.N. av Vermandois (Flodoard 946) → Heribert I av Vermandois → Pippin → Bernhard av Italien → Pippin av Italien → Karl den store. Fyra andra möjliga vägar (ej inlagda led för led): a) Irmintrud (Heriberts hustru) → Gerberga → Ermentrud (kanske dotter till Karl den enfaldige); b) Kejsarinnan Adelheid → Bertha av Schwaben → Regelinda (uppges härstamma från Ludvig den fromme); c) Richeza av Polen → Salomea av Berg → Adelheid av Mochental → Liutgard → Richwara av Zähringen; d) Henrik Fågelfängaren → Hathui → kanske Ingeltrude av Friuli (svagast, tiden tveksam).",
-      sources: ["Einhard: Vita Karoli Magni", "MedLands / Europäische Stammtafeln"],
+      sources: [
+        "Einhard: Vita Karoli Magni",
+        "Medieval Lands (Franconia): https://fmg.ac/Projects/MedLands/FRANCONIA.htm",
+        "The Henry Project (Heribert I av Vermandois): https://fasg.org/projects/henryproject/data/herib001.htm"
+      ],
       artifacts: ["art-karl-den-store"],
       events: [
         { date: "25 dec 800", year: 800, type: "Kröning", title: "Krönt till kejsare i Rom på juldagen", placeId: "aachen", place: "Rom / Aachen", description: "Kröntes av påven Leo III till romersk kejsare — grundstenen för det medeltida Europa.", artifactId: "art-karl-den-store" },
@@ -7136,6 +7140,12 @@ window.FAMILY_DATA_DEFAULT = {
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
         "Danmarks Adels Aarbog (1893, 1909, 1916) & Diplomatarium Danicum (1401, 1407, 1434)",
         "Påvebrev 2 juni 1329 & brev 27 mars 1471 (helhetsbedömning ~97 %, egen bedömning)"
+      ],
+      events: [
+        { year: 1170, date: "1170", type: "Födelse", title: "Född som prins av Danmark", place: "Danmark", placeId: "skarsholm", description: "Son till kung Valdemar I den store och drottning Sofia av Minsk." },
+        { year: 1202, date: "25 dec 1202", type: "Kröning", title: "Krönt till kung av Danmark", place: "Lund / Danmark", placeId: "skarsholm", description: "Efterträdde sin äldre bror Knut VI och byggde upp det danska Östersjöväldet." },
+        { year: 1219, date: "15 jun 1219", type: "Slag", title: "Slaget vid Lyndanisse (Estland)", place: "Estland", description: "Enligt traditionen föll Dannebrogen från himlen under fälttåget i Estland." },
+        { year: 1241, date: "28 mar 1241", type: "Död", title: "Avled i Vordingborg & gravsatt i Ringsted", place: "Ringsted, Själland", placeId: "skarsholm", description: "Utfärdade strax före sin död Jyske Lov (1241) och gravsattes i S:t Bendts kirke i Ringsted." }
       ]
     },
     // ==================== SKARSHOLM-VÄGEN VIDARE: SOFIA AV MINSK, INGEBORG AV KIEV, INGE DEN ÄLDRE & HARALD GODWINSON (TROLIG) ====================
