@@ -191,7 +191,8 @@
       // Bottom-right controls matching the reference video per view
       if (view === "tree") {
         const pct = Math.round((Store.state.zoomLevels.tree || 0.72) * 100);
-        const modeLabel = Store.state.treeMode === "fan" ? "Solfjäder" : "Antavla";
+        const isFan = Store.state.treeMode === "fan";
+        const modeLabel = isFan ? "Solfjäder" : "Antavla";
         bottomRight.innerHTML = `
           <div class="dropdown-wrap">
             <button class="pill" id="genDropBtn" type="button">
@@ -214,19 +215,26 @@
               <svg class="icon-chevron" viewBox="0 0 16 16" width="13" height="13"><path d="M4.2 6.2 8 10l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
             </button>
             <div class="dropdown-menu dropdown-menu-up" id="modeDropMenu" hidden>
-              <button class="dropdown-item ${Store.state.treeMode === "fan" ? "selected" : ""}" data-set-tmode="fan" type="button"><span>Solfjäderdiagram</span></button>
-              <button class="dropdown-item ${Store.state.treeMode === "pedigree" ? "selected" : ""}" data-set-tmode="pedigree" type="button"><span>Antavla (generationer)</span></button>
+              <button class="dropdown-item ${isFan ? "selected" : ""}" data-set-tmode="fan" type="button"><span>Solfjäderdiagram</span></button>
+              <button class="dropdown-item ${!isFan ? "selected" : ""}" data-set-tmode="pedigree" type="button"><span>Antavla (generationer)</span></button>
             </div>
           </div>
 
-          <div class="pill pill-zoom">
+          ${
+            isFan
+              ? `<div class="pill pill-zoom">
             <button id="treeZoomOut" type="button" title="Zooma ut">−</button>
             <span class="zoom-readout" id="treeZoomReadout">${pct}%</span>
             <button id="treeZoomIn" type="button" title="Zooma in">+</button>
           </div>
-          <button class="pill pill-icon" id="treeFitBtn" type="button" title="Anpassa till skärmen">
-            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7V4h3M13 4h3v3M16 13v3h-3M7 16H4v-3"/></svg>
+          <button class="pill" id="treeStartBtn" type="button" title="Zooma in på närmaste generationerna (Gen 1–5)">
+            <span>Startvy</span>
           </button>
+          <button class="pill pill-icon" id="treeFitBtn" type="button" title="Visa hela solfjädern">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7V4h3M13 4h3v3M16 13v3h-3M7 16H4v-3"/></svg>
+          </button>`
+              : ""
+          }
         `;
 
         this.wireDropdown("genDropBtn", "genDropMenu");
@@ -246,40 +254,17 @@
             this.renderContextualControls();
           });
         });
-        bottomRight.querySelector("#treeZoomIn").addEventListener("click", () => window.TreeView.zoomBy(1.25));
-        bottomRight.querySelector("#treeZoomOut").addEventListener("click", () => window.TreeView.zoomBy(0.8));
-        bottomRight.querySelector("#treeFitBtn").addEventListener("click", () => window.TreeView.fitToScreen(true));
-      } else if (view === "artifacts") {
-        const pct = Math.round(window.ArtifactsView.galleryZoom * 100);
-        bottomRight.innerHTML = `
-          <div class="pill pill-zoom">
-            <button id="artZoomOut" type="button">−</button>
-            <span class="zoom-readout" id="artifactsZoomReadout">${pct}%</span>
-            <button id="artZoomIn" type="button">+</button>
-          </div>
-          <button class="pill pill-icon" id="artResetBtn" type="button" title="Återställ zoom">
-            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7V4h3M13 4h3v3M16 13v3h-3M7 16H4v-3"/></svg>
-          </button>`;
-        bottomRight.querySelector("#artZoomIn").addEventListener("click", () => window.ArtifactsView.setGalleryZoom(window.ArtifactsView.galleryZoom + 0.15));
-        bottomRight.querySelector("#artZoomOut").addEventListener("click", () => window.ArtifactsView.setGalleryZoom(window.ArtifactsView.galleryZoom - 0.15));
-        bottomRight.querySelector("#artResetBtn").addEventListener("click", () => window.ArtifactsView.setGalleryZoom(1));
-      } else if (view === "timeline") {
-        const pct = Math.round(window.TimelineView.zoom * 100);
-        bottomRight.innerHTML = `
-          <div class="pill pill-zoom">
-            <button id="tlZoomOut" type="button">−</button>
-            <span class="zoom-readout" id="timelineZoomReadout">${pct}%</span>
-            <button id="tlZoomIn" type="button">+</button>
-          </div>
-          <button class="pill pill-icon" id="tlResetBtn" type="button" title="Återställ zoom">
-            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7V4h3M13 4h3v3M16 13v3h-3M7 16H4v-3"/></svg>
-          </button>`;
-        bottomRight.querySelector("#tlZoomIn").addEventListener("click", () => window.TimelineView.setZoom(window.TimelineView.zoom + 0.1));
-        bottomRight.querySelector("#tlZoomOut").addEventListener("click", () => window.TimelineView.setZoom(window.TimelineView.zoom - 0.1));
-        bottomRight.querySelector("#tlResetBtn").addEventListener("click", () => window.TimelineView.setZoom(1));
+        bottomRight.querySelector("#treeZoomIn")?.addEventListener("click", () => window.TreeView.zoomBy(1.25));
+        bottomRight.querySelector("#treeZoomOut")?.addEventListener("click", () => window.TreeView.zoomBy(0.8));
+        bottomRight.querySelector("#treeStartBtn")?.addEventListener("click", () => window.TreeView.focusStartView(true));
+        bottomRight.querySelector("#treeFitBtn")?.addEventListener("click", () => window.TreeView.fitToScreen(true));
+      } else if (view === "artifacts" || view === "timeline") {
+        // Scrollable document views don't need a floating zoom control
+        bottomRight.innerHTML = "";
       } else if (view === "places") {
         const eraLabels = {
           all: "Alla år",
+          "700-1299": "800 – 1299",
           "1300-1599": "1300 – 1599",
           "1600-1799": "1600 – 1799",
           "1800-1899": "1800 – 1899",

@@ -126,8 +126,8 @@
     <text x="102" y="262" font-size="12.5">Död 9 okt 1942 efter olycka med tjur på gården.</text>
 
     <text x="102" y="310" font-size="13.5" font-weight="700">Bror: AXEL IVAR JOHANSSON (f. 29/12 1882)</text>
-    <text x="102" y="334" font-size="12.5">Jordbrukare i Tolleby, gift med Anna.</text>
-    <text x="102" y="356" font-size="12.5">Son: Gustav Johansson (f. 24/2 1927, Brattöns gård).</text>
+    <text x="102" y="334" font-size="12.5">Jordbrukare i Tolleby, gift med Anna Olausson Roy (f. 1886).</text>
+    <text x="102" y="356" font-size="12.5">Son: Gustav Johansson (1927–2016, Brattöns gård).</text>
 
     <rect x="96" y="400" width="458" height="150" rx="4" fill="#E6DEC8" stroke="#B69974"/>
     <text x="114" y="428" font-size="12" font-weight="700" fill="#7D4628">KÄLLKRITISKA RÄTTELSER I PÄRMEN:</text>
@@ -169,19 +169,19 @@
           "manuscript-1647": {
             stamp: "FAURÅS HÄRADS DOMBOK · HALLAND",
             date: "19 juni 1647",
-            head: "Referat · Beviset för Kerstin Dufva",
+            head: "Referat · Kopplingen för Kerstin Dufva",
             lines: [
               "År 1647 den 19 juni handlade Peder Krabbe,",
               "styvfader till sönerna Peder och Jörgen,",
               "med sin svåger »Anders Due«.",
               "",
               "Genom arkivforskning (Sture Svengren 2003)",
-              "fastställdes att »Anders Due« var identisk",
-              "med Anders Larsson Dufva — broder till",
+              "knöts »Anders Due« med hög sannolikhet",
+              "till Anders Larsson Dufva — broder till",
               "Kerstin Larsdotter Dufva på Kårtorp.",
               "",
-              "Därmed bevisades släktskapet med ätterna",
-              "Daa (1388), Grubbe (1418) och Ravensberg."
+              "Tillsammans med Elgenstierna (tab. 3) styrker",
+              "detta vägen till ätterna Daa, Present & Bille."
             ]
           },
           "deed-1633": {
@@ -281,11 +281,11 @@
   <g font-family="Newsreader, Georgia, serif" font-size="15.5" fill="#24231F">
     <circle cx="120" cy="228" r="6" fill="#4C6275" stroke="#F4F2EC" stroke-width="2"/>
     <text x="56" y="212">Ørum, Nordjylland</text>
-    <text x="56" y="252" font-size="12" font-style="italic" fill="#58554F">Alfred Nielsen · f. 1933</text>
+    <text x="56" y="252" font-size="12" font-style="italic" fill="#58554F">Alfred Nielsen · 1933–2018</text>
 
     <circle cx="532" cy="104" r="6" fill="#7E535A" stroke="#F4F2EC" stroke-width="2"/>
     <text x="436" y="84">Västanfjärd, Kimitoön</text>
-    <text x="436" y="128" font-size="12" font-style="italic" fill="#58554F">Eira Viola Henriksson · f. 1936</text>
+    <text x="436" y="128" font-size="12" font-style="italic" fill="#58554F">Eira Viola Henriksson · 1936–2026</text>
 
     <circle cx="268" cy="188" r="7" fill="#8E633A" stroke="#F4F2EC" stroke-width="2.2"/>
     <text x="282" y="182" font-weight="600">Surte (Nödinge)</text>

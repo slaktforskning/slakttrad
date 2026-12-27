@@ -118,7 +118,7 @@
         const info = this.getPlaceBranchInfo(pl);
         if (!Store.matchesBranch(info, activeBranch)) return false;
         if (era === "all") return true;
-        const nums = (pl.yearSpan || "").match(/\d{4}/g);
+        const nums = (pl.yearSpan || "").match(/\b\d{3,4}\b/g);
         if (!nums) return true;
         const years = nums.map(Number);
         const minY = Math.min(...years);
@@ -138,6 +138,14 @@
         });
       });
       return Math.max(1, pCount + evCount);
+    },
+
+    cleanClusterName(rawName) {
+      let s = String(rawName || "").trim();
+      // Remove parenthetical suffixes before splitting on comma so parentheses never break
+      s = s.replace(/\s*\([^)]*\)/g, "").trim();
+      if (s.includes(",")) s = s.split(",")[0].trim();
+      return s || rawName;
     },
 
     // Screen-space clustering so Tjörn's 7 close villages smoothly merge at regional zoom and split as you zoom in!
@@ -172,12 +180,23 @@
         }
       });
 
+      // Sort highest-priority clusters first so important pins keep visible labels during collision check
+      clusters.sort((a, b) => {
+        const aSel = a.places.some((p) => p.id === this.selectedPlaceId) ? 1 : 0;
+        const bSel = b.places.some((p) => p.id === this.selectedPlaceId) ? 1 : 0;
+        if (aSel !== bSel) return bSel - aSel;
+        return b.score - a.score;
+      });
+
+      const placedLabelBoxes = [];
+
       clusters.forEach((cl) => {
         // Pick primary place (most people or selected)
         cl.places.sort((a, b) => (b.peopleIds?.length || 0) - (a.peopleIds?.length || 0));
         const main = cl.places.find((p) => p.id === this.selectedPlaceId) || cl.places[0];
         const isSelected = cl.places.some((p) => p.id === this.selectedPlaceId);
-        const label = cl.places.length > 1 ? `${main.name.split(",")[0]} (+${cl.places.length - 1})` : main.name;
+        const baseName = cl.places.length > 1 ? this.cleanClusterName(main.name) : main.name;
+        const label = cl.places.length > 1 ? `${baseName} (+${cl.places.length - 1})` : baseName;
         const activeBranch = Store.state.placesBranch;
         const mainInfo = this.getPlaceBranchInfo(main);
         const pinColor =
@@ -185,9 +204,20 @@
             ? Store.BRANCHES[activeBranch].color
             : mainInfo.meta.color;
 
+        // Simple screen-space bounding-box collision avoidance for pin labels at overview zoom
+        const estW = Math.min(200, Math.max(60, label.length * 6.5));
+        const box = { x1: cl.pt.x - estW / 2, x2: cl.pt.x + estW / 2, y1: cl.pt.y + 8, y2: cl.pt.y + 30 };
+        const collides =
+          !isSelected &&
+          zoom < 9 &&
+          placedLabelBoxes.some(
+            (b) => !(box.x2 < b.x1 - 4 || box.x1 > b.x2 + 4 || box.y2 < b.y1 - 2 || box.y1 > b.y2 + 2)
+          );
+        if (!collides) placedLabelBoxes.push(box);
+
         const icon = L.divIcon({
           className: "",
-          html: `<div class="archival-pin-wrap ${isSelected ? "selected" : ""}" style="--pin-color:${pinColor}">
+          html: `<div class="archival-pin-wrap ${isSelected ? "selected" : ""} ${collides ? "label-compact" : ""}" style="--pin-color:${pinColor}" title="${label}">
             <div class="archival-pin-circle">${cl.score}</div>
             <div class="archival-pin-label">${label}</div>
           </div>`,
@@ -354,8 +384,13 @@
 
     fitAll() {
       if (!this.map) return;
-      // Fit Nordic core nicely (Tjörn, Småland, Nordjylland, Västanfjärd)
-      this.map.flyTo([58.3, 14.5], 5, { duration: 0.7 });
+      const filtered = this.getFilteredPlaces().filter((p) => p.lng > -20); // Exclude distant North America unless specifically filtered
+      if (filtered.length > 1) {
+        const bounds = L.latLngBounds(filtered.map((p) => [p.lat, p.lng]));
+        this.map.flyToBounds(bounds, { paddingTopLeft: [48, 120], paddingBottomRight: [48, 110], maxZoom: 6, duration: 0.7 });
+      } else {
+        this.map.flyTo([58.3, 14.5], 5, { duration: 0.7 });
+      }
     },
 
     syncZoomReadout() {

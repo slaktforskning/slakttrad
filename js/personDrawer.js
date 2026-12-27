@@ -134,6 +134,41 @@
           paths.length === 1
             ? `Släktskapsstig till ${rootName} (${paths[0].length - 1} led)`
             : `${paths.length} släktskapsstigar till ${rootName}`;
+
+        const describePath = (path, idx) => {
+          let worst = "verified";
+          for (const id of path) {
+            const node = Store.getPerson(id);
+            if (!node) continue;
+            if (node.certainty === "hypothetical") {
+              worst = "hypothetical";
+              break;
+            }
+            if (node.certainty === "secondary" && worst === "verified") worst = "secondary";
+            if (node.certainty === "probable" && worst === "verified") worst = "probable";
+          }
+          const tag =
+            worst === "hypothetical"
+              ? "Obevisat spår"
+              : worst === "secondary"
+              ? "Sekundärkälla"
+              : worst === "probable"
+              ? "Trolig huvudväg"
+              : "Väl underbyggd väg";
+          const header =
+            paths.length > 1
+              ? `<div class="path-variant-label">Väg ${idx + 1} · ${tag} (${path.length - 1} led)</div>`
+              : "";
+          const chain = path
+            .map((id, i) => {
+              const node = Store.getPerson(id);
+              const arrow = i < path.length - 1 ? `<span class="path-arrow">→</span>` : "";
+              return `<button class="path-node-btn" data-jump-person="${id}" type="button">${node?.shortName || node?.name || id}</button>${arrow}`;
+            })
+            .join("");
+          return `<div class="path-variant">${header}<div class="path-chain">${chain}</div></div>`;
+        };
+
         pathHtml = `
           <div class="path-accordion">
             <button class="path-accordion-btn" id="togglePathBtn" type="button">
@@ -142,13 +177,7 @@
             </button>
             ${
               this.pathOpen
-                ? `<div class="path-chain">${paths[0]
-                    .map((id, idx) => {
-                      const node = Store.getPerson(id);
-                      const arrow = idx < paths[0].length - 1 ? "<span>→</span>" : "";
-                      return `<button class="path-node-btn" data-jump-person="${id}" type="button">${node?.shortName || node?.name || id}</button>${arrow}`;
-                    })
-                    .join("")}</div>`
+                ? `<div class="path-variants">${paths.slice(0, 4).map((path, idx) => describePath(path, idx)).join("")}</div>`
                 : ""
             }
           </div>`;
@@ -248,17 +277,29 @@
       return body || `<p style="font-size:13px;color:var(--ink-muted)">Inga kopplade familjemedlemmar ännu.</p>`;
     },
 
+    linkify(text) {
+      const escaped = String(text || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+      return escaped.replace(/(https?:\/\/[^\s<>"')\]]+)/g, (rawUrl) => {
+        const cleanUrl = rawUrl.replace(/[.,;:]+$/, "");
+        const trailing = rawUrl.slice(cleanUrl.length);
+        return `<a class="source-link" href="${cleanUrl}" target="_blank" rel="noopener noreferrer">${cleanUrl}</a>${trailing}`;
+      });
+    },
+
     renderSourcesTab(p) {
       const sources = p.sources || [];
       if (!sources.length) {
         return `<p style="font-size:13px;color:var(--ink-muted)">Inga källor angivna ännu.</p>`;
       }
-      return sources.map((s) => `<div class="source-item">📜 ${s}</div>`).join("");
+      return sources.map((s) => `<div class="source-item">📜 ${this.linkify(s)}</div>`).join("");
     },
 
     renderNotesTab(p) {
       return p.notes
-        ? `<div class="notes-box">${p.notes}</div>`
+        ? `<div class="notes-box">${this.linkify(p.notes)}</div>`
         : `<p style="font-size:13px;color:var(--ink-muted)">Inga extra anteckningar. Klicka på Redigera för att lägga till.</p>`;
     },
 

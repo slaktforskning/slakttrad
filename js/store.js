@@ -1,6 +1,6 @@
 // LocalStorage-backed state & genealogy helper store
 (function () {
-  const STORAGE_KEY = "sandblom_slakttrad_v48";
+  const STORAGE_KEY = "sandblom_slakttrad_v49";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));
@@ -17,6 +17,7 @@
       }
       // Migrate any user-uploaded artifacts from previous versions
       const oldRaw =
+        localStorage.getItem("sandblom_slakttrad_v48") ||
         localStorage.getItem("sandblom_slakttrad_v47") ||
         localStorage.getItem("sandblom_slakttrad_v46") ||
         localStorage.getItem("sandblom_slakttrad_v45") ||
@@ -209,6 +210,22 @@
 
       visited.add(rootId);
       dfs(rootId, [rootId]);
+      // Sort paths so verified/probable paths always appear before hypothetical paths
+      const pathScore = (path) => {
+        let worst = 0;
+        for (const id of path) {
+          const node = this.getPerson(id);
+          if (!node) continue;
+          if (node.isMyth) worst = Math.max(worst, 4);
+          else if (node.isProbable) {
+            if (node.certainty === "hypothetical") worst = Math.max(worst, 3);
+            else if (node.certainty === "secondary") worst = Math.max(worst, 2);
+            else worst = Math.max(worst, 1);
+          }
+        }
+        return worst * 1000 + path.length;
+      };
+      paths.sort((a, b) => pathScore(a) - pathScore(b));
       return paths;
     },
 
@@ -218,7 +235,7 @@
       if (!person) return "";
       if (person.relationOverride) return person.relationOverride;
       const rootId = this.data.meta.rootPersonId;
-      if (personId === rootId) return "Utgångsperson · Generation 1";
+      if (personId === rootId) return "Utgångsperson · Gen 1";
       const paths = this.findPathsFromRoot(personId, rootId);
       if (!paths.length) {
         return person.isMyth ? "Obekräftad släktmyt" : "Sidogren i släkten";
@@ -245,7 +262,13 @@
         const ggp = `${p4?.gender === "F" ? "mor" : "far"}${person.gender === "F" ? "mor" : "far"}`;
         return `${gp} ${ggp} · Gen 5`;
       }
-      return `Anfader · Generation ${gen}`;
+      if (person.isMyth) return `Släktmyt · Gen ${gen}`;
+      if (person.isProbable) {
+        if (person.certainty === "hypothetical") return `Obevisat spår · Gen ${gen}`;
+        if (person.certainty === "secondary") return `Sekundärkälla · Gen ${gen}`;
+        return `Trolig anfader · Gen ${gen}`;
+      }
+      return `Anfader · Gen ${gen}`;
     },
 
     formatLifespan(p) {

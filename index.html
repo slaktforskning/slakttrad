@@ -2,14 +2,14 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Släktträd · Släkten Sandblom</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=48" />
+  <link rel="stylesheet" href="styles.css?v=49" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -22,7 +22,7 @@
             <svg class="icon-chevron" viewBox="0 0 16 16" width="14" height="14"><path d="M4.2 6.2 8 10l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="dropdown-menu" id="titleMenu" hidden>
-            <div class="dropdown-section-label">Släkten Sandblom · upp till 41 led</div>
+            <div class="dropdown-section-label">Släkten Sandblom · upp till 40–41 led</div>
             <button class="dropdown-item" data-menu-action="toggle-myth" type="button">
               <span>Visa obekräftad släktmyt</span>
               <span class="toggle-chip" id="mythToggleChip">Av</span>
@@ -73,8 +73,9 @@
         <div id="fanTooltip" class="fan-tooltip" hidden></div>
         <div class="tree-legend" id="treeLegend">
           <span class="legend-item"><i style="background:#CBBBA8"></i>Farfar · Sandblom</span>
-          <span class="legend-item"><i style="background:#BAC6B2"></i>Farmor · Tjörn &amp; Månesköld</span>
-          <span class="legend-item"><i style="background:#CFC2A5"></i>Hypotetisk medeltid · Everstein &amp; Piast</span>
+          <span class="legend-item"><i style="background:#BAC6B2"></i>Farmor · Tjörn, adel &amp; kungahus</span>
+          <span class="legend-item"><i style="background:#D9C598"></i>Trolig linje</span>
+          <span class="legend-item"><i style="background:#D5CBC5;border:1px dashed #8B7366"></i>Obevisat spår</span>
           <span class="legend-item"><i style="background:#B3BFC9"></i>Morfar · Nordjylland</span>
           <span class="legend-item"><i style="background:#CAB2B5"></i>Mormor · Västanfjärd</span>
         </div>
@@ -201,16 +202,16 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/family.js?v=48"></script>
-  <script src="js/store.js?v=48"></script>
-  <script src="js/facsimile.js?v=48"></script>
-  <script src="js/tree.js?v=48"></script>
-  <script src="js/personDrawer.js?v=48"></script>
-  <script src="js/artifacts.js?v=48"></script>
-  <script src="js/timeline.js?v=48"></script>
-  <script src="js/places.js?v=48"></script>
-  <script src="js/summary.js?v=48"></script>
-  <script src="js/modals.js?v=48"></script>
-  <script src="js/app.js?v=48"></script>
+  <script src="data/family.js?v=49"></script>
+  <script src="js/store.js?v=49"></script>
+  <script src="js/facsimile.js?v=49"></script>
+  <script src="js/tree.js?v=49"></script>
+  <script src="js/personDrawer.js?v=49"></script>
+  <script src="js/artifacts.js?v=49"></script>
+  <script src="js/timeline.js?v=49"></script>
+  <script src="js/places.js?v=49"></script>
+  <script src="js/summary.js?v=49"></script>
+  <script src="js/modals.js?v=49"></script>
+  <script src="js/app.js?v=49"></script>
 </body>
 </html>

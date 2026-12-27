@@ -119,7 +119,11 @@
         const fill = person.isMyth
           ? "#D6C5B3"
           : person.isProbable
-          ? this.mixHex("#CFC2A5", "#EBE6DA", Math.min(0.26, Math.max(0, (gen - 21) * 0.018)))
+          ? person.certainty === "hypothetical"
+            ? this.mixHex("#D5CBC5", "#EAE6E2", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
+            : person.certainty === "secondary"
+            ? this.mixHex("#C5CED4", "#E6EAED", Math.min(0.24, Math.max(0, (gen - 10) * 0.015)))
+            : this.mixHex("#D9C598", "#EFE6D0", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
           : this.mixHex(bInfo.color, "#ECEAE4", fade);
 
         this.cells.push({
@@ -131,7 +135,15 @@
           a1,
           branchKey,
           fill,
-          hoverFill: person.isMyth ? "#C8B199" : person.isProbable ? "#C2B08B" : bInfo.colorHover
+          hoverFill: person.isMyth
+            ? "#C8B199"
+            : person.isProbable
+            ? person.certainty === "hypothetical"
+              ? "#C4B6AE"
+              : person.certainty === "secondary"
+              ? "#B2BFC8"
+              : "#CAB078"
+            : bInfo.colorHover
         });
 
         if (gen >= maxGen) return;
@@ -357,7 +369,7 @@
           : isHover
           ? "rgba(29, 28, 25, 0.45)"
           : "rgba(232, 230, 224, 0.65)";
-        if (c.person.isMyth) {
+        if (c.person.isMyth || c.person.certainty === "hypothetical") {
           ctx.setLineDash([4 / s, 3 / s]);
         } else {
           ctx.setLineDash([]);
@@ -389,7 +401,7 @@
         ctx.font = 'italic 500 18px "Newsreader", Georgia, serif';
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
-        ctx.fillText(rootCell.person.initials || "TS", 0, -9);
+        ctx.fillText(rootCell.person.initials || "U", 0, -9);
 
         ctx.fillStyle = "#1D1C19";
         ctx.font = '500 12.5px "Newsreader", Georgia, serif';
@@ -664,11 +676,20 @@
                 .map((c) => {
                   const p = c.person;
                   const life = Store.formatLifespan(p) || p.birthPlace || "";
+                  const badge = p.isMyth
+                    ? `<span class="badge badge-myth">Släktmyt</span>`
+                    : p.isProbable
+                    ? p.certainty === "hypothetical"
+                      ? `<span class="badge badge-hypothetical">Obevisad</span>`
+                      : p.certainty === "secondary"
+                      ? `<span class="badge badge-secondary">Sekundärkälla</span>`
+                      : `<span class="badge badge-probable">Trolig linje</span>`
+                    : "";
                   return `<button class="pedigree-card" data-open-person="${p.id}" type="button">
                     <span class="pedigree-dot" style="background:${c.fill}">${p.initials || "?"}</span>
                     <div>
                       <div class="pedigree-card-name">${p.name}</div>
-                      <div class="pedigree-card-meta">${life}</div>
+                      <div class="pedigree-card-meta">${life}${badge ? ` ${badge}` : ""}</div>
                     </div>
                   </button>`;
                 })

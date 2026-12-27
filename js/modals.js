@@ -66,21 +66,24 @@
           .slice(0, q ? 12 : 6)
           .map(
             (p) => {
-              const statusTag = p.isMyth
-                ? " · Släktmyt"
+              const badgeHtml = p.isMyth
+                ? `<span class="badge badge-myth">Släktmyt</span>`
                 : p.isProbable
                 ? p.certainty === "hypothetical"
-                  ? " · Obevisad / hypotetisk"
+                  ? `<span class="badge badge-hypothetical">Obevisad</span>`
                   : p.certainty === "secondary"
-                  ? " · Sekundärkälla (Geni)"
-                  : " · Trolig linje"
+                  ? `<span class="badge badge-secondary">Sekundärkälla</span>`
+                  : `<span class="badge badge-probable">Trolig linje</span>`
                 : "";
               return `<button class="search-result-item" data-sr-person="${p.id}" type="button">
-              <div>
-                <div style="font-weight:500">${p.name}</div>
-                <div style="font-size:12px;color:var(--ink-muted)">${Store.getRelationshipLabel(p.id)}${statusTag}${p.birthPlace ? ` · ${p.birthPlace}` : ""}</div>
+              <div class="search-result-main">
+                <div class="search-result-name-row">
+                  <span style="font-weight:500">${p.name}</span>
+                  ${badgeHtml}
+                </div>
+                <div style="font-size:12px;color:var(--ink-muted)">${Store.getRelationshipLabel(p.id)}${p.birthPlace ? ` · ${p.birthPlace}` : ""}</div>
               </div>
-              <span style="font-size:12px;color:var(--ink-muted)">${Store.formatLifespan(p)}</span>
+              <span class="search-result-life">${Store.formatLifespan(p)}</span>
             </button>`;
             }
           )

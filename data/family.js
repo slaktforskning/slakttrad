@@ -127,9 +127,9 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["farfars-mor"],
       branch: "ff",
       summary: "Utgångspersonens farfars far (generation 4)! Född den 7 oktober 1925 hos torparen Anders Ragnar Sandblom och Hulda Emilia Andersson på Röd Lilla i Krokstad (Sörbygden, Bohuslän). Far till Tommy Sandblom (1949–2022). Bodde senare i Stockholm (Maria Magdalena) och vilar på Skogskyrkogården (kv. 57, gravplats 00192).",
-      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, församlingsboken s. 342, postid Folk_130629272) och SvenskaGravar.se (Skogskyrkogården, gravsatt 15 dec 1994). Syskon i 1930 års folkräkning: Ragnar Sigvard (f. 1926) och Ingrid Alice Viktoria (f. 1928).",
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, församlingsboken s. 342, post-ID 130629272) och SvenskaGravar.se (Skogskyrkogården, gravsatt 15 dec 1994). Syskon i 1930 års folkräkning: Ragnar Sigvard (f. 1926) och Ingrid Alice Viktoria (f. 1928).",
       sources: [
-        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, s. 342, Folk_130629272)",
+        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, s. 342, post 130629272)",
         "SvenskaGravar.se (Skogskyrkogården, Stockholm, kv. 57 nr 00192)"
       ],
       events: [
@@ -175,10 +175,10 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["hulda-emilia-andersson"],
       branch: "ff",
       summary: "Utgångspersonens farfars farfar (generation 5)! Född den 20 augusti 1901 i Krokstad som son till Edvin Tobiasson Sandblom och Augusta Carlsdotter på Näset. Verkade som torpare på Röd Lilla i Krokstad (1930) tillsammans med hustrun Hulda Emilia Andersson; blev 90 år gammal och vilar på Krokstad kyrkogård (Kr02 0185a-b).",
-      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1910 (Krokstad moder, Näset, Folk_125680734), Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272) och SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b).",
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1910 (Krokstad moder, Näset, post 125680734), Folkräkningen 1930 (Krokstad, Röd Lilla, post 130629272) och SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b).",
       sources: [
-        "Riksarkivet Folkräkningen 1910 (Krokstad, Näset, Folk_125680734)",
-        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272)",
+        "Riksarkivet Folkräkningen 1910 (Krokstad, Näset, post 125680734)",
+        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, post 130629272)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b)"
       ],
       events: [
@@ -203,11 +203,11 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anders-ragnar-sandblom"],
       branch: "ff",
       summary: "Utgångspersonens farfars farmor (generation 5)! Född den 14 september 1898 i Krokstad som dotter till skogsarbetaren Anders Andersson (f. 1833 i Mo) och Anna Lisa Johannesdotter (f. 1862 i Krokstad) på Fjället Östra. Arbetade som piga på Lerhogen med Önne (1910), gifte sig med torparen Anders Ragnar Sandblom på Röd Lilla och blev mor till bl.a. Herder Natanael Sandblom (1925–1994). Vilar på Krokstad kyrkogård (Kr02 0185a-b).",
-      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1900 (Fjället Östra, Folk_110120139), 1910 (Lerhogen med Önne, Folk_125680767), 1930 (Röd Lilla, Folk_130629272) och SvenskaGravar.se (Kr02 0185a-b).",
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1900 (Fjället Östra, post 110120139), 1910 (Lerhogen med Önne, post 125680767), 1930 (Röd Lilla, post 130629272) och SvenskaGravar.se (Kr02 0185a-b).",
       sources: [
-        "Riksarkivet Folkräkningen 1900 (Krokstad, Fjället Östra, Folk_110120139)",
-        "Riksarkivet Folkräkningen 1910 (Krokstad, Lerhogen, Folk_125680767)",
-        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272)",
+        "Riksarkivet Folkräkningen 1900 (Krokstad, Fjället Östra, post 110120139)",
+        "Riksarkivet Folkräkningen 1910 (Krokstad, Lerhogen, post 125680767)",
+        "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, post 130629272)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b)"
       ],
       events: []
@@ -229,15 +229,15 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["augusta-carlsdotter-sandblom"],
       branch: "ff",
       summary: "Generation 6 — och mannen som gav er släktnamnet Sandblom! Född den 2 maj 1866 på Hoffoss i Krokstad som son till torparen Tobias Andersson och Maja Nilsdotter. I 1890 års folkräkning står han som indelt soldat på Krokstads Sörgården under soldatnamnet 'Edwin Sandblom' — det var alltså så släktnamnet kom in i familjen! Senare jordägare på Näset i Krokstad med hustrun Augusta Carlsdotter och åtta barn (bl.a. Anders Ragnar, f. 1901).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 35 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Folkräkningen 1880 (Hoffoss, Folk_118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', Folk_102901413), Folkräkningen 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 35 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Folkräkningen 1880 (Hoffoss, post 118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', post 102901413), Folkräkningen 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
       sources: [
         "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)",
-        "Riksarkivet Folkräkningen 1880, 1890 & 1910 (Folk_118256575, Folk_102901413, Folk_125680734)",
+        "Riksarkivet Folkräkningen 1880, 1890 & 1910 (post 118256575, post 102901413, post 125680734)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02)"
       ],
       events: [
         { date: "2 maj 1866", year: 1866, type: "Födelse", title: "Född på Hoffoss i Krokstad", placeId: "krokstad", place: "Hoffoss, Krokstad, Bohuslän", description: "Son till torparen Tobias Andersson (1833) och Maja Nilsdotter (f. ca 1831; C/7 bildid=A0019121_00040)." },
-        { date: "1890", year: 1890, type: "Yrke", title: "Indelt soldat — tar soldatnamnet Sandblom!", placeId: "krokstad", place: "Krokstads Sörgården, Bohuslän", description: "Skriven som 'Edwin Sandblom, soldat' i 1890 års folkräkning (Folk_102901413) — härifrån kommer släktnamnet Sandblom!" },
+        { date: "1890", year: 1890, type: "Yrke", title: "Indelt soldat — tar soldatnamnet Sandblom!", placeId: "krokstad", place: "Krokstads Sörgården, Bohuslän", description: "Skriven som 'Edwin Sandblom, soldat' i 1890 års folkräkning (post 102901413) — härifrån kommer släktnamnet Sandblom!" },
         { date: "22 dec 1950", year: 1950, type: "Död", title: "Avled i Krokstad (84 år)", placeId: "krokstad", place: "Krokstad kyrkogård, Bohuslän", description: "Gravsatt på Krokstad kyrkogård (Kr02) tillsammans med hustrun Augusta." }
       ]
     },
@@ -258,9 +258,9 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["edvin-tobiasson-sandblom"],
       branch: "ff",
       summary: "Generation 6 på farfars Sandblom-linje! Född den 20 september 1872 i Krokstad som dotter till arbetskarlen Carl Nilsson och Johanna Andersdotter på Krokstads Prästgård. Gift med soldaten och jordägaren Edvin Tobiasson Sandblom på Näset i Krokstad och mor till åtta barn (bl.a. Anders Ragnar, 1901–1991). Vilar på Krokstad kyrkogård (Kr02).",
-      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976), 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976), 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
       sources: [
-        "Riksarkivet Folkräkningen 1880 & 1910 (Folk_118256976 & Folk_125680734)",
+        "Riksarkivet Folkräkningen 1880 & 1910 (post 118256976 & post 125680734)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02)"
       ],
       events: []
@@ -282,8 +282,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anna-lisa-johannesdotter-krokstad"],
       branch: "ff",
       summary: "Generation 6 på farfars sida! Född 1833 i Mo socken (Bohuslän), hemmansbrukare i Budalen/Fjellet (1880) och skogsarbetare på Fjället Östra i Krokstad (1900). Gift 2:a med den 29 år yngre Anna Lisa Johannesdotter (f. 1862) och far till Hulda Emilia Andersson (f. 1898, farfars farmor).",
-      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, Folk_118255896, då gift 1:a med Elisabeth Andersdotter f. 1824 i Mo) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
-      sources: ["Riksarkivet Folkräkningen 1880 & 1900 (Folk_118255896 & Folk_110120139)"],
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, post 118255896, då gift 1:a med Elisabeth Andersdotter f. 1824 i Mo) och Folkräkningen 1900 (Fjället Östra, post 110120139).",
+      sources: ["Riksarkivet Folkräkningen 1880 & 1900 (post 118255896 & post 110120139)"],
       events: []
     },
     {
@@ -302,10 +302,10 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anders-andersson-mo"],
       branch: "ff",
       summary: "Generation 6 på farfars sida! Född 28 november 1862 på Åseröd i Krokstad som dotter till hemmansägaren Johannes Olofsson och Maja Stina / Anna Maria (från Sanne). Gift med skogsarbetaren Anders Andersson på Fjället Östra och mor till Hulda Emilia Andersson (1898–1980).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (nr 110, bildid=A0019121_00017, s. 27), Folkräkningen 1880 (Borgen Nordgård, Folk_118255790) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (nr 110, bildid=A0019121_00017, s. 27), Folkräkningen 1880 (Borgen Nordgård, post 118255790) och Folkräkningen 1900 (Fjället Östra, post 110120139).",
       sources: [
         "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00017, nr 110)",
-        "Riksarkivet Folkräkningen 1880 & 1900 (Folk_118255790 & Folk_110120139)"
+        "Riksarkivet Folkräkningen 1880 & 1900 (post 118255790 & post 110120139)"
       ],
       events: []
     },
@@ -325,8 +325,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["maja-stina-sanne"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Hemmansägare på Åseröd (1862) och Borgen Nordgård (1880) i Krokstad, far till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
-      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (Folk_118255790)"],
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (post 118255790).",
+      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (post 118255790)"],
       events: []
     },
     {
@@ -345,8 +345,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["johannes-olofsson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1830 i Sanne, gift med hemmansägaren Johannes Olofsson i Krokstad och mor till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "väl primärkällbelagd i Krokstad C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
-      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (Folk_118255790)"],
+      notes: "Väl primärkällbelagd i Krokstad C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (post 118255790).",
+      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (post 118255790)"],
       events: []
     },
     {
@@ -365,8 +365,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["johanna-andersdotter-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1819 i Krokstad, arbetskarl på Krokstads Prästgård (1880), gift med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951).",
-      notes: "väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976).",
-      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976)"],
+      notes: "Väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976).",
+      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"],
       events: []
     },
     {
@@ -385,8 +385,8 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["carl-nilsson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1833 i Krokstad, gift med Carl Nilsson på Krokstads Prästgård och mor till Augusta Carlsdotter (1872–1951).",
-      notes: "väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Folk_118256976).",
-      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976)"],
+      notes: "Väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (post 118256976).",
+      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"],
       events: []
     },
     {
@@ -405,11 +405,11 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["maja-nilsdotter-krokstad"],
       branch: "ff",
       summary: "Generation 7 — din direkta namne på farfars sida! Född den 4 augusti 1833 (döpt 5 aug) på Ältnäs i Krokstad som son till änkan Elin Engelbrechtsdotter ('oägta, fader obekant'). Blev torpare på Hoffoss (Myren Torp) i Krokstad, gift 1:a med Maja Nilsdotter (mor till Edvin Tobiasson Sandblom, f. 1866) och 2:a med Carolina Ivarsdotter (f. 1830 i Hede).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143) och Folkräkningen 1880 (Folk_118256575).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143) och Folkräkningen 1880 (post 118256575).",
       sources: [
         "Krokstads kyrkoarkiv C/5 (bildid=C0041365_00085, s. 151)",
         "Krokstads kyrkoarkiv A I/13 & A I/21 (bildid=C0041344_00055 & C0041352_00142)",
-        "Riksarkivet Folkräkningen 1880 (Hoffoss, Folk_118256575)"
+        "Riksarkivet Folkräkningen 1880 (Hoffoss, post 118256575)"
       ],
       events: [
         { date: "4 aug 1833", year: 1833, type: "Födelse", title: "Född på Ältnäs i Krokstad", placeId: "krokstad", place: "Ältnäs, Krokstad, Bohuslän", description: "Född som son till änkan Elin Engelbrechtsdotter (f. 1803; Krokstad C/5 bildid=C0041365_00085)." }
@@ -431,7 +431,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["tobias-andersson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars Sandblom-linje! Biologisk mor till Edvin Tobiasson Sandblom (f. 2 maj 1866 på Hoffoss i Krokstad, då Maja var 35 år gammal) och första hustru till torparen Tobias Andersson.",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74).",
       sources: ["Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)"],
       events: []
     },
@@ -451,7 +451,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "ff",
       summary: "Generation 8 på farfars sida! Född den 22 september 1803 på Gjörben i Krokstad som dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter i Österbön. Blev ung änka på Ältnäs med barnen Johannes, Gabriel och Andreas — och födde där den 4 augusti 1833 sonen Tobias Andersson (farfar till Edvin Sandblom)!",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323) och A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323) och A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64).",
       sources: [
         "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00173, s. 323)",
         "Krokstads kyrkoarkiv A I/13 (bildid=C0041344_00055, s. 64)"
@@ -476,7 +476,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["catharina-jacobsdotter-krokstad"],
       branch: "ff",
       summary: "Generation 9 på farfars sida! Född den 26 februari 1775 (döpt 28 feb) på Österbön i Krokstad som son till rusthållaren Rasmus Svensson Siman och Elin Andersdotter. Vigdes den 30 december 1800 i Krokstad med Catharina Jacobsdotter (även hon från Österbön) och fick bl.a. döttrarna Helena Christina (1801) och Elin (1803).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25).",
       sources: [
         "Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431)",
         "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034, s. 49)",
@@ -503,7 +503,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["engelbrecht-rasmusson"],
       branch: "ff",
       summary: "Generation 9 på farfars sida! Född ca 1774 (26 år vid vigseln den 30 december 1800 i Krokstad med Engelbrecht Rasmusson i Österbön) och mor till Elin Engelbrechtsdotter (f. 1803).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034) och A I/1 (bildid=C0041332_00054).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034) och A I/1 (bildid=C0041332_00054).",
       sources: ["Krokstads kyrkoarkiv C/4 & A I/1 (bildid=C0041364_00034 & C0041332_00054)"],
       events: []
     },
@@ -524,7 +524,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["elin-andersdotter-osterbon"],
       branch: "ff",
       summary: "Generation 10 — nu äldsta källbelagda förfadern på farfar Sandbloms bohuslänska sida (född ca 1730)! Rusthållare på Österbön i Krokstad (1775), gift med Elin Andersdotter och far till Engelbrecht Rasmusson (f. 26 feb 1775). Upptagen som 'Inhyses Rasmus Svensson, f. 1730, död' i Krokstads äldsta bevarade husförhörslängd A I/1 (1803–1805) på Österbön!",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431 — dopvittne var bl.a. rusthållaren Anders Rasmusson i Österbön) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25, där han även står med senare hustrun Kerstin Eriksdotter f. 1756).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431 — dopvittne var bl.a. rusthållaren Anders Rasmusson i Österbön) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25, där han även står med senare hustrun Kerstin Eriksdotter f. 1756).",
       sources: [
         "Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)",
         "Krokstads kyrkoarkiv A I/1 1803–1805 (bildid=C0041332_00054, s. 25)"
@@ -549,7 +549,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["rasmus-svensson-siman"],
       branch: "ff",
       summary: "Generation 10 på farfar Sandbloms sida! Gift med rusthållaren Rasmus Svensson Siman på Österbön i Krokstad och mor till Engelbrecht Rasmusson (f. 26 feb 1775).",
-      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431).",
       sources: ["Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)"],
       events: []
     },
@@ -796,23 +796,33 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "anna-tolleby",
       name: "Anna Matilda Ottilia Olausson Roy",
-      shortName: "Anna",
-      initials: "A",
+      shortName: "Anna Olausson Roy",
+      initials: "AO",
       gender: "F",
       birthYear: 1886,
       birthDate: "1 september 1886",
-      birthPlace: "Tjörn",
+      birthPlaceId: "masthugget",
+      birthPlace: "Masthugget, Göteborg (senare Tjörn)",
       deathYear: null,
       deathDate: "",
       fatherId: "karl-olausson-roy",
       motherId: "josefina-matilda-svensdotter",
       spouses: ["axel-ivar-johansson"],
       branch: "fm",
-      isOpenLead: true,
+      isOpenLead: false,
       summary: "Gift med jordbrukaren Axel Ivar Johansson i Tolleby på Tjörn. Mor till Agnes, Gustav, Johan, Nils, Anders och Arne.",
       notes: "Kyrkboksbekräftad: Född 1 september 1886 i Göteborgs Masthugg (SCB SE/RA/420401/01/H 1 AA/867, nr 432, bild A0036366_00462). Bodde 1900 hemma i Masthugget med föräldrar och fem syskon, 1910 som fosterdotter hos sin faster Ingegärd Kristina på Efja (Ävja) i Valla på Tjörn. Vigsel med Axel Ivar Johansson september 1915 i Valla (nr 4, SCB SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097). 1930 bosatta på Tolleby mellangård med sex barn.",
-      sources: ["Niklas Albin Johanssons släktpärm"],
-      events: []
+      sources: [
+        "SCB Göteborgs Masthugg födda 1886 nr 432 (SE/RA/420401/01/H 1 AA/867, bild A0036366_00462)",
+        "SCB Valla vigda september 1915 nr 4 (SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097)",
+        "Folkräkningarna 1900, 1910 & 1930 (Riksarkivet)",
+        "Niklas Albin Johanssons släktpärm"
+      ],
+      events: [
+        { year: 1886, date: "1 sep 1886", type: "Födelse", title: "Född i Göteborgs Masthugg", place: "Masthugget, Göteborg", placeId: "masthugget", description: "Dotter till målaren Karl Olausson Roy och Josefina Matilda Svensdotter (nr 432)." },
+        { year: 1910, date: "1910", type: "Bosättning", title: "Fosterdotter på Efja i Valla", place: "Efja, Valla, Tjörn", placeId: "valla-tjorn", description: "Bodde hos sin faster Ingegärd Kristina på farfars gård Efja i Valla på Tjörn." },
+        { year: 1915, date: "sep 1915", type: "Vigsel", title: "Gift med Axel Ivar Johansson", place: "Valla, Tjörn", placeId: "valla-tjorn", description: "Vigd i Valla församling (nr 4) med hemmansägaren Axel Ivar Johansson i Tolleby." }
+      ]
     },
     // Sidogren som är central i berättelsen: Niklas Albin Johansson (farbror/gammelfarfars farbror)
     {
@@ -1541,7 +1551,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["brita-svensdotter-stalhandske"],
       branch: "fm",
       summary: "Stamfar till den adliga ätten Dufva i Västergötland (nr 183). Adlades den 2 maj 1594 av kung Sigismund och innehade sätesgården Kårtorp i Kinne-Vedums socken (samt Lygnö och Boderne). Gift 1:a med Brita Svensdotter (Stålhandske i Västergötland), mor till Lars Håkansson Dufva.",
-      notes: "väl belagt i Elgenstiernas Svenska adelns ättartavlor (Adelsvapen). Genom hans 1:a äktenskap med Brita Svensdotter Stålhandske öppnas en väl belagd svensk frälsegren vidare in i ätterna Svenske och uradliga Forstenasläkten (nr 2 på Riddarhuset)!",
+      notes: "Väl belagt i Elgenstiernas Svenska adelns ättartavlor (Adelsvapen). Genom hans 1:a äktenskap med Brita Svensdotter Stålhandske öppnas en väl belagd svensk frälsegren vidare in i ätterna Svenske och uradliga Forstenasläkten (nr 2 på Riddarhuset)!",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Dufva i Västergötland nr 183)"],
       artifacts: ["art-dufva-vapen", "art-kinne-vedum"],
       events: [
@@ -2065,7 +2075,7 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: null,
       deathDate: "",
       fatherId: "abjorn-jonsson",
-      motherId: null,
+      motherId: "karin-dansdotter",
       spouses: ["nils-svensson-krumme"],
       branch: "fm",
       summary: "Tillhörde den medeltida frälseätten sparre över blad. Dotter till väpnaren Abjörn Jönsson (d. ca 1432–33).",
@@ -2195,7 +2205,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["karin-dansdotter"],
       branch: "fm",
       summary: "Väpnare av Abjörnssönernas ätt (senare känd som Bagge av Berga nr 118), som vid slutet av 1300-talet antog vapnet sparre över blad på mödernet. Gift med Karin Dansdotter och far till Märta Abjörnsdotter.",
-      notes: "väl belagd i Äldre svenska frälsesläkter och Riddarhuset (Bagge av Berga nr 118).",
+      notes: "Väl belagd i Äldre svenska frälsesläkter och Riddarhuset (Bagge av Berga nr 118).",
       sources: ["Äldre svenska frälsesläkter (Abjörnssönernas ätt)", "Riddarhuset (Bagge av Berga nr 118)"],
       events: []
     },
@@ -4977,7 +4987,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["hakan-larsson-dufva"],
       branch: "fm",
       summary: "Första hustru till Håkan Larsson (adlad Dufva 1594) och mor till Lars Håkansson Dufva (Kerstin Dufvas far). Dotter till ryttmästaren Sven Andersson till Torpa (Stålhandske i Västergötland nr 66) och Brita Bengtsdotter (Svenske).",
-      notes: "väl belagt i Elgenstiernas Svenska adelns ättartavlor (Dufva i Västergötland nr 183 & Stålhandske i Västergötland nr 66).",
+      notes: "Väl belagt i Elgenstiernas Svenska adelns ättartavlor (Dufva i Västergötland nr 183 & Stålhandske i Västergötland nr 66).",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Adelsvapen)"],
       events: []
     },
@@ -5931,7 +5941,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["cecilia-bengtsdotter-sparre"],
       branch: "fm",
       summary: "Stamfar för den adliga ätten Svenske (nr 258 på Riddarhuset) och häradshövding i just Ale och Flundre härad — bokstavligen släktens egen hembygd kring Surte! Stupade i december 1534 under Grevefejden vid belägringen av Varbergs fästning. Gift 1:a med Cecilia Bengtsdotter (sparre / Lake) och far till Bengt Pedersson Svenske.",
-      notes: "väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3) och Riddarhuset.",
+      notes: "Väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3) och Riddarhuset.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258)", "Riddarhuset"],
       events: [
         { date: "1534", year: 1534, type: "Krig", title: "Stupade vid belägringen av Varbergs fästning", placeId: "forstena", place: "Varberg / Ale härad", description: "Häradshövding i Ale och Flundre härad; stupade i december 1534 i strid vid Varbergs fästning." }
@@ -5953,7 +5963,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["peder-svenske"],
       branch: "fm",
       summary: "Peder Svenskes första hustru och mor till häradshövdingen Bengt Pedersson Svenske. Dotter till väpnaren Bengt Björnsson (sparre) och Ingrid Carlsdotter av medeltidsätten Lake (nr 53)!",
-      notes: "väl belagd i Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3; Lake nr 53). Tidigare gift med Johan Rasmundsson Base.",
+      notes: "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3; Lake nr 53). Tidigare gift med Johan Rasmundsson Base.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258 & Lake nr 53)", "Adelsvapen-Wiki"],
       events: []
     },
@@ -6035,8 +6045,8 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: ["marta-bengtsdotter-bjelke"],
       branch: "fm",
-      summary: "väl belagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
-      notes: "väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar.",
+      summary: "Väl belagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
+      notes: "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)", "Adelsvapen-Wiki"],
       events: [
         { date: "8 maj 1389", year: 1389, type: "Dokument", title: "Första belägget — urfejdabrev 1389", placeId: "forstena", place: "Västergötland", description: "Mottog urfejdabrev från Erengisle Bonde den 8 maj 1389; förvärvade senare sätesgården Malma (bekräftat 21 jan 1396)." },
@@ -6256,7 +6266,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "mm",
       summary: "Husbonde på Tynglax Västergård 1656–1680 (nämnd som son redan 1643). Uttryckligen bevisad som Erik Olofssons far via 1686 års häradsrättsdombok ('S. Fader Olof Larsson', Db 1686 s. 448 i SAY 239 s. 76) och som son till Lasse Henriksson i SAY 237 s. 64!",
-      notes: "väl belagd i Kansallisarkistos Suomen asutuksen yleisluettelo (SAY Kemiö 237, 238 & 239).",
+      notes: "Väl belagd i Kansallisarkistos Suomen asutuksen yleisluettelo (SAY Kemiö 237, 238 & 239).",
       sources: ["SAY Kemiö 239 (1674–1693, s. 76, cit. Db 1686 s. 448)", "SAY Kemiö 238 (s. 68)", "SAY Kemiö 237 (1634–1653, s. 64)"],
       artifacts: ["art-kimito-kyrka"],
       events: [
@@ -6321,7 +6331,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "mm",
       summary: "Husbonde i Tynglax 1587–1618 (generation 16 på mormors sida — mitt under Vasatiden!). I 1614–1618 års längder i SAY 235 s. 71 anges hans hushåll uttryckligen med '1 par, 1 son, 1 sonhustru', följt av 'enka' 1618 — varefter sonen Lasse Henriksson övertar exakt samma gård 1620.",
-      notes: "väl belagd i Kansallisarkistos SAY Kemiö 234 (1580–1599, s. 91) & SAY Kemiö 235 (1600–1619, s. 71).",
+      notes: "Väl belagd i Kansallisarkistos SAY Kemiö 234 (1580–1599, s. 91) & SAY Kemiö 235 (1600–1619, s. 71).",
       sources: ["SAY Kemiö 235 (1600–1619, s. 71)", "SAY Kemiö 234 (1580–1599, s. 91)"],
       events: [
         { date: "1587–1618", year: 1587, type: "Gård", title: "Husbonde i Tynglax under Vasatiden", placeId: "kimito", place: "Tynglax, Kimito, Finland", description: "Övertog gården 1587; bodde där med '1 son, 1 sonhustru' (Lasse Henriksson) 1614–1618." }
@@ -6536,7 +6546,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["karen-jespersdatter-laeso"],
       branch: "mf",
       summary: "Döpt på palmsöndagen den 17 mars 1695 i Vesterø Kirke på ön Læsø som son till Mads Lauritsen Dam och Else Lauridsdatter (Thuren)! Trolovad 3:e söndagen i advent 1718 och vigd 22 januari 1719 med Karen Jespersdatter; far till bl.a. Else (1721), Karen (1722) och Lars Larsen Dam (döpt 20 jun 1728).",
-      notes: "väl belagd i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dnica Palmarum 1695 = 17 mar 1695 (opslag 126 col 4, fol. 140), trolovning Dom. 3tia Advent 1718 (opslag 39 col 3), vigsel 22 jan 1719, sonen Laurits dop 20 jun 1728 (opslag 235 col 2). Nämns även i Læsø Landfogedskifteprotokol 18 juni 1725 som son till sal. Else Lauridsdatter och Mads Lauridsen v. Dammen.",
+      notes: "Väl belagd i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dnica Palmarum 1695 = 17 mar 1695 (opslag 126 col 4, fol. 140), trolovning Dom. 3tia Advent 1718 (opslag 39 col 3), vigsel 22 jan 1719, sonen Laurits dop 20 jun 1728 (opslag 235 col 2). Nämns även i Læsø Landfogedskifteprotokol 18 juni 1725 som son till sal. Else Lauridsdatter och Mads Lauridsen v. Dammen.",
       sources: [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 126, 39 & 235)",
         "Læsø Landfogedskifteprotokol 1725–1733 (skifte 18 jun 1725, vendsysselshistorie.dk)"
@@ -6911,7 +6921,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Adelsdam (ätten Bille)",
       summary: "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Diplombelagd (ca 97 % hela vägen till Valdemar Sejr (egen bedömning)!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg.\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) anger Valborg Lagesdatter Brok som Niels Jensens hustru, men det går inte ihop — Inger var Niels änka 1486 och levde ännu 1495 medan Valborg levde 1488 (Niels kan inte ha haft två hustrur samtidigt). Stöd för Inger: DAA 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Ingers farbror Torben Bille & farmors far Torben Galen → sonen Torben Present → dottern Inger).",
+      notes: "Diplombelagd (ca 97 % hela vägen till Valdemar Sejr, egen bedömning): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
       sources: [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
         "Danmarks Adels Aarbog 1909, s. 368–371",
@@ -7816,7 +7826,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "cecilie-ebbesdatter-hvide",
       occupation: "Kungligt råd & gældker i Skåne (1264)",
       summary: "Generation 24 — en av Danmarks mäktigaste stormän under 1200-talets slut: kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264. Ärvde stora Hvide-gods (bl.a. Hørningsholm) genom sin mor Cecilie Ebbesdatter.",
-      notes: "Rättelse: Danska Lex.dk anger kungligt råd och gældker 1264 (inte enbart drots). Son till Jon Reimodsen och Cecilie Ebbesdatter Hvide.",
+      notes: "Kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264 enligt Dansk Biografisk Leksikon (lex.dk). Son till Jon Reimodsen och Cecilie Ebbesdatter Hvide.",
       sources: [
         "Lex.dk / Dansk Biografisk Leksikon (Jon Jonsen Litle)",
         "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)"
@@ -9637,7 +9647,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-maneskold-vapen",
       title: "Ätten Maaneskiolds vapensköld",
       category: "heraldry",
-      type: "Heraldiskt vapen · 1884",
+      type: "Heraldiskt vapen",
       date: "1884 (litografi)",
       year: 1594,
       imageUrl: "assets/images/maneskold-vapen.jpg",
@@ -9685,7 +9695,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-daa-vapen",
       title: "Ätten Daas vapensköld",
       category: "heraldry",
-      type: "Heraldiskt vapen · 1890",
+      type: "Heraldiskt vapen",
       date: "1890 (litografi)",
       year: 1388,
       imageUrl: "assets/images/daa-vapen.jpg",
@@ -9732,7 +9742,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-grubbe-vapen",
       title: "Ätten Grubbes vapensköld (1746)",
       category: "heraldry",
-      type: "Träsnitt · Wapenbok 1746",
+      type: "Träsnitt · Wapenbok",
       date: "1746",
       year: 1511,
       imageUrl: "assets/images/grubbe-vapen.jpg",
@@ -9755,7 +9765,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-margareta-huitfeldt",
       title: "Porträtt av Margareta Huitfeldt",
       category: "heraldry",
-      type: "Oljemålning · 1858",
+      type: "Oljemålning",
       date: "1858 (efter 1600-talsförlaga)",
       year: 1664,
       imageUrl: "assets/images/margareta-huitfeldt.jpg",
@@ -9778,7 +9788,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-ulfeldt-vapen",
       title: "Ätten Ulfeldts vapensköld (1884)",
       category: "heraldry",
-      type: "Heraldiskt vapen · 1884",
+      type: "Heraldiskt vapen",
       date: "1884 (litografi)",
       year: 1470,
       imageUrl: "assets/images/ulfeldt-vapen.jpg",
@@ -9801,7 +9811,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-eberstein-vapen",
       title: "Grevarna von Ebersteins vapen (1892)",
       category: "heraldry",
-      type: "Heraldiskt vapen · 1892",
+      type: "Heraldiskt vapen",
       date: "1892 (litografi)",
       year: 1319,
       imageUrl: "assets/images/eberstein-vapen.jpg",
@@ -9848,7 +9858,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-boleslaw-i",
       title: "Kung Bolesław I den tappre (Polens förste kung)",
       category: "heraldry",
-      type: "Senare fantasibild (målad 1890, ej samtida porträtt)",
+      type: "Senare fantasibild (ej samtida porträtt)",
       date: "1890 (avbildar 967–1025)",
       year: 1025,
       imageUrl: "assets/images/boleslaw-i.jpg",
@@ -9872,7 +9882,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-hammershus",
       title: "Hammershus på Bornholm · Kopparstick 1730",
       category: "places",
-      type: "Historisk ritning · 1730",
+      type: "Historisk ritning",
       date: "1730 (intaget 1319)",
       year: 1319,
       imageUrl: "assets/images/hammershus.jpg",
@@ -9919,7 +9929,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-karl-den-store",
       title: "Kejsar Karl den store · Albrecht Dürer (1512)",
       category: "heraldry",
-      type: "Senare fantasibild (målad 1512, ej samtida porträtt)",
+      type: "Senare fantasibild (ej samtida porträtt)",
       date: "1512 (avbildar 747–814)",
       year: 800,
       imageUrl: "assets/images/karl-den-store-durer.jpg",
@@ -9990,7 +10000,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-henrik-iv-canossa",
       title: "Kejsar Henrik IV i Canossa · Miniatyr 1115",
       category: "heraldry",
-      type: "Handskriftsminiatyr · 1115",
+      type: "Handskriftsminiatyr",
       date: "1115 (skildrar jan 1077)",
       year: 1077,
       imageUrl: "assets/images/henrik-iv-canossa.jpg",
@@ -10030,7 +10040,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       parsedText: {
         sv: "JOACHIM BECK (CA 1500–1572) & ÄTTEN BECK-FRIIS\n\nKunglig rentemester under Kristian III och Fredrik II (1539–1569). Begravd med hustrun Anne Jacobsdatter Ravensberg (d. 23 juni 1573) under deras bevarade gravsten i Førslev Kirke på Själland.",
-        notes: "väl belagt i Dansk Biografisk Leksikon och Danmarks Adels Aarbog."
+        notes: "Väl belagt i Dansk Biografisk Leksikon och Danmarks Adels Aarbog."
       }
     },
     {
@@ -10053,7 +10063,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       parsedText: {
         sv: "KINNE-VEDUMS KYRKA, VÄSTERGÖTLAND\n\nSockenkyrka för Kårtorp, där Håkan Larsson (adlad Dufva 1594 av kung Sigismund) och sonen Lars Håkansson Dufva (introducerad på Riddarhuset 1632, d. 1647) hade sitt säte.",
-        notes: "väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor."
+        notes: "Väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor."
       }
     },
 
@@ -10409,7 +10419,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-vestero-laeso-kirke",
       title: "Vesterø Kirke på ön Læsø i Kattegatt",
       category: "places",
-      type: "Platsfoto · Äldsta danska spåret (1727)",
+      type: "Platsfoto · Äldsta danska spåret",
       date: "ca 1727 – 1787",
       year: 1727,
       imageUrl: "assets/images/vestero-laeso-kirke.jpg",
@@ -10455,7 +10465,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-surte-flygfoto",
       title: "Surte och Surtesjön vid Göta älv",
       category: "places",
-      type: "Flygfoto · Hemort 1976",
+      type: "Flygfoto · Hemort",
       date: "1959 – 1976",
       year: 1976,
       imageUrl: "assets/images/surte-glasbruk.jpg",
@@ -10837,7 +10847,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Kejsar Otto II & Theophanu av Bysans · Elfenbensrelief 982",
       branch: "fm",
       category: "heraldry",
-      type: "Samtida bysantinsk elfenbensrelief · ca 982",
+      type: "Samtida bysantinsk elfenbensrelief",
       date: "982–983 (vigselbrev 972)",
       year: 982,
       imageUrl: "assets/images/otto-ii-theophanu.jpg",
@@ -10861,7 +10871,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Kejsar Otto I den store · Magdeburgryttaren",
       branch: "fm",
       category: "places",
-      type: "Senare skulptur (ej samtida porträtt) · ca 1240",
+      type: "Senare skulptur (ej samtida porträtt)",
       date: "ca 1240 (avbildar Otto den store, 912–973)",
       year: 962,
       imageUrl: "assets/images/otto-i-den-store.jpg",
@@ -10885,7 +10895,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Vladimir den stores silvermynt (Srebrenik · ca 1000)",
       branch: "fm",
       category: "heraldry",
-      type: "Samtida silvermynt (srebrenik) · ca 988–1015",
+      type: "Samtida silvermynt (srebrenik)",
       date: "ca 988–1015 (Kievrikets kristnande)",
       year: 988,
       imageUrl: "assets/images/vladimir-den-store.jpg",
@@ -11303,7 +11313,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-1",
       branch: "fm",
-      eyebrow: "Farmors sida · Kapitel 1 · 1300–1530",
+      eyebrow: "Kapitel 1 · 1300–1530",
       title: "Gäddkäkarna i Finnveden & dansk uradel",
       paragraphs: [
         {
@@ -11324,7 +11334,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-1b",
       branch: "fm",
-      eyebrow: "Farmors sida · Europa, Danmark, Bysans & Böhmen · Kapitel 2 · 800–1594",
+      eyebrow: "Kapitel 2 · Europa, Danmark, Bysans & Böhmen · 800–1594",
       title: "Valdemar Sejr, Skjalm Hvide, Kejsar Otto den store & Bysans",
       paragraphs: [
         {
@@ -11357,7 +11367,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-2",
       branch: "fm",
-      eyebrow: "Farmors sida · Tjörn & Bohuslän · Kapitel 3 · 1529–1638",
+      eyebrow: "Kapitel 3 · Tjörn & Bohuslän · 1529–1638",
       title: "Amiralen på Olsnäs och borgen med tjugo silverflöjlar",
       paragraphs: [
         {
@@ -11383,7 +11393,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-3",
       branch: "fm",
-      eyebrow: "Farmors sida · Olsnäs & Sunna · Kapitel 4 · 1637–1867",
+      eyebrow: "Kapitel 4 · Olsnäs & Sunna · 1637–1867",
       title: "Börta Greens strid på tinget & 130 års väntan",
       paragraphs: [
         {
@@ -11402,7 +11412,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-4",
       branch: "fm",
-      eyebrow: "Farmors sida · Tolleby, Bö & Hedekas · Kapitel 5 · 1880–1948",
+      eyebrow: "Kapitel 5 · Tolleby, Bö & Hedekas · 1880–1948",
       title: "Släktpärmen från Tolleby",
       paragraphs: [
         {
@@ -11418,8 +11428,10 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-4b",
       branch: "ff",
-      eyebrow: "Farfars sida · Krokstad, Hedekas & Stockholm · Kapitel 6 · 1730–2022",
+      eyebrow: "Kapitel 6 · Krokstad, Hedekas & Stockholm · 1730–2022",
       title: "Rusthållaren i Österbön (1730) & soldatnamnet Sandblom",
+      artifactId: "art-krokstads-kyrka",
+      artifactCaption: "Krokstads kyrka i Sörbygden, Munkedals kommun — församlingskyrka och viloplats för fem generationer på farfars Sandblom-sida (1730–2022).",
       paragraphs: [
         {
           text: "Genom Riksarkivets skannade originalkyrkböcker för Krokstad (SE/GLA/13290) och folkräkningarna 1880–1930 har farfars bohuslänska släktgren nu kunnat spåras hela vägen ner till ca 1730 — generation 10! I Krokstads äldsta husförhörslängd (A I/1) och födelsebok (C/3) möter vi rusthållaren [[rasmus-svensson-siman|Rasmus Svensson Siman]] (f. ca 1730) och [[elin-andersdotter-osterbon|Elin Andersdotter]] i Österbön. Deras son [[engelbrecht-rasmusson|Engelbrecht Rasmusson]] (f. 26 feb 1775) gifte sig näst sista dagen på 1700-talet (30 dec 1800) med [[catharina-jacobsdotter-krokstad|Catharina Jacobsdotter]] och blev far till [[elin-engelbrechtsdotter|Elin Engelbrechtsdotter]] (f. 22 sep 1803 på Gjörben). Som ung änka på Ältnäs födde hon den 4 augusti 1833 din direkta namne [[tobias-andersson-krokstad|Tobias Andersson]]!"
@@ -11436,7 +11448,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-5",
       branch: "mm",
-      eyebrow: "Mormors sida · Kimitoön & Åboland, Finland · Kapitel 7 · 1540–1976",
+      eyebrow: "Kapitel 7 · Kimitoön & Åboland, Finland · 1540–1976",
       title: "Över havet från Kimitoön: Tynglax (1540), Bolax & Västanfjärd",
       paragraphs: [
         {
@@ -11458,7 +11470,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-5b",
       branch: "mf",
-      eyebrow: "Morfars sida · Læsø & Nordjylland, Danmark · Kapitel 8 · 1615–1976",
+      eyebrow: "Kapitel 8 · Læsø & Nordjylland, Danmark · 1615–1976",
       title: "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
       paragraphs: [
         {
@@ -11478,11 +11490,11 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-6",
       branch: "shared",
-      eyebrow: "Källkritik & forskning · Kapitel 9",
+      eyebrow: "Kapitel 9 · Källkritik & forskning",
       title: "Pärmens misstag, Birger Jarl-myten & olåsta spår",
       paragraphs: [
         {
-          text: "En bra släktkrönika skiljer alltid på bevisade källor och släkttradition. De allra första sidorna i den gamla släktpärmen bygger på Magda Måneskjölds bok Våra vikingaförfäder (1959), som förväxlade den dansk-norska ätten Månesköld med den svenska Bjälboättens Magnus Minnesköld (Birger Jarls far) och hävdade härstamning från både Heliga Birgitta och Harald Hårfager. Den kedjan saknar samtida belägg — men den riktiga, källbelagda historien ner till 1300-talets Småland och Danmark är minst lika dramatisk."
+          text: "En bra släktkrönika skiljer alltid på väl belagda källor och släkttradition. De allra första sidorna i den gamla släktpärmen bygger på Magda Måneskjölds bok Våra vikingaförfäder (1959), som förväxlade den dansk-norska ätten Månesköld med den svenska Bjälboättens Magnus Minnesköld (Birger Jarls far) och hävdade härstamning från både Heliga Birgitta och Harald Hårfager. Den kedjan saknar samtida belägg — men den riktiga, källbelagda historien ner till 1300-talets Småland och Danmark är minst lika dramatisk."
         }
       ],
       showCritiqueCards: true
