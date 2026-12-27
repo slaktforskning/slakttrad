@@ -6978,9 +6978,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-knudsen-skarsholm",
       motherId: null,
       occupation: "Adelsman (Skarsholm)",
-      isProbable: true,
       summary: "Generation 22 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
-      notes: "Källkritik (trolig): Länken mellan Barnum Eriksen och hertig Erik Knudsen till Skarsholm bygger på heraldiskt vapen och titel — inget känt medeltidsbrev namnger honom uttryckligen som hertigens son. Se DAA & Anton Blaabjerg (2018)."
+      notes: "Diplombelagd! Påven Johannes XXII:s brev 2 juni 1329 (om Knardrups kloster) kallar honom uttryckligen son till \"Erici de Scarwesyoholm ducis Halandie\" (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128."
     },
     {
       id: "erik-knudsen-skarsholm",
@@ -6995,9 +6994,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "hertig-knud-valdemarsen",
       motherId: null,
       occupation: "Drots & herre till Skarsholm",
-      isProbable: true,
       summary: "Generation 23 — herre till Skarsholm på Själland, son till hertig Knud Valdemarsen och sonson till kung Valdemar II Sejr.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      notes: "Diplombelagd som far till Barnum i påven Johannes XXII:s brev 2 juni 1329 (\"Erici de Scarwesyoholm ducis Halandie\", Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128); medeltida gravlista visar att han vilar hos sin far hertig Knud (kung Valdemars son)."
     },
     {
       id: "hertig-knud-valdemarsen",
