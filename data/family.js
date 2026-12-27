@@ -5472,7 +5472,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Hitis Syntyneet 1788–1833 (SSHY, Kuva 90)",
         "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)",
-        "Västanfjärd Rippikirjat 1823–1864 (Norra Mågsholmen)"
+        "Västanfjärd Rippikirjat 1823–1864 (Norra Mågsholmen)",
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 90 (f. 19 dec, döpt 23 dec 1804, Hitis Nybondas)"
       ],
       "artifacts": [
         "art-hitis-kyrka"
@@ -5489,6 +5490,16 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-hitis-kyrka"
         },
         {
+          "date": "19 december 1804",
+          "year": 1804,
+          "type": "Födelse",
+          "title": "Född på Hitis Nybondas (originaldopbok 1804)",
+          "placeId": "hitis",
+          "place": "Hitis Nybondas, Hitis",
+          "description": "Född 19 dec och döpt 23 dec 1804 på Hitis Nybondas som son till bonden Hindrich Mattsson och hans hustru (Caisa/Anna Gabrielsdotter).",
+          "artifactId": "art-fi-hitis-1804"
+        },
+        {
           "date": "1826",
           "year": 1826,
           "type": "Flytt",
@@ -5497,7 +5508,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Norra Mågsholm, Västanfjärd",
           "description": "Kom tillsammans med Eva Eriksdotter från Hitis och slog sig ner som torpare med namnet Fagerström."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/fi-hitis-1804-isak.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "eva-eriksdotter-bolax",
@@ -5596,8 +5609,8 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Lisa Andersdotter",
       "initials": "LA",
       "gender": "F",
-      "birthYear": 1730,
-      "birthDate": "1 mars 1730",
+      "birthYear": 1731,
+      "birthDate": "ca 1731",
       "birthPlace": "Galtarby Norrgård / Kimito, Finland",
       "deathYear": null,
       "deathDate": "",
@@ -5608,7 +5621,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bondedotter från Galtarby Norrgård som den 3 mars 1754 gifte sig i Kimito med Johan Gabrielsson från Öfver Ölmås — ett fantastiskt cirkelbevis på att mormors släkt hörde hemma på Galtarby Norrgård redan i mitten av 1700-talet! Bodde ännu på 1790-talet som änka hos sonen Erik i Lill-Finnhova.",
-      "notes": "Källnotis: Födelsedatumet 1 mars 1730 anges i Dragsfjärds husförhörslängder 1791–1801 (Kimito dopbok för jan–mar 1730 har tyvärr en lucka). På Galtarby Norrgård 1750–1759 satt bonden Anders Ersson & Margareta Andersdotter (möjliga men ej bevisade föräldrar).",
+      "notes": "Kvalitetskontroll i Västanfjärds Rippikirja 1755–1764 (JK631, Kuva 39, Galtarby Nästgård): anger uttryckligen 'Dot. Lisa Andersdr, f. 1731' hos Bonde Anders Ersson (f. 1713) och Brita Andersdotter (f. 1711). Tidigare uppgivet exakt datum '1 mars 1730' återfinns inte i Kemiö Syntyneet (JK609 Kuva 108/112) och har därför rättats till 'ca 1731'.",
       "sources": [
         "Kemiö Vihityt 1754 (SSHY JK609, Kuva 203)",
         "Dragsfjärd Rippikirja 1791–1801 (Lill-Finnhova, SSHY JK624, Kuva 12 & 116)",
@@ -5645,9 +5658,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Johan Ersson",
       "initials": "JE",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1730-tal",
-      "birthPlace": "Genböle, Dragsfjärd, Finland",
+      "birthYear": 1733,
+      "birthDate": "6 oktober 1733",
+      "birthPlace": "Hertsböle / Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -5659,9 +5672,21 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Bondedräng i Genböle, Dragsfjärd, gift med Anna Johansdotter och far till dottern Anna Johansdotter (f. 1761).",
       "notes": "Nämnd i dotterns dopnotis 20 sep 1761 i Dragsfjärd.",
       "sources": [
-        "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 69)"
+        "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 69)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 99 (vigsel 10 jun 1759: Hertsböle Drängen Johan Ersson & Anna Johansdotter)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 97 (Hertsböle Wästergård: Måg Johan Ersson f. 6/10 1733)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "10 juni 1759",
+          "year": 1759,
+          "type": "Vigsel",
+          "title": "Vigsel i Dragsfjärd med Anna Johansdotter från Genböle",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd, Kimitoön",
+          "description": "Hertsböle drängen Johan Ersson vigdes 10 juni 1759 med bonddottern Anna Johansdotter från Genböle."
+        }
+      ]
     },
     {
       "id": "anna-johansdotter-genbole-mor",
@@ -5669,8 +5694,8 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anna Johansdotter d.ä.",
       "initials": "AJ",
       "gender": "F",
-      "birthYear": null,
-      "birthDate": "1730-tal",
+      "birthYear": 1739,
+      "birthDate": "1739",
       "birthPlace": "Genböle, Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
@@ -5683,7 +5708,9 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Hustru till bondedrängen Johan Ersson i Genböle, Dragsfjärd och mor till Anna Johansdotter (f. 1761).",
       "notes": "",
       "sources": [
-        "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 69)"
+        "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 69)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 99 (vigsel 10 jun 1759) & Syntyneet Kuva 69 (dottern Anna f. 18 sep 1761)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 97 (Hertsböle Wästergård: H:u Anna Johansdr f. 1739)"
       ],
       "events": []
     },
@@ -5815,7 +5842,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Nauvo Syntyneet 1700–1800 (SSHY JK529, Kuva 297, #65)",
         "Nauvo Rippikirjat 1778–1789 (Wallmo Torp, JK524, Kuva 190 & 207)",
-        "Dragsfjärd Rippikirjat 1803–1822"
+        "Dragsfjärd Rippikirjat 1803–1822",
+        "SSHY: Nagu (Nauvo) Syntyneet-vihityt 1700–1800 (JK529), Kuva 297, nr 65 (f. 21 okt, döpt 24 okt 1779, Walmo)"
       ],
       "events": [
         {
@@ -5826,8 +5854,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "nagu",
           "place": "Wallmo, Nagu, Åboland, Finland",
           "description": "Son till torparen Abraham Mårtensson och Brita Mattsdotter; kom senare över fjärdarna som måg till Tynglax Westergård."
+        },
+        {
+          "date": "21 oktober 1779",
+          "year": 1779,
+          "type": "Dop",
+          "title": "Döpt i Nagu med kyrkoherde Abraham Mjödh som fadder",
+          "placeId": "nagu",
+          "place": "Wallmo, Nagu",
+          "description": "Född 21 okt och döpt 24 okt 1779 i Wallmo, Nagu (nr 65) — med kyrkoherden Herr Abraham Mjödh, mademoiselle Magdalena Gottskalk och klockaren Fredrik Bergman som dopvittnen!",
+          "artifactId": "art-fi-nagu-1779"
         }
-      ]
+      ],
+      "photoUrl": "assets/images/fi-nagu-1779-abraham.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "lisa-johansdotter-tynglax",
@@ -5870,37 +5910,72 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Henrik Mattsson",
       "initials": "HM",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1770-tal",
+      "birthYear": 1753,
+      "birthDate": "5 april 1753",
       "birthPlace": "Hitis Nybondas, Åbolands skärgård, Finland",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "deathYear": 1806,
+      "deathDate": "27 juni 1806",
+      "fatherId": "matts-larsson-hitis",
+      "motherId": "maria-andersdotter-hitis",
       "spouses": [
         "anna-gabrielsdotter-hitis"
       ],
       "branch": "mm",
-      "summary": "Bonde på Nybondas i Hitis yttersta skärgård, far till Isak Henriksson Fagerström (f. 1804).",
+      "summary": "Generation 8 på mormor Eiras sida — nu 100 % kyrkboksbelagd med föräldrar på Hitis Nybondas! Född 5 april och döpt 8 april 1753 i Hitis som son till bonden Matts Larsson (f. 1729) och Maria Andersdotter (f. 1719). Efter första hustrun Maria Hindriksdotters död år 1800 gifte han 9 november 1800 om sig med Caisa/Carin Gabrielsdotter från Hitis Österbygge, och fick med henne sonen Isak Henriksson Fagerström (f. 19 dec 1804). Avled 27 juni 1806, 53 år gammal.",
       "notes": "Nämnd som 'Bonden Hindrich Mattsson' i Hitis dopbok 1804 och i Hitis husförhörslängder 1803–1825.",
       "sources": [
         "Hitis Syntyneet 1788–1833 (SSHY, Kuva 90)",
-        "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)"
+        "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 (f. 5 apr, döpt 8 apr 1753)",
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 209 (vigsel 9 nov 1800 med Caisa Gabrielsdotter) & Kuva 90 (Isak 1804)",
+        "SSHY: Hitis Rippikirja 1803–1808 (JK722), Kuva 30 (Hitis Nybondas: d. 27/6 1806)"
       ],
       "artifacts": [
         "art-hitis-kyrka"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "5 april 1753",
+          "year": 1753,
+          "type": "Födelse",
+          "title": "Född på Hitis Nybondas (Matts Larssons son)",
+          "placeId": "hitis",
+          "place": "Hitis Nybondas, Hitis",
+          "description": "Född 5 april och döpt 8 april 1753 som 'Henricus', son till Matts Larsson och Maria Andersdotter i Hitis.",
+          "artifactId": "art-fi-hitis-1753"
+        },
+        {
+          "date": "9 november 1800",
+          "year": 1800,
+          "type": "Vigsel",
+          "title": "Andra vigseln i Hitis med Caisa Gabrielsdotter",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "Bonden Hindrich Mattsson på Hitis Nybondas vigdes 9 november 1800 med Caisa Gabrielsdotter från Österbygge i Hitis."
+        },
+        {
+          "date": "27 juni 1806",
+          "year": 1806,
+          "type": "Död",
+          "title": "Avlider på Hitis Nybondas (53 år)",
+          "placeId": "hitis",
+          "place": "Hitis Nybondas, Hitis",
+          "description": "Avled 27 juni 1806 enligt Hitis husförhörslängd 1803–1808 (JK722, Kuva 30)."
+        }
+      ],
+      "deathPlace": "Hitis Nybondas, Åbolands skärgård, Finland",
+      "photoUrl": "assets/images/fi-hitis-1753-henrik.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anna-gabrielsdotter-hitis",
-      "name": "Anna (Lisa) Gabrielsdotter",
-      "shortName": "Anna Gabrielsdotter",
-      "initials": "AG",
+      "name": "Caisa / Carin (även skriven Anna) Gabrielsdotter (Hitis)",
+      "shortName": "Caisa Gabrielsdotter",
+      "initials": "CG",
       "gender": "F",
-      "birthYear": null,
-      "birthDate": "1770-tal",
-      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "birthYear": 1765,
+      "birthDate": "1765 (7/4 eller 4/7 1765)",
+      "birthPlace": "Hitis / Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -5909,13 +5984,17 @@ window.FAMILY_DATA_DEFAULT = {
         "henrik-mattsson-hitis"
       ],
       "branch": "mm",
-      "summary": "Hustru till bonden Henrik Mattsson på Hitis Nybondas och mor till Isak Henriksson Fagerström (f. 1804).",
+      "summary": "Viktig källrättelse från Hitis originalkyrkböcker! Vid sonen Isak Henriksson Fagerströms dop 19 dec 1804 skrev prästen 'Anna Gabrielsd:r', men i vigselboken (9 november 1800) och i samtliga husförhörslängder (1791–1814, både som piga i Hitis Österbygge och som husmor/änka på Hitis Nybondas) heter hon konsekvent Caisa / Carin Gabrielsdotter (f. 1765) — Henrik Mattssons andra hustru!",
       "notes": "Kallas Anna / Lisa Gabrielsdotter i Hitis kyrkböcker 1803–1825.",
       "sources": [
         "Hitis Syntyneet 1788–1833 (SSHY, Kuva 90)",
-        "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)"
+        "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)",
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 209 (vigsel 9 nov 1800: Caisa Gabrielsdotter ifr. Österbygge) & Kuva 90 (Isak 1804)",
+        "SSHY: Hitis Rippikirja 1791–1802 (JK721 Kuva 24 & 123) & 1803–1814 (JK722 Kuva 30 & 130: Caissa/Carin Gabrielsdr f. 1765)"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/fi-hitis-1804-isak.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "erik-svensson-bolax",
@@ -6307,7 +6386,9 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "",
       "sources": [
         "Nauvo Rippikirjat 1772–1789 (Wallmo Torp, SSHY JK523–524, Kuva 199, 190 & 207)",
-        "Nauvo Syntyneet 1779 (JK529, Kuva 297)"
+        "Nauvo Syntyneet 1779 (JK529, Kuva 297)",
+        "SSHY: Nagu (Nauvo) Syntyneet-vihityt 1700–1800 (JK529), Kuva 297 (nr 65, 21/24 okt 1779)",
+        "SSHY: Nagu Rippikirja 1772–1777 (JK523 Kuva 199), 1778–1783 (Kuva 190) & 1784–1789 (Kuva 207, Wallmo Torp)"
       ],
       "events": [
         {
@@ -6319,7 +6400,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Wallmo, Nagu, Åboland",
           "description": "Bodde med hustrun Brita Mattsdotter och barnen på Wallmo i Nagu skärgård."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/fi-nagu-1779-abraham.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "brita-mattsdotter-wallmo",
@@ -6342,9 +6425,13 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "",
       "sources": [
         "Nauvo Rippikirjat 1772–1789 (Wallmo Torp)",
-        "Nauvo Syntyneet 1779 (Kuva 297)"
+        "Nauvo Syntyneet 1779 (Kuva 297)",
+        "SSHY: Nagu (Nauvo) Syntyneet-vihityt 1700–1800 (JK529), Kuva 297 (nr 65, 21/24 okt 1779)",
+        "SSHY: Nagu Rippikirja 1772–1777 (JK523 Kuva 199), 1778–1783 (Kuva 190) & 1784–1789 (Kuva 207, Wallmo Torp)"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/fi-nagu-1779-abraham.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anders-hindersson-langnas",
@@ -7087,9 +7174,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Ane Jensdatter",
       "initials": "AJ",
       "gender": "F",
-      "birthYear": 1814,
-      "birthDate": "ca 1813–1814",
-      "birthPlace": "Kollerup sogn, Thisted amt, Danmark",
+      "birthYear": 1813,
+      "birthDate": "20 juli 1813",
+      "birthPlace": "Fjerritslev, Kollerup sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "fatherId": "jens-christensen-kollerup",
@@ -7103,9 +7190,23 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095951)",
         "FT 1850 (pa/5-1154405) & FT 1860 (pa/6-1375591)",
-        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/4-1163765/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/4-1163765/related-people)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 82/173, nr 7 (f. 20 jul 1813, bild 91412675)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "20 juli 1813",
+          "year": 1813,
+          "type": "Födelse",
+          "title": "Född och hemdöpt i Fjerritslev, Kollerup sogn",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Nr 7 (1813): Ane, född och hemdöpt 20 juli, kyrkdöpt 15 aug 1813 — dotter till gårdmannen Jens Christensen och Kirsten Nielsdatter i Fjerritslev.",
+          "artifactId": "art-dk-kollerup-1813"
+        }
+      ],
+      "photoUrl": "assets/images/dk-kollerup-1813-ane.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "jens-christian-sorensen",
@@ -7470,10 +7571,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Gårdman i Fjerritslev i Kollerup sogn (Vester Han herred, Thisted amt), gift med Kirsten Nielsdatter (f. ca 1775–1780). Far till Ane Jensdatter (f. ca 1813–1814), som tillsammans med maken Niels Christian Larsen Kjeldgaard tog över gården medan Jens och Kirsten bodde kvar på undantag ('aftægtsfolk') i FT 1845.",
-      "notes": "",
+      "notes": "Trolovad 17 okt 1802 i Kollerup med Kirsten Nielsdatter (opslag 125/173, bild 91412718); dottern Ane född 20 jul 1813 (opslag 82/173). Forskningsnotis om föräldrar: Mycket stark kandidat är den Jens som föddes 15 jul 1768 i Fjerritslev (Kollerup FVD 1712–1771, opslag 115/186, bild 91412522) som son till Christen Jensen (och 'Anne Christensdaatter' i dopboken resp. 'Maren Christensdatter' i FT 1787/1801). Eftersom FT 1787 har två Jens Christensen i Fjerritslev och moderns förnamn skiljer sig mellan kyrkbok och folkräkning hålls föräldrarna utanför trädet tills mer belägg finns.",
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095954)",
-        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/2-905353/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1834 & FT 1845 Fjerritslev, Kollerup (https://link-lives.dk/en/#/pa/2-905353/related-people)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173 (trolovning 17 okt 1802, bild 91412718) & opslag 82/173 (Ane 1813)"
       ],
       "events": [
         {
@@ -7485,7 +7587,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Gårdman i Fjerritslev (FT 1834) och undantagsman hos dottern Ane och mågen Niels Christian 1845."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "mads-pedersen-frandsen",
@@ -7681,8 +7785,8 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AE",
       "gender": "M",
       "birthYear": 1798,
-      "birthDate": "ca 1798",
-      "birthPlace": "Syndre Skovhuus, Hals sogn, Ålborg amt, Danmark",
+      "birthDate": "24 maj 1798",
+      "birthPlace": "Søndre Skovhuus, Hals sogn, Kær herred, Ålborg amt, Danmark",
       "deathYear": 1834,
       "deathDate": "före 1834",
       "fatherId": "espen-pedersen-hals",
@@ -7697,12 +7801,23 @@ window.FAMILY_DATA_DEFAULT = {
         "FT 1801 Syndre Skovhuus, Hals (Link-Lives pa/1-879365)",
         "Hals Ægteviede 1824 (pa/13-39066)",
         "Hals Døde 1912 (pa/11-3846772)",
-        "Rigsarkivet / Link-Lives: FT 1801 & FT 1834 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801 & FT 1834 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 43/139, nr 11 (f. 24 maj 1798, bild 97269366)"
       ],
       "artifacts": [
         "art-hals-kirke"
       ],
       "events": [
+        {
+          "date": "24 maj 1798",
+          "year": 1798,
+          "type": "Födelse",
+          "title": "Född i Søndre Skovhuus, Hals (skogvaktaren Espen Pedersens son)",
+          "placeId": "hals",
+          "place": "Søndre Skovhuus, Hals sogn",
+          "description": "Nr 11 (1798): Anders, född 24 maj och döpt 28 maj 1798 — son till Espen Pedersen och Kiersten Jensdatter af Søndre Skovhuus.",
+          "artifactId": "art-dk-hals-1798-anders"
+        },
         {
           "date": "1824",
           "year": 1824,
@@ -7714,7 +7829,9 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-hals-kirke"
         }
       ],
-      "deathPlace": "Hals sogn, Ålborg amt, Danmark"
+      "deathPlace": "Hals sogn, Ålborg amt, Danmark",
+      "photoUrl": "assets/images/dk-hals-1798-anders.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "ingeborg-madsdatter-hals",
@@ -7723,24 +7840,35 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "IM",
       "gender": "F",
       "birthYear": 1798,
-      "birthDate": "ca 1798",
-      "birthPlace": "Hals-trakten, Nordjylland, Danmark",
+      "birthDate": "26 oktober 1798",
+      "birthPlace": "Hals sogn, Kær herred, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
+      "fatherId": "mads-pedersen-kierkegaard-hals",
       "motherId": "karen-larsdatter-hals",
       "spouses": [
         "anders-espensen-hals"
       ],
       "branch": "mf",
-      "summary": "Född ca 1798 i Hals Bye som dotter till den jordlösa huskvinnan Karen Larsdatter (f. ca 1757). Gift med skogvaktarsonen Anders Espensen — som gick bort tidigt redan före 1834! Som ung änka med fem barn (Peder 1825, Lars Espen 1827, Ane Magrethe 1829, Madsine Cathrine 1832 och Anders 1834) kämpade hon ensam i Hals: 1834 och 1845–1850 försörjde hon familjen genom handarbete ('lever af hænders gerninger') och ägde sitt eget lilla hus, med tillfälligt fattigunderstöd 1840.",
+      "summary": "Född 26 oktober 1798 (hemdöpt 28 okt, kyrkdöpt 25 nov) i Hals sogn som dotter till Mads Pedersen Kierkegaard och Karen Larsdatter — nu 100 % belagd med båda föräldrarna i Hals originalkyrkbok! Gift med skogvaktarsonen Anders Espensen och mor till Lars Espen Andersen (f. 4 jan 1827 i Hals).",
       "notes": "",
       "sources": [
         "Hals Ægteviede 1824 (Link-Lives pa/13-39066)",
         "Hals Døde 1912 (pa/11-3846772)",
-        "Rigsarkivet / Link-Lives: FT 1801, 1834, 1840, 1845 & 1850 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1801, 1834, 1840, 1845 & 1850 Hals sogn (https://link-lives.dk/en/#/pa/2-1069522/related-people)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 44/139, nr 29 (f. 26 okt 1798, bild 97269367)"
       ],
       "events": [
+        {
+          "date": "26 oktober 1798",
+          "year": 1798,
+          "type": "Födelse",
+          "title": "Född och hemdöpt i Hals (Mads Pedersen Kierkegaards dotter)",
+          "placeId": "hals",
+          "place": "Hals sogn, Kær herred",
+          "description": "Nr 29 (1798): Ingeborg, född 26 okt, hemdöpt 28 okt, kyrkdöpt 25 nov 1798 — föräldrar Mads Pedersen Kierkegaard & Karen Larsdatter.",
+          "artifactId": "art-dk-hals-1798-ingeborg"
+        },
         {
           "date": "1834–1850",
           "year": 1834,
@@ -7750,7 +7878,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals Bye, Ålborg amt",
           "description": "Redan änka 1834; försörjde barnen genom handarbete i sitt eget hus i Hals Bye."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-hals-1798-ingeborg.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "hans-hansen-dronninglund",
@@ -10265,7 +10395,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
         "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 269/372 (begr. 25 jan 1750, bild 90435159)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -13433,25 +13564,37 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Kirsten Nielsdatter",
       "initials": "KN",
       "gender": "F",
-      "birthYear": 1775,
-      "birthDate": "ca 1775–1780",
+      "birthYear": 1779,
+      "birthDate": "ca 1779",
       "birthPlace": "Kollerup sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "niels-larsen-fjerritslev",
+      "motherId": "maren-mortensdatter-fjerritslev",
       "spouses": [
         "jens-christensen-kollerup"
       ],
       "branch": "mf",
-      "summary": "Generation 6 på morfars danska sida! Gift med gårdmannen Jens Christensen i Fjerritslev (Kollerup sogn) och mor till Ane Jensdatter (f. ca 1813–1814). I 1845 års folkräkning bodde både Kirsten och Jens kvar på undantag ('aftægtsfolk') i dotterns och mågen Niels Christian Larsens gårdshushåll i Fjerritslev!",
+      "summary": "Generation 7 på morfar Alfreds sida — nu 100 % kyrkboksbelagd med föräldrar i Fjerritslev! Dotter till bonden Niels Larsen (Lausen, f. ca 1742) och Maren Mortensdatter (f. ca 1742) i Fjerritslev Bye, Kollerup sogn (8 år i FT 1787, 22 år i FT 1801). Trolovades 17 oktober 1802 i Kollerup med Jens Christensen (med sin far Niels Larsen som förlovare!) och fick bl.a. dottern Ane Jensdatter den 20 juli 1813.",
       "notes": "Åldersuppgiften skiftar något mellan FT 1834 (59 år -> f. ca 1775) och FT 1845 (65 år -> f. ca 1780), vanligt i äldre danska folkräkningar.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1834 Fjerritslev, Kollerup sogn (https://link-lives.dk/en/#/pa/2-905353/related-people)",
-        "Rigsarkivet / Link-Lives: FT 1845 Fjerritslev husstand 36, Kollerup sogn (https://link-lives.dk/en/#/pa/4-1163765/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1845 Fjerritslev husstand 36, Kollerup sogn (https://link-lives.dk/en/#/pa/4-1163765/related-people)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173, nr 6 (17 okt 1802, bild 91412718)",
+        "Rigsarkivet FT 1787 (0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup"
       ],
       "events": [
+        {
+          "date": "17 oktober 1802",
+          "year": 1802,
+          "type": "Vigsel",
+          "title": "Trolovning i Kollerup med Jens Christensen",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Anmälde sig till äktenskap 17 oktober 1802 i Kollerup med 'hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' som förlovare.",
+          "artifactId": "art-dk-kollerup-1802"
+        },
         {
           "date": "1834–1845",
           "year": 1845,
@@ -13461,7 +13604,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Överlät gården i Fjerritslev till dottern Ane Jensdatter och mågen Niels Christian Larsen, hos vilka hon och maken Jens bodde på undantag 1845."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "karen-larsdatter-hals",
@@ -13469,23 +13614,37 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Karen Larsdatter",
       "initials": "KL",
       "gender": "F",
-      "birthYear": 1757,
-      "birthDate": "ca 1757",
+      "birthYear": 1761,
+      "birthDate": "ca 1761",
       "birthPlace": "Hals-trakten, Kær herred, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
+      "fatherId": "lars-larsen-hals-1715",
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "mads-pedersen-kierkegaard-hals"
+      ],
       "branch": "mf",
-      "summary": "Generation 7 på morfars danska sida! I 1801 års folkräkning för Hals Bye vid Limfjordens mynning antecknad som 'Jordløs huuskone' (f. ca 1757) med de tre barnen Peder Madsen (1788), Niels Madsen (1796) och din anmoder Ingeborg Madsdatter (3 år, f. ca 1798).",
+      "summary": "Dotter till Lars Larsen (f. ca 1715, som stod förlovare vid hennes vigsel och bodde hos henne som 72-åring i FT 1787!). Vigdes 12 mars 1784 i Hals kirke med Mads Pedersen Kierkegaard (trolovade 13 feb), fick bl.a. dottern Ingeborg Madsdatter den 26 oktober 1798 och satt som änka i Hals Bye vid folkräkningen 1801.",
       "notes": "Makens förnamn var Mads (enligt barnens patronymikon), men han är ej upptagen i hushållet 1801.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Hals Bye, Kær herred (https://link-lives.dk/en/#/pa/1-884151/related-people)",
-        "Rigsarkivet: FT 1801 Hals bildpost 22820133 (https://cs.rigsarkivet.dk/picture/view-values/9844351?highlight_post_id=22820133)"
+        "Rigsarkivet: FT 1801 Hals bildpost 22820133 (https://cs.rigsarkivet.dk/picture/view-values/9844351?highlight_post_id=22820133)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (vigsel 12 mar 1784, bild 97269415)",
+        "Rigsarkivet FT 1787: Hals Bye (Link-Lives 0-809290: Mads Pedersen 27, Karen Larsdatter 26, Lars Larsen 72)"
       ],
       "events": [
+        {
+          "date": "12 mars 1784",
+          "year": 1784,
+          "type": "Vigsel",
+          "title": "Vigsel i Hals kirke med Mads Pedersen Kierkegaard",
+          "placeId": "hals",
+          "place": "Hals sogn, Kær herred",
+          "description": "Trolovade 13 feb och vigda 12 mar 1784 i Hals kirke.",
+          "artifactId": "art-dk-hals-1784"
+        },
         {
           "date": "1801",
           "year": 1801,
@@ -13495,7 +13654,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals Bye, Ålborg amt",
           "description": "Antecknad i Hals Bye med barnen Peder (13), Niels (5) och Ingeborg Madsdatter (3)."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-hals-1784-vigsel.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "jeppe-iversen-kettrup",
@@ -14409,9 +14570,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Søren Jensen Søe",
       "initials": "SS",
       "gender": "M",
-      "birthYear": 1786,
-      "birthDate": "ca 1786–1787",
-      "birthPlace": "Hillerslev-trakten, Thisted amt, Danmark",
+      "birthYear": 1785,
+      "birthDate": "ca 1783–1786",
+      "birthPlace": "Østerild sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
@@ -14424,11 +14585,13 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/dk-hillerslev-1814-jens.jpg",
       "photoFit": "cover",
       "summary": "Generation 7 på morfar Alfreds sida — nyupptäckt direkt i Hillerslevs originalkyrkbok! Gift 5 juni 1814 i Hillerslev kirke som 28-årig tjänstekarl i Kjelstrup med Kirsten Marie Larsdatter (21 år), blev husman i Hillerslev där sonen Jens Christian Sørensen föddes 30 september 1814, och flyttade senare med familjen till Østerild (1825) och Skinnerup (1833–1840) i Thy.",
-      "notes": "Verifierad i Hillerslev Kontraministerialbog (vigsel 5 juni 1814, opslag 1/23; sonen Jens Christians dop 30 sep 1814 / 1 jan 1815, opslag 6/52) samt Rigsarkivet FT 1834 & Link-Lives (3.0-1572241).",
+      "notes": "Enligt FT 1850, 1855 och 1860 i Skinnerup var han född i Østerild sogn, Thisted amt (ca 1783–1785). Starkt forskningsspår (ej inlagt som trädgren p.g.a. saknad dopnotis): i Østerild Vesterby (FT 1787, Link-Lives 0-669569) finns en 4-årig Søren Jensen, son till Jens Larsen Frost/Søe (f. ca 1755) & Kirsten Jepsdatter (f. ca 1756), konfirmerad 31 mars 1799 i Østerild ('Søren / Jens Frostes af Vesterbye', opslag 261/282, bild 91685054), där familjen bevisligen använde släktnamnet 'Søe' (1784). Eftersom själva dopnotisen 1780–1787 saknas i Hunstrup-Østerilds bok dokumenteras spåret ärligt här utan att räkna det som 100 % bevisat.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Hillerslev Sogn Viede 1814–1832, opslag 1/23, nr 2 (vigsel 5 jun 1814, bild 75975305)",
         "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (dop 30 sep 1814, bild 75975243)",
-        "Rigsarkivet FT 1834 & Link-Lives (ID 3.0-1572241)"
+        "Rigsarkivet FT 1834 & Link-Lives (ID 3.0-1572241)",
+        "Rigsarkivet FT 1850, 1855 & 1860 Skinnerup (födelseort Østerild sogn; Link-Lives 3.0-1028853)",
+        "Hunstrup–Østerild Enesteministerialbog 1768–1814, opslag 261/282 (konfirmation 31 mar 1799, bild 91685054 — troligt spår)"
       ],
       "events": [
         {
@@ -14460,7 +14623,7 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": 1793,
       "birthDate": "ca 1793",
-      "birthPlace": "Hillerslev-trakten, Thisted amt, Danmark",
+      "birthPlace": "Thisted, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
@@ -14474,7 +14637,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierad i Hillerslev Kontraministerialbog (vigsel 5 juni 1814, opslag 1/23; sonens dop 30 sep 1814, opslag 6/52).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Hillerslev Sogn Viede 1814–1832, opslag 1/23, nr 2 (5 jun 1814, bild 75975305)",
-        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (30 sep 1814, bild 75975243)"
+        "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (30 sep 1814, bild 75975243)",
+        "Rigsarkivet FT 1850–1860 Skinnerup (födelseort Thisted; Link-Lives 3.0-1572241)"
       ],
       "events": [
         {
@@ -14659,27 +14823,48 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anders Hindsson",
       "initials": "AH",
       "gender": "M",
-      "birthYear": 1769,
-      "birthDate": "3 december 1769",
+      "birthYear": 1768,
+      "birthDate": "5 oktober 1768",
       "birthPlace": "Vänoxa, Hitis, Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "henrich-andersson-venoxa",
+      "motherId": "brita-andersdotter-venoxa",
       "spouses": [
         "anna-svensdotter-venoxa"
       ],
       "branch": "mm",
-      "photoUrl": "assets/images/fi-venoxa-1809-anna.jpg",
+      "photoUrl": "assets/images/fi-venoxa-1768-anders.jpg",
       "photoFit": "cover",
-      "summary": "Generation 8 på mormor Eiras sida — 100 % kyrkboksbevisat fynd på skärgårdsön Vänoxa i Hitis! Bonde på Vänoxa Mellangård (född 3 december 1769 på Vänoxa) och i sitt första äktenskap gift med Anna Svensdotter; deras dotter Anna Andersdotter föddes där 12 maj 1809 (och flyttade 1831 till Tynglax Westergård i Dragsfjärd). Anmärkningsvärt nog är Vänoxa Mellangård exakt samma gård där mormors andra skärgårdslinje (Eva Laxell, f. 1839) möts trettio år senare!",
+      "summary": "Generation 8 på mormor Eiras sida — nu spårad ytterligare två led bakåt på skärgårdsön Vänoxa! Född 5 oktober och döpt 7 oktober 1768 på Vänoxa Mellangård i Hitis som son till bonden Henrich Andersson (1732–1777) och Brita Andersdotter (f. 1744) (senare husförhörslängder råkade förskjuta året till 1769). Vigdes midsommardagen 24 juni 1795 i Hitis med bonddottern Anna Svensdotter från Bolax Södergård och blev far till bl.a. Anna Andersdotter (f. 12 maj 1809). Efter första hustruns död i hetsig feber 27 maj 1811 gifte han om sig med Lisa Ericsdotter från Bolax.",
       "notes": "Obruten kedja via Hitis Syntyneet 1809 (JK723, Kuva 111), Hitis Rippikirja 1815–1825 (JK722, Kuva 28: 'Bond. And. Hindsson 17 3/12 69'), Hitis Rippikirja 1826–1840 (Kuva 26) och Dragsfjärd Muuttaneet 1831 (JK627, Kuva 59). Gift 2:o med Lisa Ericsdotter (f. 3 aug 1792 i Bolax).",
       "sources": [
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangd Bonden Anders Hindsson & Anna Svensdotter)",
-        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård: Bond. And. Hindsson 3/12 1769)"
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård: Bond. And. Hindsson 3/12 1769)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (f. 5 okt, döpt 7 okt 1768, Vänoxa Mellangård)",
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795 med Anna Svensdotter från Bolax Södergård)"
       ],
       "events": [
+        {
+          "date": "5 oktober 1768",
+          "year": 1768,
+          "type": "Födelse",
+          "title": "Född på Vänoxa Mellangård i Hitis",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Född 5 okt och döpt 7 okt 1768 på Vänoxa Mellangård som son till Henrich Andersson och Brita Andersdotter.",
+          "artifactId": "art-fi-venoxa-1768"
+        },
+        {
+          "date": "24 juni 1795",
+          "year": 1795,
+          "type": "Vigsel",
+          "title": "Vigsel i Hitis med Anna Svensdotter från Bolax Södergård",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "'Junii d. 24 [1795]: Wänoxa Mellangård Bondesonen Anders Hindriksson med Bonde Dott Anna Svensdotter ifr. Bolax Södergård'."
+        },
         {
           "date": "12 maj 1809",
           "year": 1809,
@@ -14698,11 +14883,11 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anna Svensdotter",
       "initials": "AS",
       "gender": "F",
-      "birthYear": 1775,
-      "birthDate": "1770-tal",
-      "birthPlace": "Hitis skärgård, Åboland, Finland",
-      "deathYear": null,
-      "deathDate": "ca 1809–1815",
+      "birthYear": 1766,
+      "birthDate": "27 november 1766",
+      "birthPlace": "Bolax Södergård, Hitis, Åbolands skärgård, Finland",
+      "deathYear": 1811,
+      "deathDate": "27 maj 1811",
       "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
       "fatherId": null,
       "motherId": null,
@@ -14710,11 +14895,346 @@ window.FAMILY_DATA_DEFAULT = {
         "anders-hindsson-venoxa"
       ],
       "branch": "mm",
-      "summary": "Generation 8 på mormor Eiras sida! Första hustru till bonden Anders Hindsson på Vänoxa Mellangård i Hitis skärgård och mor till döttrarna Lisa (f. 1800) och Anna Andersdotter (f. 12 maj 1809 på Vänoxa Mellangård). Hon avled före 1815, då maken gifte om sig med Lisa Ericsdotter från Bolax.",
+      "summary": "Generation 8 på mormor Eiras sida! Bonddotter från Bolax Södergård i Hitis (född 27 november 1766 enligt husförhörslängderna), vigdes midsommardagen 24 juni 1795 i Hitis med bondsonen Anders Hindsson på Vänoxa Mellangård och blev mor till bl.a. Anna Andersdotter (f. 12 maj 1809). Avled 27 maj 1811 på Vänoxa Mellangård i 'Hetsig feber', 44 år gammal (begr. 28 maj).",
       "notes": "Verifierad som mor vid dottern Annas dop 12/14 maj 1809 i Hitis Syntyneet (JK723, Kuva 111) samt indirekt i Hitis Rippikirja 1815–1825 (Kuva 28) där döttrarna står som styvdöttrar ('St. dr') till Anders Hindssons andra hustru.",
       "sources": [
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård)",
-        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård)"
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård)",
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795: från Bolax Södergård)",
+        "SSHY: Hitis Kuolleet 1807–1859 (JK723), Kuva 6 (död 27 maj, begr. 28 maj 1811 i hetsig feber, 44 år 11 mån)"
+      ],
+      "events": [
+        {
+          "date": "24 juni 1795",
+          "year": 1795,
+          "type": "Vigsel",
+          "title": "Vigsel i Hitis med Anders Hindsson",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "Bonddottern Anna Svensdotter från Bolax Södergård vigdes 24 juni 1795 med Anders Hindsson från Vänoxa Mellangård."
+        },
+        {
+          "date": "27 maj 1811",
+          "year": 1811,
+          "type": "Död",
+          "title": "Avlider i hetsig feber på Vänoxa Mellangård (44 år)",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Hustru Anna Svensdotter på Vänoxa Mellangård avled 27 maj och begravdes 28 maj 1811 av hetsig feber, 44 år och 11 månader gammal."
+        }
+      ]
+    },
+    {
+      "id": "mads-pedersen-kierkegaard-hals",
+      "name": "Mads Pedersen Kierkegaard (Hals Bye)",
+      "shortName": "Mads Kierkegaard",
+      "initials": "MK",
+      "gender": "M",
+      "birthYear": 1760,
+      "birthDate": "ca 1760",
+      "birthPlace": "Hals-trakten, Kær herred, Ålborg amt, Danmark",
+      "deathYear": 1800,
+      "deathDate": "ca 1798–1801",
+      "deathPlace": "Hals sogn, Kær herred, Ålborg amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "karen-larsdatter-hals"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-hals-1798-ingeborg.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på morfar Alfreds sida — nyupptäckt far till Ingeborg Madsdatter direkt i Hals originalkyrkbok! Trolovades 13 februari och vigdes 12 mars 1784 i Hals kirke ('Ærlige og Velagte unge Karl Mads Pedersen') med Karen Larsdatter, med svärfadern Lars Larsen som förlovare. I FT 1787 bodde familjen i Hals Bye, och 26 oktober 1798 föddes dottern Ingeborg ('Mads Pedersen Kierkegaard og H. Karen Lars Dr.'). Han dog ung före folkräkningen 1801 då Karen stod som änka.",
+      "notes": "Verifierad i Hals Enesteministerialbog (1768–1814): vigsel 12 mar 1784 (opslag 92/139, bild 97269415), dottern Ingeborgs dop 26/28 okt 1798 (opslag 44/139, bild 97269367) samt FT 1787 Hals Bye (Link-Lives 0-809290).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (vigsel 12 mar 1784, bild 97269415)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 44/139, nr 29 (Ingeborgs dop 26 okt 1798, bild 97269367)",
+        "Rigsarkivet FT 1787: Hals Bye, Kær herred, Ålborg amt (Link-Lives 0-809290)"
+      ],
+      "events": [
+        {
+          "date": "12 mars 1784",
+          "year": 1784,
+          "type": "Vigsel",
+          "title": "Vigsel i Hals kirke med Karen Larsdatter",
+          "placeId": "hals",
+          "place": "Hals sogn, Kær herred",
+          "description": "Trolovade 13 feb och vigda 12 mar 1784 i Hals kirke (med brudens far Lars Larsen som förlovare).",
+          "artifactId": "art-dk-hals-1784"
+        },
+        {
+          "date": "26 oktober 1798",
+          "year": 1798,
+          "type": "Dop",
+          "title": "Dottern Ingeborg föds i Hals",
+          "placeId": "hals",
+          "place": "Hals sogn, Kær herred",
+          "description": "Ingeborg född 26 okt, hemdöpt 28 okt och kyrkdöpt 25 nov 1798 som dotter till Mads Pedersen Kierkegaard och Karen Larsdatter.",
+          "artifactId": "art-dk-hals-1798-ingeborg"
+        }
+      ]
+    },
+    {
+      "id": "lars-larsen-hals-1715",
+      "name": "Lars Larsen (Hals Bye · f. ca 1715)",
+      "shortName": "Lars Larsen",
+      "initials": "LL",
+      "gender": "M",
+      "birthYear": 1715,
+      "birthDate": "ca 1715",
+      "birthPlace": "Hals-trakten, Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "efter 1787",
+      "deathPlace": "Hals sogn, Kær herred, Ålborg amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-hals-1784-vigsel.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 9 på morfar Alfreds sida — nyupptäckt tidig 1700-talsana i Hals vid Limfjordens mynning! Stod som förlovare ('Lars Larsen') vid dottern Karen Larsdatters vigsel med Mads Pedersen i Hals kirke 12 mars 1784, och bodde tre år senare som 72-årig åldring ('Madmoderens fader') i dotterns och mågens hushåll i Hals Bye i folkräkningen 1787.",
+      "notes": "Verifierad genom både FT 1787 Hals Bye (Link-Lives 0-809290: Lars Larsen, 72 år, 'Madmoderens fader') och Hals vigselbok 1784 (opslag 92/139).",
+      "sources": [
+        "Rigsarkivet FT 1787: Hals Bye, Kær herred, Ålborg amt (Link-Lives 0-809290: Lars Larsen, 72 år, 'Madmoderens fader')",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139 (förlovare vid vigseln 12 mar 1784, bild 97269415)"
+      ],
+      "events": [
+        {
+          "date": "12 mars 1784",
+          "year": 1784,
+          "type": "Vigsel",
+          "title": "Förlovare vid dottern Karens vigsel i Hals kirke",
+          "placeId": "hals",
+          "place": "Hals sogn, Kær herred",
+          "description": "Lars Larsen undertecknade som förlovare när dottern Karen Larsdatter vigdes med Mads Pedersen.",
+          "artifactId": "art-dk-hals-1784"
+        }
+      ]
+    },
+    {
+      "id": "niels-larsen-fjerritslev",
+      "name": "Niels Larsen / Lausen (Fjerritslev, Kollerup)",
+      "shortName": "Niels Larsen",
+      "initials": "NL",
+      "gender": "M",
+      "birthYear": 1742,
+      "birthDate": "ca 1741–1742",
+      "birthPlace": "Kollerup-trakten, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "efter 1802",
+      "deathPlace": "Fjerritslev, Kollerup sogn, Thisted amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maren-mortensdatter-fjerritslev"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonde i Fjerritslev Bye, Kollerup sogn (skriven 'Niels Lausen' i FT 1787 och 'Niels Larsen' i FT 1801 samt i Kollerups vigselbok 17 oktober 1802, där prästen uttryckligen anger honom som förlovare och 'hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' när dottern Kirsten Nielsdatter gifte sig med Jens Christensen).",
+      "notes": "100 % verifierad genom Kollerup vigselbok 17 okt 1802 (opslag 125/173, bild 91412718) samt FT 1787 (0-677565) och FT 1801 (1-762123) i Fjerritslev Bye.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173, nr 6 (17 okt 1802: 'hendes Fader Niels Larsen', bild 91412718)",
+        "Rigsarkivet FT 1787 (Link-Lives 0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup sogn"
+      ],
+      "events": [
+        {
+          "date": "17 oktober 1802",
+          "year": 1802,
+          "type": "Vigsel",
+          "title": "Förlovare vid dottern Kirstens trolovning i Kollerup",
+          "placeId": "fjerritslev",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Prästen i Kollerup antecknade 'hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' som förlovare för Kirsten Nielsdatter och Jens Christensen.",
+          "artifactId": "art-dk-kollerup-1802"
+        }
+      ]
+    },
+    {
+      "id": "maren-mortensdatter-fjerritslev",
+      "name": "Maren Mortensdatter (Fjerritslev, Kollerup)",
+      "shortName": "Maren Mortensdatter",
+      "initials": "MM",
+      "gender": "F",
+      "birthYear": 1742,
+      "birthDate": "ca 1741–1742",
+      "birthPlace": "Kollerup-trakten, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "efter 1801",
+      "deathPlace": "Fjerritslev, Kollerup sogn, Thisted amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "niels-larsen-fjerritslev"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds sida! Hustru till bonden Niels Larsen (Lausen) i Fjerritslev Bye, Kollerup sogn (belagd i både FT 1787 och FT 1801) och mor till Kirsten Nielsdatter (f. ca 1779, som 1802 gifte sig med Jens Christensen i Fjerritslev).",
+      "notes": "Verifierad genom FT 1787 (Link-Lives 0-677565) och FT 1801 (1-762123) tillsammans med maken Niels Larsen och dottern Kirsten i Fjerritslev Bye.",
+      "sources": [
+        "Rigsarkivet FT 1787 (Link-Lives 0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup sogn",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173 (1802)"
+      ],
+      "events": []
+    },
+    {
+      "id": "henrich-andersson-venoxa",
+      "name": "Henrich Andersson (Vänoxa Mellangård, Hitis)",
+      "shortName": "Henrich Andersson",
+      "initials": "HA",
+      "gender": "M",
+      "birthYear": 1732,
+      "birthDate": "2 mars 1732",
+      "birthPlace": "Vänoxa Mellangård, Hitis, Åbolands skärgård, Finland",
+      "deathYear": 1777,
+      "deathDate": "21 mars 1777",
+      "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
+      "fatherId": null,
+      "motherId": "lisa-ericsdotter-venoxa",
+      "spouses": [
+        "brita-andersdotter-venoxa"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-venoxa-1768-anders.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 9 på mormor Eiras sida — 100 % kyrkboksbelagd skärgårdsbonde på Vänoxa Mellangård i Hitis! Född 2 mars 1732 (son till Lisa Ericsdotter f. 1706), först gift med Anna Henricsdotter (d. 13 jan 1765) och därefter med Brita Andersdotter (f. 14 sep 1744), med vilken han fick sonen Anders Hindsson den 5 oktober 1768. Avled på Vänoxa Mellangård den 21 mars 1777, bara 45 år gammal.",
+      "notes": "Verifierad i Hitis Syntyneet 1768 (JK723, Kuva 182) samt Hitis Rippikirja 1761–1778 (JK721, Kuva 93, 186 & 287: f. 3/2 1732 [2 mars], d. 21/3 1777).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (5/7 okt 1768: Vänoxa Mellangård Bonden Henrich Andersson & Brita Andersdr)",
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Henrich Andersson f. 2/3 1732, d. 21/3 1777, Modr Lisa Ericsdr f. 21/8 1706)"
+      ],
+      "events": [
+        {
+          "date": "5 oktober 1768",
+          "year": 1768,
+          "type": "Dop",
+          "title": "Sonen Anders föds på Vänoxa Mellangård",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "'Wänoxa Mellangård Bonden Henrich Anderssons Barn Anders född den 5 [okt 1768]. Mod: Hustro Brita Andersdr.'",
+          "artifactId": "art-fi-venoxa-1768"
+        },
+        {
+          "date": "21 mars 1777",
+          "year": 1777,
+          "type": "Död",
+          "title": "Avlider på Vänoxa Mellangård (45 år)",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Avled 21 mars 1777 enligt Hitis husförhörslängd 1761–1778 (JK721 Kuva 287); änkan Brita Andersdotter gifte om sig med Anders Mattsson."
+        }
+      ]
+    },
+    {
+      "id": "brita-andersdotter-venoxa",
+      "name": "Brita Andersdotter (Vänoxa Mellangård, Hitis)",
+      "shortName": "Brita Andersdotter",
+      "initials": "BA",
+      "gender": "F",
+      "birthYear": 1744,
+      "birthDate": "14 september 1744",
+      "birthPlace": "Hitis skärgård, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "henrich-andersson-venoxa"
+      ],
+      "branch": "mm",
+      "summary": "Generation 9 på mormor Eiras sida! Född 14 september 1744, andra hustru till bonden Henrich Andersson på Vänoxa Mellangård i Hitis och mor till Anders Hindsson (f. 5 oktober 1768 på Vänoxa Mellangård). Efter makens död 1777 gifte hon om sig med Anders Mattsson (f. 7 dec 1754) som brukade gården vidare.",
+      "notes": "Verifierad i Hitis Syntyneet 1768 (JK723, Kuva 182) och Hitis Rippikirja 1761–1778 (JK721, Kuva 186 & 287: f. 14/9 1744).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (dop 5/7 okt 1768)",
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Brita Andersdr f. 14/9 1744)"
+      ],
+      "events": []
+    },
+    {
+      "id": "lisa-ericsdotter-venoxa",
+      "name": "Lisa Ericsdotter (Vänoxa Mellangård · f. 1706)",
+      "shortName": "Lisa Ericsdotter",
+      "initials": "LE",
+      "gender": "F",
+      "birthYear": 1706,
+      "birthDate": "21 augusti 1706",
+      "birthPlace": "Hitis skärgård, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida — nyupptäckt anmoder född under stora nordiska kriget (21 augusti 1706)! I Hitis husförhörslängd 1761–1778 för Vänoxa Mellangård står hon inskriven hos sin son bonden Henrich Andersson (f. 1732) som 'Modr Lisa Ericsdr, född 21/8 1706'.",
+      "notes": "Direkt verifierad i Hitis Rippikirja 1761–1778 (JK721, Kuva 186, Vänoxa Mellangård). Hennes make hette Anders (utifrån sonens patronymikon Andersson).",
+      "sources": [
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 (Vänoxa Mellangård: Modr Lisa Ericsdr f. 21/8 1706)"
+      ],
+      "events": []
+    },
+    {
+      "id": "matts-larsson-hitis",
+      "name": "Matts Larsson (Hitis Nybondas · f. 1729)",
+      "shortName": "Matts Larsson",
+      "initials": "ML",
+      "gender": "M",
+      "birthYear": 1729,
+      "birthDate": "25 februari 1729",
+      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maria-andersdotter-hitis"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-hitis-1753-henrik.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 9 på mormor Eiras sida — 100 % kyrkboksbelagd skärgårdsbonde på Hitis Nybondas! Född 25 februari 1729, gift med den tio år äldre Maria Andersdotter (f. 8 jan 1719) och far till Henrik Mattsson (född 5 april och döpt 8 april 1753 på Hitis Nybondas).",
+      "notes": "Dubbelt verifierad i Hitis Syntyneet 1753 (JK723, Kuva 163: 'Hitis Matts Larssons son Henricus') och Hitis Rippikirja 1761–1778 (JK721, Kuva 8, Hitis Nybondas: Matts Larsson f. 25/2 1729).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 (5/8 apr 1753: Hitis Matts Larsson & Maria Andersdotter)",
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas 1761–1766: Matts Larsson f. 25/2 1729)"
+      ],
+      "events": [
+        {
+          "date": "5 april 1753",
+          "year": 1753,
+          "type": "Dop",
+          "title": "Sonen Henrik (Henricus) föds på Hitis Nybondas",
+          "placeId": "hitis",
+          "place": "Hitis Nybondas, Hitis",
+          "description": "'Den 8 Aprilis [1753]: Hitis Matts Larssons son Henricus född d. 5. Mod: Maria Andersdr.'",
+          "artifactId": "art-fi-hitis-1753"
+        }
+      ]
+    },
+    {
+      "id": "maria-andersdotter-hitis",
+      "name": "Maria Andersdotter (Hitis Nybondas · f. 1719)",
+      "shortName": "Maria Andersdotter",
+      "initials": "MA",
+      "gender": "F",
+      "birthYear": 1719,
+      "birthDate": "8 januari 1719",
+      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "matts-larsson-hitis"
+      ],
+      "branch": "mm",
+      "summary": "Generation 9 på mormor Eiras sida! Född 8 januari 1719 (under stora ofreden!), gift med bonden Matts Larsson (f. 1729) på Hitis Nybondas och mor till Henrik Mattsson (född 5 april 1753 i Hitis).",
+      "notes": "Verifierad i både Hitis Syntyneet 1753 (JK723, Kuva 163) och Hitis Rippikirja 1761–1778 (JK721, Kuva 8: f. 8/1 1719).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 (5/8 apr 1753)",
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas: Maria Andersdotter f. 8/1 1719)"
       ],
       "events": []
     }
@@ -15320,12 +15840,20 @@ window.FAMILY_DATA_DEFAULT = {
         "nils-henriksson-bolax",
         "kirstin-bolax",
         "anders-hindsson-venoxa",
-        "anna-svensdotter-venoxa"
+        "anna-svensdotter-venoxa",
+        "henrich-andersson-venoxa",
+        "brita-andersdotter-venoxa",
+        "lisa-ericsdotter-venoxa",
+        "matts-larsson-hitis",
+        "maria-andersdotter-hitis"
       ],
       "artifactIds": [
         "art-hitis-kyrka",
         "art-eva-dop-1839",
-        "art-fi-venoxa-1809"
+        "art-fi-venoxa-1809",
+        "art-fi-venoxa-1768",
+        "art-fi-hitis-1753",
+        "art-fi-hitis-1804"
       ]
     },
     {
@@ -15341,7 +15869,9 @@ window.FAMILY_DATA_DEFAULT = {
         "abraham-martensson-wallmo",
         "brita-mattsdotter-wallmo"
       ],
-      "artifactIds": []
+      "artifactIds": [
+        "art-fi-nagu-1779"
+      ]
     },
     {
       "id": "dalsbruk",
@@ -15399,14 +15929,18 @@ window.FAMILY_DATA_DEFAULT = {
         "jeppe-iversen-kettrup",
         "inger-nielsdatter-kettrup",
         "niels-jepsen-graver",
-        "maren-poulsdatter-kettrup"
+        "maren-poulsdatter-kettrup",
+        "niels-larsen-fjerritslev",
+        "maren-mortensdatter-fjerritslev"
       ],
       "artifactIds": [
         "art-kollerup-kirke",
         "art-dk-ft1850-fjerritslev",
         "art-dk-ft1787-kettrup",
         "art-dk-kettrup-1740",
-        "art-dk-kettrup-1769"
+        "art-dk-kettrup-1769",
+        "art-dk-kollerup-1802",
+        "art-dk-kollerup-1813"
       ]
     },
     {
@@ -15490,13 +16024,18 @@ window.FAMILY_DATA_DEFAULT = {
         "jens-jensen-blok",
         "marie-jensdatter-horsens",
         "jens-jensen-horsens-1733",
-        "birthe-andersdatter-horsens-1733"
+        "birthe-andersdatter-horsens-1733",
+        "mads-pedersen-kierkegaard-hals",
+        "lars-larsen-hals-1715"
       ],
       "artifactIds": [
         "art-hals-kirke",
         "art-dk-ft1801-hals",
         "art-dk-ft1787-kinderup",
-        "art-dk-horsens-1794"
+        "art-dk-horsens-1794",
+        "art-dk-hals-1798-ingeborg",
+        "art-dk-hals-1784",
+        "art-dk-hals-1798-anders"
       ]
     },
     {
@@ -20411,6 +20950,348 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "DRAGSFJÄRDS DÖDBOK 1809 (JK626, Kuva 198) — AUGUSTI N:O 33\n\nDöd: 14, Beg: 18 [Augusti 1809].\nBjörkboda Nybondas gl. B:n Matts Frisk, af Lungsot. Ålder: 68 år, 11 mån., 25 dag.\n\nKälla: SSHY, Dragsfjärd JK626, Kuva 198.",
         "notes": "Autentiskt 1809-originalscan från SSHY (Public domain)."
       }
+    },
+    {
+      "id": "art-dk-hals-1798-ingeborg",
+      "title": "Originalscan · Ingeborg Madsdatters dop i Hals (26 okt 1798)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "26 & 28 oktober 1798",
+      "year": 1798,
+      "imageUrl": "assets/images/dk-hals-1798-ingeborg.jpg",
+      "archiveRef": "Hals Sogn (Ålborg Amt) Enesteministerialbog 1768–1814, opslag 44/139, nr 29 · Bild 97269367",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24042633#720881,97269367",
+      "summary": "Längst ner på högersidan (nr 29) i Hals originalkyrkbok 1798: 'Mads Pedersen Kierkegaard og H. Karen Lars Dr. — Ingeborg — f. d. 26 Oct. d. 28 d. daab publ. 25 S. e. Trin.' — dopnotisen som avslöjade Ingeborgs tidigare okände far Mads Pedersen Kierkegaard!",
+      "peopleIds": [
+        "ingeborg-madsdatter-hals",
+        "mads-pedersen-kierkegaard-hals",
+        "karen-larsdatter-hals"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-hals-1784",
+        "art-dk-hals-1798-anders"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 29 · 26 okt 1798 · Ingeborg (Mads Pedersen Kierkegaard & Karen Larsdatter)",
+          "x": 0.45,
+          "y": 0.82,
+          "zoom": 2.3,
+          "note": "'29 | Mads Pedersen Kierkegaard og H. Karen Lars Dr. | Ingeborg | f. d. 26 Oct. 1798'."
+        }
+      ],
+      "parsedText": {
+        "sv": "HALS SOGN (KÆR HERRED) DOPBOK 1798 — NR 29\n\nMads Pedersen Kierkegaard og H. Karen Lars Dr.: Ingeborg, född 26 okt, hemdöpt 28 okt, kyrkdöpt 25 S. e. Trin. (25 nov) 1798.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 44/139, bild 97269367).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-hals-1784",
+      "title": "Originalscan · Vigselnotisen Mads Pedersen & Karen Larsdatter i Hals (1784)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "13 februari & 12 mars 1784",
+      "year": 1784,
+      "imageUrl": "assets/images/dk-hals-1784-vigsel.jpg",
+      "archiveRef": "Hals Sogn (Ålborg Amt) Enesteministerialbog 1768–1814, opslag 92/139, 1784 nr 1 · Bild 97269415",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24042633#720881,97269415",
+      "summary": "Vigseln i Hals kirke 1784 (nr 1): 'Ærlige og Velagte unge Karl Mads Pedersen samt Ærlige og Gudfrygtige Pige Karen Larsdatter af Hals' — trolovade 13 februari, vigda 12 mars 1784, med Karens far Lars Larsen (f. ca 1715) som förlovare!",
+      "peopleIds": [
+        "mads-pedersen-kierkegaard-hals",
+        "karen-larsdatter-hals",
+        "lars-larsen-hals-1715"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-hals-1798-ingeborg",
+        "art-dk-ft1801-hals"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1784 Nr 1 · 13 feb / 12 mar · Mads Pedersen & Karen Larsdatter (förlovare Lars Larsen)",
+          "x": 0.45,
+          "y": 0.36,
+          "zoom": 2.3,
+          "note": "'1784 Nr 1: Mads Pedersen samt Karen Larsdatter af Hals — trolovet 13 Febr, viet 12 Martii — forlovere: Lars Larsen, Per Jensen'."
+        }
+      ],
+      "parsedText": {
+        "sv": "HALS SOGN VIGSELBOK 1784 — NR 1\n\nÆrlige og Velagte unge Karl Mads Pedersen samt Ærlige og Gudfrygtige Pige Karen Larsdatter af Hals.\nFörlovare: Lars Larsen (brudens far, f. ca 1715) och Per Jensen.\nTrolovade 13 februari, vigda 12 mars 1784.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 92/139, bild 97269415).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-hals-1798-anders",
+      "title": "Originalscan · Anders Espensens dop i Hals (Søndre Skovhuus, 24 maj 1798)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "24 & 28 maj 1798",
+      "year": 1798,
+      "imageUrl": "assets/images/dk-hals-1798-anders.jpg",
+      "archiveRef": "Hals Sogn (Ålborg Amt) Enesteministerialbog 1768–1814, opslag 43/139, nr 11 · Bild 97269366",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24042633#720881,97269366",
+      "summary": "Samma år som sin blivande hustru Ingeborg föddes skogvaktarsonen Anders Espensen på Søndre Skovhuus i Hals! Post nr 11 (1798): 'Espen Pedersen og Kiersten Jens D. af Sønd. Skovhuus — Anders — f. d. 24de Maji, d. 28de daab publ.'",
+      "peopleIds": [
+        "anders-espensen-hals",
+        "espen-pedersen-hals",
+        "kiersten-jensdatter-hals"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-ft1801-hals",
+        "art-dk-hals-1798-ingeborg"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 11 · 24 maj 1798 · Anders (Espen Pedersen & Kiersten Jensdatter af Sønd. Skovhuus)",
+          "x": 0.45,
+          "y": 0.78,
+          "zoom": 2.3,
+          "note": "'11 | Espen Pedersen og Kiersten Jens D. af Sønd. Skovhuus | Anders | f. d. 24de Maji 1798'."
+        }
+      ],
+      "parsedText": {
+        "sv": "HALS SOGN DOPBOK 1798 — NR 11\n\nEspen Pedersen og Kiersten Jens D. af Sønd. Skovhuus: Anders, född 24 maj, kyrkdöpt 28 maj 1798.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 43/139, bild 97269366).",
+        "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1802",
+      "title": "Originalscan · Trolovningen i Kollerup 1802 (med fadern Niels Larsen)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "17 oktober 1802",
+      "year": 1802,
+      "imageUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
+      "archiveRef": "Kollerup Sogn (Thisted Amt) Enesteministerialbog 1772–1828, opslag 125/173, nr 6 · Bild 91412718",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393562#582908,91412718",
+      "summary": "Mitt på vänstersidan (nr 6) i Kollerups kyrkbok 1802: 'Den 17 October 1802 anmeldte sig til Ægteskab Ungkarl Jens Christensen og Pigen Kirsten Nielsdatter begge af Fierritzlev Bye... hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' — originalbeviset för Kirstens far Niels Larsen!",
+      "peopleIds": [
+        "jens-christensen-kollerup",
+        "kirsten-nielsdatter-kollerup",
+        "niels-larsen-fjerritslev"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-kollerup-1813",
+        "art-dk-ft1850-fjerritslev"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 6 · 17 okt 1802 · Jens Christensen & Kirsten Nielsdatter ('hendes Fader Niels Larsen')",
+          "x": 0.45,
+          "y": 0.47,
+          "zoom": 2.3,
+          "note": "'6/ Den 17 October 1802: Ungkarl Jens Christensen og Pigen Kirsten Nielsdatter... hendes Fader Niels Larsen begge af Fierritzlev Bye'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN VIGSELBOK 1802 — NR 6\n\nDen 17 October 1802 anmeldte sig til Ægteskab Ungkarl Jens Christensen og Pigen Kirsten Nielsdatter begge af Fierritzlev Bye. Som forlovere mødte paa karlens vegne Christen Nielsen og paa pigens vegne hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 125/173, bild 91412718).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1813",
+      "title": "Originalscan · Ane Jensdatters dop i Fjerritslev, Kollerup (20 jul 1813)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "20 juli & 15 augusti 1813",
+      "year": 1813,
+      "imageUrl": "assets/images/dk-kollerup-1813-ane.jpg",
+      "archiveRef": "Kollerup Sogn (Thisted Amt) Enesteministerialbog 1772–1828, opslag 82/173, nr 7 · Bild 91412675",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393562#582908,91412675",
+      "summary": "Längst ner på vänstersidan (nr 7, 'Ane i Fierritzlev'): 'd. 20de Julii 1813 lod Gaardmand Jens Christensen og Hustrue Kirsten Nielsdatter deres Datter hjemmedøbe og kald. Ane — hendes Daab blev publicert d. 15de August'.",
+      "peopleIds": [
+        "ane-jensdatter-kollerup",
+        "jens-christensen-kollerup",
+        "kirsten-nielsdatter-kollerup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-kollerup-1802",
+        "art-dk-ft1850-fjerritslev"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 7 · 20 juli 1813 · Ane i Fierritzlev (Jens Christensen & Kirsten Nielsdatter)",
+          "x": 0.45,
+          "y": 0.87,
+          "zoom": 2.3,
+          "note": "'7. Ane i Fierritzlev: d. 20de Julii 1813 lod Gaardmand Jens Christensen og Hustrue Kirsten Nielsdatter deres Datter hjemmedøbe og kald. Ane'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN DOPBOK 1813 — NR 7\n\nAne i Fierritzlev: d. 20de Julii 1813 lod Gaardmand Jens Christensen og Hustrue Kirsten Nielsdatter deres Datter hjemmedøbe og kald. Ane. Hendes Daab blev publicert d. 15de August.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 82/173, bild 91412675).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-venoxa-1768",
+      "title": "Originalscan · Anders Hindssons dop på Vänoxa Mellangård (5 okt 1768)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "5 & 7 oktober 1768",
+      "year": 1768,
+      "imageUrl": "assets/images/fi-venoxa-1768-anders.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/182.htm",
+      "summary": "Längst ner i högerkolumnen under 'Barn Christnade År 1768' i Hitis födelsebok: 'den 7 [okt]: Wänoxa Mellangård Bonden Henrich Anderssons Barn Anders född den 5. Mod: Hustro Brita Andersdr.' — som både rättade Anders Hindssons födelsedatum och öppnade två nya generationer på Vänoxa (ända ner till Lisa Ericsdotter f. 1706)!",
+      "peopleIds": [
+        "anders-hindsson-venoxa",
+        "henrich-andersson-venoxa",
+        "brita-andersdotter-venoxa"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-venoxa-1809",
+        "art-fi-hitis-1753"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "5/7 okt 1768 · Vänoxa Mellangård · Anders (Henrich Andersson & Brita Andersdr)",
+          "x": 0.72,
+          "y": 0.87,
+          "zoom": 2.4,
+          "note": "'den 7 [Okt 1768]: Wänoxa Mellangård Bonden Henrich Anderssons Barn Anders född den 5. Mod: Hustro Brita Andersdr.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1768 (JK723, Kuva 182)\n\nOctobris den 7 [1768]: Wänoxa Mellangård Bonden Henrich Anderssons Barn Anders född den 5. Mod: Hustro Brita Andersdr.\nTestes: Bonde Son Matts Mattsson med sin Hustro Maria Ericsdr ifrån Wänoxa Östergd och Bonde Son Matts Ericson med sin Hust. Anna Andersdr från Hitis Backa.\n\nKälla: SSHY, Hitis JK723, Kuva 182.",
+        "notes": "Autentiskt 1768-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1753",
+      "title": "Originalscan · Henrik Mattssons dop på Hitis Nybondas (5 apr 1753)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "5 & 8 april 1753",
+      "year": 1753,
+      "imageUrl": "assets/images/fi-hitis-1753-henrik.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/163.htm",
+      "summary": "273 år gammal dopnotis ur Hitis födelsebok 1753 (högerkolumnen under 'År 1753, Den 8 Aprilis'): 'Hitis Matts Larssons son Henricus född d. 5. Mod: Maria Andersdr.' — som bevisar föräldrarna på Hitis Nybondas (Matts Larsson f. 1729 & Maria Andersdotter f. 1719)!",
+      "peopleIds": [
+        "henrik-mattsson-hitis",
+        "matts-larsson-hitis",
+        "maria-andersdotter-hitis"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1804",
+        "art-fi-venoxa-1768"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "5/8 april 1753 · Hitis · Henricus (Matts Larsson & Maria Andersdotter)",
+          "x": 0.72,
+          "y": 0.65,
+          "zoom": 2.4,
+          "note": "'Den 8 Aprilis [1753]: Hitis Matts Larssons son Henricus född d. 5. Mod: Maria Andersdr.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1753 (JK723, Kuva 163)\n\nÅr 1753, Den 8 Aprilis:\nHitis Matts Larssons son Henricus född d. 5. Mod: Maria Andersdr.\n\nKälla: SSHY, Hitis JK723, Kuva 163.",
+        "notes": "Autentiskt 1753-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1804",
+      "title": "Originalscan · Isak Henriksson Fagerströms dop på Hitis Nybondas (1804)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "19 & 23 december 1804",
+      "year": 1804,
+      "imageUrl": "assets/images/fi-hitis-1804-isak.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1788–1833 (JK723), Kuva 90 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1788-1833_jk723/90.htm",
+      "summary": "Översta posten under 'Hitis' i dopboken för december 1804: 'Nybondas d. 19. Decembr. föddes Bonden Hindrich Mattssons och des Hust. Anna [i HFL/vigselboken Caisa/Carin] Gabrielsd:rs Barn Isac döpt d. 23 derpå följande' — ursprunget till skärgårdssläkten Fagerström!",
+      "peopleIds": [
+        "isak-fagerstrom",
+        "henrik-mattsson-hitis",
+        "anna-gabrielsdotter-hitis"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1753",
+        "art-hitis-skargard"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "19/23 dec 1804 · Hitis Nybondas · Isac (Hindrich Mattsson & Caisa/Anna Gabrielsdr)",
+          "x": 0.5,
+          "y": 0.34,
+          "zoom": 2.3,
+          "note": "'Hitis Nybondas d. 19. Decembr. föddes Bonden Hindrich Mattssons och des Hust. Anna Gabrielsd:rs Barn Isac döpt d. 23'."
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1804 (JK723, Kuva 90)\n\nHitis Nybondas: d. 19. Decembr. föddes Bonden Hindrich Mattssons och des Hust. Anna [Caisa/Carin] Gabrielsd:rs Barn Isac döpt d. 23 derpå följande.\nTestes: Bond. Anders Jacobsson och des Hust. Caissa Andersdr från Hitis Klåckars, Bond. Hindrich Isacsson och des Hust. Maria Hindrichsdr från Hitis Skeppars.\n\nKälla: SSHY, Hitis JK723, Kuva 90.",
+        "notes": "Autentiskt 1804-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-nagu-1779",
+      "title": "Originalscan · Abraham Abrahamssons dop i Wallmo, Nagu (21 okt 1779)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "21 & 24 oktober 1779",
+      "year": 1779,
+      "imageUrl": "assets/images/fi-nagu-1779-abraham.jpg",
+      "archiveRef": "Nagu (Nauvo) Syntyneet-vihityt 1700–1800 (JK529), Kuva 297, nr 65 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/nauvo/syntyneet-vihityt_1700-1800_jk529/297.htm",
+      "summary": "Längst ner på vänstersidan (nr 65) i Nagu födelsebok 1779: '21/24 Octob. | Torpparen Abraham Mårtensson, H:o Brita Mattsdr | Abraham | Walmo' — med självaste kyrkoherden Herr Abraham Mjödh, mademoiselle Magdalena Gottskalk och klockaren Fredrik Bergman som dopvittnen!",
+      "peopleIds": [
+        "abraham-abrahamsson-nagu",
+        "abraham-martensson-wallmo",
+        "brita-mattsdotter-wallmo"
+      ],
+      "placeId": "nagu",
+      "compareWith": [
+        "art-fi-bjorkboda-1743",
+        "art-fi-hitis-1804"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 65 · 21/24 okt 1779 · Walmo · Abraham (kyrkoherde Abraham Mjödh som fadder!)",
+          "x": 0.5,
+          "y": 0.84,
+          "zoom": 2.3,
+          "note": "'65. 21/24 Octob. Torpparen Abraham Mårtensson, H:o Brita Mattsdr — Abraham — Walmo — Test. Kyrkioherd: H:r Abrah: Mjödh, Mademois. Magdel: Gottskalk, Klock: Friedric Bergman'."
+        }
+      ],
+      "parsedText": {
+        "sv": "NAGU (NAUVO) FÖDELSEBOK 1779 (JK529, Kuva 297) — NR 65\n\n21/24 Octob. 1779 (Walmo): Torpparen Abraham Mårtensson, H:o Brita Mattsdr — barn: Abraham.\nTestes: Kyrkioherd: H:r Abrah: Mjödh, Mademois. Magdel: Gottskalk, Klock: Friedric Bergman...\n\nKälla: SSHY, Nagu JK529, Kuva 297.",
+        "notes": "Autentiskt 1779-originalscan från Nagu på SSHY (Public domain)."
+      }
     }
   ],
   "stories": [
@@ -20867,6 +21748,22 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "document"
     },
     {
+      "id": "story-1779-wallmo-kyrkoherde",
+      "yearLabel": "1779",
+      "year": 1779,
+      "title": "Kyrkoherdens fadderskap i Wallmo, Nagu",
+      "text": "När torparparet Abraham Mårtensson och Brita Mattsdotter fick sonen Abraham i Wallmo i Nagu skärgård den 21 oktober 1779 dök oväntat förnäma namn upp i dopboken: bland faddrarna stod självaste kyrkoherden Herr Abraham Mjödh, mademoiselle Magdalena Gottskalk och socknens klockare Fredrik Bergman! Sonen Abraham kom senare att gifta sig in i den urgamla 1500-talsgården Tynglax Westergård i Dragsfjärd.",
+      "peopleIds": [
+        "abraham-abrahamsson-nagu",
+        "abraham-martensson-wallmo",
+        "brita-mattsdotter-wallmo"
+      ],
+      "placeId": "nagu",
+      "branch": "mm",
+      "artifactId": "art-fi-nagu-1779",
+      "icon": "document"
+    },
+    {
       "id": "story-1781-kunglig-dispens",
       "yearLabel": "1781",
       "year": 1781,
@@ -21209,7 +22106,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare!"
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719)."
         },
         {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
@@ -21244,7 +22141,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         },
         {
-          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. Därmed är samtliga sjuttio danska anor i trädet nu 100 % kyrkboks- eller folkräkningsbelagda!"
+          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. I Hals vid Limfjorden avslöjade originalkyrkböckerna dessutom [[ingeborg-madsdatter-hals|Ingeborg Madsdatters]] far [[mads-pedersen-kierkegaard-hals|Mads Pedersen Kierkegaard]] och morfar [[lars-larsen-hals-1715|Lars Larsen]] (f. ca 1715), medan Kollerups vigselbok 1802 bevisade [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatters]] föräldrar [[niels-larsen-fjerritslev|Niels Larsen]] och [[maren-mortensdatter-fjerritslev|Maren Mortensdatter]] i Fjerritslev. Därmed är samtliga sjuttiofyra danska anor i trädet nu 100 % kyrkboks- eller folkräkningsbelagda!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
