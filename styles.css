@@ -704,6 +704,11 @@ body.drawer-open .tree-legend {
   color: #2E4D66;
 }
 
+.badge-strong {
+  background: rgba(78, 110, 70, 0.13);
+  color: #34522D;
+}
+
 .badge-lead {
   background: rgba(59, 84, 80, 0.13);
   color: var(--accent-teal);
@@ -2527,8 +2532,9 @@ body.drawer-open .tree-legend {
 
 .timeline-branch-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px 8px;
   margin-bottom: 6px;
 }
 

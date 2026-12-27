@@ -93,6 +93,10 @@
               })
               .join("");
 
+            const certBadgeHtml = s.certaintyLabel
+              ? `<span class="badge badge-${s.certainty || "probable"}">${s.certaintyLabel}</span>`
+              : "";
+
             return `<article class="timeline-row">
               <div class="timeline-year">${s.yearLabel || s.year}</div>
               <div class="timeline-dot-col"><span class="timeline-dot" style="background:${dotColor};border-color:${dotColor}"></span></div>
@@ -100,7 +104,7 @@
                 ${mediaInner}
               </button>
               <div class="timeline-content">
-                <div class="timeline-branch-header">${badgesHtml}</div>
+                <div class="timeline-branch-header">${badgesHtml}${certBadgeHtml}</div>
                 <h3>${s.title}</h3>
                 <p>${s.text}</p>
                 <div class="timeline-chips">

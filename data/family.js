@@ -11165,7 +11165,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0800",
       yearLabel: "800",
       year: 800,
-      title: "Kejsar Karl den store i Rom (mycket trolig linje · Gen 40)",
+      certainty: "probable",
+      certaintyLabel: "Trolig huvudväg · Gen 40",
+      title: "Kejsar Karl den store kröns i Rom",
       text: "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Nu finns en mycket trolig väg dit utan Everstein: via Bolesław III, Judit av Böhmen, Judit av Schweinfurt, Gerberga, greve Heribert och grevarna av Vermandois (plus fyra alternativa sidovägar — även om ingen enskild väg är helt oomtvistad).",
       peopleIds: ["karl-den-store", "pippin-av-italien", "heribert-i-vermandois", "gerberga-av-gleiberg", "judit-av-bohmen"],
       artifactId: "art-karl-den-store",
@@ -11175,6 +11177,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0880",
       yearLabel: "ca 883–921",
       year: 883,
+      certainty: "strong",
+      certaintyLabel: "Anfäder · ca 90 %",
       title: "Bořivoj I & Heliga Ludmila grundar kristna Böhmen",
       text: "Hertig Bořivoj I — Böhmens förste historiske härskare — och hans hustru Heliga Ludmila (Tjeckiens skyddshelgon) döps av slavaposteln Methodios och grundar Pragborgen. Via deras barnbarnsbarn Dobrawa (Polens kristnande 966) och Valdemar Sejr är de dina anfäder 37 generationer bakåt!",
       peopleIds: ["borivoj-i-bohmen", "heliga-ludmila", "vratislav-i-bohmen", "dobrawa-av-bohmen"],
@@ -11185,6 +11189,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0962",
       yearLabel: "962–972",
       year: 962,
+      certainty: "strong",
+      certaintyLabel: "Anfäder · ca 90 %",
       title: "Kejsar Otto den store & Theophanu av Bysans",
       text: "År 962 kröns Henrik Fågelfängarens son Otto I den store till tysk-romersk kejsare i Rom, och 972 gifter sig hans son kejsar Otto II med den bysantinska prinsessan Theophanu från Konstantinopel. Via dottern Matilda och Polens drottning Richeza av Lothringen knyts ditt träd till både Tysk-romerska riket och Bysans!",
       peopleIds: ["kejsar-otto-i", "adelheid-av-burgund", "kejsar-otto-ii", "theophanu-av-bysans", "richeza-av-lothringen"],
@@ -11195,7 +11201,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0965",
       yearLabel: "965",
       year: 965,
-      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (~97 % via Valdemar Sejr)",
+      certainty: "strong",
+      certaintyLabel: "Anfäder · ca 97 %",
+      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand",
       text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (~97 %) hela vägen ner till Kerstin Dufva på Tjörn.",
       peopleIds: ["gorm-den-gamle", "harald-blatand", "sven-tveskagg", "valdemar-i-danmark", "valdemar-ii-sejr", "hertig-knud-valdemarsen"],
       artifactId: "art-jelling-runesten",
@@ -11205,7 +11213,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0988",
       yearLabel: "988",
       year: 988,
-      title: "Vladimir den store kristnar Kievriket (988)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 90 %",
+      title: "Vladimir den store kristnar Kievriket",
       text: "Storfurst Vladimir I den store — son till krigarfursten Svjatoslav I och sonson till Igor och Heliga Olga av Kiev — låter döpa sig och kristna hela Kievriket år 988. Hans son Jaroslav den vise gifter sig med svenska prinsessan Ingegerd Olofsdotter.",
       peopleIds: ["vladimir-den-store", "svjatoslav-i-kiev", "igor-av-kiev", "olga-av-kiev"],
       artifactId: "art-vladimir-den-store",
@@ -11215,7 +11225,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-995",
       yearLabel: "ca 995",
       year: 995,
-      title: "Sveriges första mynt i Sigtuna (anfader ~90 % via Valdemar Sejr)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 90 %",
+      title: "Sveriges första mynt i Sigtuna",
       text: "Kung Olof Skötkonung låter prägla Sveriges allra första silvermynt i Sigtuna. Hans dotter Ingegerd gifter sig 1019 med Jaroslav den vise i Kievriket — som via Vsevolod I, Vladimir Monomach, Mstislav I och Ingeborg av Kiev ger en väl underbyggd linje (anfader, ca 90 %) upp till kung Valdemar I den store och Valdemar II Sejr.",
       peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter"],
       artifactId: "art-olof-skotkonung-mynt",
@@ -11225,7 +11237,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1019",
       yearLabel: "1019",
       year: 1019,
-      title: "Svenska prinsessan på Kievs tron (anfader ~90 % via Valdemar Sejr)",
+      certainty: "strong",
+      certaintyLabel: "Anfäder · ca 90 %",
+      title: "Svenska prinsessan på Kievs tron",
       text: "Ingegerd Olofsdotter seglar österut och gifter sig med storfursten Jaroslav den vise i Novgorod och Kiev. Hon vördas än idag som S:ta Anna och blev via sonen Vsevolod I, Vladimir Monomach och Mstislav I anmoder till Ingeborg av Kiev och kung Valdemar I den store.",
       peopleIds: ["ingegerd-olofsdotter", "jaroslav-den-vise", "izjaslav-i-kiev"],
       artifactId: "art-jaroslav-ingegerd-fresk",
@@ -11235,7 +11249,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1025",
       yearLabel: "1025",
       year: 1025,
-      title: "Polens förste krönte kung (anfader ~90 % via Valdemar Sejr)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 90–95 %",
+      title: "Polens förste krönte kung",
       text: "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper en väl underbyggd linje (anfader, ca 90–95 %) direkt in i Valdemar II Sejrs danska kungahus — helt oberoende av den hypotetiska Everstein-vägen!",
       peopleIds: ["boleslaw-i-polen", "boleslaw-iii-polen", "richeza-av-polen-drottning", "sofia-av-minsk"],
       artifactId: "art-boleslaw-i",
@@ -11245,7 +11261,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1066",
       yearLabel: "1066",
       year: 1066,
-      title: "Slaget vid Hastings: Kung Harald Godwinson (anfader ~90 %)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 90 %",
+      title: "Slaget vid Hastings: Kung Harald Godwinson",
       text: "Den 14 oktober 1066 stupar Englands siste anglosaxiske kung Harald Godwinson mot Vilhelm Erövraren vid Hastings — förevigat på Bayeux-tapeten. Hans dotter Gytha av Wessex flyr till Skandinavien, gifter sig med Vladimir Monomach av Kiev och blir via Mstislav I (gift med svenske kung Inge den äldres dotter Kristina) och Ingeborg av Kiev morfars mor till kung Valdemar I den store.",
       peopleIds: ["harald-godwinson", "gytha-av-wessex", "mstislav-i-av-kiev", "inge-den-aldre", "ingeborg-av-kiev"],
       artifactId: "art-bayeux-harald-1066",
@@ -11255,7 +11273,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1077",
       yearLabel: "1077",
       year: 1077,
-      title: "Kejsar Henrik IV:s Canossavandring (hypotetisk linje)",
+      certainty: "hypothetical",
+      certaintyLabel: "Obevisat spår (Everstein)",
+      title: "Kejsar Henrik IV:s Canossavandring",
       text: "I januari 1077 knäböjer tysk-romerske kejsaren Henrik IV i snön utanför borgen Canossa i Italien. Hans dotter Agnes gifte sig med Österrikes skyddshelgon Sankt Leopold III — morföräldrar till Richeza av Polen.",
       peopleIds: ["kejsar-henrik-iv", "agnes-av-waiblingen", "leopold-iii-osterrike", "agnes-av-babenberg"],
       artifactId: "art-henrik-iv-canossa",
@@ -11265,7 +11285,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1167",
       yearLabel: "ca 1167",
       year: 1167,
-      title: "Från Spaniens tron till grevskapet Everstein (hypotetisk linje)",
+      certainty: "hypothetical",
+      certaintyLabel: "Obevisat spår (Everstein)",
+      title: "Från Spaniens tron till grevskapet Everstein",
       text: "Prinsessan Richeza av Polen — först drottning av León och Kastilien, därefter grevinna av Provence — gifter sig omkring 1167 med greve Albrecht II/III av Everstein i Niedersachsen. Hennes sonsons son Albrecht \"der Däne\" tar senare ätten vidare till Danmark.",
       peopleIds: ["richeza-av-polen", "albrecht-ii-everstein", "albrecht-vi-everstein"],
       artifactId: "art-wladyslaw-ii",
@@ -11275,6 +11297,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1319",
       yearLabel: "1319",
       year: 1319,
+      certainty: "hypothetical",
+      certaintyLabel: "Obevisat spår (Everstein)",
       title: "Riksmarsken intar Hammershus på Bornholm",
       text: "Den danske riksmarsken Ludvig Albertsen von Eberstein erövrar klippfästningen Hammershus 1319 och får senare både Skåne och Blekinge i pant. Via hans sondotter (N.N. Eberstein) kopplas den tyska greveätten samman med själländska Grubbe, Basse, Godov och Ulfeldt.",
       peopleIds: ["ludvig-albertsen-eberstein", "peder-ludvigsen-eberstein", "nn-pedersdatter-eberstein"],
@@ -11285,7 +11309,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1102",
       yearLabel: "ca 1102–1161",
       year: 1102,
-      title: "Skjalm Hvide & Sorø Klosterkirke (~90 % anfader)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 90 %",
+      title: "Skjalm Hvide & Sorø Klosterkirke",
       text: "Själlands mäktigaste hövding Skjalm Hvide (fosterfar till Sankt Knud Lavard) blir stamfar för Danmarks största medeltida stormannaätt. Hans söner (bl.a. din anfader Ebbe Skjalmsen) grundar Sorø kloster, och via Sune Ebbesen, Ebbe Sunesen, Cecilie och skånske gældkern Jon Jonsen Litle (d. 1307) löper linjen direkt in i ätten Galen.",
       peopleIds: ["skjalm-hvide", "ebbe-skjalmsen-hvide", "sune-ebbesen-hvide", "jon-jonsen-litle"],
       artifactId: "art-soro-klosterkirke-hvide",
@@ -11305,7 +11331,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1202",
       yearLabel: "1202–1241",
       year: 1202,
-      title: "Kung Valdemar II Sejr & Östersjöväldet (~97 % anfader)",
+      certainty: "strong",
+      certaintyLabel: "Anfader · ca 97 %",
+      title: "Kung Valdemar II Sejr & Östersjöväldet",
       text: "Valdemar II Sejr (\"Segraren\") regerar Danmark och bygger ett Östersjövälde från Holstein till Estland. Hans son hertig Knud Valdemarsen blir stamfar för Skarsholm-ätten — och öppnar den väl underbyggda (~97 %, egen bedömning) kungalinjen hela vägen ner till Tjörn via Present, Bille och Galen.",
       peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "valdemar-i-danmark"],
       artifactId: "art-valdemar-ii-sejr",
@@ -11415,8 +11443,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1727",
       yearLabel: "1615–\n1933",
       year: 1615,
-      title: "1600-talsbönderna på Læsø (ca 1615 · Gen 12), skogvaktaren i Hals & gården i Ørum",
-      text: "Mitt ute i Kattegatt — bara sex mil från pappas Tjörn-förfäder — når morfar Alfreds danska släkt ända ner till Christian IV:s tid! Genom bouppteckningen den 18 juni 1725 i Læsø Landfogedskifteprotokol (fol. 53) kan Thuren-linjen följas till Poul Lauridsen Thuren (ca 1610–1657) och sonen Laurids Poulsen — parallellt med Laurits Madsen Dam (ca 1634–1692) & Kirsten Bjørnsdatter Bæk (vigda 1659) och Markor Joensen & Ingeborg Nielsdatter (vigda 7 jan 1666, gen 12!). Genom deras ättlingar i släkterna Dam, Thuren, Buch och Drage, skogvaktaren Espen Pedersen i Hals (ca 1758–1826) och bönder i Fjerritslev & Hellevad leder spåret hela vägen till Ørum, där morfar Alfred föddes den 6 januari 1933.",
+      title: "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
+      text: "Mitt ute i Kattegatt — bara sex mil från Tjörn-förfäderna på andra sidan vattnet — når morfar Alfreds danska släkt ända ner till Christian IV:s tid! Genom bouppteckningen den 18 juni 1725 i Læsø Landfogedskifteprotokol (fol. 53) kan Thuren-linjen följas till Poul Lauridsen Thuren (ca 1610–1657) och sonen Laurids Poulsen — parallellt med Laurits Madsen Dam (ca 1634–1692) & Kirsten Bjørnsdatter Bæk (vigda 1659) och Markor Joensen & Ingeborg Nielsdatter (vigda 7 jan 1666, gen 12!). Genom deras ättlingar i släkterna Dam, Thuren, Buch och Drage, skogvaktaren Espen Pedersen i Hals (ca 1758–1826) och bönder i Fjerritslev & Hellevad leder spåret hela vägen till Ørum, där morfar Alfred föddes den 6 januari 1933.",
       peopleIds: ["poul-lauridsen-thuren", "laurids-poulsen-thuren", "markor-joensen-laeso", "laurits-madsen-dam-1634", "barbara-markorsdatter", "mads-lauritsen-dam", "laurits-madsen-dam", "svend-hansen-drage", "lars-larsen-dam", "espen-pedersen-hals", "martin-nielsen", "alfred-nielsen"],
       artifactId: "art-vestero-laeso-kirke",
       icon: "ship"
@@ -11425,7 +11453,9 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1755",
       yearLabel: "1540–\n1858",
       year: 1540,
-      title: "Från Gustav Vasas jordebok 1540 på Kimitoön till Galtarby (Gen 19)",
+      certainty: "probable",
+      certaintyLabel: "1500-talet troligt · 1620+ kyrkbok",
+      title: "Från Gustav Vasas jordebok på Kimitoön till Galtarby",
       text: "I Gustav Vasas allra äldsta jordebok för Kimito socken år 1540 (SAY 232 s. 73) träder Gudmund Jönsson i Tynglax fram — generation 19 på mormors sida! Under mer än 300 år brukade hans ättlingar (Thomas Gudmundsson → Knut Thomasson → Henrik Knutsson → Lasse Henriksson → Olof Larsson → Erik Olofsson) Tynglax Västergård på Kimitoön, parallellt med Bolax-bönderna från 1659 och bonddottern Lisa Andersdotter på Galtarby Norrgård (1754).",
       peopleIds: ["gudmund-jonsson-tynglax", "lasse-henriksson-tynglax", "olof-larsson-tynglax", "erik-olofsson-tynglax", "nils-henriksson-bolax", "lisa-andersdotter-kimito"],
       artifactId: "art-kimito-kyrka",
@@ -11440,6 +11470,18 @@ window.FAMILY_DATA_DEFAULT = {
       peopleIds: ["johan-svanberg", "karl-olausson-roy", "anna-tolleby"],
       artifactId: "art-valla-kyrka",
       icon: "anchor"
+    },
+    {
+      id: "story-1839",
+      yearLabel: "1783–1839",
+      year: 1839,
+      certainty: "probable",
+      certaintyLabel: "SSHY verifierad · 1900 återstår",
+      title: "Rosendal, Purunpää & gåtan på Vänoxa",
+      text: "I originalkyrkböckerna på SSHY avslöjas hur pigan Hedda Stina Höglund (f. 9 sep 1812 i Purunpää, Dragsfjärd — dotter till Johan Ersson från Rosendal f. 1783 och Maria Eriksdotter från Stusnäs f. 1790) födde dottern Eva utom äktenskapet på ön Vänoxa i Hitis den 17 juli 1839. Två år senare gifte hon sig i Västanfjärd med sjömannen Gustaf Adolf Laxell — men eftersom Eva bokfördes som 'oäkta/Notha' i sexton år efter vigseln har Laxell avförts som obevisad far (och Ullner-spåret bakom honom utelämnats). Sista steget för att låsa hela kedjan är Väinis dopnotis 5 september 1900 i Västanfjärd.",
+      peopleIds: ["hedvig-christina-hoglund", "eva-laxell", "johan-ersson-rosendal", "maria-eriksdotter-stusnas"],
+      artifactId: "art-dragsfjard-kyrka",
+      icon: "book"
     },
     {
       id: "story-1867",
@@ -11485,8 +11527,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1949",
       yearLabel: "1730–\n2022",
       year: 1730,
-      title: "Rusthållaren i Österbön (1730) & soldatnamnet Sandblom i Krokstad (Gen 10)",
-      text: "Farfars bohuslänska släktlinje är nu väl primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och din namne Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
+      title: "Rusthållaren i Österbön & soldatnamnet Sandblom",
+      text: "Farfars bohuslänska släktlinje är nu väl primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och torparen Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
       peopleIds: ["rasmus-svensson-siman", "engelbrecht-rasmusson", "tobias-andersson-krokstad", "edvin-tobiasson-sandblom", "anders-ragnar-sandblom", "herder-sandblom", "farfar-sandblom"],
       branch: "ff",
       icon: "shield"
@@ -11614,7 +11656,11 @@ window.FAMILY_DATA_DEFAULT = {
           text: "I syskonskaran på sju barn i Tolleby växte din farmors farfar [[axel-ivar-johansson|Axel Ivar Johansson]] (f. 1882) upp sida vid sida med sin äldre bror [[niklas-albin-johansson|Niklas Albin Johansson]] (1880–1942). Niklas Albin seglade som ung sjöman, läste vid Billströmska folkhögskolan, köpte gård i Bö 1919 och blev en centralgestalt i kommunalfullmäktige och kyrkoråd innan han tragiskt förolyckades 1942 efter att ha blivit stångad av en tjur."
         },
         {
-          text: "Det var den maskinskrivna släktpärmen som utgick från Niklas Albin som bevarade minnet av de gamla släktleden — ner till Axel Ivars son [[gustav-johansson|Gustav Johansson]] (f. 1927, din farmors far, noterad med Hedekas, Brattöns gård), hans dotter [[farmor|farmor (f. Johansson)]] och vidare till [[far|far]] och [[utgangsperson|utgångspersonen]]."
+          text: "I september 1915 vigdes [[axel-ivar-johansson|Axel Ivar Johansson]] i Valla med [[anna-tolleby|Anna Matilda Ottilia Olausson Roy]] (f. 1 september 1886 i Masthugget i Göteborg), vars länge okända härkomst nyligen kunde lösas helt i kyrkböckerna! Hon var dotter till målaren [[karl-olausson-roy|Karl Olausson Roy]] (f. 1863 på Efja i Valla) och [[josefina-matilda-svensdotter|Josefina Matilda Svensdotter]] (f. 1854 i Skepplanda), och bodde 1910 som fosterdotter hos sin faster på farfars gård Efja. Genom Vallas husförhörslängder och födelseböcker sträcker sig hennes bohuslänska anor via [[olaus-johansson-efja|Olaus Johansson]] (1835), [[britta-maria-jonasdotter-efja|Britta Maria Jonasdotter]] (1830) och torparen [[johannes-johansson-mellby|Johannes Johansson]] (1798) ner till 1700-talets båtsman [[johan-svanberg|Johan Svanberg]] på Munkerholm och Svanviks mark!",
+          footnote: "Primärkällor (Riksarkivet): SCB Stenkyrka 1927 nr 11 (Gustavs födelse, bild A0032423_00177), SCB Valla vigda 1915 nr 4 (A0031172_00097), SCB Göteborgs Masthugg 1886 nr 432 (A0036366_00462), samt Valla kyrkoarkiv C/3, C/4, C/5 och A I/29–33."
+        },
+        {
+          text: "Det var den maskinskrivna släktpärmen som utgick från Niklas Albin som bevarade minnet av de gamla släktleden på Tjörn — ner till Axel Ivars och Annas son [[gustav-johansson|Gustav Johansson]] (1927–2016, din farmors far på Brattöns gård i Hedekas), hans dotter [[farmor|farmor (f. Johansson)]] och vidare till [[far|far]] och [[utgangsperson|utgångspersonen]]."
         }
       ],
       artifactId: "art-slaktparmen",
@@ -11629,7 +11675,7 @@ window.FAMILY_DATA_DEFAULT = {
       artifactCaption: "Krokstads kyrka i Sörbygden, Munkedals kommun — församlingskyrka och viloplats för fem generationer på farfars Sandblom-sida (1730–2022).",
       paragraphs: [
         {
-          text: "Genom Riksarkivets skannade originalkyrkböcker för Krokstad (SE/GLA/13290) och folkräkningarna 1880–1930 har farfars bohuslänska släktgren nu kunnat spåras hela vägen ner till ca 1730 — generation 10! I Krokstads äldsta husförhörslängd (A I/1) och födelsebok (C/3) möter vi rusthållaren [[rasmus-svensson-siman|Rasmus Svensson Siman]] (f. ca 1730) och [[elin-andersdotter-osterbon|Elin Andersdotter]] i Österbön. Deras son [[engelbrecht-rasmusson|Engelbrecht Rasmusson]] (f. 26 feb 1775) gifte sig näst sista dagen på 1700-talet (30 dec 1800) med [[catharina-jacobsdotter-krokstad|Catharina Jacobsdotter]] och blev far till [[elin-engelbrechtsdotter|Elin Engelbrechtsdotter]] (f. 22 sep 1803 på Gjörben). Som ung änka på Ältnäs födde hon den 4 augusti 1833 din direkta namne [[tobias-andersson-krokstad|Tobias Andersson]]!"
+          text: "Genom Riksarkivets skannade originalkyrkböcker för Krokstad (SE/GLA/13290) och folkräkningarna 1880–1930 har farfars bohuslänska släktgren nu kunnat spåras hela vägen ner till ca 1730 — generation 10! I Krokstads äldsta husförhörslängd (A I/1) och födelsebok (C/3) möter vi rusthållaren [[rasmus-svensson-siman|Rasmus Svensson Siman]] (f. ca 1730) och [[elin-andersdotter-osterbon|Elin Andersdotter]] i Österbön. Deras son [[engelbrecht-rasmusson|Engelbrecht Rasmusson]] (f. 26 feb 1775) gifte sig näst sista dagen på 1700-talet (30 dec 1800) med [[catharina-jacobsdotter-krokstad|Catharina Jacobsdotter]] och blev far till [[elin-engelbrechtsdotter|Elin Engelbrechtsdotter]] (f. 22 sep 1803 på Gjörben). Som ung änka på Ältnäs födde hon den 4 augusti 1833 sonen [[tobias-andersson-krokstad|Tobias Andersson]]!"
         },
         {
           text: "Tobias Andersson blev torpare på Hoffoss i Krokstad och fick med sin första hustru [[maja-nilsdotter-krokstad|Maja Nilsdotter]] sonen [[edvin-tobiasson-sandblom|Edvin Tobiasson]] den 2 maj 1866. Och här avslöjar 1890 års folkräkning (Krokstads Sörgården) äntligen varifrån ditt släktnamn kommer: Edvin tog värvning som indelt soldat på 1880-talet och bar där soldatnamnet Sandblom! Senare slog han sig ner som jordägare på Näset i Krokstad med [[augusta-carlsdotter-sandblom|Augusta Carlsdotter]] (1872–1951, dotter till [[carl-nilsson-krokstad|Carl Nilsson]] & [[johanna-andersdotter-krokstad|Johanna Andersdotter]] på Krokstads Prästgård) och fick åtta barn."
@@ -11648,13 +11694,17 @@ window.FAMILY_DATA_DEFAULT = {
       paragraphs: [
         {
           text: "På mormors sida sträcker sig dina finlandssvenska skärgårdsrötter ända ner till Gustav Vasas tid år 1540 — generation 19! Genom Finska Riksarkivets generalregister över bosättningen (SAY Kemiö 1540–1713) och 1686 års häradsrättsdombok kan släktgården Tynglax Västergård följas i obruten linje i över 320 år: från [[gudmund-jonsson-tynglax|Gudmund Jönsson]] (i 1540 års jordebok) via [[thomas-gudmundsson-tynglax|Thomas Gudmundsson]] (1553–1574), [[knut-thomasson-tynglax|Knut Thomasson]] (1568–1582), [[henrik-knutsson-tynglax|Henrik Knutsson]] (1587–1618), [[lasse-henriksson-tynglax|Lasse Henriksson]] & [[walborg-thomasdotter-tynglax|Walborg Thomasdotter]] (1620–1639) och [[olof-larsson-tynglax|Olof Larsson]] (1656–1680) till [[erik-olofsson-tynglax|Erik Olofsson]] (d. 1715 under Stora ofreden), [[lars-eriksson-tynglax|Lars Eriksson]], [[henrik-larsson-tynglax|Henrik Larsson]] (1704–1775) och [[lisa-henriksdotter-tynglax|Lisa Henriksdotter]] (f. 1734). Ute på Bolax Västergård i Hitis ytterskärgård når linjen samtidigt ända ner till [[nils-henriksson-bolax|Nils Henriksson & Kirstin]] (1659–1679) och [[erik-mattsson-bolax|Erik Mattsson]]!",
-          footnote: "Leden på Tynglax från 1620 till 1860 är uttryckligen bevisade genom domboken 1686 (s. 448), SAY (Kemiö 236–240) och SSHY:s originalkyrkböcker; de äldsta 1500-talsleden 1540–1618 bygger på obruten gårds- och patronymikonkedja i Gustav Vasas jordeböcker och tiondelängder (SAY 232–235)."
+          footnote: "Leden på Tynglax från 1620 till 1860 är väl belagda genom domboken 1686 (s. 448), SAY (Kemiö 236–240) och SSHY:s originalkyrkböcker. De äldsta 1500-talsleden 1540–1582 (där Thomas Gudmundsson 1553–1574 och Knut Thomasson 1568–1582 överlappar med sex år i skattelängderna) saknar kyrkböcker och är därför märkta som troliga."
         },
         {
           text: "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          text: "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (vars troliga morslinje via [[julia-augusta-henriksdotter|Julia Augusta Henriksdotter]], [[eva-laxell|Eva Laxell]] och [[henrik-johan-pusulin|Henrik Johan Pusulin]] leder vidare till både Hitis och Pusula) gifte sig 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] den 29 december 1936. Hennes äldre tvillingsyster Gertrud Elise (f. 1923, gift Leppänen) utvandrade senare till Toronto i Kanada och levde ända till 2017, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
+          text: "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
+        },
+        {
+          text: "Grävandet på Väinis morslinje (där kopplingen från Väini via [[julia-augusta-henriksdotter|Julia Augusta]] till [[henrik-johan-pusulin|Henrik Johan Pusulin]] och [[eva-laxell|Eva Stinasdotter / Laxell]] ännu väntar på bekräftelse i Västanfjärds födelsebok 1900) bjöd dessutom på ett klassiskt exempel på varför originalkyrkböcker är oumbärliga. Släktträd på nätet angav sjömannen [[gustaf-adolf-laxell|Gustaf Adolf Laxell]] (1809–1863) som Evas far — vilket skulle ha öppnat en ny gren in i präst- och länsmanssläkten Ullner. Men Hitis födelsebok 1839 visar att Eva föddes utom äktenskapet på ön Vänoxa utan angiven far, att modern [[hedvig-christina-hoglund|Hedda Stina Höglund]] gifte sig med Laxell först två år senare (1841), och att prästen behöll beteckningen 'oäkta/Notha' vid Evas namn i sexton år efter vigseln! I stället kunde Evas biologiska mor Hedda Stina (rättat födelseår 9 september 1812 i Purunpää, Dragsfjärd) följas två generationer längre bak i Dragsfjärds originalböcker: till [[johan-ersson-rosendal|Johan Ersson]] (f. 1783 i Rosendal) och [[maria-eriksdotter-stusnas|Maria Eriksdotter]] (f. 1790 i Stusnäs Västergård) samt deras bondeföräldrar.",
+          footnote: "Originalkällor (SSHY): Hiittinen SVK 1807–1859 bild 53 (Eva f. 17/7 1839, oägta), Västanfjärd SVK 1820–1864 bild 83 (vigsel 15/4 1841) & RK 1837–1857, samt Dragsfjärd SVK 1783–1819 bild 156 (1812), bild 25 (1783) och bild 44 (1790). Hela grenen bakom Väini står som trolig/sekundärkälla tills hennes dop 5 sep 1900 i Västanfjärd kunnat läsas i original."
         }
       ],
       artifactId: "art-dragsfjard-kyrka",
@@ -11669,14 +11719,14 @@ window.FAMILY_DATA_DEFAULT = {
       title: "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
       paragraphs: [
         {
-          text: "Tvärs över Kattegatt har danska Rigsarkivet (Vesterøs unika kyrkbok från 1646!), Læsø Landfogedskifteprotokol (1725) och lokal Læsø-släktforskning fört morfar [[alfred-nielsen|Alfred Nielsens]] släkt ända ner till början av 1600-talet (ca 1610–1620) och generation 12 — den verkliga arkivaliska botten för vanliga bönder på ön! Genom bouppteckningen den 18 juni 1725 (fol. 53) bevisas Thuren-linjen hela vägen till [[poul-lauridsen-thuren|Poul Lauridsen Thuren]] (ca 1610–1657) och sonen [[laurids-poulsen-thuren|Laurids Poulsen (Thuren)]], far till [[else-lauridsdatter-laeso|Else Lauridsdatter (Thuren)]]. Hon vigdes 1694 i Vesterø Kirke med [[mads-lauritsen-dam|Mads Lauritsen Dam]] (1673–1735, son till [[laurits-madsen-dam-1634|Laurits Madsen Dam]] ca 1634–1692 & [[kirsten-bjornsdatter-bak|Kirsten Bjørnsdatter Dam Bæk]] ca 1637–1679, vigda 1659). Deras son [[laurits-madsen-dam|Laurits Madsen Dam]] (1695–1762) blev far till fiskaren [[lars-larsen-dam|Lars Larsen Dam]] (1728–1789).",
+          text: "Tvärs över Kattegatt har danska Rigsarkivet (Vesterøs unika kyrkbok från 1646!), Læsø Landfogedskifteprotokol (1725) och lokal Læsø-släktforskning fört morfar [[alfred-nielsen|Alfred Nielsens]] släkt ända ner till början av 1600-talet (ca 1610–1620) och generation 12 — den verkliga arkivaliska botten för vanliga bönder på ön! Genom bouppteckningen den 18 juni 1725 (fol. 53) beläggs Thuren-linjen hela vägen till [[poul-lauridsen-thuren|Poul Lauridsen Thuren]] (ca 1610–1657) och sonen [[laurids-poulsen-thuren|Laurids Poulsen (Thuren)]], far till [[else-lauridsdatter-laeso|Else Lauridsdatter (Thuren)]]. Hon vigdes 1694 i Vesterø Kirke med [[mads-lauritsen-dam|Mads Lauritsen Dam]] (1673–1735, son till [[laurits-madsen-dam-1634|Laurits Madsen Dam]] ca 1634–1692 & [[kirsten-bjornsdatter-bak|Kirsten Bjørnsdatter Dam Bæk]] ca 1637–1679, vigda 1659). Deras son [[laurits-madsen-dam|Laurits Madsen Dam]] (1695–1762) blev far till fiskaren [[lars-larsen-dam|Lars Larsen Dam]] (1728–1789).",
           footnote: "Generation 5–10 (1673–1940) är direkt lästa i Rigsarkivet Arkivalieronline (Vesterø bsid=172035, Ørum bsid=173909/173910 & FT 1940) och Link-Lives. Generation 11–12 på Læsø (ca 1610–1668: Thuren, Dam/Bæk, Buch & Markor Joensen) bygger på det ordagranna arvskiftet i Læsø Landfogedskifteprotokol 18 juni 1725 (Viborg Bispearkiv C2, fol. 53, vendsysselshistorie.dk), publicerad Læsø-släktforskning (slaegtsbibliotek.dk) och kyrkboksavskrifter (swedenmark.dk)."
         },
         {
           text: "Parallellt når svärdottern [[giertrud-hansdatter-laeso|Giertrud Margrete Hansdatters]] linje också ända ner till generation 12: via [[hans-svensson-laeso|Hans Svendsen Drage]] (1727–1767), [[svend-hansen-drage|Svend Hansen Drage]] & [[gjertrud-pedersdatter-buch|Gjertrud Pedersdatter Buch]] (1694–1754) samt [[peder-olufsen-buch|Peder Olufsen Buch]] & [[barbara-markorsdatter|Barbara Markorsdatter]] (1668–1753) hela vägen till [[markor-joensen-laeso|Markor Joensen]] och [[ingeborg-nielsdatter-laeso|Ingeborg Nielsdatter]], vigda den 7 januari 1666 i Vesterø Kirke! Via dottern [[barbara-larsdatter-laeso|Barbara Larsdatter]] (döpt 1778) knöts Læsø samman med skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] i Hals vid Limfjorden (ca 1758–1826), husmannen [[soren-jorgensen-kinderup|Søren Jørgensen]] i Kinderup (f. ca 1743) samt nordjylländska bondesläkter i Fjerritslev (Kollerup), Lild vid Jammerbugten och Allerup i Hellevad."
         },
         {
-          text: "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] den 6 januari 1933 bland syskonen Julie Margrethe, Ingemand, Jenny, Inger, Poul Hermand samt ett yngre syskon. Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
+          text: "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 bland syskonen Julie Margrethe, Ingemand, Jenny, Inger, Poul Hermand samt ett yngre syskon. Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
         }
       ],
       artifactId: "art-vestero-laeso-kirke",
