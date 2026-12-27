@@ -786,7 +786,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anna-tolleby"],
       branch: "fm",
       summary: "Jordbrukare i Tolleby, Stenkyrka socken på Tjörn (pärmens led 13). Yngre bror till släktpärmens utgångsperson Niklas Albin Johansson. Gift med Anna och far till bland andra Gustav Johansson.",
-      notes: "Axel Ivars sex syskon:\n• Niklas Albin (1880–1942): Sjöman, jordbrukare i Bö, kommunalman, stångad av tjur. Pärmens utgångsperson.\n• Selma (1885–1976): Gift m. Anders Johan Lundberg i Tolleby (4 barn).\n• John (1888–1973): Jordbrukare i Tolleby, gift m. Augusta Berntsson (5 barn).\n• Henrietta (f. 1891): Gift m. handlaren/redaren Axel Bernhard Nilsson i Nordvik (11 barn).\n• Alfrida Nicolina (f. 1894): Gift m. Oskar Olsson i Törreby Övra, Jörlanda (5 barn).\n• Rut (f. 1901): Gift m. skepparen Göran Nilsson i Nordvik (1 dotter, Gertrud).",
+      notes: "Axel Ivars sex syskon:\n• Niklas Albin (1880–1942): Sjöman, jordbrukare i Bö, kommunalman, stångad av tjur. Pärmens utgångsperson.\n• Selma (1885–1976): Gift m. Anders Johan Lundberg i Tolleby (4 barn).\n• John (1888–1973): Jordbrukare i Tolleby, gift m. Augusta Berntsson (5 barn).\n• Henrietta (f. 1891): Gift m. handlaren/redaren Axel Bernhard Nilsson i Nordvik (11 barn).\n• Alfrida Nicolina (f. 1894): Gift m. Oskar Olsson i Törreby Övra, Jörlanda (5 barn).\n• Rut (f. 1901): Gift m. skepparen Göran Nilsson i Nordvik (1 dotter, Gertrud). Kyrkboksbekräftad: Stenkyrka kyrkoarkiv, Födelse- och dopböcker SE/GLA/13501/C/7 (1876–1893), nr 105 (bild A0019453_00100). Född 29 december 1882 och döpt 6 januari 1883 i Tolleby; föräldrar hemmansägare Johan Nilsson och hustru Anna Gustava Samuelsdotter.",
       sources: ["Niklas Albin Johanssons släktpärm (led 13)"],
       artifacts: ["art-slaktparmen"],
       events: [
@@ -927,7 +927,7 @@ window.FAMILY_DATA_DEFAULT = {
       initials: "AS",
       gender: "F",
       birthYear: 1860,
-      birthDate: "9 januari 1860",
+      birthDate: "6 januari 1860",
       birthPlace: "Tjörn",
       deathYear: 1903,
       deathDate: "31 januari 1903",
@@ -937,7 +937,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["johan-nilsson"],
       branch: "fm",
       summary: "Enda överlevande barnet i en hårt prövad familj: två syskon dog som spädbarn och vid sju års ålder var hon helt föräldralös. Gifte sig vid 17 års ålder med Johan Nilsson, födde sju barn som alla nådde vuxen ålder och bar därmed hela Månesköld-linjen vidare in i 1900-talet. Avled vid 43 års ålder.",
-      notes: "",
+      notes: " Kyrkboksbekräftad: Stenkyrka kyrkoarkiv, Födelse- och dopböcker SE/GLA/13501/C/5 (1855–1861), s. 46 (bild C0042278_00034). Född 6 januari och döpt 8 januari 1860 (släktpärmen har felaktigt 9 januari); föräldrar åbo Anders Samuel Gabrielsson i Hovlanda och hustru Malena Hansdotter (24 år); första fadder farbrodern Hans Gabrielsson i Hovlanda.",
       sources: ["Niklas Albin Johanssons släktpärm (led 12)"],
       events: [
         { date: "9 jan 1860", year: 1860, type: "Födelse", title: "Född på Tjörn", placeId: "tolleby", place: "Tjörn", description: "Mellanbarn till Anders Samuel Gabrielsson och Malena Hansdotter." },
