@@ -69,7 +69,11 @@
               const statusTag = p.isMyth
                 ? " · Släktmyt"
                 : p.isProbable
-                ? " · Obevisad / sekundärkälla"
+                ? p.certainty === "hypothetical"
+                  ? " · Obevisad / hypotetisk"
+                  : p.certainty === "secondary"
+                  ? " · Sekundärkälla (Geni)"
+                  : " · Trolig linje"
                 : "";
               return `<button class="search-result-item" data-sr-person="${p.id}" type="button">
               <div>

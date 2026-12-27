@@ -691,6 +691,16 @@ body.drawer-open .tree-legend {
   color: #6B4E16;
 }
 
+.badge-hypothetical {
+  background: rgba(145, 78, 56, 0.14);
+  color: #7A3420;
+}
+
+.badge-secondary {
+  background: rgba(63, 98, 125, 0.14);
+  color: #2E4D66;
+}
+
 .badge-lead {
   background: rgba(59, 84, 80, 0.13);
   color: var(--accent-teal);

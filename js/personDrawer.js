@@ -53,7 +53,15 @@
 
       const badges = [];
       if (p.isMyth) badges.push('<span class="badge badge-myth">Släktmyt · ej källbelagd</span>');
-      if (p.isProbable) badges.push('<span class="badge badge-probable">Hypotetisk / sekundärkälla</span>');
+      if (p.isProbable) {
+        if (p.certainty === "hypothetical") {
+          badges.push('<span class="badge badge-hypothetical">Obevisad / hypotetisk</span>');
+        } else if (p.certainty === "secondary") {
+          badges.push('<span class="badge badge-secondary">Sekundärkälla · Geni</span>');
+        } else {
+          badges.push('<span class="badge badge-probable">Trolig linje</span>');
+        }
+      }
       if (p.isOpenLead) badges.push('<span class="badge badge-lead">Öppet forskningsspår</span>');
 
       const avatarSrc = p.photoDataUrl || p.photoUrl;
