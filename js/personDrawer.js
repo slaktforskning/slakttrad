@@ -12,7 +12,7 @@
       this.contentEl = document.getElementById("drawerContent");
     },
 
-    open(personId, tab = "story") {
+    open(personId, tab = "story", opts = {}) {
       const person = Store.getPerson(personId);
       if (!person) return;
       this.currentPersonId = personId;
@@ -24,15 +24,21 @@
       document.body.classList.add("drawer-open");
       this.drawerEl.classList.add("open");
       this.drawerEl.setAttribute("aria-hidden", "false");
+      if (!opts.skipHash && window.App?.syncPersonHash) {
+        window.App.syncPersonHash(personId);
+      }
     },
 
-    close() {
+    close(opts = {}) {
       document.body.classList.remove("drawer-open");
       this.drawerEl.classList.remove("open");
       this.drawerEl.setAttribute("aria-hidden", "true");
       this.currentPersonId = null;
       Store.state.selectedPersonId = null;
       Store.state.selectedPlaceId = null;
+      if (!opts.skipHash && window.App?.clearPersonHash) {
+        window.App.clearPersonHash();
+      }
       if (window.TreeView) {
         window.TreeView.selectedId = null;
         window.TreeView.render();
@@ -84,6 +90,9 @@
         <div class="drawer-topbar">
           <span style="font-size:12px;color:var(--ink-muted)">${p.birthPlace || ""}</span>
           <div class="drawer-topbar-right">
+            <button class="drawer-circle-btn" id="drawerShareBtn" type="button" title="Kopiera direktlänk till denna person" aria-label="Kopiera direktlänk">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 11.5 11.5 8.5"/><path d="M7 13a3.2 3.2 0 0 1 0-4.5l1.8-1.8a3.2 3.2 0 0 1 4.5 0"/><path d="M13 7a3.2 3.2 0 0 1 0 4.5l-1.8 1.8a3.2 3.2 0 0 1-4.5 0"/></svg>
+            </button>
             <button class="drawer-circle-btn" id="drawerSetRootBtn" type="button" title="Visa trädet utifrån denna person">
               <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="3"/><path d="M10 2v3M10 15v3M2 10h3M15 10h3" stroke-linecap="round"/></svg>
             </button>
@@ -305,6 +314,11 @@
 
     bindEvents(p) {
       this.contentEl.querySelector("#drawerCloseBtn")?.addEventListener("click", () => this.close());
+
+      const shareBtn = this.contentEl.querySelector("#drawerShareBtn");
+      shareBtn?.addEventListener("click", () => {
+        window.App.copyPersonLink(p.id, shareBtn);
+      });
 
       this.contentEl.querySelector("#drawerSetRootBtn")?.addEventListener("click", () => {
         window.App.setRootPerson(p.id);

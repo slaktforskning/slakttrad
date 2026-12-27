@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=57" />
+  <link rel="stylesheet" href="styles.css?v=58" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -32,6 +32,10 @@
               <span class="dropdown-meta">8 + 4</span>
             </button>
             <div class="dropdown-divider"></div>
+            <button class="dropdown-item" data-menu-action="export-gedcom" type="button">
+              <span>Exportera GEDCOM (.ged)</span>
+              <span class="dropdown-meta">5.5.1</span>
+            </button>
             <button class="dropdown-item" data-menu-action="export-json" type="button">
               <span>Exportera family.json</span>
             </button>
@@ -202,16 +206,17 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/family.js?v=57"></script>
-  <script src="js/store.js?v=57"></script>
-  <script src="js/facsimile.js?v=57"></script>
-  <script src="js/tree.js?v=57"></script>
-  <script src="js/personDrawer.js?v=57"></script>
-  <script src="js/artifacts.js?v=57"></script>
-  <script src="js/timeline.js?v=57"></script>
-  <script src="js/places.js?v=57"></script>
-  <script src="js/summary.js?v=57"></script>
-  <script src="js/modals.js?v=57"></script>
-  <script src="js/app.js?v=57"></script>
+  <script src="data/family.js?v=58"></script>
+  <script src="js/store.js?v=58"></script>
+  <script src="js/facsimile.js?v=58"></script>
+  <script src="js/tree.js?v=58"></script>
+  <script src="js/personDrawer.js?v=58"></script>
+  <script src="js/artifacts.js?v=58"></script>
+  <script src="js/timeline.js?v=58"></script>
+  <script src="js/places.js?v=58"></script>
+  <script src="js/summary.js?v=58"></script>
+  <script src="js/modals.js?v=58"></script>
+  <script src="js/gedcom.js?v=58"></script>
+  <script src="js/app.js?v=58"></script>
 </body>
 </html>

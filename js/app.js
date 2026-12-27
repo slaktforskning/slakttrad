@@ -29,6 +29,8 @@
 
       this.switchView("tree");
       this.updateMythChip();
+      this.applyUrlHash({ isInitial: true });
+      window.addEventListener("hashchange", () => this.applyUrlHash({ isInitial: false }));
     },
 
     bindGlobalHud() {
@@ -63,6 +65,8 @@
           } else if (act === "open-critique") {
             this.switchView("summary");
             window.SummaryView.scrollToChapter("ch-6");
+          } else if (act === "export-gedcom") {
+            this.exportGedcom();
           } else if (act === "export-json") {
             this.exportJson();
           } else if (act === "import-json") {
@@ -316,12 +320,14 @@
             <div class="dropdown-menu dropdown-menu-up" id="dlDropMenu" hidden>
               <button class="dropdown-item" id="dlPrintBtn" type="button"><span>Skriv ut / Spara som PDF</span></button>
               <button class="dropdown-item" id="dlMdBtn" type="button"><span>Släktkrönika (.md)</span></button>
+              <button class="dropdown-item" id="dlGedBtn" type="button"><span>Släktträd i GEDCOM (.ged)</span></button>
               <button class="dropdown-item" id="dlJsonBtn" type="button"><span>Komplett backup (family.json)</span></button>
             </div>
           </div>`;
         this.wireDropdown("dlDropBtn", "dlDropMenu");
         bottomRight.querySelector("#dlPrintBtn").addEventListener("click", () => window.print());
         bottomRight.querySelector("#dlMdBtn").addEventListener("click", () => window.SummaryView.exportMarkdown());
+        bottomRight.querySelector("#dlGedBtn").addEventListener("click", () => this.exportGedcom());
         bottomRight.querySelector("#dlJsonBtn").addEventListener("click", () => this.exportJson());
       }
     },
@@ -336,6 +342,138 @@
         this.closeAllDropdowns();
         menu.hidden = !willOpen;
       });
+    },
+
+    getPersonShareUrl(personId) {
+      const base = `${window.location.origin}${window.location.pathname}${window.location.search}`;
+      return `${base}#person=${encodeURIComponent(personId)}`;
+    },
+
+    syncPersonHash(personId) {
+      if (!personId) return;
+      const targetHash = `#person=${encodeURIComponent(personId)}`;
+      if (window.location.hash !== targetHash) {
+        try {
+          window.history.replaceState(null, "", targetHash);
+        } catch (e) {
+          window.location.hash = targetHash;
+        }
+      }
+    },
+
+    clearPersonHash() {
+      if (window.location.hash && window.location.hash.startsWith("#person=")) {
+        try {
+          window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+        } catch (e) {
+          window.location.hash = "";
+        }
+      }
+    },
+
+    parsePersonFromLocation() {
+      const hash = (window.location.hash || "").replace(/^#/, "");
+      const params = new URLSearchParams(hash.includes("=") ? hash : "");
+      let personId = params.get("person");
+      let tab = params.get("tab") || "story";
+
+      if (!personId && window.location.search) {
+        const q = new URLSearchParams(window.location.search);
+        personId = q.get("person");
+        if (q.get("tab")) tab = q.get("tab");
+      }
+
+      const validTabs = new Set(["story", "family", "sources", "notes"]);
+      if (!validTabs.has(tab)) tab = "story";
+      return { personId: personId ? personId.trim() : null, tab };
+    },
+
+    applyUrlHash({ isInitial = false } = {}) {
+      const { personId, tab } = this.parsePersonFromLocation();
+      if (!personId) return;
+
+      const person = Store.getPerson(personId);
+      if (!person) {
+        this.clearPersonHash();
+        this.showToast("Personen i länken hittades inte i släktträdet");
+        return;
+      }
+
+      if (person.isMyth && !Store.state.showMyth) {
+        Store.state.showMyth = true;
+        this.updateMythChip();
+        window.TreeView.rebuild();
+      }
+
+      if (Store.state.maxGenerations < 41) {
+        Store.state.maxGenerations = 41;
+        window.TreeView.rebuild();
+      }
+
+      if (isInitial || Store.state.activeView !== "tree") {
+        this.switchView("tree");
+      }
+      if (Store.state.treeMode !== "fan") {
+        window.TreeView.setMode("fan");
+      }
+      window.TreeView.selectedId = person.id;
+      window.TreeView.focusPerson(person.id);
+      window.PersonDrawer.open(person.id, tab, { skipHash: true });
+      this.syncPersonHash(person.id);
+    },
+
+    async copyPersonLink(personId, btnEl = null) {
+      const p = Store.getPerson(personId);
+      const url = this.getPersonShareUrl(personId);
+      let copied = false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(url);
+          copied = true;
+        }
+      } catch (e) {
+        copied = false;
+      }
+      if (!copied) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = url;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          copied = document.execCommand("copy");
+          document.body.removeChild(ta);
+        } catch (e) {
+          copied = false;
+        }
+      }
+
+      if (btnEl && copied) {
+        const origHtml = btnEl.innerHTML;
+        btnEl.classList.add("copied");
+        btnEl.innerHTML =
+          '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5 8.2 14.2 15.5 6.2"/></svg>';
+        setTimeout(() => {
+          btnEl.classList.remove("copied");
+          if (btnEl.isConnected) btnEl.innerHTML = origHtml;
+        }, 1600);
+      }
+
+      if (copied) {
+        this.showToast(`Direktlänk kopierad · ${p?.shortName || p?.name || personId}`);
+      } else {
+        window.prompt("Kopiera direktlänken:", url);
+      }
+    },
+
+    exportGedcom() {
+      if (!window.GedcomExporter) return;
+      const stats = window.GedcomExporter.download(Store.data, {
+        includeMyth: Store.state.showMyth
+      });
+      this.showToast(`GEDCOM nedladdad (${stats.individuals} pers · ${stats.families} familjer)`);
     },
 
     exportJson() {

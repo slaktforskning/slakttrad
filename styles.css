@@ -621,6 +621,11 @@ body.drawer-open .tree-legend {
   color: var(--ink-primary);
 }
 
+.drawer-circle-btn.copied {
+  background: rgba(78, 110, 70, 0.16);
+  color: #34522D;
+}
+
 .person-hero {
   display: flex;
   align-items: center;

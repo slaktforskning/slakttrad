@@ -242,6 +242,7 @@
       this.selectedPlaceId = placeId;
       Store.state.selectedPlaceId = placeId;
       Store.state.selectedPersonId = null;
+      window.App?.clearPersonHash?.();
       this.renderClusters();
 
       const drawerEl = document.getElementById("detailDrawer");
