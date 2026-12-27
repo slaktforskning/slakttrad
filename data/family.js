@@ -4642,8 +4642,8 @@ window.FAMILY_DATA_DEFAULT = {
       "name": "Jaroslav den vise (Storfurste av Kiev)",
       "shortName": "Jaroslav den vise",
       "initials": "JV",
-      "photoUrl": "assets/images/jaroslav-ingegerd-fresk.jpg",
-      "photoFit": "cover",
+      "photoUrl": "assets/images/jaroslav-sigill.jpg",
+      "photoFit": "contain",
       "gender": "M",
       "birthYear": 978,
       "birthDate": "ca 978",
@@ -4799,7 +4799,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Piast-dynastins kungalängd"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/boleslaw-iii-bulla.jpg",
+      "photoFit": "contain"
     },
     {
       "id": "wladyslaw-i-herman",
@@ -4831,7 +4833,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Płock & Kraków, Polen",
           "description": "Styrde Polen som hertig 1079–1102 och flyttade rikets faktiska maktcentrum till Płock i Masovien."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/wladyslaw-i-denar.jpg",
+      "photoFit": "contain"
     },
     {
       "id": "kasimir-i-polen",
@@ -4875,7 +4879,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Piast-dynastins kungalängd"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/mieszko-ii-1027.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "boleslaw-i-polen",
@@ -8232,7 +8238,7 @@ window.FAMILY_DATA_DEFAULT = {
         "Saxo Grammaticus"
       ],
       "events": [],
-      "photoUrl": "assets/images/ringsted-bendts.jpg",
+      "photoUrl": "assets/images/knud-lavard-vigersted.jpg",
       "photoFit": "cover"
     },
     {
@@ -8281,7 +8287,9 @@ window.FAMILY_DATA_DEFAULT = {
         "Adam av Bremen: Gesta Hammaburgensis",
         "Dansk Biografisk Leksikon"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/sven-estridsen-roskilde.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "estrid-svensdotter",
@@ -8428,8 +8436,8 @@ window.FAMILY_DATA_DEFAULT = {
       "name": "Kejsar Karl den store (Charlemagne)",
       "shortName": "Karl den store",
       "initials": "KS",
-      "photoUrl": "assets/images/karl-den-store-durer.jpg",
-      "photoFit": "cover",
+      "photoUrl": "assets/images/karl-den-store-mynt-812.jpg",
+      "photoFit": "contain",
       "gender": "M",
       "birthYear": 748,
       "birthDate": "2 april 747/748",
@@ -10476,7 +10484,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Mstislav I av Kiev / Harald)",
         "Trolig linje via Ingeborg av Kiev"
-      ]
+      ],
+      "photoUrl": "assets/images/mstislav-i-miniatyr.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "kristina-ingesdotter",
@@ -10616,7 +10626,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Vsevolod I av Kiev)",
         "Trolig linje via Vladimir Monomach & Ingeborg av Kiev"
-      ]
+      ],
+      "photoUrl": "assets/images/vsevolod-i-radziwill.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "karl-olausson-roy",
@@ -11199,7 +11211,7 @@ window.FAMILY_DATA_DEFAULT = {
       "name": "Skjalm Hvide",
       "shortName": "Skjalm Hvide",
       "initials": "SH",
-      "photoUrl": "assets/images/soro-klosterkirke-hvide.jpg",
+      "photoUrl": "assets/images/skjalm-hvide-blyplatta.jpg",
       "branch": "fm",
       "gender": "M",
       "birthYear": 1040,
@@ -11217,7 +11229,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)",
         "Dansk Wikipedia & Lex.dk (Hvideslægten)",
         "Corpus Nobiliorum & Vikingekonger.dk"
-      ]
+      ],
+      "photoFit": "cover"
     },
     {
       "id": "vladimir-den-store",
@@ -11333,7 +11346,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Richeza of Lotharingia)",
         "Etablerad europeisk medeltidsgenealogi"
-      ]
+      ],
+      "photoUrl": "assets/images/richeza-koln-1300.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "matilda-av-tyskland",
@@ -11484,7 +11499,7 @@ window.FAMILY_DATA_DEFAULT = {
       "name": "Kejsar Otto I den store",
       "shortName": "Otto den store",
       "initials": "O1",
-      "photoUrl": "assets/images/otto-i-den-store.jpg",
+      "photoUrl": "assets/images/otto-i-elfenben-968.jpg",
       "branch": "fm",
       "gender": "M",
       "birthYear": 912,
@@ -11501,7 +11516,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Otto the Great)",
         "Etablerad tysk-romersk kejsarlängd"
-      ]
+      ],
+      "photoFit": "cover"
     },
     {
       "id": "adelheid-av-burgund",
@@ -11523,7 +11539,9 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Via hennes mor Bertha av Schwaben → Regelinda finns även en av de fyra alternativa sidovägarna mot Ludvig den fromme och Karl den store.",
       "sources": [
         "Wikipedia (Adelaide of Italy & Rudolph II of Burgundy)"
-      ]
+      ],
+      "photoUrl": "assets/images/adelheid-meissen.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "henrik-fagelfangaren",
@@ -11545,7 +11563,9 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Begravd i stiftskyrkan i Quedlinburg.",
       "sources": [
         "Wikipedia (Henry the Fowler)"
-      ]
+      ],
+      "photoUrl": "assets/images/henrik-i-sigill.jpg",
+      "photoFit": "contain"
     },
     {
       "id": "heliga-matilda",
@@ -11724,7 +11744,9 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Även ättling på fädernet till Bořivoj I och Heliga Ludmila.",
       "sources": [
         "Wikipedia (Vratislaus II of Bohemia & Judith of Bohemia)"
-      ]
+      ],
+      "photoUrl": "assets/images/vratislav-ii-znojmo.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "judit-av-schweinfurt",
@@ -13737,7 +13759,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactIds": [
         "art-soro",
         "art-soro-klosterkirke-hvide",
-        "art-hvide-vapen"
+        "art-hvide-vapen",
+        "art-skjalm-hvide-blyplatta"
       ]
     },
     {
@@ -13905,7 +13928,9 @@ window.FAMILY_DATA_DEFAULT = {
         "pippin-av-italien"
       ],
       "artifactIds": [
-        "art-karl-den-store"
+        "art-karl-den-store",
+        "art-karl-den-store-mynt-812",
+        "art-richeza-koln-1300"
       ]
     },
     {
@@ -13927,7 +13952,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-boleslaw-i",
-        "art-wladyslaw-ii"
+        "art-wladyslaw-ii",
+        "art-mieszko-ii-1027",
+        "art-wladyslaw-i-denar",
+        "art-boleslaw-iii-bulla"
       ]
     },
     {
@@ -13971,7 +13999,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-jaroslav-ingegerd-fresk",
-        "art-vladimir-den-store"
+        "art-vladimir-den-store",
+        "art-jaroslav-sigill",
+        "art-mstislav-i-miniatyr",
+        "art-vsevolod-i-radziwill"
       ]
     },
     {
@@ -14000,7 +14031,9 @@ window.FAMILY_DATA_DEFAULT = {
         "art-valdemar-ii-sejr",
         "art-valdemar-sejr-karta",
         "art-ringsted-bendts",
-        "art-valdemar-sofia-1157"
+        "art-valdemar-sofia-1157",
+        "art-sven-estridsen-roskilde",
+        "art-knud-lavard-vigersted"
       ]
     },
     {
@@ -14126,7 +14159,8 @@ window.FAMILY_DATA_DEFAULT = {
         "judit-av-schweinfurt"
       ],
       "artifactIds": [
-        "art-heliga-ludmila"
+        "art-heliga-ludmila",
+        "art-vratislav-ii-znojmo"
       ]
     },
     {
@@ -14149,7 +14183,10 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactIds": [
         "art-otto-i-den-store",
         "art-otto-ii-theophanu",
-        "art-otto-theophanu-972"
+        "art-otto-theophanu-972",
+        "art-otto-i-elfenben-968",
+        "art-henrik-i-sigill",
+        "art-adelheid-meissen"
       ]
     },
     {
@@ -17175,6 +17212,564 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "DRAGSFJÄRDS KOMMUNIONBOK 1812–1819 — SIDA 130 (NORDANÅ, bild 133)\n\n• Dr. Joh. Ersson — f. 1783 — Rosendal\n• Hu. Maja Ersdr — f. 1790 — Stusnäs\n• Dr. Hedda Stina — f. 1812 — Purunpää\n\nKälla: SSHY, Dragsfjärd rippikirja 1812–1819 (JK399), s. 130, bild 133.",
         "notes": "Originalscan från finska SSHY (1812–1819, Public domain)."
+      }
+    },
+    {
+      "id": "art-karl-den-store-mynt-812",
+      "title": "Karl den stores samtida silverdenar (Mainz 812–814)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida silvermynt · 812–814",
+      "date": "812–814",
+      "year": 812,
+      "imageUrl": "assets/images/karl-den-store-mynt-812.jpg",
+      "archiveRef": "Silverdenar präglad i Mainz · Inskrift: KAROLVS IMP AVG",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+      "summary": "En äkta, samtida silverdenar slagen under Karl den stores sista levnadsår (812–814) i Mainz. Till skillnad från Albrecht Dürers målning 700 år senare visar detta mynt kejsarens profilporträtt med lagerkrans och inskriften 'KAROLVS IMP AVG' medan han själv levde! (Linjen till Karl den store är märkt som trolig, gen 40.)",
+      "peopleIds": [
+        "karl-den-store"
+      ],
+      "placeId": "aachen",
+      "compareWith": [
+        "art-karl-den-store",
+        "art-sven-tveskagg-mynt"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "KAROLVS IMP AVG (812–814)",
+          "x": 0.5,
+          "y": 0.48,
+          "zoom": 2.0,
+          "note": "Samtida profilporträtt av Karl den store med romersk kejsarkrans, slaget i Mainz 812–814."
+        }
+      ],
+      "parsedText": {
+        "sv": "KARL DEN STORES SILVERDENAR (812–814)\n\nInskrift: KAROLVS IMP AVG (Karolus Imperator Augustus).\nPräglad under Karl den stores livstid — en av de mycket få bevarade samtida avbildningarna av kejsaren.",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-mieszko-ii-1027",
+      "title": "Kung Mieszko II av Polen (Codex Mathildis · förlaga ca 1027)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "1800-talsavritning av samtida bokmålning ca 1027",
+      "date": "Förlaga ca 1027 (faksimil 1842)",
+      "year": 1027,
+      "imageUrl": "assets/images/mieszko-ii-1027.jpg",
+      "archiveRef": "Codex Mathildis (original ca 1027, förkommet; avritat 1842)",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darstellung_Mieszkos_und_Mathildes_von_Schwaben.jpg",
+      "summary": "Hertiginnan Mathilde av Schwaben överräcker den liturgiska boken 'Ordo Romanus' till kung Mieszko II Lambert av Polen (990–1034), som sitter krönt på tronen med spira. Originalminiatyren målades medan Mieszko II levde (ca 1027) och räddades åt eftervärlden genom denna noggranna akvarellkopia från 1842.",
+      "peopleIds": [
+        "mieszko-ii-polen",
+        "richeza-av-lothringen"
+      ],
+      "placeId": "krakow",
+      "compareWith": [
+        "art-richeza-koln-1300",
+        "art-boleslaw-i"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kung Mieszko II på tronen",
+          "x": 0.68,
+          "y": 0.36,
+          "zoom": 2.0,
+          "note": "Mieszko II Lambert av Polen (gen 32), gift med Richeza av Lothringen och far till Kasimir I."
+        }
+      ],
+      "parsedText": {
+        "sv": "CODEX MATHILDIS (CA 1027)\n\nSamtida dedikationsbild av kung Mieszko II av Polen, bevarad genom 1842 års avritning.",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-otto-i-elfenben-968",
+      "title": "Kejsar Otto I den store · Samtida elfenbensrelief (ca 968)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida elfenbensrelief · ca 968",
+      "date": "ca 962–968",
+      "year": 968,
+      "imageUrl": "assets/images/otto-i-elfenben-968.jpg",
+      "archiveRef": "Metropolitan Museum of Art, New York (41.100.157) · Magdeburgs antependium",
+      "credit": "The Metropolitan Museum of Art · Open Access (Public domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_Magdeburg_Cathedral_Met_41.100.157.jpg",
+      "summary": "En av 900-talets främsta bevarade samtida avbildningar av kejsar Otto I den store (912–973), skuren i elfenben redan under hans livstid för Magdeburgs domkyrka! Till vänster knäböjer den krönte kejsaren Otto I och överräcker en modell av Magdeburgs domkyrka till Kristus på tronen.",
+      "peopleIds": [
+        "kejsar-otto-i",
+        "adelheid-av-burgund"
+      ],
+      "placeId": "magdeburg",
+      "compareWith": [
+        "art-otto-i-den-store",
+        "art-otto-ii-theophanu"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kejsar Otto I med Magdeburgs domkyrka",
+          "x": 0.25,
+          "y": 0.52,
+          "zoom": 2.1,
+          "note": "Den krönte figuren till vänster som håller kyrkomodellen är kejsar Otto I den store (ca 968)."
+        }
+      ],
+      "parsedText": {
+        "sv": "MAGDEBURGS ELFENBENSRELIEF (ca 968)\n\nKejsar Otto I den store (912–973) skänker Magdeburgs domkyrka till Kristus. Förvaras idag på Metropolitan Museum of Art i New York.",
+        "notes": "Metropolitan Museum of Art Open Access (Public domain)."
+      }
+    },
+    {
+      "id": "art-henrik-i-sigill",
+      "title": "Kung Henrik I Fågelfängarens samtida sigill (919–936)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida kungasigill · 920-tal",
+      "date": "919–936",
+      "year": 925,
+      "imageUrl": "assets/images/henrik-i-sigill.jpg",
+      "archiveRef": "Otto Posse, Die Siegel der deutschen Kaiser und Könige · HEINRICVS REX",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siegel_Heinrich_I_Posse.JPG",
+      "summary": "Det östfrankiska rikets förste saxiske kung Henrik I Fågelfängarens (876–936) eget samtida kungasigill, med inskriften 'HEINRICVS REX' runt kungens bild med lans och sköld. Far till kejsar Otto I den store.",
+      "peopleIds": [
+        "henrik-fagelfangaren",
+        "heliga-matilda"
+      ],
+      "placeId": "magdeburg",
+      "compareWith": [
+        "art-otto-i-elfenben-968",
+        "art-otto-theophanu-972"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "HEINRICVS REX",
+          "x": 0.52,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "Samtida kungasigill för Henrik I Fågelfängaren (regerade 919–936)."
+        }
+      ],
+      "parsedText": {
+        "sv": "KUNG HENRIK I:S SIGILL (919–936)\n\nInskrift: HEINRICVS REX. Återgivet i Otto Posses standardverk om de tyska kungarnas sigill.",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-jaroslav-sigill",
+      "title": "Storfurst Jaroslav den vises samtida sigill (1000-tal)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida furstesigill (avritning) · 1000-tal",
+      "date": "ca 1019–1054",
+      "year": 1030,
+      "imageUrl": "assets/images/jaroslav-sigill.jpg",
+      "archiveRef": "Novgorodfyndet (1994) · Jaroslav den vises blysigill",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:YaroslavWiseSeal.jpg",
+      "summary": "Avritning av det enda kända samtida blysigillet från Kievrikets storfurste Jaroslav den vise (978–1054, gift med svenska prinsessan Ingegerd Olofsdotter), arkeologiskt återfunnet i Novgorod 1994! Visar fursten i spetsig hjälm/furstehatt omgärdad av hans namn på fornslaviska.",
+      "peopleIds": [
+        "jaroslav-den-vise",
+        "ingegerd-olofsdotter"
+      ],
+      "placeId": "kiev",
+      "compareWith": [
+        "art-jaroslav-ingegerd-fresk",
+        "art-vladimir-den-store"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Jaroslavs sigill (Novgorod)",
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 2.0,
+          "note": "Samtida furstesigill tillhörigt Jaroslav den vise, funnet vid utgrävningarna i Novgorod 1994."
+        }
+      ],
+      "parsedText": {
+        "sv": "JAROSLAV DEN VISES BLYSIGILL (1000-TAL)\n\nFunnet vid arkeologiska utgrävningar i Novgorod 1994. Gift med Ingegerd Olofsdotter, dotter till Olof Skötkonung.",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-wladyslaw-i-denar",
+      "title": "Hertig Władysław I Hermans samtida silverdenar (ca 1080)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida silvermynt · ca 1080–1102",
+      "date": "ca 1080–1102",
+      "year": 1085,
+      "imageUrl": "assets/images/wladyslaw-i-denar.jpg",
+      "archiveRef": "Polsk silverdenar · Första emissionen under Władysław I Herman",
+      "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denar_W%C5%82adys%C5%82aw_I_Herman_pierwsza_emisja.jpg",
+      "summary": "En knivskarp, äkta samtida silverdenar slagen för hertig Władysław I Herman av Polen (regerade 1079–1102), med hertigens porträtt i profil på åtsidan och en kyrkofasad med tre kors på frånsidan. Far till Bolesław III Snedmynt och farfars far till drottning Sofia av Minsk.",
+      "peopleIds": [
+        "wladyslaw-i-herman",
+        "boleslaw-iii-polen"
+      ],
+      "placeId": "krakow",
+      "compareWith": [
+        "art-boleslaw-iii-bulla",
+        "art-sven-tveskagg-mynt"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Hertig Władysław I Herman (profil)",
+          "x": 0.25,
+          "y": 0.5,
+          "zoom": 2.0,
+          "note": "Samtida profilporträtt av hertig Władysław I Herman av Polen (1079–1102)."
+        }
+      ],
+      "parsedText": {
+        "sv": "WŁADYSŁAW I HERMANS SILVERDENAR (ca 1080–1102)\n\nSamtida polskt silvermynt med hertigens profilbild.",
+        "notes": "Foto via Wikimedia Commons (CC BY-SA 4.0)."
+      }
+    },
+    {
+      "id": "art-boleslaw-iii-bulla",
+      "title": "Hertig Bolesław III Snedmynts samtida blysigill (1100-tal)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Samtida blysigill (bulla) · 1100-tal",
+      "date": "1102–1138",
+      "year": 1120,
+      "imageUrl": "assets/images/boleslaw-iii-bulla.jpg",
+      "archiveRef": "Arkeologiskt fynd · Hertig Bolesław III:s blybulla",
+      "credit": "Wikimedia Commons (CC BY 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulla_Krzywoustego.jpg",
+      "summary": "Äkta samtida blysigill (bulla) från hertig Bolesław III Snedmynt av Polen (1086–1138), far till drottning Richeza av Polen och morfar till Valdemar den stores drottning Sofia av Minsk! Visar hertigen stående med lans och sköld.",
+      "peopleIds": [
+        "boleslaw-iii-polen",
+        "richeza-av-polen-drottning"
+      ],
+      "placeId": "krakow",
+      "compareWith": [
+        "art-wladyslaw-i-denar",
+        "art-valdemar-sofia-1157"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Bolesław III:s blysigill",
+          "x": 0.5,
+          "y": 0.52,
+          "zoom": 2.0,
+          "note": "Samtida furstebulla för Bolesław III Snedmynt (1086–1138)."
+        }
+      ],
+      "parsedText": {
+        "sv": "BOLESŁAW III SNEDMYNTS BLYSIGILL (1102–1138)\n\nSamtida furstebulla som använts för att försegla hertigens brev.",
+        "notes": "Wikimedia Commons (CC BY 3.0)."
+      }
+    },
+    {
+      "id": "art-skjalm-hvide-blyplatta",
+      "title": "Skjalm Hvides gravplatta i bly · Sorø Klosterkirke",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Medeltida gravplatta i bly · 1100-tal",
+      "date": "ca 1160-tal (för Skjalm d. ca 1113)",
+      "year": 1113,
+      "imageUrl": "assets/images/skjalm-hvide-blyplatta.jpg",
+      "archiveRef": "Sorø Klosterkirke / Nationalmuseet · Inskrift: HIC IACET SCELMO AVVS DOMI ABSALONI ARCHIEPI",
+      "credit": "Wikimedia Commons (CC BY 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skjalm_(blyplade).jpg",
+      "summary": "Den äkta medeltida blyplattan från din anfar Skjalm Hvides (d. ca 1113) egen grav i Sorø Klosterkirke! När sonsonen ärkebiskop Absalon flyttade Skjalms kvarlevor till det nybyggda släktklostret i Sorø lades denna platta i graven med inskriften: 'HIC IACET SCELMO AVVS DOMI ABSALONI ARCHIEPI' ('Här vilar Skjalm, ärkebiskop herr Absalons farfar').",
+      "peopleIds": [
+        "skjalm-hvide",
+        "ebbe-skjalmsen-hvide"
+      ],
+      "placeId": "soro",
+      "compareWith": [
+        "art-soro-klosterkirke-hvide",
+        "art-hvide-vapen"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "HIC IACET SCELMO...",
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "Latinsk gravinskrift i bly: 'Här vilar Skjalm, ärkebiskop Absalons farfar'."
+        }
+      ],
+      "parsedText": {
+        "sv": "SKJALM HVIDES GRAVPLATTA I BLY (SORØ)\n\nInskrift: HIC IACET SCELMO AV[VS] DOMI ABSALONI ARCHIEPI.\n(Här vilar Skjalm, ärkebiskop herr Absalons farfar.)",
+        "notes": "Foto via Wikimedia Commons (CC BY 3.0)."
+      }
+    },
+    {
+      "id": "art-sven-estridsen-roskilde",
+      "title": "Kung Sven Estridsen · Kalkmålning i Roskilde domkyrka",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Kyrkomålning vid kungens grav · Roskilde (1500-tal)",
+      "date": "1500-talsmålning (restaurerad 1800-tal; ej samtida)",
+      "year": 1076,
+      "imageUrl": "assets/images/sven-estridsen-roskilde.jpg",
+      "archiveRef": "Roskilde Domkirke · Korpelaren där Sven Estridsen (d. 1076) vilar",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svend_Estridsen_(Roskilde_Domkirke).JPG",
+      "summary": "Det berömda kungaporträttet målat direkt på den medeltida korpelaren i Roskilde domkyrka där kung Sven Estridsen (d. 1076, son till Estrid Svensdotter och sonson till Sven Tveskägg) ligger inmurningsbegravd. Målningen tillkom under 1500-talet (inte samtida, men gjord på själva gravplatsen).",
+      "peopleIds": [
+        "sven-estridsen",
+        "erik-ejegod"
+      ],
+      "placeId": "skarsholm",
+      "compareWith": [
+        "art-knud-lavard-vigersted",
+        "art-ringsted-bendts"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kung Sven Estridsen (Roskilde)",
+          "x": 0.48,
+          "y": 0.44,
+          "zoom": 1.9,
+          "note": "Kalkmålning på pelaren vid Sven Estridsens grav i Roskilde domkyrka (1500-tal, ej samtida porträtt)."
+        }
+      ],
+      "parsedText": {
+        "sv": "KUNG SVEN ESTRIDSEN (ROSKILDE DOMKYRKA)\n\nMålad på den pelare i koret där kung Sven Estridsen (d. 1076) vilar — stamfar för alla danska kungar i tre sekler.",
+        "notes": "Public domain, Wikimedia Commons (1500-talsmålning, ej samtida med 1000-talet)."
+      }
+    },
+    {
+      "id": "art-knud-lavard-vigersted",
+      "title": "Sankt Knud Lavard · Medeltida kalkmålning i Vigersted kirke",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Medeltida kalkmålning · 1400-tal",
+      "date": "ca 1450 (Knud d. 1131)",
+      "year": 1131,
+      "imageUrl": "assets/images/knud-lavard-vigersted.jpg",
+      "archiveRef": "Vigersted Kirke, nära Ringsted på Själland",
+      "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knut_Lavard.jpg",
+      "summary": "Medeltida kalkmålning från 1400-talet i Vigersted kirke — bara några kilometer från Haraldsted skog där din anfar hertig Knud Lavard (1096–1131, far till Valdemar I den store) mördades den 7 januari 1131! Språkbandet ovanför hans gloria bär namnet 'Canutus'.",
+      "peopleIds": [
+        "knud-lavard",
+        "ingeborg-av-kiev",
+        "valdemar-i-danmark"
+      ],
+      "placeId": "skarsholm",
+      "compareWith": [
+        "art-ringsted-bendts",
+        "art-sven-estridsen-roskilde"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Sankt Knud Lavard ('Canutus')",
+          "x": 0.46,
+          "y": 0.3,
+          "zoom": 2.0,
+          "note": "Medeltida helgonmålning av hertig Knud Lavard i Vigersted kirke på Själland."
+        }
+      ],
+      "parsedText": {
+        "sv": "SANKT KNUD LAVARD — VIGERSTED KIRKE (1400-TAL)\n\nKalkmålning i grannsocknen till mordplatsen i Haraldsted skog (1131) och gravkyrkan i Ringsted.",
+        "notes": "Wikimedia Commons (CC BY-SA 3.0)."
+      }
+    },
+    {
+      "id": "art-richeza-koln-1300",
+      "title": "Drottning Richeza av Lothringen · 1300-talsmålning i Kölns domkyrka",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Medeltida pannåmålning · 1300-tal",
+      "date": "1300-tal (Richeza d. 1063)",
+      "year": 1063,
+      "imageUrl": "assets/images/richeza-koln-1300.jpg",
+      "archiveRef": "Kölns domkyrka (Kölner Dom) · Inskrift: RICHEZA REGINA",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richeza_14.Jh_K%C3%B6lner_Dom.jpg",
+      "summary": "En äkta 1300-talsmålning vid drottning Richeza av Lothringens (ca 995–1063) grav i Kölns domkyrka, med inskriften 'RICHEZA REGINA' längst ner! Richeza var dotterdotter till kejsar Otto II & Theophanu av Bysans, gift med kung Mieszko II av Polen och länken som knyter ditt träd från Polen till det tysk-romerska kejsarhuset.",
+      "peopleIds": [
+        "richeza-av-lothringen",
+        "mieszko-ii-polen",
+        "kasimir-i-polen"
+      ],
+      "placeId": "aachen",
+      "compareWith": [
+        "art-mieszko-ii-1027",
+        "art-otto-ii-theophanu"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "RICHEZA REGINA (Kölns domkyrka)",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 2.0,
+          "note": "Medeltida gravmålning (1300-tal) av Polens drottning Richeza av Lothringen i Kölns domkyrka."
+        }
+      ],
+      "parsedText": {
+        "sv": "DROTTNING RICHEZA AV LOTHRINGEN (KÖLNS DOMKYRKA)\n\nMedeltida målning från 1300-talet vid drottningens gravplats i Kölns domkyrka. Inskrift: RICHEZA REGINA.",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-adelheid-meissen",
+      "title": "Kejsarinnan Adelheid av Burgund · 1200-talsstaty i Meißens domkyrka",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Medeltida katedralskulptur · ca 1260",
+      "date": "ca 1260 (Adelheid d. 999)",
+      "year": 999,
+      "imageUrl": "assets/images/adelheid-meissen.jpg",
+      "archiveRef": "Meißner Dom, Sachsen · Stifterfigur av kejsarinnan Adelheid",
+      "credit": "Brück & Sohn · Wikimedia Commons (CC BY-SA 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:30563-Mei%C3%9Fen-1985-Dom,_Adelheid-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg",
+      "summary": "Den berömda gotiska stiftarstatyn (ca 1260) i Meißens domkyrka som avbildar kejsarinnan Adelheid av Burgund (931–999) — kejsar Otto I den stores hustru, mor till kejsar Otto II och helgonförklarad 1097. Ett av den tyska höggotikens mest kända kvinnoporträtt.",
+      "peopleIds": [
+        "adelheid-av-burgund",
+        "kejsar-otto-i",
+        "kejsar-otto-ii"
+      ],
+      "placeId": "magdeburg",
+      "compareWith": [
+        "art-otto-i-elfenben-968",
+        "art-otto-i-den-store"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kejsarinnan Adelheid (ca 1260)",
+          "x": 0.5,
+          "y": 0.42,
+          "zoom": 1.9,
+          "note": "Medeltida stiftarskulptur av kejsarinnan Adelheid av Burgund i Meißens domkyrka."
+        }
+      ],
+      "parsedText": {
+        "sv": "KEJSARINNAN ADELHEID AV BURGUND (MEISSENS DOMKYRKA, CA 1260)\n\nGotisk katedralskulptur av kejsar Otto I:s hustru Adelheid (931–999).",
+        "notes": "Wikimedia Commons (CC BY-SA 3.0)."
+      }
+    },
+    {
+      "id": "art-vratislav-ii-znojmo",
+      "title": "Kung Vratislav II av Böhmen · 1134 års fresk i Znojmo-rotundan",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Nära samtida medeltida fresk · 1134",
+      "date": "1134 (Vratislav II d. 1092)",
+      "year": 1134,
+      "imageUrl": "assets/images/vratislav-ii-znojmo.jpg",
+      "archiveRef": "S:ta Katarinas rotunda i Znojmo, Mähren (Tjeckien) · Přemyslid-freskerna 1134",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vratislav_II.PNG",
+      "summary": "Enastående romansk väggfresk målad redan år 1134 — bara 42 år efter kungens död — i S:ta Katarinas rotunda i Znojmo! Avbildar Böhmens allra förste kung, Vratislav II (d. 1092), iklädd ringbrynja, krona, sköld och hertigfana. Far till Judit av Böhmen (länken till Bolesław III av Polen och den troliga karolingiska grenen).",
+      "peopleIds": [
+        "vratislav-ii-bohmen",
+        "judit-av-bohmen"
+      ],
+      "placeId": "prag",
+      "compareWith": [
+        "art-heliga-ludmila",
+        "art-boleslaw-iii-bulla"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kung Vratislav II av Böhmen (1134)",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 2.0,
+          "note": "Romansk väggmålning från 1134 i Znojmo-rotundan, Tjeckien."
+        }
+      ],
+      "parsedText": {
+        "sv": "KUNG VRATISLAV II AV BÖHMEN — ZNOJMO-ROTUNDAN (1134)\n\nMålad år 1134 på uppdrag av Přemyslid-dynastin, bara en generation efter Böhmens förste kung Vratislav II (d. 1092).",
+        "notes": "Public domain, Wikimedia Commons."
+      }
+    },
+    {
+      "id": "art-mstislav-i-miniatyr",
+      "title": "Storfurst Mstislav I av Kiev · Medeltida bokminiatyr (Radziwiłł-krönikan)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Medeltida handskriftsminiatyr · 1400-tal",
+      "date": "1400-tal (Mstislav I d. 1132)",
+      "year": 1132,
+      "imageUrl": "assets/images/mstislav-i-miniatyr.jpg",
+      "archiveRef": "Radziwiłł-krönikan (1400-tal, kopia efter 1200-talsförlaga)",
+      "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mstislav1.jpg",
+      "summary": "Medeltida bokminiatyr ur den illustrerade Radziwiłł-krönikan föreställande storfursten Mstislav I den store av Kiev (1076–1132) på sin tron. Mstislav var son till Vladimir Monomach & Gytha av Wessex (Harald Godwinsons dotter), gift med svenska kungadottern Kristina Ingesdotter och far till Ingeborg av Kiev (Valdemar den stores mor)!",
+      "peopleIds": [
+        "mstislav-i-av-kiev",
+        "kristina-ingesdotter",
+        "ingeborg-av-kiev"
+      ],
+      "placeId": "kiev",
+      "compareWith": [
+        "art-vsevolod-i-radziwill",
+        "art-jaroslav-ingegerd-fresk"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Storfurst Mstislav I på tronen",
+          "x": 0.36,
+          "y": 0.38,
+          "zoom": 2.0,
+          "note": "Mstislav I (i nordiska källor kallad Harald efter sin morfar kung Harald Godwinson!) avbildad i Radziwiłł-krönikan."
+        }
+      ],
+      "parsedText": {
+        "sv": "STORFURST MSTISLAV I AV KIEV (RADZIWIŁŁ-KRÖNIKAN)\n\nMedeltida krönikeminiatyr. I de nordiska sagorna kallades Mstislav för 'Harald' efter sin morfar, kung Harald Godwinson av England.",
+        "notes": "Wikimedia Commons (CC BY-SA 4.0)."
+      }
+    },
+    {
+      "id": "art-vsevolod-i-radziwill",
+      "title": "Storfurst Vsevolod I av Kiev · Radziwiłł-krönikan (1400-tal)",
+      "branch": "fm",
+      "category": "portraits",
+      "type": "Medeltida handskriftsminiatyr · 1400-tal",
+      "date": "1400-tal (händelse år 1091)",
+      "year": 1091,
+      "imageUrl": "assets/images/vsevolod-i-radziwill.jpg",
+      "archiveRef": "Radziwiłł-krönikan, bl. 245 · Vsevolod I på jakt 1091",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radzivill_chronicle_245-crop.jpg",
+      "summary": "Färgstark medeltida krönikebild ur Radziwiłł-krönikan (1400-tal) föreställande storfursten Vsevolod I av Kiev (1030–1093, son till Jaroslav den vise & Ingegerd Olofsdotter och far till Vladimir Monomach) till häst under en berömd krönikeepisod år 1091 då ett himlatecken visade sig under jakten.",
+      "peopleIds": [
+        "vsevolod-i-av-kiev",
+        "vladimir-monomach"
+      ],
+      "placeId": "kiev",
+      "compareWith": [
+        "art-mstislav-i-miniatyr",
+        "art-jaroslav-sigill"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Storfurst Vsevolod I till häst",
+          "x": 0.22,
+          "y": 0.52,
+          "zoom": 2.0,
+          "note": "Vsevolod I av Kiev (1030–1093), som enligt Nestorskrönikan talade fem språk."
+        }
+      ],
+      "parsedText": {
+        "sv": "STORFURST VSEVOLOD I AV KIEV (RADZIWIŁŁ-KRÖNIKAN)\n\nSon till Jaroslav den vise & Ingegerd Olofsdotter; far till Vladimir Monomach.",
+        "notes": "Public domain, Wikimedia Commons."
       }
     }
   ],
