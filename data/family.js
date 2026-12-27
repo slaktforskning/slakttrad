@@ -1746,7 +1746,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["peder-staffensen"],
       branch: "fm",
       summary: "Peder Knutsson Måneskölds mormor. Det var hennes efternamn Krumme som dottersonen Peder Knutsson bar i sin ungdom innan han antog namnet Månesköld.",
-      notes: "",
+      notes: "Viktigt falskt spår undviket: Ingrid Jakobsdotter var Kristinas STYVMOR (visas av brev 1515), inte hennes mor — därför ingen koppling till Tiby, Bååt, Snakenborg eller kung Håkan Magnusson den vägen.",
       sources: ["Äldre svenska frälsesläkter"],
       events: []
     },
@@ -2191,7 +2191,7 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: 1433,
       deathDate: "ca 1432–1433",
       fatherId: "jons-abjornsson",
-      motherId: null,
+      motherId: "kristina-magnusdotter-krumme",
       spouses: ["karin-dansdotter"],
       branch: "fm",
       summary: "Väpnare av Abjörnssönernas ätt (senare känd som Bagge av Berga nr 118), som vid slutet av 1300-talet antog vapnet sparre över blad på mödernet. Gift med Karin Dansdotter och far till Märta Abjörnsdotter.",
@@ -2956,12 +2956,10 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: 1054,
       deathDate: "20 februari 1054",
       deathPlace: "Kiev (Sofiakatedralen)",
-      fatherId: null,
+      fatherId: "vladimir-den-store",
       motherId: null,
       spouses: ["ingegerd-olofsdotter"],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Kievrikets mest berömde härskare (storfurste av Novgorod och Kiev 1019–1054) som lät uppföra Sofiakatedralen i Kiev och gifte sig 1019 med svenska prinsessan Ingegerd Olofsdotter.",
       notes: "",
       sources: ["Nestorskrönikan", "Sofiakatedralen i Kiev"],
@@ -2988,8 +2986,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: ["jaroslav-den-vise"],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Svensk kungadotter (dotter till Olof Skötkonung och drottning Estrid). Gifte sig 1019 med Jaroslav den vise, tog namnet Irina (och som nunna Anna) och vördas som helgon i den ortodoxa kyrkan. Mor till bl.a. Izjaslav I och drottning Anna av Frankrike.",
       notes: "",
       sources: ["Snorre Sturlassons Heimskringla", "Nestorskrönikan"],
@@ -3014,8 +3010,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Sveriges förste kristne kung (regerade ca 995–1022) och den som lät prägla Sveriges allra första mynt i Sigtuna med texten \"OLFA REX\". Son till Erik Segersäll och far till prinsessan Ingegerd Olofsdotter. Den verkliga vikingatida kopplingen i den hypotetiska medeltidslinjen (obevisad i mellanleden)!",
       notes: "Kom ihåg: Vilar på den hypotetiska medeltidslinjen (obevisad i mellanleden) via N.N. Eberstein och Richeza av Polen — men till skillnad från pärmens påhittade Birger Jarl-koppling är varje länk mellan Olof Skötkonung, Kievriket och Richeza av Polen helt känd i europeisk historia!",
       sources: ["Adam av Bremen", "Sigtunas silvermynt (ca 995)", "Heimskringla"],
@@ -3040,8 +3034,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Den förste historiskt belagde svenske kungen (regerade ca 970–995), känd för segern vid Fyrisvallarna. Far till Olof Skötkonung.",
       notes: "Generation 35 i den hypotetiska medeltidslinjen (obevisad i mellanleden) (via Everstein → Richeza → Zbyslava av Kiev → Ingegerd).",
       sources: ["Adam av Bremen", "Runstenar & isländska källor"],
@@ -3060,11 +3052,9 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: 1138,
       deathDate: "28 oktober 1138",
       fatherId: "wladyslaw-i-herman",
-      motherId: null,
+      motherId: "judit-av-bohmen",
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Hertig av Polen 1107–1138. Enade riket, erövrade Pommern och utfärdade 1138 års berömda testamente som delade Polen mellan hans söner (med Władysław II som storhertig).",
       notes: "",
       sources: ["Piast-dynastins kungalängd"],
@@ -3085,8 +3075,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Hertig av Polen 1079–1102 av ätten Piast. Far till Bolesław III Snedmynt.",
       notes: "",
       sources: ["Piast-dynastins kungalängd"],
@@ -3104,11 +3092,9 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: 1058,
       deathDate: "28 november 1058",
       fatherId: "mieszko-ii-polen",
-      motherId: null,
+      motherId: "richeza-av-lothringen",
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Hertig av Polen 1039–1058 som återuppbyggde riket efter 1030-talets kris och gjorde Kraków till huvudstad. Son till kung Mieszko II Lambert.",
       notes: "",
       sources: ["Piast-dynastins kungalängd"],
@@ -3129,8 +3115,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Kung av Polen (krönt juldagen 1025). Son till Polens förste krönte kung Bolesław I den tappre och gift med Richeza av Lothringen (dotterdotter till kejsar Otto II).",
       notes: "",
       sources: ["Piast-dynastins kungalängd"],
@@ -3151,11 +3135,9 @@ window.FAMILY_DATA_DEFAULT = {
       deathDate: "17 juni 1025",
       deathPlace: "Polen",
       fatherId: "mieszko-i-polen",
-      motherId: null,
+      motherId: "dobrawa-av-bohmen",
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — och via den hypotetiska Everstein/Richeza-linjen från Kerstin Dufva en möjlig förfader 33 generationer bakåt.",
       notes: "Kom ihåg: De första 19–21 leden är starkt källbelagda, medan övergången från 1300-talets Danmark via N.N. Eberstein och 1100-talets Richeza av Polen är en välkänd men hypotetisk medeltida rekonstruktion (inte samma sak som pärmens avfärdade Birger Jarl-myt, men inte heller diplombevisad i varje led).",
       sources: ["Piast-dynastins kungalängd", "Hans Dobbertin 1957 (sekundärreferens – ej kontrollerad i original)", "Schwennicke: Europäische Stammtafeln XVII (sekundärreferens – ej kontrollerad i original)"],
@@ -3179,8 +3161,6 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      isProbable: true,
-      certainty: "probable",
       summary: "Den förste historiskt kände härskaren över Polen (hertig ca 960–992) som lät döpa sig år 966 och lade grunden till den polska staten. Far till kung Bolesław I den tappre.",
       notes: "Ingår i den hypotetiska medeltidslinjen (obevisad i mellanleden) via Everstein & Richeza av Polen (34 generationer från utgångspersonen).",
       sources: ["Piast-dynastins kungalängd"],
@@ -5099,7 +5079,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["gyrith-torstensdotter-forstena"],
       branch: "fm",
       summary: "Väpnare och häradshövding i Väne härad (från 1540) till Rånnum och Sjöbo av adliga ätten Svenske (nr 258). Knekthövitsman under Erik XIV i Nordiska sjuårskriget — dömdes till döden 1567 för krigsförsummelse, men benådades och satt i rätten ända in på 1580-talet! Gift med Gyrith Torstensdotter av Forstenasläkten.",
-      notes: "Son till häradshövdingen i Ale och Flundre härad Peder Svenske, som stupade vid belägringen av Varbergs fästning 1534.",
+      notes: "Son till häradshövdingen i Ale och Flundre härad Peder Svenske, som stupade vid belägringen av Varbergs fästning 1534. Dramatisk detalj: Bengt Pedersson Svenske dömdes till döden 1567, men benådades och levde i 30 år till (d. 1597).",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258)", "Riddarhuset"],
       events: [
         { date: "1567", year: 1567, type: "Dramatik", title: "Dödsdömd men benådad under Erik XIV", placeId: "forstena", place: "Västergötland", description: "Knekthövitsman i sjuårskriget; dömdes till döden 1567 men benådades och verkade i Väne härad till slutet av 1580-talet." }
@@ -5179,7 +5159,7 @@ window.FAMILY_DATA_DEFAULT = {
       deathYear: null,
       deathDate: "",
       fatherId: "sven-brynjulfsson-forstena",
-      motherId: null,
+      motherId: "elin-lindormsdotter",
       spouses: [],
       branch: "fm",
       summary: "Son till Sven Brynjulfsson och far till lagmannen Torsten Brunsson (Forstenasläkten nr 2).",
@@ -5750,9 +5730,9 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       isProbable: true,
-      certainty: "hypothetical",
-      summary: "Generation 41 — Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Peterskyrkan i Rom på juldagen år 800! Känd som \"Europas fader\" (Pater Europae) och slutpunkten i den 1 250 år långa hypotetiska medeltidslinjen via Kejsar Henrik IV, Richeza av Polen och Everstein.",
-      notes: "Källkritik: Kedjan från Henrik IV (1050) tillbaka till Karl den store (814) är 100 % oomtvistad lärobokshistoria. Men hela linjen vilar på att de medeltida länkarna betydligt längre ner (N.N. Eberstein på 1300-talet samt Dobbertins Richeza-rekonstruktion på 1100-talet) håller — därför markerad som 'Hypotetisk medeltidslinje'.",
+      certainty: "probable",
+      summary: "Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Rom på juldagen år 800 (\"Europas fader\"). Nu knuten till ditt träd via en mycket trolig väg genom Bolesław III, Böhmen, Schweinfurt och grevarna av Vermandois (40 generationer — helt utan den obevisade Everstein-linjen)!",
+      notes: "Mycket trolig (fem möjliga vägar utan Everstein — ingen enskild är helt bevisad; Everstein står kvar som obevisad ca 5 %). Huvudvägen inlagd led för led: Bolesław III → Judit av Böhmen → Vratislav II → Judit av Schweinfurt → Gerberga → Heribert i Kinziggau (omstridd) → N.N. av Vermandois (Flodoard 946) → Heribert I av Vermandois → Pippin → Bernhard av Italien → Pippin av Italien → Karl den store. Fyra andra möjliga vägar (ej inlagda led för led): a) Irmintrud (Heriberts hustru) → Gerberga → Ermentrud (kanske dotter till Karl den enfaldige); b) Kejsarinnan Adelheid → Bertha av Schwaben → Regelinda (uppges härstamma från Ludvig den fromme); c) Richeza av Polen → Salomea av Berg → Adelheid av Mochental → Liutgard → Richwara av Zähringen; d) Henrik Fågelfängaren → Hathui → kanske Ingeltrude av Friuli (svagast, tiden tveksam).",
       sources: ["Einhard: Vita Karoli Magni", "MedLands / Europäische Stammtafeln"],
       artifacts: ["art-karl-den-store"],
       events: [
@@ -6118,8 +6098,10 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
+      isProbable: true,
+      certainty: "probable",
       summary: "Väpnare i Småland, son till Abjörn Nockesson och far till Abjörn Jönsson (belagd 1399–1432).",
-      notes: "",
+      notes: "Trolig (från gen 20/22): forskaren Öberg menar att två personer med namnet Jöns Abjörnsson kan ha blandats ihop. Knyter samman Krumme- och Forstenagrenarna.",
       sources: ["Äldre svenska frälsesläkter", "Riddarhuset (Bagge av Berga nr 118)"],
       events: []
     },
@@ -6138,6 +6120,8 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
+      isProbable: true,
+      certainty: "probable",
       summary: "Generation 21 (väl belagd i Äldre svenska frälsesläkter!) — stamfar för Abjörnssönernas ätt (senare känd som adliga ätten Bagge av Berga nr 118). Förde en sexuddig stjärna i sitt sigill innan ätten på mödernet övertog vapnet 'sparre över blad'!",
       notes: "Står vid sidan av Nils Krumme (1362) och Sven Bäk d.ä. som ett av släktträdets äldsta helt källbelagda svenska medeltidsnamn.",
       sources: ["Äldre svenska frälsesläkter", "Riddarhuset (Bagge av Berga nr 118)"],
@@ -6993,7 +6977,7 @@ window.FAMILY_DATA_DEFAULT = {
       deathDate: "ca 1435",
       birthPlaceId: "skarsholm",
       birthPlace: "Själland, Danmark",
-      fatherId: null,
+      fatherId: "torben-pedersen-galen",
       motherId: "kirstine-eriksdatter-skarsholm",
       occupation: "Adelsdam (ätten Galen)",
       summary: "Generation 20 — dotter till riddaren Torbern Pedersen Galen och Kirstine Eriksdatter Skarsholm, gift med Bent Jonsen Bille.",
@@ -7137,7 +7121,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "sofia-av-minsk",
       occupation: "Kung av Danmark (1202–1241)",
       summary: "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle utan att behöva gå via den osäkrare Eberstein-länken!",
-      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till runt 95 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum.",
+      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till runt 95 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
       sources: [
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
         "Danmarks Adels Aarbog (1893, 1909, 1916) & Diplomatarium Danicum (1401, 1407, 1434)",
@@ -7161,8 +7145,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: "richeza-av-polen-drottning",
       occupation: "Drottning av Danmark",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en trolig väg till Polens kungahus (Mieszko I & Bolesław I) helt utan Eberstein!",
       notes: "Trolig linje via Present → Bille → Skarsholm → Valdemar Sejr. Källa: Wikipedia (bör på sikt kontrolleras mot Dansk Biografisk Leksikon).",
       sources: [
@@ -7186,8 +7168,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "boleslaw-iii-polen",
       motherId: null,
       occupation: "Drottning av Sverige (g.m. Magnus Nilsson & Sverker d.ä.)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 28 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk. OBS: En helt annan person än hennes brorsdotter Richeza av Everstein (som ligger i den hypotetiska Eberstein-linjen).",
       notes: "Trolig linje via Valdemar Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I utan Eberstein. Källa: Wikipedia / SBL.",
       sources: [
@@ -7211,8 +7191,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "mstislav-i-av-kiev",
       motherId: "kristina-ingesdotter",
       occupation: "Prinsessa av Kievriket",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 28 — dotter till storfurst Mstislav I av Kiev och svenska prinsessan Kristina Ingesdotter. Gift med danske hertigen Knud Lavard och mor till kung Valdemar I den store!",
       notes: "Trolig linje via Present → Skarsholm → Valdemar Sejr. Förbinder trädet med både kung Inge den äldre av Sverige, kung Harald Godwinson av England (Hastings 1066) och Olof Skötkonung.",
       sources: [
@@ -7236,8 +7214,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "vladimir-monomach",
       motherId: "gytha-av-wessex",
       occupation: "Storfurste av Kievriket (1125–1132)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 29 — storfurste av Kievriket (i nordiska sagor kallad Harald, uppkallad efter sin morfar kung Harald Godwinson av England!). Gift med svenska kungadottern Kristina Ingesdotter.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia.",
       sources: [
@@ -7261,8 +7237,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "inge-den-aldre",
       motherId: null,
       occupation: "Svensk prinsessa & storfurstinna av Kiev",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 29 — dotter till Sveriges kung Inge den äldre! Gift med storfurst Mstislav I av Kiev och mor till Ingeborg av Kiev.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia / SBL.",
       sources: [
@@ -7286,8 +7260,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Kung av Sverige (Stenkilska ätten)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 30 — Sveriges kristne kung av Stenkilska ätten, som gjorde slut på blotet i Gamla Uppsala och befäste kristendomen i Sverige. Far till Kristina Ingesdotter.",
       notes: "Trolig linje via Valdemar Sejr → Ingeborg av Kiev → Kristina Ingesdotter. Källa: Wikipedia / SBL.",
       sources: [
@@ -7311,10 +7283,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "vsevolod-i-av-kiev",
       motherId: null,
       occupation: "Storfurste av Kievriket (1113–1125)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 30 — en av Kievrikets mest berömda storfurstar, son till Vsevolod I och sonson till Jaroslav den vise & Ingegerd Olofsdotter. Gift med Gytha av Wessex.",
-      notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia.",
+      notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia. Anmärkning: Vladimir Monomachs mor var troligen av den bysantinska släkten Monomachos, men exakt släktskap till kejsar Konstantin IX är okänt.",
       sources: [
         "Wikipedia (Vladimir II Monomach av Kiev)",
         "Trolig linje via Mstislav I & Ingeborg av Kiev"
@@ -7336,10 +7306,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "harald-godwinson",
       motherId: null,
       occupation: "Engelsk prinsessa (dotter till Harald Godwinson)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 30 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
-      notes: "Trolig linje via Valdemar Sejr & Mstislav I av Kiev. Källa: Wikipedia.",
+      notes: "Trolig linje via Valdemar Sejr & Mstislav I av Kiev. Källa: Wikipedia. Svagast i Kiev-kedjan: Gythas äktenskap med Vladimir Monomach är främst känt från Saxo (ca 1200) och andra nordiska källor.",
       sources: [
         "Wikipedia (Gytha of Wessex)",
         "Trolig linje via Mstislav I & Ingeborg av Kiev"
@@ -7362,8 +7330,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Kung av England (stupade vid Hastings 1066)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 31 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
       notes: "Trolig linje via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia.",
       sources: [
@@ -7388,8 +7354,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "jaroslav-den-vise",
       motherId: "ingegerd-olofsdotter",
       occupation: "Storfurste av Kievriket (1078–1093)",
-      isProbable: true,
-      certainty: "probable",
       summary: "Generation 31 — son till Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter (dotter till Olof Skötkonung). Far till Vladimir Monomach.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev — ger nu en trolig väg (utan Eberstein) tillbaka till Olof Skötkonung och Erik Segersäll! Källa: Wikipedia.",
       sources: [
@@ -7762,6 +7726,1014 @@ window.FAMILY_DATA_DEFAULT = {
       notes: "Trolig koppling via Valla C/3 (bild C0042656_00108).",
       sources: [
         "Valla kyrkoarkiv SE/GLA/13608/C/3 (bild C0042656_00108, 1807 — trolig koppling)"
+      ]
+    },
+    // ==================== SKJALM HVIDE, KIEV (IGOR & OLGA), OTTO DEN STORE & BYSANS, BÖHMEN, KARL DEN STORE & SVENSKA MEDELTIDSANOR (v46) ====================
+    {
+      id: "torben-pedersen-galen",
+      name: "Torben Pedersen Galen",
+      shortName: "Torben Galen",
+      initials: "TG",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1340,
+      birthDate: "ca 1340 (nämnd från 1364)",
+      deathYear: 1390,
+      deathDate: "efter 1379",
+      birthPlaceId: "skarsholm",
+      birthPlace: "Lyngbygaard, Danmark",
+      fatherId: "peder-torbernsen-galen",
+      motherId: null,
+      occupation: "Riddare till Lyngbygaard",
+      summary: "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; öppnar den väl underbyggda (~90 %) vägen till Skjalm Hvide.",
+      notes: "Huvudvägen till Skjalm Hvide (ca 90 %). Bör i likhet med övriga Hvide-led på sikt kontrolleras i original mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
+      sources: [
+        "Danmarks Adels Aarbog (Galen / Hvide)",
+        "Corpus Nobiliorum & Claus Bechgaard / Finn Holbek (avskrift ur DAA)"
+      ]
+    },
+    {
+      id: "peder-torbernsen-galen",
+      name: "Peder Torbernsen Galen",
+      shortName: "Peder Galen",
+      initials: "PG",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1295,
+      birthDate: "nämnd från 1316",
+      deathYear: 1363,
+      deathDate: "före 1364",
+      birthPlaceId: "skarsholm",
+      birthPlace: "Skåne / Själland, Danmark",
+      fatherId: "torbern-jonsen-galen",
+      motherId: null,
+      occupation: "Adelsman (ätten Galen)",
+      summary: "Generation 22 — nämnd från 1316, död före 1364. Gift med Gyde Lagesdatter och far till Torben Pedersen Galen.",
+      notes: "Redovisad i Danmarks Adels Aarbog (avskrifter hos Claus Bechgaard & Finn Holbek).",
+      sources: [
+        "Danmarks Adels Aarbog (Galen)",
+        "Corpus Nobiliorum (gen 21–29)"
+      ]
+    },
+    {
+      id: "torbern-jonsen-galen",
+      name: "Torbern Jonsen (Galen/Litle)",
+      shortName: "Torbern Jonsen",
+      initials: "TJ",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1265,
+      birthDate: "nämnd 1299–1306",
+      deathYear: 1310,
+      deathDate: "efter 1306",
+      birthPlaceId: "malmo",
+      birthPlace: "Skåne, Danmark",
+      fatherId: "jon-jonsen-litle",
+      motherId: null,
+      occupation: "Dansk storman",
+      summary: "Generation 23 — nämnd 1299–1306, son till kungliga rådet och gældkern Jon Jonsen Litle och far till Peder Torbernsen Galen.",
+      notes: "Anfader i Skjalm Hvide-linjen (~90 %).",
+      sources: [
+        "Corpus Nobiliorum",
+        "Vikingekonger.dk (Navneopkald i Hvideslægten)",
+        "Danmarks Adels Aarbog"
+      ]
+    },
+    {
+      id: "jon-jonsen-litle",
+      name: "Jon Jonsen Litle",
+      shortName: "Jon Litle",
+      initials: "JL",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1230,
+      birthDate: "ca 1230",
+      deathYear: 1307,
+      deathDate: "1307",
+      birthPlaceId: "malmo",
+      birthPlace: "Tommerup (Skåne) & Hørningsholm",
+      fatherId: null,
+      motherId: "cecilie-ebbesdatter-hvide",
+      occupation: "Kungligt råd & gældker i Skåne (1264)",
+      summary: "Generation 24 — en av Danmarks mäktigaste stormän under 1200-talets slut: kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264. Ärvde stora Hvide-gods (bl.a. Hørningsholm) genom sin mor Cecilie Ebbesdatter.",
+      notes: "Rättelse: Danska Lex.dk anger kungligt råd och gældker 1264 (inte enbart drots). Son till Jon Reimodsen och Cecilie Ebbesdatter Hvide.",
+      sources: [
+        "Lex.dk / Dansk Biografisk Leksikon (Jon Jonsen Litle)",
+        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)"
+      ]
+    },
+    {
+      id: "cecilie-ebbesdatter-hvide",
+      name: "Cecilie Ebbesdatter (Hvide)",
+      shortName: "Cecilie Hvide",
+      initials: "CH",
+      branch: "fm",
+      gender: "F",
+      birthYear: 1195,
+      birthDate: "ca 1195",
+      deathYear: 1248,
+      deathDate: "före 1248",
+      birthPlaceId: "soro",
+      birthPlace: "Själland, Danmark",
+      fatherId: "ebbe-sunesen-hvide",
+      motherId: null,
+      occupation: "Adelsdam (Hvide-ätten)",
+      summary: "Generation 25 — dotter till Ebbe Sunesen Hvide (som stupade vid Lena 1208), gift med den skånske stormannen Jon Reimodsen och mor till Jon Jonsen Litle.",
+      notes: "Källkritik: Vikingekonger.dk sätter frågetecken vid länken till Cecilie Ebbesdatter; stamtavlan av Michael Kræmmer i Danmarks Adels Aarbog 2009–2011 bör kontrolleras i original. Arvet av Hørningsholm talar starkt för kopplingen.",
+      sources: [
+        "Corpus Nobiliorum",
+        "Vikingekonger.dk (med frågetecken-notis)",
+        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)"
+      ]
+    },
+    {
+      id: "ebbe-sunesen-hvide",
+      name: "Ebbe Sunesen (Hvide)",
+      shortName: "Ebbe Sunesen",
+      initials: "ES",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1160,
+      birthDate: "ca 1160",
+      deathYear: 1208,
+      deathDate: "31 januari 1208",
+      birthPlaceId: "soro",
+      birthPlace: "Själland (stupade vid Lena, Västergötland)",
+      fatherId: "sune-ebbesen-hvide",
+      motherId: null,
+      occupation: "Dansk storman & härförare (Hvide-ätten)",
+      summary: "Generation 26 — bror till ärkebiskop Anders Sunesen och en av ledarna för den danska hären till stöd för kung Sverker den yngre i Sverige. Stupade den 31 januari 1208 i det berömda slaget vid Lena i Västergötland!",
+      notes: "En av Danmarks mest kända medeltida stormän (brorson till ärkebiskop Absalon). Far till drottning Benedikta (Sverker d.y:s hustru — sidogrenssläkting) och till din anmoder Cecilie Ebbesdatter.",
+      sources: [
+        "Dansk Biografisk Leksikon / Danmarks Adels Aarbog (Hvide)",
+        "Corpus Nobiliorum & Finn Holbek"
+      ]
+    },
+    {
+      id: "sune-ebbesen-hvide",
+      name: "Sune Ebbesen (Hvide)",
+      shortName: "Sune Ebbesen",
+      initials: "SE",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1130,
+      birthDate: "ca 1130",
+      deathYear: 1186,
+      deathDate: "1186",
+      birthPlaceId: "soro",
+      birthPlace: "Knardrup / Sorø, Själland",
+      fatherId: "ebbe-skjalmsen-hvide",
+      motherId: null,
+      occupation: "Dansk storman & fältherre under Valdemar den store",
+      summary: "Generation 27 — en av kung Valdemar I den stores närmaste förtrogna, kusin till ärkebiskop Absalon och en av Danmarks rikaste jordägare. Begravd i Sorø Klosterkirke.",
+      notes: "Hvide-ättens ledande man i generationen efter Skjalm Hvide; far till sju söner, däribland ärkebiskop Anders Sunesen och Ebbe Sunesen.",
+      sources: [
+        "Dansk Biografisk Leksikon (Sune Ebbesen)",
+        "Danmarks Adels Aarbog (Hvide)"
+      ]
+    },
+    {
+      id: "ebbe-skjalmsen-hvide",
+      name: "Ebbe Skjalmsen (Hvide)",
+      shortName: "Ebbe Skjalmsen",
+      initials: "ES",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1095,
+      birthDate: "ca 1095",
+      deathYear: 1150,
+      deathDate: "ca 1150",
+      birthPlaceId: "soro",
+      birthPlace: "Bjernede / Sorø, Själland",
+      fatherId: "skjalm-hvide",
+      motherId: null,
+      occupation: "Dansk storman & klostergrundare (Sorø)",
+      summary: "Generation 28 — son till Skjalm Hvide och bror till Asser Rig (ärkebiskop Absalons far). Grundade tillsammans med sina bröder benediktinklostret i Sorø på Själland.",
+      notes: "Även en andra trolig väg till Ebbe Skjalmsen & Skjalm Hvide löper via Barnum Eriksens namnlösa hustru → Peder Tygesen till Vedby → Tyge Jurisen (d. 1280, \"antaget\") → Juris Stigsen → Stig Tokesen → Toke Ebbesen → Ebbe Skjalmsen.",
+      sources: [
+        "Dansk Biografisk Leksikon (Ebbe Skjalmsen)",
+        "Danmarks Adels Aarbog (Hvide)"
+      ]
+    },
+    {
+      id: "skjalm-hvide",
+      name: "Skjalm Hvide",
+      shortName: "Skjalm Hvide",
+      initials: "SH",
+      photoUrl: "assets/images/soro-klosterkirke-hvide.jpg",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1040,
+      birthDate: "ca 1040",
+      deathYear: 1113,
+      deathDate: "efter 1102 (el. ca 1113)",
+      birthPlaceId: "soro",
+      birthPlace: "Fjenneslev / Sorø, Själland",
+      fatherId: null,
+      motherId: null,
+      occupation: "Själlands mäktigaste hövding & Knud Lavards fosterfar",
+      summary: "Generation 29 — stamfar för Danmarks mäktigaste medeltida stormannasläkt (Hvideslægten) och fosterfar till din andre anfader Sankt Knud Lavard! Hans grav flyttades till Sorø Klosterkirke.",
+      notes: "Anfader (ca 90 %) via Galen → Jon Jonsen Litle → Cecilie Ebbesdatter → Ebbe Sunesen → Sune Ebbesen → Ebbe Skjalmsen. Notera att ärkebiskop Absalon (Köpenhamns grundare) och drottning Benedikta är sidogrenssläktingar via Skjalm Hvide, inte raka anfäder. En andra trolig väg går via Barnum Eriksens hustru → Peder Tygesen → Toke Ebbesen.",
+      sources: [
+        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)",
+        "Dansk Wikipedia & Lex.dk (Hvideslægten)",
+        "Corpus Nobiliorum & Vikingekonger.dk"
+      ]
+    },
+    {
+      id: "vladimir-den-store",
+      name: "Vladimir I den store av Kiev",
+      shortName: "Vladimir den store",
+      initials: "VS",
+      photoUrl: "assets/images/vladimir-den-store.jpg",
+      branch: "fm",
+      gender: "M",
+      birthYear: 958,
+      birthDate: "ca 958",
+      deathYear: 1015,
+      deathDate: "15 juli 1015",
+      birthPlaceId: "kiev",
+      birthPlace: "Kievriket",
+      fatherId: "svjatoslav-i-kiev",
+      motherId: null,
+      occupation: "Storfurste av Kievriket (980–1015)",
+      summary: "Generation 33 — den världsberömde storfursten som lät kristna Kievriket år 988 (döpt i Chersonesos) och präglade Kievrikets första egna mynt med treudden (tryzub). Far till Jaroslav den vise!",
+      notes: "Etablerad medeltida furstelängd via Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise.",
+      sources: [
+        "Wikipedia (Vladimir the Great / Family of Vladimir the Great)",
+        "Etablerad medeltida furstegenealogi (Kievriket)"
+      ]
+    },
+    {
+      id: "svjatoslav-i-kiev",
+      name: "Svjatoslav I av Kiev",
+      shortName: "Svjatoslav I",
+      initials: "SI",
+      branch: "fm",
+      gender: "M",
+      birthYear: 942,
+      birthDate: "ca 942",
+      deathYear: 972,
+      deathDate: "972",
+      birthPlaceId: "kiev",
+      birthPlace: "Kievriket",
+      fatherId: "igor-av-kiev",
+      motherId: "olga-av-kiev",
+      occupation: "Furste av Kievriket (945–972)",
+      summary: "Generation 34 — den legendariske krigarfursten av Kievriket, son till Igor och Heliga Olga. Krossade khazarernas rike och förde fälttåg ända ner till Donau och Bysans innan han stupade 972.",
+      notes: "Far till Vladimir den store (d. 1015).",
+      sources: [
+        "Wikipedia (Sviatoslav I / Family of Vladimir the Great)",
+        "Nestorskrönikan"
+      ]
+    },
+    {
+      id: "igor-av-kiev",
+      name: "Igor av Kiev",
+      shortName: "Igor av Kiev",
+      initials: "IK",
+      branch: "fm",
+      gender: "M",
+      birthYear: 878,
+      birthDate: "ca 878",
+      deathYear: 945,
+      deathDate: "945",
+      birthPlaceId: "kiev",
+      birthPlace: "Kievriket",
+      fatherId: null,
+      motherId: null,
+      occupation: "Furste av Kievriket (912–945)",
+      summary: "Generation 35 — varjagisk furste av Kievriket (fornnordiska Ingvar), gift med Heliga Olga och far till Svjatoslav I. Stupade 945 under skatteindrivning hos drevljanerna.",
+      notes: "Källkritik: Enligt Nestorskrönikan son till Rurik, men historiker betraktar kopplingen till Rurik som osäker — därför sätts Rurik inte in som säker anfader.",
+      sources: [
+        "Wikipedia (Igor of Kiev / Family of Vladimir the Great)",
+        "Nestorskrönikan"
+      ]
+    },
+    {
+      id: "olga-av-kiev",
+      name: "Heliga Olga av Kiev",
+      shortName: "Heliga Olga",
+      initials: "OK",
+      branch: "fm",
+      gender: "F",
+      birthYear: 890,
+      birthDate: "ca 890",
+      deathYear: 969,
+      deathDate: "11 juli 969",
+      birthPlaceId: "kiev",
+      birthPlace: "Pskov / Kievriket",
+      fatherId: null,
+      motherId: null,
+      occupation: "Regent av Kievriket (945–960) & helgon",
+      summary: "Generation 35 — Kievrikets första kristna härskarinna (fornnordiska Helga)! Efter makens död 945 styrde hon riket som regent för sonen Svjatoslav I och döptes i Konstantinopel omkring 957.",
+      notes: "Vördas som helgon i både ortodoxa och katolska kyrkan; farmor till Vladimir den store.",
+      sources: [
+        "Wikipedia (Olga of Kiev / Family of Vladimir the Great)",
+        "Nestorskrönikan"
+      ]
+    },
+    {
+      id: "richeza-av-lothringen",
+      name: "Richeza av Lothringen (drottning av Polen)",
+      shortName: "Richeza av Lothringen",
+      initials: "RL",
+      branch: "fm",
+      gender: "F",
+      birthYear: 995,
+      birthDate: "ca 995",
+      deathYear: 1063,
+      deathDate: "21 mars 1063",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Lothringen / Polen",
+      fatherId: null,
+      motherId: "matilda-av-tyskland",
+      occupation: "Drottning av Polen (g.m. Mieszko II)",
+      summary: "Generation 32 — dotter till pfalzgreve Ezzo av Lothringen och kejsardottern Matilda! Gift med Polens kung Mieszko II och mor till Kasimir I; öppnar vägen direkt till kejsar Otto den store och Bysans.",
+      notes: "Begravd i Kölnerdomen; saligförklarad i katolska kyrkan.",
+      sources: [
+        "Wikipedia (Richeza of Lotharingia)",
+        "Etablerad europeisk medeltidsgenealogi"
+      ]
+    },
+    {
+      id: "matilda-av-tyskland",
+      name: "Matilda av Tyskland (pfalzgrevinna)",
+      shortName: "Matilda av Tyskland",
+      initials: "MT",
+      branch: "fm",
+      gender: "F",
+      birthYear: 979,
+      birthDate: "979",
+      deathYear: 1025,
+      deathDate: "4 november 1025",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Tysk-romerska riket",
+      fatherId: "kejsar-otto-ii",
+      motherId: "theophanu-av-bysans",
+      occupation: "Kejsardotter & pfalzgrevinna av Lothringen",
+      summary: "Generation 33 — dotter till kejsar Otto II och den bysantinska kejsarinnan Theophanu! Gift med pfalzgreve Ezzo av Lothringen och mor till Polens drottning Richeza av Lothringen.",
+      notes: "Knyter den polska Piast-ätten direkt till den ottonska kejsardynastin och Konstantinopel.",
+      sources: [
+        "Wikipedia (Matilda of Germany, Countess Palatine of Lotharingia / Richeza of Lotharingia)"
+      ]
+    },
+    {
+      id: "kejsar-otto-ii",
+      name: "Kejsar Otto II (Tysk-romerska riket)",
+      shortName: "Kejsar Otto II",
+      initials: "O2",
+      photoUrl: "assets/images/otto-ii-theophanu.jpg",
+      branch: "fm",
+      gender: "M",
+      birthYear: 955,
+      birthDate: "955",
+      deathYear: 983,
+      deathDate: "7 december 983",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Sachsen, Tysk-romerska riket",
+      fatherId: "kejsar-otto-i",
+      motherId: "adelheid-av-burgund",
+      occupation: "Tysk-romersk kejsare (973–983)",
+      summary: "Generation 34 — tysk-romersk kejsare, son till Otto I den store och kejsarinnan Adelheid! Gifte sig 972 i Rom med den bysantinska prinsessan Theophanu — ett av medeltidens mest berömda furstebröllop.",
+      notes: "Begravd i Peterskyrkan i Rom (den ende tysk-romerske kejsaren som vilar där).",
+      sources: [
+        "Wikipedia (Otto II, Holy Roman Emperor & Theophanu)",
+        "Vigseldiplomet från Rom 14 april 972"
+      ]
+    },
+    {
+      id: "theophanu-av-bysans",
+      name: "Kejsarinnan Theophanu av Bysans",
+      shortName: "Kejsarinnan Theophanu",
+      initials: "TB",
+      photoUrl: "assets/images/otto-ii-theophanu.jpg",
+      branch: "fm",
+      gender: "F",
+      birthYear: 955,
+      birthDate: "ca 955",
+      deathYear: 991,
+      deathDate: "15 juni 991",
+      birthPlaceId: "konstantinopel",
+      birthPlace: "Konstantinopel, Bysantinska riket",
+      fatherId: "konstantin-skleros",
+      motherId: "sofia-phokaina",
+      occupation: "Tysk-romersk kejsarinna & regent (983–991)",
+      summary: "Generation 34 — bysantinsk adelsdam från Konstantinopel som 972 gifte sig med kejsar Otto II i Rom (bevarat praktfullt purpurvigselbrev!) och efter hans död styrde hela Tysk-romerska riket som mäktig regent 983–991.",
+      notes: "Källkritik: Vigselbrevet 972 kallar henne brors-/systerdotter (neptis) till bysantinske kejsaren Johannes I Tzimiskes. Hennes föräldrar (Konstantin Skleros & Sofia Phokaina) är märkta som troliga; kejsarna Johannes Tzimiskes och Nikeforos II är endast släktingar, inte anfäder.",
+      sources: [
+        "Wikipedia (Theophanu)",
+        "Vigselbrevet 14 april 972 (Niedersächsisches Landesarchiv Wolfenbüttel)"
+      ]
+    },
+    {
+      id: "konstantin-skleros",
+      name: "Konstantin Skleros (Bysans)",
+      shortName: "Konstantin Skleros",
+      initials: "KS",
+      branch: "fm",
+      gender: "M",
+      birthYear: 920,
+      birthDate: "ca 920",
+      deathYear: 989,
+      deathDate: "efter 989",
+      birthPlaceId: "konstantinopel",
+      birthPlace: "Konstantinopel, Bysantinska riket",
+      fatherId: null,
+      motherId: null,
+      occupation: "Bysantinsk patricier (ätten Skleros)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 35 (trolig) — bysantinsk patricier av den inflytelserika ätten Skleros, svåger till kejsar Johannes I Tzimiskes och enligt modern forskning trolig far till kejsarinnan Theophanu.",
+      notes: "Trolig förälder till kejsarinnan Theophanu enligt modern bysantinistik (Gunther Wolf m.fl.).",
+      sources: [
+        "Wikipedia (Theophanu / Constantine Skleros)",
+        "Begatus genealogisk sammanställning (Theophanu)"
+      ]
+    },
+    {
+      id: "sofia-phokaina",
+      name: "Sofia Phokaina (Bysans)",
+      shortName: "Sofia Phokaina",
+      initials: "SP",
+      branch: "fm",
+      gender: "F",
+      birthYear: 935,
+      birthDate: "ca 935",
+      deathYear: null,
+      deathDate: "",
+      birthPlaceId: "konstantinopel",
+      birthPlace: "Konstantinopel, Bysantinska riket",
+      fatherId: null,
+      motherId: null,
+      occupation: "Bysantinsk adelsdam (ätten Phokas)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 35 (trolig) — systerdotter till bysantinske kejsaren Nikeforos II Phokas, gift med Konstantin Skleros och enligt modern forskning trolig mor till kejsarinnan Theophanu.",
+      notes: "Kejsar Nikeforos II Phokas var hennes farbror/morbror — alltså släkting, inte rak anfader.",
+      sources: [
+        "Wikipedia (Theophanu)",
+        "Begatus genealogisk sammanställning (Theophanu)"
+      ]
+    },
+    {
+      id: "kejsar-otto-i",
+      name: "Kejsar Otto I den store",
+      shortName: "Otto den store",
+      initials: "O1",
+      photoUrl: "assets/images/otto-i-den-store.jpg",
+      branch: "fm",
+      gender: "M",
+      birthYear: 912,
+      birthDate: "23 november 912",
+      deathYear: 973,
+      deathDate: "7 maj 973",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Wallhausen / Magdeburg, Sachsen",
+      fatherId: "henrik-fagelfangaren",
+      motherId: "heliga-matilda",
+      occupation: "Tysk-romersk kejsare (962–973)",
+      summary: "Generation 35 — Tysk-romerska rikets grundare! Kröntes till kejsare i Rom 962 efter sin avgörande seger vid Lechfeld 955. Son till kung Henrik Fågelfängaren och Heliga Matilda; begravd i Magdeburgs domkyrka.",
+      notes: "En av de mest välbelagda europeiska kejsarna i ditt träd — via Valdemar Sejr → Polen → Richeza av Lothringen → Otto II (ca 90 % hela vägen).",
+      sources: [
+        "Wikipedia (Otto the Great)",
+        "Etablerad tysk-romersk kejsarlängd"
+      ]
+    },
+    {
+      id: "adelheid-av-burgund",
+      name: "Kejsarinnan & Heliga Adelheid av Burgund",
+      shortName: "Adelheid av Burgund",
+      initials: "AB",
+      branch: "fm",
+      gender: "F",
+      birthYear: 931,
+      birthDate: "ca 931",
+      deathYear: 999,
+      deathDate: "16 december 999",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Burgund / Seltz",
+      fatherId: null,
+      motherId: null,
+      occupation: "Tysk-romersk kejsarinna, regent & helgon",
+      summary: "Generation 35 — dotter till kung Rudolf II av Burgund och Bertha av Schwaben. Gift 951 med Otto I den store, krönt till kejsarinna 962 och regent för sonsonen Otto III. Helgonförklarad 1097.",
+      notes: "Via hennes mor Bertha av Schwaben → Regelinda finns även en av de fyra alternativa sidovägarna mot Ludvig den fromme och Karl den store.",
+      sources: [
+        "Wikipedia (Adelaide of Italy & Rudolph II of Burgundy)"
+      ]
+    },
+    {
+      id: "henrik-fagelfangaren",
+      name: "Kung Henrik I Fågelfängaren",
+      shortName: "Henrik Fågelfängaren",
+      initials: "HF",
+      branch: "fm",
+      gender: "M",
+      birthYear: 876,
+      birthDate: "ca 876",
+      deathYear: 936,
+      deathDate: "2 juli 936",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Sachsen / Quedlinburg",
+      fatherId: null,
+      motherId: null,
+      occupation: "Kung av Östfrankiska riket (919–936)",
+      summary: "Generation 36 — hertig av Sachsen och grundare av den ottonska kunga- och kejsardynastin (ofta kallad det medeltida Tysklands förste kung). Gift med Heliga Matilda och far till kejsar Otto I den store.",
+      notes: "Begravd i stiftskyrkan i Quedlinburg.",
+      sources: [
+        "Wikipedia (Henry the Fowler)"
+      ]
+    },
+    {
+      id: "heliga-matilda",
+      name: "Heliga Matilda av Ringelheim",
+      shortName: "Heliga Matilda",
+      initials: "HM",
+      branch: "fm",
+      gender: "F",
+      birthYear: 895,
+      birthDate: "ca 895",
+      deathYear: 968,
+      deathDate: "14 mars 968",
+      birthPlaceId: "magdeburg",
+      birthPlace: "Enger / Quedlinburg, Sachsen",
+      fatherId: null,
+      motherId: null,
+      occupation: "Tysk drottning & helgon",
+      summary: "Generation 36 — gift med kung Henrik I Fågelfängaren och mor till kejsar Otto I den store. Grundade det berömda klostret i Quedlinburg och vördas som helgon.",
+      notes: "Enligt medeltida tradition härstammade Matilda från sachsarnas berömde ledare Widukind (Karl den stores motståndare), men leden emellan är inte källbelagda och läggs därför inte in.",
+      sources: [
+        "Deutsche Biographie (Mathilde, sfz70643)",
+        "Wikipedia (Matilda of Ringelheim)"
+      ]
+    },
+    {
+      id: "dobrawa-av-bohmen",
+      name: "Dobrawa av Böhmen",
+      shortName: "Dobrawa av Böhmen",
+      initials: "DB",
+      branch: "fm",
+      gender: "F",
+      birthYear: 940,
+      birthDate: "ca 940",
+      deathYear: 977,
+      deathDate: "977",
+      birthPlaceId: "prag",
+      birthPlace: "Prag, Böhmen",
+      fatherId: "boleslav-i-bohmen",
+      motherId: null,
+      occupation: "Böhmisk prinsessa & hertiginna av Polen",
+      summary: "Generation 34 — dotter till Böhmens hertig Boleslav I! Gifte sig 965 med Polens grundare Mieszko I och spelade en avgörande roll för Polens kristnande 966. Mor till Polens förste kung Bolesław I den tappre.",
+      notes: "Förenade de polska Piast- och böhmiska Přemyslid-dynastierna.",
+      sources: [
+        "Wikipedia (Doubravka of Bohemia)",
+        "Begatus (Dobrawa of Bohemia)"
+      ]
+    },
+    {
+      id: "boleslav-i-bohmen",
+      name: "Hertig Boleslav I av Böhmen",
+      shortName: "Boleslav I",
+      initials: "BB",
+      branch: "fm",
+      gender: "M",
+      birthYear: 915,
+      birthDate: "ca 915",
+      deathYear: 972,
+      deathDate: "ca 972",
+      birthPlaceId: "prag",
+      birthPlace: "Prag, Böhmen",
+      fatherId: "vratislav-i-bohmen",
+      motherId: null,
+      occupation: "Hertig av Böhmen (935–972)",
+      summary: "Generation 35 — hertig av Böhmen (\"den grymme\"), som 935 grep makten genom att låta mörda sin äldre bror Sankt Wenzel (\"Good King Wenceslas\") och sedan byggde upp en stark böhmisk stat. Far till Dobrawa.",
+      notes: "Son till Vratislav I och sonson till Bořivoj I och Heliga Ludmila.",
+      sources: [
+        "Wikipedia (Boleslaus I, Duke of Bohemia)"
+      ]
+    },
+    {
+      id: "vratislav-i-bohmen",
+      name: "Hertig Vratislav I av Böhmen",
+      shortName: "Vratislav I",
+      initials: "VB",
+      branch: "fm",
+      gender: "M",
+      birthYear: 888,
+      birthDate: "ca 888",
+      deathYear: 921,
+      deathDate: "13 februari 921",
+      birthPlaceId: "prag",
+      birthPlace: "Prag, Böhmen",
+      fatherId: "borivoj-i-bohmen",
+      motherId: "heliga-ludmila",
+      occupation: "Hertig av Böhmen (915–921)",
+      summary: "Generation 36 — hertig av Böhmen av Přemyslid-ätten, son till Bořivoj I och Heliga Ludmila. Grundade S:t Georgsbasilikan på Pragborgen; far till både Sankt Wenzel och din anfader Boleslav I.",
+      notes: "Etablerad böhmisk furstelängd.",
+      sources: [
+        "Wikipedia (Vratislaus I, Duke of Bohemia)"
+      ]
+    },
+    {
+      id: "borivoj-i-bohmen",
+      name: "Hertig Bořivoj I av Böhmen",
+      shortName: "Bořivoj I",
+      initials: "BI",
+      branch: "fm",
+      gender: "M",
+      birthYear: 852,
+      birthDate: "ca 852",
+      deathYear: 889,
+      deathDate: "ca 889",
+      birthPlaceId: "prag",
+      birthPlace: "Prag, Böhmen",
+      fatherId: null,
+      motherId: null,
+      occupation: "Förste historiske hertigen av Böhmen",
+      summary: "Generation 37 — den allra förste historiskt belagde hertigen av Böhmen och Přemyslid-dynastins stamfar! Döptes omkring 883 av slavaposteln Methodios tillsammans med hustrun Heliga Ludmila och grundade Pragborgen.",
+      notes: "En av de äldsta väl underbyggda fursteanorna i hela släktträdet (800-talet!).",
+      sources: [
+        "Wikipedia (Bořivoj I, Duke of Bohemia & Vratislaus I)"
+      ]
+    },
+    {
+      id: "heliga-ludmila",
+      name: "Heliga Ludmila av Böhmen",
+      shortName: "Heliga Ludmila",
+      initials: "HL",
+      photoUrl: "assets/images/heliga-ludmila.jpg",
+      branch: "fm",
+      gender: "F",
+      birthYear: 860,
+      birthDate: "ca 860",
+      deathYear: 921,
+      deathDate: "15 september 921",
+      birthPlaceId: "prag",
+      birthPlace: "Mělník / Prag, Böhmen",
+      fatherId: null,
+      motherId: null,
+      occupation: "Hertiginna av Böhmen, martyr & Tjeckiens skyddshelgon",
+      summary: "Generation 37 — gift med hertig Bořivoj I, mor till Vratislav I och farmor till både Sankt Wenzel och Boleslav I. Mördades 921 på Tetín-borgen i en maktkamp med sin svärdotter och vördas i dag som Böhmens och Tjeckiens skyddshelgon!",
+      notes: "Vilar i S:t Georgsbasilikan på Pragborgen.",
+      sources: [
+        "Wikipedia (Ludmila of Bohemia & Vratislaus I)"
+      ]
+    },
+    {
+      id: "judit-av-bohmen",
+      name: "Judit av Böhmen",
+      shortName: "Judit av Böhmen",
+      initials: "JB",
+      branch: "fm",
+      gender: "F",
+      birthYear: 1056,
+      birthDate: "ca 1056",
+      deathYear: 1086,
+      deathDate: "25 december 1086",
+      birthPlaceId: "prag",
+      birthPlace: "Prag / Kraków",
+      fatherId: "vratislav-ii-bohmen",
+      motherId: null,
+      occupation: "Böhmisk prinsessa & hertiginna av Polen",
+      summary: "Generation 30 — dotter till Böhmens förste kung Vratislav II, gift med Polens hertig Władysław I Herman och mor till Bolesław III! Öppnar den nya, starkare vägen till Karl den store utan Everstein.",
+      notes: "Väl belagd i polsk och böhmisk medeltidshistoria.",
+      sources: [
+        "Wikipedia (Judith of Bohemia)"
+      ]
+    },
+    {
+      id: "vratislav-ii-bohmen",
+      name: "Kung Vratislav II av Böhmen",
+      shortName: "Vratislav II",
+      initials: "V2",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1032,
+      birthDate: "ca 1032",
+      deathYear: 1092,
+      deathDate: "14 januari 1092",
+      birthPlaceId: "prag",
+      birthPlace: "Prag, Böhmen",
+      fatherId: null,
+      motherId: "judit-av-schweinfurt",
+      occupation: "Böhmens förste kung (krönt 1085)",
+      summary: "Generation 31 — son till hertig Břetislav I och Judit av Schweinfurt; Böhmens allra förste kung (krönt 1085 av kejsar Henrik IV)! Far till Judit av Böhmen.",
+      notes: "Även ättling på fädernet till Bořivoj I och Heliga Ludmila.",
+      sources: [
+        "Wikipedia (Vratislaus II of Bohemia & Judith of Bohemia)"
+      ]
+    },
+    {
+      id: "judit-av-schweinfurt",
+      name: "Judit av Schweinfurt",
+      shortName: "Judit av Schweinfurt",
+      initials: "JS",
+      branch: "fm",
+      gender: "F",
+      birthYear: 1003,
+      birthDate: "före 1003",
+      deathYear: 1058,
+      deathDate: "2 augusti 1058",
+      birthPlaceId: "prag",
+      birthPlace: "Schweinfurt, Franken",
+      fatherId: null,
+      motherId: "gerberga-av-gleiberg",
+      occupation: "Hertiginna av Böhmen (g.m. Břetislav I)",
+      summary: "Generation 32 — dotter till markgreve Henrik av Schweinfurt och Gerberga; enligt krönikorna rövad ur ett kloster av prins Břetislav I av Böhmen 1021! Mor till kung Vratislav II av Böhmen.",
+      notes: "Väl belagd i samtida tyska och böhmiska krönikor.",
+      sources: [
+        "Wikipedia (Judith of Schweinfurt)",
+        "Medieval Lands (Franconia)"
+      ]
+    },
+    {
+      id: "gerberga-av-gleiberg",
+      name: "Gerberga (g.m. Henrik av Schweinfurt)",
+      shortName: "Gerberga",
+      initials: "GG",
+      branch: "fm",
+      gender: "F",
+      birthYear: 970,
+      birthDate: "ca 970",
+      deathYear: 1036,
+      deathDate: "efter 1036",
+      birthPlaceId: "aachen",
+      birthPlace: "Franken / Wetterau",
+      fatherId: "heribert-av-kinziggau",
+      motherId: null,
+      occupation: "Markgrevinna av Nordgau (Schweinfurt)",
+      summary: "Generation 33 — gift med markgreve Henrik av Schweinfurt och mor till Judit av Schweinfurt. Nyckelpersonen i den nya vägen mot Karl den store.",
+      notes: "Källkritik: Gerbergas far är omstridd i forskningen. Medieval Lands och Hlawitschka knyter henne till greve Heribert i Kinziggau (eftersom krönikören Thietmar av Merseburg nämner hennes bror Otto = Otto av Hammerstein), medan en äldre teori anger greve Otto II i Grabfeld/Henneberg. Därför märks leden bakom henne som troliga.",
+      sources: [
+        "Medieval Lands (FRANCONIA.htm)",
+        "Tyska Wikipedia (Heinrich von Schweinfurt)",
+        "Thietmar av Merseburgs krönika"
+      ]
+    },
+    {
+      id: "heribert-av-kinziggau",
+      name: "Greve Heribert i Kinziggau (Wetterau)",
+      shortName: "Heribert i Kinziggau",
+      initials: "HK",
+      branch: "fm",
+      gender: "M",
+      birthYear: 930,
+      birthDate: "ca 930",
+      deathYear: 992,
+      deathDate: "992",
+      birthPlaceId: "aachen",
+      birthPlace: "Wetterau / Kinziggau, Franken",
+      fatherId: null,
+      motherId: "nn-av-vermandois",
+      occupation: "Greve i Kinziggau & Wetterau (Konradiner)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 34 (mycket trolig) — konradinsk greve i Kinziggau och Gleiberg, gift med Irmintrud (Imiza) och enligt MedLands/Hlawitschka far till Gerberga av Schweinfurt.",
+      notes: "Omstridd i tysk medeltidsforskning: son till greve Udo i Wetterau (Hlawitschka), barnbarn till Udo (Heinzelmann) eller från en närstående gren (Jackman). Därför märkt som trolig.",
+      sources: [
+        "Medieval Lands (FRANCONIA.htm)",
+        "Manfred Hiebl (Heinzelmann) & ZRG recension av Hlawitschka"
+      ]
+    },
+    {
+      id: "nn-av-vermandois",
+      name: "Dotter av Vermandois (g.m. Udo i Wetterau)",
+      shortName: "N.N. av Vermandois",
+      initials: "NV",
+      branch: "fm",
+      gender: "F",
+      birthYear: 895,
+      birthDate: "ca 895",
+      deathYear: 949,
+      deathDate: "efter 946",
+      birthPlaceId: "aachen",
+      birthPlace: "Vermandois / Wetterau",
+      fatherId: "heribert-i-vermandois",
+      motherId: null,
+      occupation: "Grevinna i Wetterau (karolingisk ättling)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 35 (mycket trolig) — namnlös dotter till greve Heribert I av Vermandois, gift med konradinergreven Udo i Wetterau (dokumenterat i Flodoards annaler för år 946)!",
+      notes: "Flodoards annaler år 946 kallar Udos hustru faster/moster till Vermandois-bröderna; en av de starkaste broarna från Tyskland till Karl den stores ätt.",
+      sources: [
+        "Henry Project (herib001.htm, Flodoards annaler 946)",
+        "Medieval Lands (FRANCONIA.htm)"
+      ]
+    },
+    {
+      id: "heribert-i-vermandois",
+      name: "Greve Heribert I av Vermandois",
+      shortName: "Heribert I",
+      initials: "HV",
+      branch: "fm",
+      gender: "M",
+      birthYear: 850,
+      birthDate: "ca 850",
+      deathYear: 907,
+      deathDate: "907",
+      birthPlaceId: "aachen",
+      birthPlace: "Vermandois, Frankrike",
+      fatherId: "pippin-av-vermandois",
+      motherId: null,
+      occupation: "Greve av Vermandois (karolingisk furste)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 36 (mycket trolig) — mäktig västfrankisk greve av Vermandois och stamfar för den karolingiska Heribertin-ätten (ättling på raka manslinjen till Karl den store).",
+      notes: "Led 36–40 (Heribert I → Karl den store) är allmänt godtagna i medeltidsforskningen (Henry Project); märks trolig här p.g.a. de omstridda mellanleden vid Gerberga/Heribert i Kinziggau.",
+      sources: [
+        "Henry Project (herib001.htm)",
+        "Medieval Lands (Northern France)"
+      ]
+    },
+    {
+      id: "pippin-av-vermandois",
+      name: "Greve Pippin av Vermandois",
+      shortName: "Pippin av Vermandois",
+      initials: "PV",
+      branch: "fm",
+      gender: "M",
+      birthYear: 815,
+      birthDate: "ca 815",
+      deathYear: 850,
+      deathDate: "efter 850",
+      birthPlaceId: "aachen",
+      birthPlace: "Vermandois, Frankerriket",
+      fatherId: "bernhard-av-italien",
+      motherId: null,
+      occupation: "Greve i Vermandois (Péronne & Saint-Quentin)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 37 (mycket trolig) — ende son till kung Bernhard av Italien och sonsons son till Karl den store; far till greve Heribert I av Vermandois.",
+      notes: "Allmänt godtagen karolingisk länk (Henry Project).",
+      sources: [
+        "Henry Project (herib001.htm)"
+      ]
+    },
+    {
+      id: "bernhard-av-italien",
+      name: "Kung Bernhard av Italien",
+      shortName: "Bernhard av Italien",
+      initials: "BI",
+      branch: "fm",
+      gender: "M",
+      birthYear: 797,
+      birthDate: "ca 797",
+      deathYear: 818,
+      deathDate: "17 april 818",
+      birthPlaceId: "aachen",
+      birthPlace: "Italien / Aachen, Frankerriket",
+      fatherId: "pippin-av-italien",
+      motherId: null,
+      occupation: "Kung av Italien (810–818)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 38 (mycket trolig) — kung av Italien och sonson till Karl den store! Efter ett uppror mot sin farbror kejsar Ludvig den fromme bländades han 818 och avled av skadorna.",
+      notes: "Allmänt godtagen karolingisk länk (Henry Project).",
+      sources: [
+        "Henry Project & etablerad karolingisk kungalängd"
+      ]
+    },
+    {
+      id: "pippin-av-italien",
+      name: "Kung Pippin av Italien (Karlmann)",
+      shortName: "Pippin av Italien",
+      initials: "PI",
+      branch: "fm",
+      gender: "M",
+      birthYear: 777,
+      birthDate: "777",
+      deathYear: 810,
+      deathDate: "8 juli 810",
+      birthPlaceId: "aachen",
+      birthPlace: "Frankerriket / Milano",
+      fatherId: "karl-den-store",
+      motherId: null,
+      occupation: "Kung av Italien (781–810)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 39 (mycket trolig) — son till kejsar Karl den store och drottning Hildegard, krönt till kung av Italien redan som fyraåring av påven Hadrianus I år 781!",
+      notes: "Allmänt godtagen son till Karl den store.",
+      sources: [
+        "Henry Project & etablerad karolingisk kungalängd"
+      ]
+    },
+    {
+      id: "kristina-magnusdotter-krumme",
+      name: "Kristina Magnusdotter",
+      shortName: "Kristina Magnusdotter",
+      initials: "KM",
+      branch: "fm",
+      gender: "F",
+      birthYear: 1350,
+      birthDate: "ca 1350",
+      deathYear: null,
+      deathDate: "",
+      birthPlaceId: "finnveden",
+      birthPlace: "Småland, Sverige",
+      fatherId: "magnus-gislesson",
+      motherId: null,
+      occupation: "Frälsedam (g.m. Jöns Abjörnsson)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 20 (trolig) — dotter till Magnus Gislesson och gift med väpnaren Jöns Abjörnsson (Abjörnssönernas ätt / Bagge af Berga).",
+      notes: "Källa: Tjörns släktforskares antavla (bygger främst på litteratur; märkt trolig från gen 20).",
+      sources: [
+        "Tjörns släktforskares antavla (tjsf.se)",
+        "Äldre svenska frälsesläkter (i referat)"
+      ]
+    },
+    {
+      id: "magnus-gislesson",
+      name: "Magnus Gislesson",
+      shortName: "Magnus Gislesson",
+      initials: "MG",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1320,
+      birthDate: "ca 1320",
+      deathYear: 1369,
+      deathDate: "före 1370",
+      birthPlaceId: "finnveden",
+      birthPlace: "Tovaryd, Småland",
+      fatherId: "gisle-i-vallersten",
+      motherId: null,
+      occupation: "Frälseman i Småland",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 21 (trolig) — småländsk frälseman, död före 1370, son till Gisle i Vällersten och far till Kristina Magnusdotter.",
+      notes: "Källa: Tjörns släktforskares antavla (bygger främst på litteratur; märkt trolig).",
+      sources: [
+        "Tjörns släktforskares antavla (tjsf.se)"
+      ]
+    },
+    {
+      id: "gisle-i-vallersten",
+      name: "Gisle i Vällersten",
+      shortName: "Gisle i Vällersten",
+      initials: "GV",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1280,
+      birthDate: "nämnd 1310",
+      deathYear: null,
+      deathDate: "",
+      birthPlaceId: "finnveden",
+      birthPlace: "Vällersten (Värnamo), Småland",
+      fatherId: null,
+      motherId: null,
+      occupation: "Frälseman i Vällersten (nämnd 1310)",
+      isProbable: true,
+      certainty: "probable",
+      summary: "Generation 22 (trolig) — småländsk frälseman i Vällersten (Värnamo), nämnd redan år 1310! Far till Magnus Gislesson — ett av de äldsta svenska namnen i trädet.",
+      notes: "Källa: Tjörns släktforskares antavla (bygger på litteratur, ej originaldiplom; märkt trolig).",
+      sources: [
+        "Tjörns släktforskares antavla (tjsf.se)"
+      ]
+    },
+    {
+      id: "elin-lindormsdotter",
+      name: "Elin Lindormsdotter",
+      shortName: "Elin Lindormsdotter",
+      initials: "EL",
+      branch: "fm",
+      gender: "F",
+      birthYear: 1410,
+      birthDate: "ca 1410",
+      deathYear: null,
+      deathDate: "",
+      birthPlaceId: "forstena",
+      birthPlace: "Västergötland, Sverige",
+      fatherId: "lindorm-jonsson",
+      motherId: null,
+      occupation: "Frälsedam (g.m. Sven Brynjulfsson)",
+      summary: "Generation 20 — dotter till Lindorm Jönsson, gift med Sven Brynjulfsson (Forstenasläkten nr 2). Genom henne övertog Forstenasläkten vapnet sparre över blad!",
+      notes: "Väl belagd i Tjörns släktforskares antavla och svensk medeltidsgenealogi.",
+      sources: [
+        "Tjörns släktforskares antavla (tjsf.se)",
+        "Riddarhuset / Forstenasläkten nr 2"
+      ]
+    },
+    {
+      id: "lindorm-jonsson",
+      name: "Lindorm Jönsson (Saleby)",
+      shortName: "Lindorm Jönsson",
+      initials: "LJ",
+      branch: "fm",
+      gender: "M",
+      birthYear: 1355,
+      birthDate: "nämnd 1377–1415",
+      deathYear: 1415,
+      deathDate: "efter 1415",
+      birthPlaceId: "forstena",
+      birthPlace: "Saleby, Västergötland",
+      fatherId: "jons-abjornsson",
+      motherId: null,
+      occupation: "Väpnare till Saleby (sparre över blad)",
+      summary: "Generation 21 — väpnare till Saleby i Västergötland, nämnd 1377–1415, far till Elin Lindormsdotter. Via hans trolige far Jöns Abjörnsson möts Forstenagrenen och Krummegrenen i en gemensam medeltida anförlust!",
+      notes: "Kopplingen vidare till Jöns Abjörnsson är märkt trolig (forskaren Öberg varnar för att två Jöns Abjörnsson kan ha blandats ihop).",
+      sources: [
+        "Tjörns släktforskares antavla (tjsf.se)",
+        "Elgenstierna / ÄSF (i referat)"
       ]
     },
     // ==================== VÄINI JULIANA HOLMSTRÖMS LINJE (GEN 5–9 · TROLIG SEKUNDÄRKÄLLA: GENI & GENEANET) ====================
@@ -8224,7 +9196,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 13.9400,
       yearSpan: "ca 1320 – 1485",
       description: "Äldsta källbelagda hembygden i hela släktträdet! Här verkade Sven Bäk d.ä. (tidigt 1300-tal), Nils Krumme (1362–1414) och väpnaren Nils Svensson Krumme i Hjälmaryd.",
-      peopleIds: ["sven-bak-da", "nils-krumme", "gunhild-svensdotter", "sven-bak-nilsson", "botild-apellegard", "nils-svensson-krumme", "marta-abjornsdotter"],
+      peopleIds: ["sven-bak-da", "nils-krumme", "gunhild-svensdotter", "sven-bak-nilsson", "botild-apellegard", "nils-svensson-krumme", "marta-abjornsdotter", "kristina-magnusdotter-krumme", "magnus-gislesson", "gisle-i-vallersten"],
       artifactIds: ["art-krumme-1362", "art-bagge-av-berga-vapen"]
     },
     {
@@ -8389,8 +9361,8 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 11.5565,
       yearSpan: "ca 1600 – 1650",
       description: "Här studerade Knut Pedersson Månesköld juridik och senare även hans söner Peder och Jörgen under sin exil.",
-      peopleIds: ["knut-pedersson-maneskold", "jorgen-knutsson-maneskold"],
-      artifactIds: ["art-soro"]
+      peopleIds: ["knut-pedersson-maneskold", "jorgen-knutsson-maneskold", "skjalm-hvide", "ebbe-skjalmsen-hvide", "sune-ebbesen-hvide", "ebbe-sunesen-hvide", "cecilie-ebbesdatter-hvide"],
+      artifactIds: ["art-soro", "art-soro-klosterkirke-hvide"]
     },
     {
       id: "snedinge",
@@ -8477,7 +9449,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 12.4040,
       yearSpan: "1440 – 1597",
       description: "Stamgods för den väl belagda svenska uradelsätten Forstenasläkten (nr 2 på Riddarhuset, från Sven Brynjulfsson 1440 och lagmannen Torsten Brunsson) samt säte för ryttmästaren Sven Andersson Stålhandske — som via dottern Brita gifte in sig med Håkan Larsson Dufva!",
-      peopleIds: ["brita-svensdotter-stalhandske", "sven-andersson-stalhandske", "brita-bengtsdotter-svenske", "bengt-pedersson-svenske", "gyrith-torstensdotter-forstena", "torsten-brunsson-forstena", "anna-gudmundsdotter-forstena", "brun-svensson-forstena", "gudmund-torbjornsson-forstena", "sven-brynjulfsson-forstena"],
+      peopleIds: ["brita-svensdotter-stalhandske", "sven-andersson-stalhandske", "brita-bengtsdotter-svenske", "bengt-pedersson-svenske", "gyrith-torstensdotter-forstena", "torsten-brunsson-forstena", "anna-gudmundsdotter-forstena", "brun-svensson-forstena", "gudmund-torbjornsson-forstena", "sven-brynjulfsson-forstena", "elin-lindormsdotter", "lindorm-jonsson"],
       artifactIds: []
     },
     {
@@ -8499,7 +9471,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 6.0839,
       yearSpan: "747 – 840",
       description: "Kejsar Karl den stores (747/748–814) och Ludvig den frommes huvudstad — slutpunkten (generation 41) i den hypotetiska medeltidslinjen (obevisad i mellanleden) via kejsar Henrik IV, Gisela av Schwaben och karolingerna.",
-      peopleIds: ["karl-den-store", "ludvig-i-fromme", "karl-ii-skallige", "ludvig-ii-stammande", "karl-iii-enfaldige", "ludvig-iv-frankrike"],
+      peopleIds: ["karl-den-store", "ludvig-i-fromme", "karl-ii-skallige", "ludvig-ii-stammande", "karl-iii-enfaldige", "ludvig-iv-frankrike", "gerberga-av-gleiberg", "heribert-av-kinziggau", "nn-av-vermandois", "heribert-i-vermandois", "pippin-av-vermandois", "bernhard-av-italien", "pippin-av-italien"],
       artifactIds: ["art-karl-den-store"]
     },
     {
@@ -8543,8 +9515,8 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 30.5144,
       yearSpan: "1019 – 1114",
       description: "Huvudstad i det mäktiga Kievriket, där storfursten Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter regerade och uppförde Sofiakatedralen. Deras barnbarnsbarn Zbyslava gifte sig med Polens hertig Bolesław III.",
-      peopleIds: ["jaroslav-den-vise", "ingegerd-olofsdotter", "izjaslav-i-kiev", "svjatopolk-ii-kiev", "zbyslava-av-kiev", "ingeborg-av-kiev", "mstislav-i-av-kiev", "vladimir-monomach", "vsevolod-i-av-kiev"],
-      artifactIds: ["art-jaroslav-ingegerd-fresk"]
+      peopleIds: ["jaroslav-den-vise", "ingegerd-olofsdotter", "izjaslav-i-kiev", "svjatopolk-ii-kiev", "zbyslava-av-kiev", "ingeborg-av-kiev", "mstislav-i-av-kiev", "vladimir-monomach", "vsevolod-i-av-kiev", "vladimir-den-store", "svjatoslav-i-kiev", "igor-av-kiev", "olga-av-kiev"],
+      artifactIds: ["art-jaroslav-ingegerd-fresk", "art-vladimir-den-store"]
     },
     {
       id: "canossa",
@@ -8565,7 +9537,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 11.3540,
       yearSpan: "1170 – 1432",
       description: "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (~95 %) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
-      peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm", "erik-barnumsen-skarsholm", "kirstine-eriksdatter-skarsholm", "bent-jonsen-bille", "inger-torbensdatter-galen", "erik-bentsen-bille", "sofia-av-minsk"],
+      peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm", "erik-barnumsen-skarsholm", "kirstine-eriksdatter-skarsholm", "bent-jonsen-bille", "inger-torbensdatter-galen", "erik-bentsen-bille", "sofia-av-minsk", "torben-pedersen-galen", "peder-torbernsen-galen"],
       artifactIds: ["art-valdemar-ii-sejr", "art-valdemar-sejr-karta"]
     },
     {
@@ -8576,7 +9548,7 @@ window.FAMILY_DATA_DEFAULT = {
       lng: 13.0038,
       yearSpan: "1471 – 1486",
       description: "Den 27 mars 1471 skänkte riddaren Niels Jensen Present på Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Bille som arvingar efter deras morbror Trued Jensen (Due) — nyckelbeviset som knöt ätten Present till Inger Eriksdatter Bille och vidare till kung Valdemar Sejr!",
-      peopleIds: ["niels-jensen-present", "inger-eriksdatter-bille", "torben-nielsen-present"],
+      peopleIds: ["niels-jensen-present", "inger-eriksdatter-bille", "torben-nielsen-present", "jon-jonsen-litle", "torbern-jonsen-galen"],
       artifactIds: []
     },
     {
@@ -8622,6 +9594,39 @@ window.FAMILY_DATA_DEFAULT = {
       description: "Socknen Pusula i Nyland, Finland — hembygd för mormors mors (Väini Juliana Holmströms) troliga morslinje via släkterna Pusulin, Händell och Knapi (sekundärkälla via Geni, inväntar kyrkbokskontroll).",
       peopleIds: ["henrik-johan-pusulin", "henrik-henriksson-pusula", "margareta-pusulin", "maria-simonsdotter-pusulin", "simon-jacobsson-handell", "anna-ericsdotter-knapi"],
       artifactIds: []
+    },
+    {
+      id: "prag",
+      name: "Prag (Pragborgen, Böhmen)",
+      region: "Böhmen, Tjeckien",
+      lat: 50.0909,
+      lng: 14.4005,
+      yearSpan: "ca 852 – 1092",
+      description: "Pragborgen — grundad av din anfader hertig Bořivoj I och Heliga Ludmila (Tjeckiens skyddshelgon) på 800-talet! Här regerade även Vratislav I, Boleslav I, Dobrawa av Böhmen (Polens kristnande 966), kung Vratislav II och Judit av Böhmen.",
+      peopleIds: ["borivoj-i-bohmen", "heliga-ludmila", "vratislav-i-bohmen", "boleslav-i-bohmen", "dobrawa-av-bohmen", "judit-av-bohmen", "vratislav-ii-bohmen", "judit-av-schweinfurt"],
+      artifactIds: ["art-heliga-ludmila"]
+    },
+    {
+      id: "magdeburg",
+      name: "Magdeburg & Quedlinburg (Sachsen)",
+      region: "Sachsen-Anhalt, Tyskland",
+      lat: 52.1205,
+      lng: 11.6276,
+      yearSpan: "ca 876 – 1063",
+      description: "Den ottonska kejsardynastins kärnland! Här verkade kung Henrik I Fågelfängaren, Heliga Matilda, Tysk-romerska rikets grundare kejsar Otto I den store (begravd i Magdeburgs domkyrka), kejsarinnan Adelheid och kejsar Otto II.",
+      peopleIds: ["henrik-fagelfangaren", "heliga-matilda", "kejsar-otto-i", "adelheid-av-burgund", "kejsar-otto-ii", "matilda-av-tyskland", "richeza-av-lothringen"],
+      artifactIds: ["art-otto-i-den-store", "art-otto-ii-theophanu"]
+    },
+    {
+      id: "konstantinopel",
+      name: "Konstantinopel (Bysantinska riket)",
+      region: "Istanbul, Turkiet (då Bysans)",
+      lat: 41.0082,
+      lng: 28.9784,
+      yearSpan: "ca 955 – 991",
+      description: "Östromerska (Bysantinska) rikets huvudstad — hemstad för kejsarinnan Theophanu av Bysans (gift 972 i Rom med kejsar Otto II) samt hennes troliga föräldrar Konstantin Skleros och Sofia Phokaina. Här döptes även Heliga Olga av Kiev ca 957!",
+      peopleIds: ["theophanu-av-bysans", "konstantin-skleros", "sofia-phokaina"],
+      artifactIds: ["art-otto-ii-theophanu"]
     }
   ],
 
@@ -9826,6 +10831,126 @@ window.FAMILY_DATA_DEFAULT = {
         sv: "MASTHUGGET — GÖTEBORG (1886–1930)\n\nMålaren Karl Olausson Roy (f. 1863 i Valla) flyttade från Tjörn till Masthugget i Göteborg, där han och hustrun Josefina Matilda Svensdotter (f. 1854 i Skepplanda) fick sex barn — bland dem Anna Matilda Ottilia den 1 september 1886.",
         notes: "Bekräftat i SCB Masthuggs födelsebok 1886 och folkräkningarna 1900, 1910 och 1930."
       }
+    },
+    {
+      id: "art-otto-ii-theophanu",
+      title: "Kejsar Otto II & Theophanu av Bysans · Elfenbensrelief 982",
+      branch: "fm",
+      category: "heraldry",
+      type: "Bysantinsk elfenbensrelief · Musée de Cluny",
+      date: "982–983 (vigselbrev 972)",
+      year: 982,
+      imageUrl: "assets/images/otto-ii-theophanu.jpg",
+      archiveRef: "Musée de Cluny, Paris · Cl. 392",
+      credit: "Musée de Cluny / Wikimedia Commons · Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Otton_II_et_Th%C3%A9ophano.JPG",
+      summary: "En av medeltidens mest berömda konstskatter: Bysantinsk elfenbensrelief (ca 982) där Kristus kröner dina anfäder kejsar Otto II och den bysantinska kejsarinnan Theophanu! Via deras dotter Matilda och Polens drottning Richeza av Lothringen knyts ditt släktträd direkt till både Tysk-romerska riket och Konstantinopel.",
+      peopleIds: ["kejsar-otto-ii", "theophanu-av-bysans", "matilda-av-tyskland", "richeza-av-lothringen"],
+      placeId: "konstantinopel",
+      compareWith: ["art-otto-i-den-store", "art-valdemar-ii-sejr"],
+      hotspots: [
+        { id: "h1", label: "Otto II & Theophanu kröns", x: 0.5, y: 0.48, zoom: 2.1, note: "Grekisk och latinsk inskrift: OTTO IMPERATOR AUGUSTUS och THEOPHANU IMPERATRIX." }
+      ],
+      parsedText: {
+        sv: "OTTO II & THEOPHANU AV BYSANS — ELFENBENSRELIEF (982–983)\n\nTill vänster kejsar Otto II (955–983), till höger kejsarinnan Theophanu från Konstantinopel (d. 991), krönta av Kristus.\n\nKedjan (ca 90 %): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I Herman → Kasimir I → Mieszko II & Richeza av Lothringen → Matilda → Kejsar Otto II & Theophanu!",
+        notes: "Förvaras i Musée de Cluny (Medeltidsmuseet) i Paris."
+      }
+    },
+    {
+      id: "art-otto-i-den-store",
+      title: "Kejsar Otto I den store · Magdeburgryttaren",
+      branch: "fm",
+      category: "places",
+      type: "Medeltida ryttarstaty · ca 1240",
+      date: "ca 1240 (avbildar Otto den store, 912–973)",
+      year: 962,
+      imageUrl: "assets/images/otto-i-den-store.jpg",
+      archiveRef: "Alter Markt, Magdeburg (original i Kulturhistorisches Museum)",
+      credit: "Wikimedia Commons · CC BY-SA 3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Magdeburger_Reiter.jpg",
+      summary: "Magdeburgryttaren — Europas äldsta fristående medeltida ryttarstaty, skapad till minne av Tysk-romerska rikets grundare kejsar Otto I den store (912–973), far till Otto II och son till Henrik Fågelfängaren & Heliga Matilda.",
+      peopleIds: ["kejsar-otto-i", "adelheid-av-burgund", "henrik-fagelfangaren", "heliga-matilda"],
+      placeId: "magdeburg",
+      compareWith: ["art-otto-ii-theophanu", "art-karl-den-store"],
+      hotspots: [
+        { id: "h1", label: "Kejsar Otto I den store", x: 0.5, y: 0.52, zoom: 2.1, note: "Grundade Tysk-romerska riket 962 och gjorde Magdeburg till sitt kejsarsäte." }
+      ],
+      parsedText: {
+        sv: "KEJSAR OTTO I DEN STORE (912–973)\n\nKröntes till tysk-romersk kejsare i Rom 962. Tillsammans med kejsarinnan Adelheid av Burgund blev han far till Otto II och farfar till Matilda av Tyskland.",
+        notes: "Vilar i Magdeburgs domkyrka."
+      }
+    },
+    {
+      id: "art-vladimir-den-store",
+      title: "Vladimir den stores silvermynt (Srebrenik · ca 1000)",
+      branch: "fm",
+      category: "heraldry",
+      type: "Vikingatida silvermynt · Kievriket",
+      date: "ca 988–1015 (Kievrikets kristnande)",
+      year: 988,
+      imageUrl: "assets/images/vladimir-den-store.jpg",
+      archiveRef: "Kievriket · Vladimir den stores srebrenik med tryzub",
+      credit: "Wikimedia Commons · Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Coin_of_Vladimir_the_Great.JPG",
+      summary: "Äkta silvermynt (srebrenik) slaget av storfurst Vladimir I den store (d. 1015), som kristnade Kievriket 988! Myntet visar fursten med korsstav och Rurikidernas treudd (tryzub — i dag Ukrainas riksvapen).",
+      peopleIds: ["vladimir-den-store", "svjatoslav-i-kiev", "igor-av-kiev", "olga-av-kiev", "jaroslav-den-vise"],
+      placeId: "kiev",
+      compareWith: ["art-jaroslav-ingegerd-fresk", "art-olof-skotkonung-mynt"],
+      hotspots: [
+        { id: "h1", label: "Vladimir & treudden (tryzub)", x: 0.65, y: 0.45, zoom: 2.2, note: "Treudden (tryzub) var Vladimir den stores personliga furstetecken och blev 900 år senare Ukrainas nationalvapen." }
+      ],
+      parsedText: {
+        sv: "VLADIMIR DEN STORES SILVERMYNT (CA 988–1015)\n\nKievrikets första egna mynt. Kedjan bakåt från Valdemar den store: Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise → Vladimir den store (988) → Svjatoslav I → Igor & Heliga Olga av Kiev!",
+        notes: "Uppgraderad till väl underbyggd anfader (~90 %) via Valdemar Sejr."
+      }
+    },
+    {
+      id: "art-soro-klosterkirke-hvide",
+      title: "Sorø Klosterkirke · Skjalm Hvides gravkyrka",
+      branch: "fm",
+      category: "places",
+      type: "Fotografi · Medeltida klosterkyrka",
+      date: "1161–1201 (Hvide-ättens gravkyrka)",
+      year: 1161,
+      imageUrl: "assets/images/soro-klosterkirke-hvide.jpg",
+      archiveRef: "Sorø Klosterkirke, Själland, Danmark",
+      credit: "Wikimedia Commons · CC BY-SA 4.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sor%C3%B8_Klosterkirke.jpg",
+      summary: "Den monumentala tegelkyrkan i Sorø på Själland — grundad av din anfader Ebbe Skjalmsen och hans bröder, och gravkyrka för både Skjalm Hvide (d. ca 1113), Sune Ebbesen (d. 1186) och ärkebiskop Absalon.",
+      peopleIds: ["skjalm-hvide", "ebbe-skjalmsen-hvide", "sune-ebbesen-hvide", "ebbe-sunesen-hvide", "cecilie-ebbesdatter-hvide"],
+      placeId: "soro",
+      compareWith: ["art-soro", "art-valdemar-ii-sejr"],
+      hotspots: [
+        { id: "h1", label: "Sorø Klosterkirke · Hvide-ätten", x: 0.5, y: 0.48, zoom: 2.0, note: "Här vilar Skjalm Hvide och flera generationer av Danmarks mäktigaste medeltidsätt." }
+      ],
+      parsedText: {
+        sv: "SORØ KLOSTERKIRKE — HVIDESLÆGTENS KÄRNA\n\nKlostret grundades av Skjalm Hvides söner (bl.a. din anfader Ebbe Skjalmsen) och byggdes ut till Danmarks största klosterkyrka.\n\nKedjan (ca 90 %): Inger Galen → Torben Pedersen Galen → Peder Torbernsen → Torbern Jonsen → Jon Jonsen Litle (gældker 1264) → Cecilie Ebbesdatter → Ebbe Sunesen (Lena 1208) → Sune Ebbesen → Ebbe Skjalmsen → Skjalm Hvide.",
+        notes: "Ärkebiskop Absalon vilar bakom högaltaret (sidogrenssläkting, ej anfader)."
+      }
+    },
+    {
+      id: "art-heliga-ludmila",
+      title: "Heliga Ludmila av Böhmen · Tjeckiens skyddshelgon",
+      branch: "fm",
+      category: "heraldry",
+      type: "Glasmålning · S:ta Ludmila",
+      date: "ca 860–921 (Bořivoj I & Heliga Ludmila)",
+      year: 921,
+      imageUrl: "assets/images/heliga-ludmila.jpg",
+      archiveRef: "Böhmen · Hertiginnan & martyren Heliga Ludmila (d. 921)",
+      credit: "Wikimedia Commons · Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:StLudmilaWindowCedarRapidsSep2001.jpg",
+      summary: "Heliga Ludmila (ca 860–921) — gift med Böhmens förste historiske hertig Bořivoj I, mor till Vratislav I, farmor till Boleslav I och mormors mor till Dobrawa (Polens kristnande 966). Vördas i dag som Böhmens och Tjeckiens skyddshelgon.",
+      peopleIds: ["heliga-ludmila", "borivoj-i-bohmen", "vratislav-i-bohmen", "boleslav-i-bohmen", "dobrawa-av-bohmen"],
+      placeId: "prag",
+      compareWith: ["art-otto-ii-theophanu", "art-boleslaw-i"],
+      hotspots: [
+        { id: "h1", label: "Heliga Ludmila (d. 921)", x: 0.5, y: 0.42, zoom: 2.0, note: "Generation 37 — en av de allra äldsta väl underbyggda anmödrarna i ditt släktträd." }
+      ],
+      parsedText: {
+        sv: "HELIGA LUDMILA & BOŘIVOJ I AV BÖHMEN (800–921)\n\nKedjan (ca 90 %): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I → Dobrawa av Böhmen → Boleslav I → Vratislav I → Bořivoj I & Heliga Ludmila.",
+        notes: "Vilar i S:t Georgsbasilikan på Pragborgen."
+      }
     }
   ],
 
@@ -9835,10 +10960,30 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0800",
       yearLabel: "800",
       year: 800,
-      title: "Kejsar Karl den store i Rom (hypotetisk linje · Gen 41)",
-      text: "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Från din hypotetiska förfader kejsar Henrik IV löper tio historiskt helt oomtvistade led via Gisela av Schwaben och karolingerna direkt tillbaka till honom — 41 generationer och över 1 200 år före dig.",
-      peopleIds: ["karl-den-store", "ludvig-i-fromme", "gisela-av-schwaben", "kejsar-henrik-iv"],
+      title: "Kejsar Karl den store i Rom (mycket trolig linje · Gen 40)",
+      text: "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Nu finns en mycket trolig väg dit utan Everstein: via Bolesław III, Judit av Böhmen, Judit av Schweinfurt, Gerberga, greve Heribert och grevarna av Vermandois (plus fyra alternativa sidovägar — även om ingen enskild väg är helt oomtvistad).",
+      peopleIds: ["karl-den-store", "pippin-av-italien", "heribert-i-vermandois", "gerberga-av-gleiberg", "judit-av-bohmen"],
       artifactId: "art-karl-den-store",
+      icon: "crown"
+    },
+    {
+      id: "story-0880",
+      yearLabel: "ca 883–921",
+      year: 883,
+      title: "Bořivoj I & Heliga Ludmila grundar kristna Böhmen",
+      text: "Hertig Bořivoj I — Böhmens förste historiske härskare — och hans hustru Heliga Ludmila (Tjeckiens skyddshelgon) döps av slavaposteln Methodios och grundar Pragborgen. Via deras barnbarnsbarn Dobrawa (Polens kristnande 966) och Valdemar Sejr är de dina anfäder 37 generationer bakåt!",
+      peopleIds: ["borivoj-i-bohmen", "heliga-ludmila", "vratislav-i-bohmen", "dobrawa-av-bohmen"],
+      artifactId: "art-heliga-ludmila",
+      icon: "crown"
+    },
+    {
+      id: "story-0962",
+      yearLabel: "962–972",
+      year: 962,
+      title: "Kejsar Otto den store & Theophanu av Bysans",
+      text: "År 962 kröns Henrik Fågelfängarens son Otto I den store till tysk-romersk kejsare i Rom, och 972 gifter sig hans son kejsar Otto II med den bysantinska prinsessan Theophanu från Konstantinopel. Via dottern Matilda och Polens drottning Richeza av Lothringen knyts ditt träd till både Tysk-romerska riket och Bysans!",
+      peopleIds: ["kejsar-otto-i", "adelheid-av-burgund", "kejsar-otto-ii", "theophanu-av-bysans", "richeza-av-lothringen"],
+      artifactId: "art-otto-ii-theophanu",
       icon: "crown"
     },
     {
@@ -9852,10 +10997,20 @@ window.FAMILY_DATA_DEFAULT = {
       icon: "crown"
     },
     {
+      id: "story-0988",
+      yearLabel: "988",
+      year: 988,
+      title: "Vladimir den store kristnar Kievriket (988)",
+      text: "Storfurst Vladimir I den store — son till krigarfursten Svjatoslav I och sonson till Igor och Heliga Olga av Kiev — låter döpa sig och kristna hela Kievriket år 988. Hans son Jaroslav den vise gifter sig med svenska prinsessan Ingegerd Olofsdotter.",
+      peopleIds: ["vladimir-den-store", "svjatoslav-i-kiev", "igor-av-kiev", "olga-av-kiev"],
+      artifactId: "art-vladimir-den-store",
+      icon: "crown"
+    },
+    {
       id: "story-995",
       yearLabel: "ca 995",
       year: 995,
-      title: "Sveriges första mynt i Sigtuna (trolig linje via Valdemar Sejr)",
+      title: "Sveriges första mynt i Sigtuna (anfader ~90 % via Valdemar Sejr)",
       text: "Kung Olof Skötkonung låter prägla Sveriges allra första silvermynt i Sigtuna. Hans dotter Ingegerd gifter sig 1019 med Jaroslav den vise i Kievriket — som via Vsevolod I, Vladimir Monomach, Mstislav I och Ingeborg av Kiev ger en trolig bro upp till kung Valdemar I den store och Valdemar II Sejr.",
       peopleIds: ["olof-skotkonung", "erik-segersall", "ingegerd-olofsdotter"],
       artifactId: "art-olof-skotkonung-mynt",
@@ -9865,7 +11020,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1019",
       yearLabel: "1019",
       year: 1019,
-      title: "Svenska prinsessan på Kievs tron (trolig linje via Valdemar Sejr)",
+      title: "Svenska prinsessan på Kievs tron (anfader ~90 % via Valdemar Sejr)",
       text: "Ingegerd Olofsdotter seglar österut och gifter sig med storfursten Jaroslav den vise i Novgorod och Kiev. Hon vördas än idag som S:ta Anna och blev via sonen Vsevolod I, Vladimir Monomach och Mstislav I anmoder till Ingeborg av Kiev och kung Valdemar I den store.",
       peopleIds: ["ingegerd-olofsdotter", "jaroslav-den-vise", "izjaslav-i-kiev"],
       artifactId: "art-jaroslav-ingegerd-fresk",
@@ -9875,7 +11030,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1025",
       yearLabel: "1025",
       year: 1025,
-      title: "Polens förste krönte kung (trolig linje via Valdemar Sejr)",
+      title: "Polens förste krönte kung (anfader ~90 % via Valdemar Sejr)",
       text: "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper nu en trolig linje direkt in i Valdemar II Sejrs danska kungahus — helt oberoende av den hypotetiska Everstein-vägen!",
       peopleIds: ["boleslaw-i-polen", "boleslaw-iii-polen", "richeza-av-polen-drottning", "sofia-av-minsk"],
       artifactId: "art-boleslaw-i",
@@ -9885,7 +11040,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1066",
       yearLabel: "1066",
       year: 1066,
-      title: "Slaget vid Hastings: Kung Harald Godwinson (trolig linje)",
+      title: "Slaget vid Hastings: Kung Harald Godwinson (anfader ~90 %)",
       text: "Den 14 oktober 1066 stupar Englands siste anglosaxiske kung Harald Godwinson mot Vilhelm Erövraren vid Hastings — förevigat på Bayeux-tapeten. Hans dotter Gytha av Wessex flyr till Skandinavien, gifter sig med Vladimir Monomach av Kiev och blir via Mstislav I (gift med svenske kung Inge den äldres dotter Kristina) och Ingeborg av Kiev mormors mor till kung Valdemar I den store.",
       peopleIds: ["harald-godwinson", "gytha-av-wessex", "mstislav-i-av-kiev", "inge-den-aldre", "ingeborg-av-kiev"],
       artifactId: "art-bayeux-harald-1066",
@@ -9920,6 +11075,26 @@ window.FAMILY_DATA_DEFAULT = {
       peopleIds: ["ludvig-albertsen-eberstein", "peder-ludvigsen-eberstein", "nn-pedersdatter-eberstein"],
       artifactId: "art-hammershus",
       icon: "castle"
+    },
+    {
+      id: "story-1102",
+      yearLabel: "ca 1102–1161",
+      year: 1102,
+      title: "Skjalm Hvide & Sorø Klosterkirke (~90 % anfader)",
+      text: "Själlands mäktigaste hövding Skjalm Hvide (fosterfar till Sankt Knud Lavard) blir stamfar för Danmarks största medeltida stormannaätt. Hans söner (bl.a. din anfader Ebbe Skjalmsen) grundar Sorø kloster, och via Sune Ebbesen, Ebbe Sunesen, Cecilie och skånske gældkern Jon Jonsen Litle (d. 1307) löper linjen direkt in i ätten Galen.",
+      peopleIds: ["skjalm-hvide", "ebbe-skjalmsen-hvide", "sune-ebbesen-hvide", "jon-jonsen-litle"],
+      artifactId: "art-soro-klosterkirke-hvide",
+      icon: "shield"
+    },
+    {
+      id: "story-1208",
+      yearLabel: "1208",
+      year: 1208,
+      title: "Slaget vid Lena i Västergötland: Ebbe Sunesen stupar",
+      text: "Den 31 januari 1208 leder den danske stormannen Ebbe Sunesen (Hvide) en dansk ryttarhär till stöd för svärsonen kung Sverker den yngre i Sverige — men besegras och stupar i slaget vid Lena i Västergötland. Genom hans dotter Cecilie Ebbesdatter förs Hvide-arvet vidare ner till Tjörn.",
+      peopleIds: ["ebbe-sunesen-hvide", "cecilie-ebbesdatter-hvide"],
+      artifactId: "art-soro-klosterkirke-hvide",
+      icon: "sword"
     },
     {
       id: "story-1202",
@@ -10149,31 +11324,35 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-1b",
       branch: "fm",
-      eyebrow: "Farmors sida · Europa, Danmark & Polen · Kapitel 2 · 800–1594",
-      title: "Forstenasläkten, Valdemar Sejr & de europeiska kungaspåren",
+      eyebrow: "Farmors sida · Europa, Danmark, Bysans & Böhmen · Kapitel 2 · 800–1594",
+      title: "Valdemar Sejr, Skjalm Hvide, Kejsar Otto den store & Bysans",
       paragraphs: [
         {
-          text: "När man följer de äldre adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] delar sig historien i flera spår med olika källstyrka. På hennes fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — var hennes farfar [[hakan-larsson-dufva|Håkan Larsson (adlad Dufva 1594)]] gift i första äktenskapet med [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], dotter till ryttmästaren [[sven-andersson-stalhandske|Sven Andersson till Torpa]] (adlad 1565) och [[brita-bengtsdotter-svenske|Brita Bengtsdotter (Svenske)]]. Via [[gyrith-torstensdotter-forstena|Gyrith Torstensdotter]] och lagmannen [[torsten-brunsson-forstena|Torsten Brunsson]] (farfars far till 30-åriga krigets fältmarskalk Lennart Torstensson) når trädet [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]] år 1440, och via [[peder-svenske|Peder Svenske]] (stupad vid Varberg 1534) ända ner till [[harald-lake-malma|Harald Lake till Malma]] år 1389 (ätten Lake nr 53)."
+          text: "När man följer de äldre adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] öppnar sig både svensk medeltidsadel och Europas stora kunga- och kejsarhus. På hennes fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — leder [[hakan-larsson-dufva|Håkan Larsson Dufva]], [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], [[bengt-pedersson-svenske|Bengt Pedersson Svenske]] (dömd till döden 1567 men levde i 30 år till!) och [[torsten-brunsson-forstena|Torsten Brunsson]] till [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]] och [[elin-lindormsdotter|Elin Lindormsdotter]] → [[lindorm-jonsson|Lindorm Jönsson]] (1377–1415), som i sin tur knyter an till [[jons-abjornsson|Jöns Abjörnsson]] (trolig anförlust med Krummegrenen, som via [[magnus-gislesson|Magnus Gislesson]] når [[gisle-i-vallersten|Gisle i Vällersten]] år 1310) samt [[harald-lake-malma|Harald Lake till Malma]] år 1389."
         },
         {
-          text: "På Kerstins möderne — via [[else-jorgensdatter-daa|Else Jörgensdatter Daa]] — öppnas den starkaste och bäst underbyggda kungavägen i trädet. En dansk dom från 2 november 1603 bekräftar att Else var dotter till [[jorgen-eriksen-daa|Jørgen Eriksen Daa]], och en dom från 18 augusti 1537 dokumenterar Jørgens mor [[inger-torbensdatter-present|Inger Torbensdatter Present]] samt hennes far [[torben-nielsen-present|Torben Nielsen Present]] och farfar [[niels-jensen-present|Niels Jensen Present]] på Vollerup.",
-          footnote: "Domarna från 1647 (Faurås), 1603 (Else Daa) och 1537 (Inger Present) redovisas i Tjörns släktforskares antavla (tjsf.se) och Danmarks Adels Aarbog. Elgenstierna (Dufva nr 183, tab. 3) visar dessutom att Kerstin hörde till Lars Dufvas första gifte med Else Daa."
+          text: "På Kerstins möderne — via [[else-jorgensdatter-daa|Else Daa]], [[jorgen-eriksen-daa|Jørgen Daa]] (g.m. [[kirsten-joachimsdatter-beck|Kirsten Beck]]), [[inger-torbensdatter-present|Inger Present]] och hennes far [[torben-nielsen-present|Torben Nielsen Present]] — går huvudvägen till det danska kungahuset genom [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bille]] → [[inger-torbensdatter-galen|Inger Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Skarsholm]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]! Därifrån löper den danska kungalängden bakåt via [[valdemar-i-danmark|Valdemar I den store]], [[knud-lavard|Knud Lavard]], [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[sven-tveskagg|Sven Tveskägg]] och [[harald-blatand|Harald Blåtand]] till [[gorm-den-gamle|Gorm den gamle]] (d. ca 958).",
+          footnote: "Källstyrka: Väl underbyggd, runt 95 % (egen bedömning) — stöds av Elgenstierna (Dufva nr 183, tab. 3), brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152), arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) och påven Johannes XXII:s brev 2 juni 1329. Notera att Birger jarl och Magnus Ladulås INTE är anfäder (bara sidogrenssläktingar via Valdemar Sejrs syster Rikissa)."
         },
         {
-          text: "Huvudvägen till det danska kungahuset går via Inger Presents far: [[torben-nielsen-present|Torben Nielsen Present]] → [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bentsen Bille]] → [[inger-torbensdatter-galen|Inger Torbensdatter Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Eriksdatter Skarsholm]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]! Därifrån löper den allmänt godtagna danska kungalängden bakåt via [[valdemar-i-danmark|Valdemar I den store]], [[knud-lavard|Knud Lavard]], [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[estrid-svensdotter|Estrid Svensdotter]], [[sven-tveskagg|Sven Tveskägg]] och [[harald-blatand|Harald Blåtand]] till [[gorm-den-gamle|Gorm den gamle]] (d. ca 958).",
-          footnote: "Källstyrka: Väl underbyggd, runt 95 % (egen bedömning) — stöds av brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152), arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) och påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, nr 128). Osäkraste punkterna: inget brev kallar Inger Bille Torbens mor rakt ut, och att Kerstin på Olsnäs är Lars Dufvas dotter är troligt men inte helt säkert."
+          text: "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra dansk stormannalinje (~90 %): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (stupad i slaget vid Lena i Västergötland 1208!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] rakt upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon är sidogrenssläkting).",
+          footnote: "Stämmer mot Danmarks Adels Aarbog (inkl. Michael Kræmmer 2009–2011 i referat) och Hørningsholm-arvet; Vikingekonger.dk sätter dock frågetecken vid Cecilie-länken, så DAA 2009–2011 bör kontrolleras i original."
         },
         {
-          text: "Via Valdemar Sejrs mor [[sofia-av-minsk|Sofia av Minsk]] och [[richeza-av-polen-drottning|Richeza av Polen (drottning av Sverige)]] samt Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] grenar samma linje vidare som troliga spår till både Polens kungahus ([[boleslaw-i-polen|Bolesław I den tappre]] & [[mieszko-i-polen|Mieszko I]]), Kievriket ([[mstislav-i-av-kiev|Mstislav I]], [[vladimir-monomach|Vladimir Monomach]] & [[jaroslav-den-vise|Jaroslav den vise]]), Sveriges kungar [[inge-den-aldre|Inge den äldre]] och [[olof-skotkonung|Olof Skötkonung]] samt Englands kung [[harald-godwinson|Harald Godwinson]] (stupad vid Hastings 1066).",
-          footnote: "Dessa sido- och bakåtlinjer (Kiev, Polen, svenska kungar och Harald Godwinson) är märkta som troliga då mellanleden ännu bygger på uppslagsverk snarare än egna originalbrevskontroller."
+          text: "Bakom kung Valdemar II Sejr och Valdemar I den store exploderar släktträdet ut över hela Europa (ca 90–95 %): via [[ingeborg-av-kiev|Ingeborg av Kiev]] och [[mstislav-i-av-kiev|Mstislav I]] går grenen till svenska kungarna [[inge-den-aldre|Inge den äldre]] och [[olof-skotkonung|Olof Skötkonung]], till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]] (stupad vid Hastings 1066, via [[gytha-av-wessex|Gytha av Wessex]]) samt genom Kievriket — [[vladimir-monomach|Vladimir Monomach]], [[jaroslav-den-vise|Jaroslav den vise]] och [[vladimir-den-store|Vladimir den store]] (988) — ända till [[svjatoslav-i-kiev|Svjatoslav I]], [[igor-av-kiev|Igor]] och [[olga-av-kiev|Heliga Olga av Kiev]]!",
+          footnote: "Svagaste punkten i Kiev-kedjan är att Gytha av Wessex äktenskap med Vladimir Monomach främst är känt från Saxo (ca 1200) och andra nordiska källor. Rurik och kejsar Konstantin IX räknas inte som säkra anfäder."
         },
         {
-          text: "Vid sidan av detta finns ett separat, obevisat medeltidsspår via Inger Presents mor [[ellen-pallesdatter-ulfeldt|Ellen Pallesdatter Ulfeldt]] → [[regitze-olufsdatter-godov|Regitze Godov]] → [[sophie-tygesdatter-basse|Sophie Basse]] → [[cecilie-jensdatter-grubbe|Cecilie Grubbe]] → den namnlösa [[nn-pedersdatter-eberstein|N.N. Pedersdatter von Eberstein]] → [[ludwig-i-everstein|Ludwig I von Everstein]] → [[richeza-av-polen|Richeza av Everstein]] → [[kejsar-henrik-iv|kejsar Henrik IV]] ända upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, generation 41). Eftersom både N.N. Eberstein och kopplingen till Richeza av Everstein saknar samtida belägg ska Everstein- och Karl den store-linjen fortsatt ses som obevisad/hypotetisk.",
-          footnote: "Viktig skillnad: Medan Present–Bille–Skarsholm-vägen till Valdemar Sejr och Gorm den gamle är väl underbyggd (~95 %, egen bedömning), förblir Everstein-vägen till Karl den store helt obevisad (hypotetisk)."
+          text: "Via Valdemar Sejrs mor [[sofia-av-minsk|Sofia av Minsk]] och [[richeza-av-polen-drottning|drottning Richeza av Polen]] öppnas dessutom tre stora centraleuropeiska dynastier: 1) Polens kungahus ner till [[boleslaw-i-polen|Bolesław I den tappre]] (1025) och [[mieszko-i-polen|Mieszko I]]; 2) Böhmen via [[dobrawa-av-bohmen|Dobrawa]] (Polens kristnande 966), [[boleslav-i-bohmen|Boleslav I]] och [[vratislav-i-bohmen|Vratislav I]] till [[borivoj-i-bohmen|Bořivoj I]] och Tjeckiens skyddshelgon [[heliga-ludmila|Heliga Ludmila]] (d. 921); samt 3) Tysk-romerska kejsardynastin och Bysans via [[richeza-av-lothringen|Richeza av Lothringen]] → [[matilda-av-tyskland|Matilda]] → [[kejsar-otto-ii|kejsar Otto II]] & [[theophanu-av-bysans|kejsarinnan Theophanu av Bysans]] (vigselbrev 972!) → [[kejsar-otto-i|kejsar Otto I den store]] & [[adelheid-av-burgund|Adelheid av Burgund]] → [[henrik-fagelfangaren|kung Henrik I Fågelfängaren]] & [[heliga-matilda|Heliga Matilda]]!",
+          footnote: "Theophanus föräldrar (Konstantin Skleros & Sofia Phokaina) märks som troliga; de bysantinska kejsarna Johannes Tzimiskes och Nikeforos II är bara släktingar, inte anfäder."
+        },
+        {
+          text: "Slutligen har även [[karl-den-store|Kejsar Karl den store]] (d. 814, gen 40) fått en helt ny, mycket trolig väg — utan att behöva gå via den obevisade Everstein-linjen! Den löper via [[boleslaw-iii-polen|Bolesław III]] → [[judit-av-bohmen|Judit av Böhmen]] → [[vratislav-ii-bohmen|Vratislav II]] → [[judit-av-schweinfurt|Judit av Schweinfurt]] → [[gerberga-av-gleiberg|Gerberga]] → [[heribert-av-kinziggau|greve Heribert i Kinziggau]] → [[nn-av-vermandois|N.N. av Vermandois]] (Flodoards annaler 946) → [[heribert-i-vermandois|Heribert I av Vermandois]] → [[pippin-av-vermandois|Pippin]] → [[bernhard-av-italien|Bernhard av Italien]] → [[pippin-av-italien|Pippin av Italien]] → Karl den store. Eftersom de två mellanleden vid Gerberga och Heribert är omstridda bland forskare (även om fem möjliga vägar finns) märks Gen 34–40 strängt som mycket troliga — medan Everstein-spåret kvarstår som obevisat (~5 %).",
+          footnote: "De fyra övriga möjliga sidovägarna till Karl den store (via Irmintrud, Adelheid/Regelinda, Salomea av Berg/Richwara samt Henrik Fågelfängaren/Hathui) finns dokumenterade på Karl den stores personkort."
         }
       ],
-      artifactId: "art-boleslaw-i",
-      artifactCaption: "Medeltidens kungaspår — från den väl underbyggda Skarsholm-vägen till Valdemar Sejr och Gorm den gamle, till de troliga spåren mot Polen, Kiev och England samt det obevisade Everstein-spåret till Karl den store."
+      artifactId: "art-otto-ii-theophanu",
+      artifactCaption: "Bysantinsk elfenbensrelief (ca 982, Musée de Cluny): Kristus kröner dina anfäder kejsar Otto II och den bysantinska kejsarinnan Theophanu!"
     },
     {
       id: "ch-2",
