@@ -6883,7 +6883,7 @@ window.FAMILY_DATA_DEFAULT = {
       occupation: "Adelsdam (ätten Bille)",
       isProbable: true,
       summary: "Generation 17 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Källor: 1486 kallade Peder Bille henne sin farbrors dotter, \"Inger Eriksdatter i Vollerup\" (bekräftar kopplingen till Erik Bille). Se även Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      notes: "Källkritik (trolig, nyckellänk): 1486 kallar Peder Bille henne sin farbrors dotter (\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
     },
     {
       id: "erik-bentsen-bille",
@@ -6898,7 +6898,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "bent-jonsen-bille",
       motherId: "inger-torbensdatter-galen",
       occupation: "Herre till Solbjerg",
-      isProbable: true,
       summary: "Generation 18 — herre till Solbjerg av den mäktiga danska adelsätten Bille, son till Bent Jonsen Bille och Inger Torbensdatter Galen.",
       notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
     },
@@ -6915,9 +6914,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Riddare till Solbjerg & Allindemagle",
-      isProbable: true,
       summary: "Generation 19 — dansk riddare till Solbjerg och Allindemagle, gift med Inger Torbensdatter Galen.",
-      notes: "Källa: Danmarks Adels Aarbog (Bille)."
+      notes: "Kyrko-/diplombelagd: Diplomatarium Danicum 14010105001 (arvskifte 1401 nämner Bent Bille som svärson till Kirstine Eriksdatter) samt två brev från Åhus 6 april 1434."
     },
     {
       id: "inger-torbensdatter-galen",
@@ -6932,7 +6930,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: "kirstine-eriksdatter-skarsholm",
       occupation: "Adelsdam (ätten Galen)",
-      isProbable: true,
       summary: "Generation 19 — dotter till riddaren Torbern Pedersen Galen och Kirstine Eriksdatter Skarsholm, gift med Bent Jonsen Bille.",
       notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
     },
@@ -6949,9 +6946,8 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-barnumsen-skarsholm",
       motherId: null,
       occupation: "Adelsdam (Skarsholm-ätten)",
-      isProbable: true,
       summary: "Generation 20 — dotter till riddaren Erik Barnumsen på Skarsholm och Gertrud Pedersdatter Grubbe, gift med Torbern Pedersen Galen.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      notes: "Diplombelagd: Diplomatarium Danicum 14010105001 (1401) och 14070728001 (1407, kallar Kirstine dotter till Erik Barnumsen) samt brev från Åhus 6 april 1434."
     },
     {
       id: "erik-barnumsen-skarsholm",
@@ -6966,7 +6962,6 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "barnum-eriksen-skarsholm",
       motherId: null,
       occupation: "Riddare på Skarsholm",
-      isProbable: true,
       summary: "Generation 21 — själländsk riddare på borgen Skarsholm vid Skarridsø, gift med Gertrud Pedersdatter Grubbe.",
       notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
     },
@@ -6985,7 +6980,7 @@ window.FAMILY_DATA_DEFAULT = {
       occupation: "Adelsman (Skarsholm)",
       isProbable: true,
       summary: "Generation 22 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      notes: "Källkritik (trolig): Länken mellan Barnum Eriksen och hertig Erik Knudsen till Skarsholm bygger på heraldiskt vapen och titel — inget känt medeltidsbrev namnger honom uttryckligen som hertigens son. Se DAA & Anton Blaabjerg (2018)."
     },
     {
       id: "erik-knudsen-skarsholm",
