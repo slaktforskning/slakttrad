@@ -329,7 +329,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född på Hoffoss i Krokstad",
           "placeId": "krokstad",
           "place": "Hoffoss, Krokstad, Bohuslän",
-          "description": "Son till torparen Tobias Andersson (1833–1899) och Maria/Maja Nilsdotter (f. 1827, d. 1870; Krokstad C/7 s. 71, bildid=A0019121_00040, nr 40)."
+          "description": "Son till torparen Tobias Andersson (1833–1899) och Maria/Maja Nilsdotter (f. 1827, d. 1870; Krokstad C/7 s. 71, bildid=A0019121_00040, nr 40).",
+          "artifactId": "art-edvin-dop-1866"
         },
         {
           "date": "1890",
@@ -387,7 +388,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född på Bodilsröd i Krokstad",
           "placeId": "krokstad",
           "place": "Bodilsröd, Krokstad, Bohuslän",
-          "description": "Dotter till inhyses Carl Nilsson och Johanna Andersdotter på Bodilsröd (Krokstad C/8 bildid=A0019122_00022, nr 57)."
+          "description": "Dotter till inhyses Carl Nilsson och Johanna Andersdotter på Bodilsröd (Krokstad C/8 bildid=A0019122_00022, nr 57).",
+          "artifactId": "art-augusta-dop-1872"
         },
         {
           "date": "7 aug 1951",
@@ -398,7 +400,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Krokstad kyrkogård, Bohuslän",
           "description": "Gravsatt på Krokstad kyrkogård (Kr02) tillsammans med maken Edvin Sandblom."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/augusta-carlsdotter-dop-1872.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anders-andersson-mo",
@@ -468,7 +472,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född på Åseröd i Krokstad",
           "placeId": "krokstad",
           "place": "Åseröd, Krokstad, Bohuslän",
-          "description": "Dotter till torparen Johannes Eriksson och Anna Maria Johansdotter på Åseröd pag. 266 (Krokstad C/7 bildid=A0019121_00017, nr 110)."
+          "description": "Dotter till torparen Johannes Eriksson och Anna Maria Johansdotter på Åseröd pag. 266 (Krokstad C/7 bildid=A0019121_00017, nr 110).",
+          "artifactId": "art-anna-lisa-dop-1862"
         },
         {
           "date": "24 sep 1890",
@@ -479,7 +484,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Krokstad, Bohuslän",
           "description": "Backsittaredotter på Åseröd, gift med skogvaktaren Anders Andersson på Östra Fjället (SLD-id: 143008_V2_14720)."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/anna-lisa-dop-1862.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "johannes-eriksson-aserod",
@@ -1911,9 +1918,22 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född i Tolleby på Tjörn",
           "placeId": "tolleby",
           "place": "Tolleby, Stenkyrka, Tjörn",
-          "description": "Född som andra barn till Johan Nilsson och Anna Gustava Samuelsdotter."
+          "description": "Född som andra barn till Johan Nilsson och Anna Gustava Samuelsdotter.",
+          "artifactId": "art-axel-ivar-dop-1882"
+        },
+        {
+          "date": "14 september 1915",
+          "year": 1915,
+          "type": "Vigsel",
+          "title": "Vigsel i Valla kyrka med Anna Olausson Roy",
+          "placeId": "valla-tjorn",
+          "place": "Valla, Tjörn",
+          "description": "Vigd 14 september 1915 i Valla kyrka med Anna Matilda Ottilia Olausson Roy från Efja.",
+          "artifactId": "art-vigsel-1915"
         }
-      ]
+      ],
+      "photoUrl": "assets/images/axel-ivar-dop-1882.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anna-tolleby",
@@ -1950,7 +1970,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född i Göteborgs Masthugg",
           "place": "Masthugget, Göteborg",
           "placeId": "masthugget",
-          "description": "Dotter till målaren Karl Olausson Roy och Josefina Matilda Svensdotter (nr 432)."
+          "description": "Dotter till målaren Karl Olausson Roy och Josefina Matilda Svensdotter (nr 432).",
+          "artifactId": "art-anna-roy-dop-1886"
         },
         {
           "year": 1910,
@@ -1968,7 +1989,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Gift med Axel Ivar Johansson",
           "place": "Valla, Tjörn",
           "placeId": "valla-tjorn",
-          "description": "Vigd i Valla församling (nr 4) med hemmansägaren Axel Ivar Johansson i Tolleby."
+          "description": "Vigd i Valla församling (nr 4) med hemmansägaren Axel Ivar Johansson i Tolleby.",
+          "artifactId": "art-vigsel-1915"
         }
       ],
       "photoUrl": "assets/images/masthugget-goteborg.jpg",
@@ -10620,7 +10642,19 @@ window.FAMILY_DATA_DEFAULT = {
         "Masthuggs födelsebok 1886 nr 432 & Folkräkningarna 1880, 1900, 1910"
       ],
       "photoUrl": "assets/images/valla-kyrka-tjorn.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "events": [
+        {
+          "date": "10 juni 1863",
+          "year": 1863,
+          "type": "Födelse",
+          "title": "Född & döpt på Efja (Valla C/5 nr 36)",
+          "placeId": "valla-tjorn",
+          "place": "Efja, Valla, Tjörn",
+          "description": "Född 10 juni och döpt 13 juni 1863 på Efja i Valla, son till Olaus Johansson och Britta Maria Jonasdotter.",
+          "artifactId": "art-karl-roy-dop-1863"
+        }
+      ]
     },
     {
       "id": "josefina-matilda-svensdotter",
@@ -10666,7 +10700,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Valla kyrkoarkiv SE/GLA/13608/C/4 (bild C0042657_00073, f. 9/11 1835)",
         "Valla husförhörslängd A I/33 s. 21 (Efja, bild C0042648_00030)"
-      ]
+      ],
+      "photoUrl": "assets/images/karl-roy-dop-1863.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "britta-maria-jonasdotter-efja",
@@ -11343,6 +11379,18 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Otto II, Holy Roman Emperor & Theophanu)",
         "Vigseldiplomet från Rom 14 april 972"
+      ],
+      "events": [
+        {
+          "date": "14 april 972",
+          "year": 972,
+          "type": "Vigsel",
+          "title": "Purpurfärgade vigselbrevet i Rom med Theophanu",
+          "placeId": "magdeburg",
+          "place": "Rom (bevarat i Wolfenbüttel)",
+          "description": "Kejserlig vigsel i Rom den 14 april 972 med den bysantinska prinsessan Theophanu — originalpergamentet i guld och purpur är ännu bevarat.",
+          "artifactId": "art-otto-theophanu-972"
+        }
       ]
     },
     {
@@ -11367,6 +11415,18 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Theophanu)",
         "Vigselbrevet 14 april 972 (Niedersächsisches Landesarchiv Wolfenbüttel)"
+      ],
+      "events": [
+        {
+          "date": "14 april 972",
+          "year": 972,
+          "type": "Vigsel",
+          "title": "Purpurfärgade vigselbrevet i Rom med kejsar Otto II",
+          "placeId": "konstantinopel",
+          "place": "Rom (bevarat i Wolfenbüttel)",
+          "description": "Morgongåvourkunden i guld på purpurpergament utfärdad i Rom den 14 april 972.",
+          "artifactId": "art-otto-theophanu-972"
+        }
       ]
     },
     {
@@ -12095,7 +12155,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född utom äktenskapet på Vänoxa, Hitis",
           "placeId": "hitis",
           "place": "Vänoxa Mellangård, Hitis",
-          "description": "Född 17 och döpt 21 juli 1839 som 'Mellangårds Pigan Hedda Stinas oägta barn Eva' (ingen far nämnd)."
+          "description": "Född 17 och döpt 21 juli 1839 som 'Mellangårds Pigan Hedda Stinas oägta barn Eva' (ingen far nämnd).",
+          "artifactId": "art-eva-dop-1839"
         },
         {
           "year": 1840,
@@ -12214,7 +12275,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född i Purunpää Östergård, Dragsfjärd",
           "placeId": "dragsfjard",
           "place": "Purunpää Östergård, Dragsfjärd",
-          "description": "Dotter till drängen Johan Ersson och Maria Eriksdotter (döpt 10 sep 1812, nr 24)."
+          "description": "Dotter till drängen Johan Ersson och Maria Eriksdotter (döpt 10 sep 1812, nr 24).",
+          "artifactId": "art-hedda-stina-dop-1812"
         },
         {
           "year": 1831,
@@ -12282,8 +12344,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Purunpää Östergård, Dragsfjärd",
           "description": "Vigd fem veckor före dottern Hedvig Christinas födelse i Purunpää."
+        },
+        {
+          "date": "1812–1819",
+          "year": 1815,
+          "type": "Kyrkbok",
+          "title": "Familjen på Nordanå s. 130 (Dragsfjärd HFL)",
+          "placeId": "dragsfjard",
+          "place": "Nordanå, Dragsfjärd",
+          "description": "Kommunionboken 1812–1819 s. 130 redovisar Johan (f. 1783, Rosendal), hustrun Maria (f. 1790, Stusnäs) och dottern Hedda Stina (f. 1812, Purunpää).",
+          "artifactId": "art-dragsfjard-hfl-1812"
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dragsfjard-hfl-1812-s130.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "maria-eriksdotter-stusnas",
@@ -12321,7 +12395,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Stusnäs Västergård, Dragsfjärd",
           "description": "Dotter till bonden Eric Henricsson och Gretha Ericsdotter (döpt 1 maj 1790, nr 13)."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/hedda-stina-dop-1812.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "eric-isacsson-rosendal",
@@ -12919,7 +12995,8 @@ window.FAMILY_DATA_DEFAULT = {
         "malena-hansdotter"
       ],
       "artifactIds": [
-        "art-slaktparmen"
+        "art-slaktparmen",
+        "art-axel-ivar-dop-1882"
       ]
     },
     {
@@ -13101,7 +13178,9 @@ window.FAMILY_DATA_DEFAULT = {
         "farfar-sandblom"
       ],
       "artifactIds": [
-        "art-edvin-dop-1866"
+        "art-edvin-dop-1866",
+        "art-augusta-dop-1872",
+        "art-anna-lisa-dop-1862"
       ]
     },
     {
@@ -13399,7 +13478,9 @@ window.FAMILY_DATA_DEFAULT = {
         "carin-carlsdotter-stusnas"
       ],
       "artifactIds": [
-        "art-dragsfjard-kyrka"
+        "art-dragsfjard-kyrka",
+        "art-hedda-stina-dop-1812",
+        "art-dragsfjard-hfl-1812"
       ]
     },
     {
@@ -13985,7 +14066,9 @@ window.FAMILY_DATA_DEFAULT = {
         "margareta-svensdotter-lind"
       ],
       "artifactIds": [
-        "art-valla-kyrka"
+        "art-valla-kyrka",
+        "art-vigsel-1915",
+        "art-karl-roy-dop-1863"
       ]
     },
     {
@@ -14002,7 +14085,8 @@ window.FAMILY_DATA_DEFAULT = {
         "josefina-matilda-svensdotter"
       ],
       "artifactIds": [
-        "art-masthugget"
+        "art-masthugget",
+        "art-anna-roy-dop-1886"
       ]
     },
     {
@@ -14064,7 +14148,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-otto-i-den-store",
-        "art-otto-ii-theophanu"
+        "art-otto-ii-theophanu",
+        "art-otto-theophanu-972"
       ]
     },
     {
@@ -14081,7 +14166,8 @@ window.FAMILY_DATA_DEFAULT = {
         "sofia-phokaina"
       ],
       "artifactIds": [
-        "art-otto-ii-theophanu"
+        "art-otto-ii-theophanu",
+        "art-otto-theophanu-972"
       ]
     }
   ],
@@ -16740,6 +16826,355 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "SLAGET VID LENA — 31 JANUARI 1208\n\nI Kungslena i Västergötland möttes Erik Knutssons svenska här och kung Sverker den yngres danska hjälphär under ledning av Ebbe Sunesen Hvide (svärfar till Sverker och din direkta anfar i generation 27). Ebbe Sunesen stupade i slaget.",
         "notes": "Foto av minnesstenen vid Kungslena, Wikimedia Commons (CC BY-SA 3.0)."
+      }
+    },
+    {
+      "id": "art-augusta-dop-1872",
+      "title": "Originalscan · Augusta Carlsdotters dopnotis (1872)",
+      "branch": "ff",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet",
+      "date": "20 & 29 september 1872",
+      "year": 1872,
+      "imageUrl": "assets/images/augusta-carlsdotter-dop-1872.jpg",
+      "archiveRef": "Krokstads kyrkoarkiv, C/8 (1870–1880), s. 17, nr 57 · Bild A0019122_00022",
+      "credit": "Riksarkivet · Landsarkivet i Göteborg (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0019122_00022",
+      "summary": "Skannat originaluppslag ur 1872 års födelse- och dopbok för Krokstads Moder-Församling. På rad nr 57 står Augusta (född 20 september, döpt 29 september), dotter till inhyseshjonet Carl Nilsson och hustrun Johanna Andersdotter på Bodilsröd (pag. 38) — kvinnan som gifte sig med sin kusin, soldaten Edvin Tobiasson Sandblom!",
+      "peopleIds": [
+        "augusta-carlsdotter-sandblom",
+        "carl-nilsson-krokstad",
+        "johanna-andersdotter-krokstad"
+      ],
+      "placeId": "krokstad",
+      "compareWith": [
+        "art-edvin-dop-1866",
+        "art-anna-lisa-dop-1862"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 57 · Augusta (20 sep 1872)",
+          "x": 0.34,
+          "y": 0.62,
+          "zoom": 2.4,
+          "note": "Nr 57: Född Sept 20, döpt 29 — Augusta. Föräldrar: Nilsson Carl, Inh. o. d. h. Andersdr Johanna, pag. 38 Bodilsröd."
+        }
+      ],
+      "parsedText": {
+        "sv": "1872 ÅRS FÖDELSE- OCH DOPBOK FÖR KROKSTADS MODER-FÖRSAMLING (s. 17)\n\nNr 57 · Födelse: Sept 20 · Döpelse: 29 · Kön: q.\nDopnamn: Augusta\nFöräldrar: Nilsson Carl, Inh. o. d. h. Andersdr Johanna\nHemvist: pag. 38 Bodilsröd\nDopvittnen: Jonasson Johannes, Häg. o. d. h. Åkerman Maja Greta i Bodilsröd. Döpt af H. Berg.\n\nKälla: Riksarkivet, Krokstad C/8, bild A0019122_00022.",
+        "notes": "Originalscan från Riksarkivet (1872, Public domain)."
+      }
+    },
+    {
+      "id": "art-anna-lisa-dop-1862",
+      "title": "Originalscan · Anna Lisa Johannesdotters dopnotis (1862)",
+      "branch": "ff",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet",
+      "date": "28 november & 2 december 1862",
+      "year": 1862,
+      "imageUrl": "assets/images/anna-lisa-dop-1862.jpg",
+      "archiveRef": "Krokstads kyrkoarkiv, C/7 (1861–1869), s. 25, nr 110 · Bild A0019121_00017",
+      "credit": "Riksarkivet · Landsarkivet i Göteborg (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0019121_00017",
+      "summary": "Originaluppslag ur 1862 års födelse- och dopbok för Krokstads Moder-Församling. Rad nr 110 gav det avgörande beviset för farfars farmors mor Anna Lisa Johannesdotter (född 28 nov 1862 på Åseröd): fadern var torparen Johannes Eriksson (inte Johannes Olofsson i Borgen) och modern Anna Maria Johansdotter (37 år, pag. 266 Åseröd).",
+      "peopleIds": [
+        "anna-lisa-johannesdotter-krokstad",
+        "johannes-eriksson-aserod",
+        "anna-maria-johansdotter-aserod"
+      ],
+      "placeId": "krokstad",
+      "compareWith": [
+        "art-edvin-dop-1866",
+        "art-augusta-dop-1872"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 110 · Anna Lisa (28 nov 1862)",
+          "x": 0.34,
+          "y": 0.68,
+          "zoom": 2.4,
+          "note": "Nr 110: Nov 28, döpt Dec 2 — Anna Lisa. Föräldrar: Eriksson Johannes, Torp. u. Åseröd / Johansdr Anna Maria hu, pag. 266 (modrens ålder 37)."
+        }
+      ],
+      "parsedText": {
+        "sv": "1862 ÅRS FÖDELSE- OCH DOPBOK FÖR KROKSTADS MODER-FÖRSAMLING (s. 25)\n\nNr 110 · Födelse: Nov 28 · Döpelse: Dec 2 · Kön: q.\nDopnamn: Anna Lisa\nFöräldrar: Eriksson Johannes, Torp. u. Åseröd / Johansdr Anna Maria hu.\nHemvist: pag. 266 · Modrens ålder: 37\n\nKälla: Riksarkivet, Krokstad C/7, bild A0019121_00017.",
+        "notes": "Originalscan från Riksarkivet (1862, Public domain)."
+      }
+    },
+    {
+      "id": "art-axel-ivar-dop-1882",
+      "title": "Originalscan · Axel Ivar Johanssons dopnotis (1882)",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet",
+      "date": "29 december 1882 & 6 januari 1883",
+      "year": 1882,
+      "imageUrl": "assets/images/axel-ivar-dop-1882.jpg",
+      "archiveRef": "Stenkyrka kyrkoarkiv (Tjörn), C/7 (1876–1893), nr 105 · Bild A0019453_00100",
+      "credit": "Riksarkivet · Landsarkivet i Göteborg (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0019453_00100",
+      "summary": "Skannat originaluppslag ur Stenkyrka församlings födelse- och dopbok på Tjörn år 1882. På näst sista raden (nr 105) bekräftas Gustav Johanssons far Axel Ivar (född 29 dec 1882, döpt 6 jan 1883) som son till hemmansägaren Johan Nilsson och hustrun Anna Gustava Samuelsdotter i Tolleby (pag. 424) — en av nyckellänkarna i hela den 98 %-bekräftade Tjörnstammen!",
+      "peopleIds": [
+        "axel-ivar-johansson",
+        "johan-nilsson",
+        "anna-gustava-samuelsdotter"
+      ],
+      "placeId": "tolleby",
+      "compareWith": [
+        "art-vigsel-1915",
+        "art-stenkyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 105 · Axel Ivar (29 dec 1882)",
+          "x": 0.34,
+          "y": 0.83,
+          "zoom": 2.4,
+          "note": "Nr 105: Dec 29, döpt Jan 6 — Axel Ivar. Föräldrar: Nilsson Johan, hemm. äg. & h. Anna Gustava Samuelsdr, Tolleby pag. 424."
+        }
+      ],
+      "parsedText": {
+        "sv": "STENKYRKA FÖRSAMLING (TJÖRN) — FÖDELSE- OCH DOPBOK 1882\n\nNr 105 · Födelse: Dec 29 · Döpelse: Jan 6 (1883) · Kön: m.\nDopnamn: Axel Ivar\nFöräldrar: Nilsson Johan, hemmansägare & h. Anna Gustava Samuelsdotter\nHemvist: Tolleby, pag. 424\n\nKälla: Riksarkivet, Stenkyrka C/7 (SE/GLA/13501/C/7), bild A0019453_00100.",
+        "notes": "Originalscan från Riksarkivet (1882, Public domain)."
+      }
+    },
+    {
+      "id": "art-anna-roy-dop-1886",
+      "title": "Originalscan · Anna Matilda Ottilia Olausson Roys födelsenotis (1886)",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet SCB",
+      "date": "1 september 1886",
+      "year": 1886,
+      "imageUrl": "assets/images/anna-roy-dop-1886.jpg",
+      "archiveRef": "SCB Utdrag ur 1886 års födelsebok, Göteborgs Masthugg, nr 432 · Bild A0036366_00462",
+      "credit": "Riksarkivet · SCB Utdrag (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0036366_00462",
+      "summary": "Originalutdrag ur 1886 års födelsebok för Göteborgs Masthuggs församling. Överst på sidan (nr 432) står farmors farmor Anna Matilda Ottilia, född 1 september 1886 som dotter till målaren Carl Olausson Roy och hustrun Josefina Matilda Svensdotter — upptäckten som öppnade en helt ny gren på farmors sida!",
+      "peopleIds": [
+        "anna-tolleby",
+        "karl-olausson-roy",
+        "josefina-matilda-svensdotter"
+      ],
+      "placeId": "masthugget",
+      "compareWith": [
+        "art-vigsel-1915",
+        "art-karl-roy-dop-1863"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 432 · Anna Mathilda Ottilia (1 sep 1886)",
+          "x": 0.42,
+          "y": 0.25,
+          "zoom": 2.4,
+          "note": "Nr 432: 1886 Sept 1 — Anna Mathilda Ottilia. Föräldrar: Roy Olausson, Carl målare & H:u Josefina Mathilda Svensdotter."
+        }
+      ],
+      "parsedText": {
+        "sv": "UTDRAG UR 1886 ÅRS FÖDELSEBOK FÖR MASTHUGGS FÖRSAMLING, GÖTEBORG\n\nNr 432 · 1886 Sept 1 · Anna Mathilda Ottilia\nFöräldrar: Roy Olausson, Carl, målare & H:u Josefina Mathilda Svensdotter\n\nKälla: Riksarkivet, SCB SE/RA/420401/01/H 1 AA/867, bild A0036366_00462.",
+        "notes": "Originalscan från Riksarkivet (1886, Public domain)."
+      }
+    },
+    {
+      "id": "art-vigsel-1915",
+      "title": "Originalscan · Vigselnotisen Axel Ivar & Anna Olausson Roy (1915)",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet SCB",
+      "date": "14 september 1915",
+      "year": 1915,
+      "imageUrl": "assets/images/vigsel-axel-anna-1915.jpg",
+      "archiveRef": "SCB Utdrag ur 1915 års lysnings- och vigselbok, Valla (Tjörn), nr 4 · Bild A0031172_00097",
+      "credit": "Riksarkivet · SCB Utdrag (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0031172_00097",
+      "summary": "Originalutdrag ur 1915 års lysnings- och vigselbok för Valla församling på Tjörn. Rad nr 4 knäckte gåtan om Gustav Johanssons mors efternamn: den 14 september 1915 vigde kyrkoherde Valdus Bengtsson hemmanssonen Axel Ivar Johansson (f. 29/12 1882, Tolleby Mellangård) och hemmansägardottern Anna Matilda Ottilia Olausson Roy (f. 1/9 1886, från gården Efja)!",
+      "peopleIds": [
+        "axel-ivar-johansson",
+        "anna-tolleby"
+      ],
+      "placeId": "valla-tjorn",
+      "compareWith": [
+        "art-axel-ivar-dop-1882",
+        "art-anna-roy-dop-1886"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 4 · Axel Ivar & Anna (14 sep 1915)",
+          "x": 0.34,
+          "y": 0.48,
+          "zoom": 2.3,
+          "note": "Nr 4: M. Axel Ivar Johansson, hem.son fr. Tolleby Mellang. i Stenkyrka (82 29/12) & Kv. Anna Matilda Ottilia Olausson Roy, hem.dotter fr. Efja (86 1/9), vigda 14 sept 1915."
+        }
+      ],
+      "parsedText": {
+        "sv": "UTDRAG UR 1915 ÅRS LYSNINGS- OCH VIGSELBOK FÖR VALLA FÖRSAMLING (TJÖRN)\n\nNr 4 · Vigda: 14 sept 1915 (Vigselförrättare: Valdus Bengtsson, Kyrkoherde)\nM.: Axel Ivar Johansson, hem.son, fr. Tolleby Mellang. i Stenkyrka, f. 82 29/12\nKv.: Anna Matilda Ottilia Olausson Roy, hem.dotter, fr. Efja, f. 86 1/9\n\nKälla: Riksarkivet, SCB SE/RA/420401/01/H 1 AA/1930, bild A0031172_00097.",
+        "notes": "Originalscan från Riksarkivet (1915, över 110 år gammalt)."
+      }
+    },
+    {
+      "id": "art-karl-roy-dop-1863",
+      "title": "Originalscan · Karl Olausson Roys dopnotis på Efja (1863)",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Originalkyrkbok · Riksarkivet",
+      "date": "10 & 13 juni 1863",
+      "year": 1863,
+      "imageUrl": "assets/images/karl-roy-dop-1863.jpg",
+      "archiveRef": "Valla kyrkoarkiv (Tjörn), C/5 (1861–1875), nr 36 · Bild A0027194_00014",
+      "credit": "Riksarkivet · Landsarkivet i Göteborg (Public domain)",
+      "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0027194_00014",
+      "summary": "Skannat originaluppslag ur 1863 års födelse- och dopbok för Valla annexförsamling på Tjörn. Längst ner på sidan (nr 36) står Carl (född 10 juni, döpt 13 juni 1863), son till bonden Olaus Johansson och hustrun Britta Maria Jonasdotter (32 år) på gården Efja (p. 21) — målaren Karl Olausson Roy som senare flyttade till Masthugget i Göteborg!",
+      "peopleIds": [
+        "karl-olausson-roy",
+        "olaus-johansson-efja",
+        "britta-maria-jonasdotter-efja"
+      ],
+      "placeId": "valla-tjorn",
+      "compareWith": [
+        "art-anna-roy-dop-1886",
+        "art-valla-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 36 · Carl på Efja (10 jun 1863)",
+          "x": 0.34,
+          "y": 0.9,
+          "zoom": 2.4,
+          "note": "Nr 36: Juni 10, döpt Juni 13 — Carl. Föräldrar: Johansson Olaus, Bonde, och hans H. Britta Maria Jonasdotter, Efja p. 21 (modrens ålder 32)."
+        }
+      ],
+      "parsedText": {
+        "sv": "1863 ÅRS FÖDELSE- OCH DOPBOK FÖR VALLA ANNEXFÖRSAMLING (TJÖRN)\n\nNr 36 · Födelse: Juni 10 · Döpelse: Juni 13 · Kön: m.\nDopnamn: Carl\nFöräldrar: Johansson Olaus, Bonde, och hans H. Britta Maria Jonasdotter\nHemvist: Efja p. 21 · Modrens ålder: 32\n\nKälla: Riksarkivet, Valla C/5 (SE/GLA/13608/C/5), bild A0027194_00014.",
+        "notes": "Originalscan från Riksarkivet (1863, Public domain)."
+      }
+    },
+    {
+      "id": "art-otto-theophanu-972",
+      "title": "Originalpergament · Kejsar Otto II & Theophanus purpurfärgade vigselbrev (972)",
+      "branch": "fm",
+      "category": "documents",
+      "type": "Samtida kejserligt originalpergament · 972",
+      "date": "14 april 972",
+      "year": 972,
+      "imageUrl": "assets/images/otto-theophanu-vigselbrev-972.jpg",
+      "archiveRef": "Niedersächsisches Landesarchiv, Staatsarchiv Wolfenbüttel (6 Urk 11)",
+      "credit": "Staatsarchiv Wolfenbüttel · Wikimedia Commons (Public domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urkunde01.jpg",
+      "summary": "Ett av medeltidens allra mest berömda bevarade originaldokument — 144,5 cm långt, färgat i kejserlig purpur med bysantinska djurmedaljonger och textad i äkta guldskrift! Den 14 april 972 utfärdades denna morgongåvourkund i Rom vid bröllopet mellan dina direkta 900-talsanor kejsar Otto II och den bysantinska prinsessan Theophanu (i närvaro av Otto I den store och påven Johannes XIII).",
+      "peopleIds": [
+        "kejsar-otto-ii",
+        "theophanu-av-bysans",
+        "kejsar-otto-i"
+      ],
+      "placeId": "magdeburg",
+      "compareWith": [
+        "art-otto-ii-theophanu",
+        "art-otto-i-den-store"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kejsar Otto II & Theophanu (guldskrift)",
+          "x": 0.5,
+          "y": 0.25,
+          "zoom": 2.2,
+          "note": "Inleds med 'IN NOMINE SCE ET INDIVIDUAE TRINITATIS OTTO DIVINA FAVENTE CLEMENTIA IMPERATOR AUGUSTUS' och nämner bruden 'THEOPHANU' i äkta guldskrift."
+        },
+        {
+          "id": "h2",
+          "label": "Bysantinska purpurmedaljonger & datum 972",
+          "x": 0.5,
+          "y": 0.8,
+          "zoom": 2.2,
+          "note": "Längst ner står dateringen den 14 april 972 (XVIII kl. maii, Anno dominice incarnationis DCCCCLXXII) samt Otto I:s och Otto II:s kejserliga monogram."
+        }
+      ],
+      "parsedText": {
+        "sv": "KEJSAR OTTO II & KEJSARINNAN THEOPHANUS VIGSELBREV — ROM 14 APRIL 972\n\nOriginalurkund i äkta guldskrift på purpurfärgat pergament (144,5 × 39,5 cm), utställd i Rom den 14 april 972 när kejsar Otto II gifte sig med den bysantinska prinsessan Theophanu (morgongåva med bl.a. gods i Istrien, Walcheren och Nederländerna).\n\nFörvaras i original: Niedersächsisches Landesarchiv, Staatsarchiv Wolfenbüttel (Signatur 6 Urk 11).",
+        "notes": "Högupplöst reproduktion av originalpergamentet från 972 (Public domain)."
+      }
+    },
+    {
+      "id": "art-hedda-stina-dop-1812",
+      "title": "Originalscan · Hedda Stina Höglunds dopnotis i Purunpää (1812)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "9 & 10 september 1812",
+      "year": 1812,
+      "imageUrl": "assets/images/hedda-stina-dop-1812.jpg",
+      "archiveRef": "Dragsfjärds församling, Födda och döpta 1812, nr 24, bild 156 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet_1780-1824_jk400/156.htm",
+      "summary": "Originaluppslag ur Dragsfjärds födelse- och dopbok för september 1812. Under nr 24 ('Purunpää Hedda Stina') rättades det tidigare felaktiga födelseåret 1809: Hedvig Christina föddes den 9 och döptes den 10 september 1812 på Purunpää Östergård som dotter till drängen Johan Ersson och hans hustru Maria Eriksdotter (vigda fem veckor tidigare)!",
+      "peopleIds": [
+        "hedvig-christina-hoglund",
+        "johan-ersson-rosendal",
+        "maria-eriksdotter-stusnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-dragsfjard-hfl-1812",
+        "art-eva-dop-1839"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 24 · Purunpää Hedda Stina (9 sep 1812)",
+          "x": 0.45,
+          "y": 0.62,
+          "zoom": 2.3,
+          "note": "Nr 24 (September): '9. 10. Purunpää Österg. Drängen Johan Erssons och dess Hustru Maria Eriksdotters barn Hedvig Christina.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS FÖRSAMLING — FÖDDA OCH DÖPTA SEPTEMBER 1812 (bild 156)\n\nNr 24 · Purunpää, Hedda Stina · Född 9, döpt 10 september 1812\nPurunpää Österg. Drängen Johan Erssons och dess Hustru Maria Eriksdotters barn Hedvig Christina.\n\nKälla: SSHY, Dragsfjärd syntyneet 1780–1824 (JK400), bild 156.",
+        "notes": "Originalscan från finska SSHY (1812, Public domain)."
+      }
+    },
+    {
+      "id": "art-dragsfjard-hfl-1812",
+      "title": "Originalscan · Husförhörslängd Nordanå s. 130 (Dragsfjärd 1812–1819)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1812–1819",
+      "year": 1815,
+      "imageUrl": "assets/images/dragsfjard-hfl-1812-s130.jpg",
+      "archiveRef": "Dragsfjärds församling, Kommunionbok 1812–1819, s. 130 (Nordanå), bild 133 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1812-1819_jk399/133.htm",
+      "summary": "Nyckelsidan ur Dragsfjärds kommunionbok (husförhörslängd) 1812–1819, sida 130 (Nordanå). På tre rader direkt under varandra knyts hela mormors moderslinje ihop över tre gårdar: 'Dr. Joh. Ersson' (f. 1783, Rosendal), 'Hu. Maja Ersdr' (f. 1790, Stusnäs) och dottern 'Hedda Stina' (f. 1812, Purunpää) — vilket bevisade vägen bakåt till Rosendal och Stusnäs på 1600-talet!",
+      "peopleIds": [
+        "johan-ersson-rosendal",
+        "maria-eriksdotter-stusnas",
+        "hedvig-christina-hoglund"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-hedda-stina-dop-1812",
+        "art-dragsfjard-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Johan (Rosendal), Maria (Stusnäs) & Hedda Stina (Purunpää)",
+          "x": 0.42,
+          "y": 0.65,
+          "zoom": 2.3,
+          "note": "Tre rader som knyter ihop hela kedjan: Dr. Joh. Ersson (1783, Rosendal), Hu. Maja Ersdr (1790, Stusnäs) och Dr. Hedda Stina (1812, Purunpää)."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRDS KOMMUNIONBOK 1812–1819 — SIDA 130 (NORDANÅ, bild 133)\n\n• Dr. Joh. Ersson — f. 1783 — Rosendal\n• Hu. Maja Ersdr — f. 1790 — Stusnäs\n• Dr. Hedda Stina — f. 1812 — Purunpää\n\nKälla: SSHY, Dragsfjärd rippikirja 1812–1819 (JK399), s. 130, bild 133.",
+        "notes": "Originalscan från finska SSHY (1812–1819, Public domain)."
       }
     }
   ],
