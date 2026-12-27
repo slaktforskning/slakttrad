@@ -9224,7 +9224,7 @@ window.FAMILY_DATA_DEFAULT = {
       yearSpan: "1919 – 1942",
       description: "Gården som Niklas Albin Johansson köpte 1919 och byggde nytt hus och ny ladugård på 1923, och där han tragiskt förolyckades 1942.",
       peopleIds: ["niklas-albin-johansson"],
-      artifactIds: ["art-slaktparmen"]
+      artifactIds: ["art-slaktparmen", "art-tjorn-bondgard"]
     },
     {
       id: "olsnas",
@@ -9754,7 +9754,7 @@ window.FAMILY_DATA_DEFAULT = {
       yearSpan: "1471 – 1486",
       description: "Den 27 mars 1471 skänkte riddaren Niels Jensen Present på Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Bille som arvingar efter deras morbror Trued Jensen (Due) — nyckelbeviset som knöt ätten Present till Inger Eriksdatter Bille och vidare till kung Valdemar Sejr!",
       peopleIds: ["niels-jensen-present", "inger-eriksdatter-bille", "torben-nielsen-present", "jon-jonsen-litle", "torbern-jonsen-galen"],
-      artifactIds: []
+      artifactIds: ["art-malmo-st-petri"]
     },
     {
       id: "hastings",
@@ -11156,6 +11156,54 @@ window.FAMILY_DATA_DEFAULT = {
         sv: "HELIGA LUDMILA & BOŘIVOJ I AV BÖHMEN (800–921)\n\nKedjan (ca 90 %): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I → Dobrawa av Böhmen → Boleslav I → Vratislav I → Bořivoj I & Heliga Ludmila.",
         notes: "Vilar i S:t Georgsbasilikan på Pragborgen."
       }
+    },
+    {
+      id: "art-malmo-st-petri",
+      title: "S:t Petri kyrka i medeltida Malmö",
+      branch: "fm",
+      category: "places",
+      type: "Platsfoto · Medeltida kyrka (1300-tal)",
+      date: "1300-tal · Brevet 27 mars 1471",
+      year: 1471,
+      imageUrl: "assets/images/malmo-st-petri.jpg",
+      archiveRef: "Malmö · Granne med Helgeandshuset (gåvobrevet 1471)",
+      credit: "Wikimedia Commons · CC BY-SA 3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Sankt_Petri_kyrka,_Malm%C3%B6,_mars_2015.jpg",
+      summary: "Malmös medeltida tegelkyrka S:t Petri från 1300-talet, bara ett stenkast från Helgeandshuset där riddaren Niels Jensen Present på Vollerup den 27 mars 1471 skänkte en tomt tillsammans med syskonen Bille som arvingar efter deras morbror Trued Jensen (Due).",
+      peopleIds: ["niels-jensen-present", "inger-eriksdatter-bille", "torben-nielsen-present"],
+      placeId: "malmo",
+      compareWith: ["art-valdemar-ii-sejr", "art-daa-vapen"],
+      hotspots: [
+        { id: "h1", label: "Medeltida Malmö (1471)", x: 0.48, y: 0.55, zoom: 2.0, note: "Gåvobrevet den 27 mars 1471 till Helgeandshuset i Malmö (Lunds ärkestifts urkundsbok 4:152) knyter Niels Jensen Present till syskonen Bille." }
+      ],
+      parsedText: {
+        sv: "GÅVOBREVET I MALMÖ — 27 MARS 1471\n\nNiels Jensen till Vollerup skänker en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille, som arvingar efter deras morbror dekanen Trued Jensen (Due) i Lund.\n\nKälla: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).",
+        notes: "Nutida foto av S:t Petri kyrka i Malmö (CC BY-SA 3.0)."
+      }
+    },
+    {
+      id: "art-tjorn-bondgard",
+      title: "Historiskt kulturlandskap på Tjörn",
+      branch: "fm",
+      category: "places",
+      type: "Äldre arkivfoto · Bohuslän",
+      date: "Tidigt 1900-tal · Bö & Tolleby, Tjörn",
+      year: 1942,
+      imageUrl: "assets/images/tjorn-bondgard-arkiv.jpg",
+      archiveRef: "Tjörn, Bohuslän · Stenmurar, väderkvarn & bondgårdar",
+      credit: "Wikimedia Commons · Public domain",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rn,_Bohusl%C3%A4n,_Sweden_(12923436893).jpg",
+      summary: "Äldre svartvitt arkivfoto av det bohuslänska jordbrukslandskapet på Tjörn — samma stenmurar, hagar och gårdar som präglade bröderna Niklas Albin Johansson i Bö (1880–1942) och Axel Ivar Johansson i Tolleby (1882–1958).",
+      peopleIds: ["niklas-albin-johansson", "axel-ivar-johansson", "gustav-johansson"],
+      placeId: "bo-tjorn",
+      compareWith: ["art-slaktparmen", "art-stenkyrka"],
+      hotspots: [
+        { id: "h1", label: "Jordbrukslandskapet på Tjörn", x: 0.55, y: 0.52, zoom: 2.0, note: "Niklas Albin Johansson köpte gård i Bö 1919 och förde vidare släktpärmen som blev nyckeln till hela Tjörn-grenen." }
+      ],
+      parsedText: {
+        sv: "TJÖRN UNDER TIDIGT 1900-TAL\n\nÄldre arkivfotografi från Tjörn i Bohuslän (Public domain). Visar det öppna betes- och gårdlandskapet kring gårdarna i Stenkyrka socken (Tolleby, Bö, Sunna och Olsnäs).",
+        notes: "Public domain arkivfotografi via Wikimedia Commons."
+      }
     }
   ],
 
@@ -11356,7 +11404,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Arvet i Malmö knyter Present till Bille",
       text: "Den 27 mars 1471 skänker riddaren Niels Jensen Present på Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Bille som arvingar efter deras morbror Trued Jensen (Due). Tillsammans med Peder Billes vittnesmål 1486 knyter brevet ihop ätten Present med Inger Eriksdatter Bille och Skarsholm-linjen.",
       peopleIds: ["niels-jensen-present", "inger-eriksdatter-bille", "torben-nielsen-present"],
-      artifactId: null,
+      artifactId: "art-malmo-st-petri",
       icon: "scroll"
     },
     {
@@ -11520,7 +11568,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Tjur-olyckan i Bö & pärmens arv",
       text: "Den 9 oktober 1942 omkommer sjömannen, bonden och kommunalmannen Niklas Albin Johansson på sin gård i Bö efter att ha stångats av en tjur. Den maskinskrivna släktpärmen som utgick från honom skulle åttio år senare öppna dörren till 700 års familjehistoria.",
       peopleIds: ["niklas-albin-johansson", "axel-ivar-johansson", "gustav-johansson"],
-      artifactId: "art-slaktparmen",
+      artifactId: "art-tjorn-bondgard",
       icon: "book"
     },
     {
@@ -11531,6 +11579,7 @@ window.FAMILY_DATA_DEFAULT = {
       text: "Farfars bohuslänska släktlinje är nu väl primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och torparen Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
       peopleIds: ["rasmus-svensson-siman", "engelbrecht-rasmusson", "tobias-andersson-krokstad", "edvin-tobiasson-sandblom", "anders-ragnar-sandblom", "herder-sandblom", "farfar-sandblom"],
       branch: "ff",
+      artifactId: "art-krokstads-kyrka",
       icon: "shield"
     },
     {
@@ -11540,7 +11589,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Svenska medborgare samma vårdag i Surte",
       text: "Den 13 maj 1976 skriver Länsstyrelsen i Älvsborgs län under beslutet som ger både danske Alfred Nielsen från Ørum och finlandssvenska Eira Viola Henriksson från Västanfjärd svenskt medborgarskap — hemma i Surte.",
       peopleIds: ["alfred-nielsen", "eira-viola-henriksson", "mor-nielsen"],
-      artifactId: "art-medborgarskap-1976",
+      artifactId: "art-surte-flygfoto",
       icon: "rings"
     }
   ],
