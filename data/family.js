@@ -229,14 +229,14 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["augusta-carlsdotter-sandblom"],
       branch: "ff",
       summary: "Generation 6 — och mannen som gav er släktnamnet Sandblom! Född den 2 maj 1866 på Hoffoss i Krokstad som son till torparen Tobias Andersson och Maja Nilsdotter. I 1890 års folkräkning står han som indelt soldat på Krokstads Sörgården under soldatnamnet 'Edwin Sandblom' — det var alltså så släktnamnet kom in i familjen! Senare jordägare på Näset i Krokstad med hustrun Augusta Carlsdotter och åtta barn (bl.a. Anders Ragnar, f. 1901).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 35 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Folkräkningen 1880 (Hoffoss, post 118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', post 102901413), Folkräkningen 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 71: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 38 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Släktdata (Krokstad F2 SLD-id: 143008_F2_53500; kusinäktenskap med hustrun Augusta Carlsdotter, eftersom Edvins mor Maria Nilsdotter och Augustas far Carl Nilsson var helsyskon!), Folkräkningen 1880 (Hoffoss, post 118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', post 102901413), Folkräkningen 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
       sources: [
         "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)",
         "Riksarkivet Folkräkningen 1880, 1890 & 1910 (post 118256575, post 102901413, post 125680734)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02)"
       ],
       events: [
-        { date: "2 maj 1866", year: 1866, type: "Födelse", title: "Född på Hoffoss i Krokstad", placeId: "krokstad", place: "Hoffoss, Krokstad, Bohuslän", description: "Son till torparen Tobias Andersson (1833) och Maja Nilsdotter (f. ca 1831; C/7 bildid=A0019121_00040)." },
+        { date: "2 maj 1866", year: 1866, type: "Födelse", title: "Född på Hoffoss i Krokstad", placeId: "krokstad", place: "Hoffoss, Krokstad, Bohuslän", description: "Son till torparen Tobias Andersson (1833–1899) och Maria/Maja Nilsdotter (f. 1827, d. 1870; Krokstad C/7 s. 71, bildid=A0019121_00040, nr 40)." },
         { date: "1890", year: 1890, type: "Yrke", title: "Indelt soldat — tar soldatnamnet Sandblom!", placeId: "krokstad", place: "Krokstads Sörgården, Bohuslän", description: "Skriven som 'Edwin Sandblom, soldat' i 1890 års folkräkning (post 102901413) — härifrån kommer släktnamnet Sandblom!" },
         { date: "22 dec 1950", year: 1950, type: "Död", title: "Avled i Krokstad (84 år)", placeId: "krokstad", place: "Krokstad kyrkogård, Bohuslän", description: "Gravsatt på Krokstad kyrkogård (Kr02) tillsammans med hustrun Augusta." }
       ]
@@ -249,7 +249,7 @@ window.FAMILY_DATA_DEFAULT = {
       gender: "F",
       birthYear: 1872,
       birthDate: "20 september 1872",
-      birthPlace: "Krokstads församling, Bohuslän",
+      birthPlace: "Bodilsröd, Krokstads församling, Bohuslän",
       deathYear: 1951,
       deathDate: "7 augusti 1951",
       deathPlace: "Krokstad, Munkedals kommun, Bohuslän",
@@ -257,38 +257,48 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "johanna-andersdotter-krokstad",
       spouses: ["edvin-tobiasson-sandblom"],
       branch: "ff",
-      summary: "Generation 6 på farfars Sandblom-linje! Född den 20 september 1872 i Krokstad som dotter till arbetskarlen Carl Nilsson och Johanna Andersdotter på Krokstads Prästgård. Gift med soldaten och jordägaren Edvin Tobiasson Sandblom på Näset i Krokstad och mor till åtta barn (bl.a. Anders Ragnar, 1901–1991). Vilar på Krokstad kyrkogård (Kr02).",
-      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976), 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
+      summary: "Generation 6 på farfars Sandblom-linje! Född den 20 september 1872 (döpt 29 sep) på Bodilsröd i Krokstad som dotter till Carl Nilsson och Johanna Andersdotter. Gift med sin kusin, soldaten och jordägaren Edvin Tobiasson Sandblom på Näset i Krokstad (Augustas far Carl och Edvins mor Maria var helsyskon!), och mor till åtta barn (bl.a. Anders Ragnar, 1901–1991). Vilar på Krokstad kyrkogård (Kr02).",
+      notes: "Väl primärkällbelagd direkt i skannad originalkyrkbok Krokstad C/8 (1872 s. 17, nr 57, bildid=A0019122_00022: f. 20 sep, döpt 29 sep på Bodilsröd pag. 38), Släktdata (SLD-id: 143008_F2_59830), Folkräkningen 1880 (Krokstads Prästgård, post 118256976), 1910 (Näset, post 125680734) och SvenskaGravar.se (Kr02).",
       sources: [
+        "Krokstads kyrkoarkiv C/8 1870–1880 (bildid=A0019122_00022, s. 17, nr 57 — läst i original)",
+        "Släktdata: Krokstad (O)-F2 (SLD-id: 143008_F2_59830)",
         "Riksarkivet Folkräkningen 1880 & 1910 (post 118256976 & post 125680734)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02)"
       ],
-      events: []
+      events: [
+        { date: "20 sep 1872", year: 1872, type: "Födelse", title: "Född på Bodilsröd i Krokstad", placeId: "krokstad", place: "Bodilsröd, Krokstad, Bohuslän", description: "Dotter till inhyses Carl Nilsson och Johanna Andersdotter på Bodilsröd (Krokstad C/8 bildid=A0019122_00022, nr 57)." },
+        { date: "7 aug 1951", year: 1951, type: "Död", title: "Avled i Krokstad (78 år)", placeId: "krokstad", place: "Krokstad kyrkogård, Bohuslän", description: "Gravsatt på Krokstad kyrkogård (Kr02) tillsammans med maken Edvin Sandblom." }
+      ]
     },
     {
       id: "anders-andersson-mo",
-      name: "Anders Andersson (Fjället Östra, Krokstad)",
-      shortName: "Anders (1833–1906)",
+      name: "Anders Andersson (Skogvaktare · Östra Fjället, Krokstad)",
+      shortName: "Anders (f. 1833)",
       initials: "AA",
       gender: "M",
       birthYear: 1833,
       birthDate: "1833",
       birthPlace: "Mo församling, Bohuslän",
-      deathYear: 1906,
-      deathDate: "1906",
+      deathYear: null,
+      deathDate: "",
       deathPlace: "Krokstad, Bohuslän",
       fatherId: null,
       motherId: null,
       spouses: ["anna-lisa-johannesdotter-krokstad"],
       branch: "ff",
-      summary: "Generation 6 på farfars sida! Född 1833 i Mo socken (Bohuslän), hemmansbrukare i Budalen/Fjellet (1880) och skogsarbetare på Fjället Östra i Krokstad (1900). Gift 2:a med den 29 år yngre Anna Lisa Johannesdotter (f. 1862) och far till Hulda Emilia Andersson (f. 1898, farfars farmor).",
-      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, post 118255896, då gift 1:a med Elisabeth Andersdotter f. 1824 i Mo) och Folkräkningen 1900 (Fjället Östra, post 110120139).",
-      sources: ["Riksarkivet Folkräkningen 1880 & 1900 (post 118255896 & post 110120139)"],
-      events: []
+      summary: "Generation 6 på farfars sida! Född 1833 i Mo socken (Bohuslän), hemmansbrukare i Budalen/Fjället (1880) och skogvaktare / skogsarbetare på Östra Fjället i Krokstad. Gift 1:a med Elisabeth Andersdotter (1824–1887, d. 26 apr 1887 på Fjället) och 2:a den 24 september 1890 med den 29 år yngre Anna Lisa Johannesdotter (f. 1862 på Åseröd). Far till Hulda Emilia Andersson (1898–1980, farfars farmor).",
+      notes: "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, post 118255896), Folkräkningen 1900 (Fjället Östra, post 110120139) samt Släktdata (Krokstad V2, lysning 24 sep 1890, SLD-id: 143008_V2_14720; 1:a hustrun Elisabets död 26 apr 1887, SLD-id: 143008_D2_52300). Tidigare dödsår '1906' har avförts då Krokstad D2 1906-06-26 avsåg ett spädbarn f. 1904. I Mo (O)-F2 föddes två kandidater 1833 (20 jan på Hökelund och 29 dec i Hofveröd), så hans föräldrar lämnas öppna tills husförhörslängden ger exakt födelsedatum.",
+      sources: [
+        "Riksarkivet Folkräkningen 1880 & 1900 (post 118255896 & post 110120139)",
+        "Släktdata: Krokstad (O)-V2 (1890-09-24, SLD-id: 143008_V2_14720) & D2 (SLD-id: 143008_D2_52300)"
+      ],
+      events: [
+        { date: "24 sep 1890", year: 1890, type: "Vigsel", title: "Vigsel med Anna Lisa Johannesdotter", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Skogvaktaren Anders Andersson på Östra Fjället vigdes med Anna Lisa Johannesdotter från Åseröd (SLD-id: 143008_V2_14720)." }
+      ]
     },
     {
       id: "anna-lisa-johannesdotter-krokstad",
-      name: "Anna Lisa Johannesdotter (Åseröd / Fjället, Krokstad)",
+      name: "Anna Lisa Johannesdotter (Åseröd & Östra Fjället, Krokstad)",
       shortName: "Anna Lisa (1862)",
       initials: "AJ",
       gender: "F",
@@ -297,240 +307,495 @@ window.FAMILY_DATA_DEFAULT = {
       birthPlace: "Åseröd, Krokstads församling, Bohuslän",
       deathYear: null,
       deathDate: "",
-      fatherId: "johannes-olofsson-krokstad",
-      motherId: "maja-stina-sanne",
+      fatherId: "johannes-eriksson-aserod",
+      motherId: "anna-maria-johansdotter-aserod",
       spouses: ["anders-andersson-mo"],
       branch: "ff",
-      summary: "Generation 6 på farfars sida! Född 28 november 1862 på Åseröd i Krokstad som dotter till hemmansägaren Johannes Olofsson och Maja Stina / Anna Maria (från Sanne). Gift med skogsarbetaren Anders Andersson på Fjället Östra och mor till Hulda Emilia Andersson (1898–1980).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (nr 110, bildid=A0019121_00017, s. 27), Folkräkningen 1880 (Borgen Nordgård, post 118255790) och Folkräkningen 1900 (Fjället Östra, post 110120139).",
+      summary: "Generation 6 på farfars sida! Född den 28 november 1862 (döpt 2 dec) på Åseröd i Krokstad som dotter till torparen och backstugesittaren Johannes Eriksson och Anna Maria Johansdotter. Vigdes den 24 september 1890 med skogvaktaren Anders Andersson på Östra Fjället och blev mor till Hulda Emilia Andersson (1898–1980).",
+      notes: "Väl primärkällbelagd direkt i skannad originalkyrkbok Krokstad C/7 (1862 s. 25, nr 110, bildid=A0019121_00017 — tidigare felläst som 'Olofsson', nu rättad genom direkt granskning av originalbilderna för 1862 nr 110 och systern Augusta Mathilda 1866 nr 38, bildid=A0019121_00040, där fadern tydligt skrivs 'Eriksson, Johannes, Torp. u. Åseröd'!), Släktdata (SLD-id: 143008_F2_49800 & V2 143008_V2_14720) samt Folkräkningen 1900 (Fjället Östra, post 110120139).",
       sources: [
-        "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00017, nr 110)",
-        "Riksarkivet Folkräkningen 1880 & 1900 (post 118255790 & post 110120139)"
+        "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00017, s. 25, nr 110 — läst i original)",
+        "Släktdata: Krokstad (O)-F2 (SLD-id: 143008_F2_49800) & V2 (1890-09-24, SLD-id: 143008_V2_14720)",
+        "Riksarkivet Folkräkningen 1900 (Fjället Östra, post 110120139)"
+      ],
+      events: [
+        { date: "28 nov 1862", year: 1862, type: "Födelse", title: "Född på Åseröd i Krokstad", placeId: "krokstad", place: "Åseröd, Krokstad, Bohuslän", description: "Dotter till torparen Johannes Eriksson och Anna Maria Johansdotter på Åseröd pag. 266 (Krokstad C/7 bildid=A0019121_00017, nr 110)." },
+        { date: "24 sep 1890", year: 1890, type: "Vigsel", title: "Vigsel med Anders Andersson", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Backsittaredotter på Åseröd, gift med skogvaktaren Anders Andersson på Östra Fjället (SLD-id: 143008_V2_14720)." }
+      ]
+    },
+    {
+      id: "johannes-eriksson-aserod",
+      name: "Johannes Eriksson (Torpare · Åseröd, Krokstad)",
+      shortName: "Johannes (1822–1891)",
+      initials: "JE",
+      gender: "M",
+      birthYear: 1822,
+      birthDate: "7 juni 1822",
+      birthPlace: "Krokstads församling, Bohuslän",
+      deathYear: 1891,
+      deathDate: "7 februari 1891",
+      deathPlace: "Åseröd, Krokstads församling, Bohuslän",
+      fatherId: "erik-johnsson-krokstad",
+      motherId: "brita-larsdotter-krokstad",
+      spouses: ["anna-maria-johansdotter-aserod"],
+      branch: "ff",
+      summary: "Generation 7 på farfars sida — nyupptäckt och rättad genom originalkyrkboken! Född den 7 juni 1822 i Krokstad som son till Erik Johnsson och Brita Larsdotter. Vigdes den 27 oktober 1848 som dräng på Åseröd med Anna Maria Johansdotter från Långeland under Prästgården och verkade som torpare och backstugesittare på Åseröd (pag. 266). Far till bl.a. Anna Lisa (f. 1862) och Augusta Mathilda (f. 1866). Avled på Åseröd den 7 februari 1891, exakt 68 år och 8 månader gammal.",
+      notes: "Väl primärkällbelagd direkt i tre skannade originaluppslag i Krokstads kyrkoarkiv: C/7 1862 nr 110 (Anna Lisa, bildid=A0019121_00017), C/7 1866 nr 38 (Augusta Mathilda, bildid=A0019121_00040) och C/8 1872 nr 30 (dopvittne med hustrun Anna Maria, bildid=A0019122_00020). Födelse- och dödsdatum från Släktdata (SLD-id: 143008_F2_13720 & 143008_D2_53920) matchar på dagen (68 år 8 mån). Ersätter tidigare felaktiga kopplingen till Johannes Olofsson i Borgen.",
+      sources: [
+        "Krokstads kyrkoarkiv C/7 & C/8 (bildid=A0019121_00017, A0019121_00040 & A0019122_00020 — lästa i original)",
+        "Släktdata: Krokstad (O)-F2 (1822-06-07, SLD-id: 143008_F2_13720), V2 (1848-10-27) & D2 (1891-02-07, SLD-id: 143008_D2_53920)"
+      ],
+      events: [
+        { date: "7 jun 1822", year: 1822, type: "Födelse", title: "Född i Krokstad", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Son till Erik Johnsson och Brita Larsdotter (SLD-id: 143008_F2_13720)." },
+        { date: "27 okt 1848", year: 1848, type: "Vigsel", title: "Vigsel med Anna Maria Johansdotter", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Drängen Johannes Eriksson i Åseröd och pigan Anna Maria Johansdotter från Långeland under Prästgården (Krokstad V2)." },
+        { date: "7 feb 1891", year: 1891, type: "Död", title: "Avled på Åseröd (68 år 8 mån)", placeId: "krokstad", place: "Åseröd, Krokstad, Bohuslän", description: "Åldern 68 år 8 månader stämmer på dagen med födelsen 7 juni 1822 (SLD-id: 143008_D2_53920)." }
+      ]
+    },
+    {
+      id: "anna-maria-johansdotter-aserod",
+      name: "Anna Maria Johansdotter (Åseröd, Krokstad · f. ca 1825)",
+      shortName: "Anna Maria (ca 1825)",
+      initials: "AM",
+      gender: "F",
+      birthYear: 1825,
+      birthDate: "ca 1825",
+      birthPlace: "Bohuslän (okänd födelsesocken)",
+      deathYear: null,
+      deathDate: "",
+      fatherId: null,
+      motherId: null,
+      spouses: ["johannes-eriksson-aserod"],
+      branch: "ff",
+      summary: "Generation 7 på farfars sida — rättad genom originalkyrkboken! Född omkring 1825 (37 år vid dottern Anna Lisas födelse i november 1862 och 41 år vid Augusta Mathildas födelse i april 1866). Piga i Långeland under Krokstads prästgård vid vigseln den 27 oktober 1848 med Johannes Eriksson på Åseröd.",
+      notes: "Väl primärkällbelagd direkt i skannade originalböckerna Krokstad C/7 (1862 nr 110, bildid=A0019121_00017; 1866 nr 38, bildid=A0019121_00040) och C/8 (1872 nr 30, bildid=A0019122_00020) samt vigsel i Släktdata (Krokstad V2 1848-10-27). Ingen Anna Maria med far Johan föddes i Krokstad, Sanne, Mo eller Hede 1824–1826, så hon kom sannolikt från en grannsocken (födelsesocken återfinns i Krokstads husförhörslängd för Åseröd pag. 266).",
+      sources: [
+        "Krokstads kyrkoarkiv C/7 & C/8 (bildid=A0019121_00017, A0019121_00040 & A0019122_00020 — lästa i original)",
+        "Släktdata: Krokstad (O)-V2 (1848-10-27)"
+      ],
+      events: [
+        { date: "27 okt 1848", year: 1848, type: "Vigsel", title: "Vigsel med Johannes Eriksson", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Pigan Anna Maria Johansdotter i Långeland u. Prästgården vigdes med drängen Johannes Eriksson i Åseröd." }
+      ]
+    },
+    {
+      id: "erik-johnsson-krokstad",
+      name: "Erik Johnsson / Jansson (Krokstads Prästgård)",
+      shortName: "Erik Johnsson",
+      initials: "EJ",
+      gender: "M",
+      birthYear: null,
+      birthDate: "1700-tal",
+      birthPlace: "Bohuslän",
+      deathYear: 1836,
+      deathDate: "trol. 21 juli 1836",
+      deathPlace: "Krokstads Prästgård, Bohuslän",
+      fatherId: null,
+      motherId: null,
+      spouses: ["brita-larsdotter-krokstad"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 8 på farfars sida (trolig, via kyrkboksavskrift i Släktdata)! Vigdes den 23 december 1809 i Krokstad med änkan Brita Larsdotter på Prästgården och fick sex barn på Krokstads Prästgård 1810–1826, däribland Johannes Eriksson (f. 7 juni 1822).",
+      notes: "Bygger på Släktdatas avskrifter av Krokstads kyrkoarkiv: F2 1822-06-07 (SLD-id: 143008_F2_13720, exakt dagsmatch med Johannes Erikssons dödsålder 1891) och V2 1809-12-23 (Erik Jansson & änkan Brita Larsdotter, Prästgården). Sannolikt identisk med torparen Erik Jönsson som avled på Prästgården 21 juli 1836. Märkt 'trolig' tills skannad originalbok/HFL kontrollerats.",
+      sources: [
+        "Släktdata: Krokstad (O)-F2 (1822-06-07, SLD-id: 143008_F2_13720) & V2 (1809-12-23)"
+      ],
+      events: [
+        { date: "23 dec 1809", year: 1809, type: "Vigsel", title: "Vigsel med Brita Larsdotter", placeId: "krokstad", place: "Krokstads Prästgård, Bohuslän", description: "Drängen Erik Jansson och änkan Brita Larsdotter på Prästgården (Krokstad V2)." }
+      ]
+    },
+    {
+      id: "brita-larsdotter-krokstad",
+      name: "Brita Larsdotter (Krokstads Prästgård)",
+      shortName: "Brita Larsdotter",
+      initials: "BL",
+      gender: "F",
+      birthYear: null,
+      birthDate: "1700-tal",
+      birthPlace: "Bohuslän",
+      deathYear: null,
+      deathDate: "",
+      fatherId: null,
+      motherId: null,
+      spouses: ["erik-johnsson-krokstad"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 8 på farfars sida (trolig, via Släktdata)! Änka på Krokstads Prästgård vid vigseln den 23 december 1809 med Erik Johnsson/Jansson och mor till sex barn på Prästgården, däribland Johannes Eriksson (f. 7 juni 1822).",
+      notes: "Bygger på Släktdatas avskrifter av Krokstads kyrkoarkiv (F2 SLD-id: 143008_F2_13720 & V2 1809-12-23). Märkt 'trolig' tills skannad originalbok kontrollerats.",
+      sources: [
+        "Släktdata: Krokstad (O)-F2 (1822-06-07, SLD-id: 143008_F2_13720) & V2 (1809-12-23)"
       ],
       events: []
     },
     {
-      id: "johannes-olofsson-krokstad",
-      name: "Johannes Olofsson (Åseröd & Borgen, Krokstad)",
-      shortName: "Johannes (1828)",
-      initials: "JO",
-      gender: "M",
-      birthYear: 1828,
-      birthDate: "1828",
-      birthPlace: "Krokstads församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
-      fatherId: null,
-      motherId: null,
-      spouses: ["maja-stina-sanne"],
-      branch: "ff",
-      summary: "Generation 7 på farfars sida! Hemmansägare på Åseröd (1862) och Borgen Nordgård (1880) i Krokstad, far till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (post 118255790).",
-      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (post 118255790)"],
-      events: []
-    },
-    {
-      id: "maja-stina-sanne",
-      name: "Maja Stina / Anna Maria (Sanne · f. 1830)",
-      shortName: "Maja Stina (1830)",
-      initials: "MS",
-      gender: "F",
-      birthYear: 1830,
-      birthDate: "1830",
-      birthPlace: "Sanne församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
-      fatherId: null,
-      motherId: null,
-      spouses: ["johannes-olofsson-krokstad"],
-      branch: "ff",
-      summary: "Generation 7 på farfars sida! Född 1830 i Sanne, gift med hemmansägaren Johannes Olofsson i Krokstad och mor till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "Väl primärkällbelagd i Krokstad C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (post 118255790).",
-      sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (post 118255790)"],
-      events: []
-    },
-    {
       id: "carl-nilsson-krokstad",
-      name: "Carl Nilsson (Krokstads Prästgård)",
+      name: "Carl Nilsson (Bodilsröd & Krokstads Prästgård)",
       shortName: "Carl Nilsson (1819)",
       initials: "CN",
       gender: "M",
       birthYear: 1819,
-      birthDate: "1819",
-      birthPlace: "Krokstads församling, Bohuslän",
+      birthDate: "4 juni 1819",
+      birthPlace: "Bodilsröd, Krokstads församling, Bohuslän",
       deathYear: null,
       deathDate: "",
-      fatherId: null,
-      motherId: null,
+      fatherId: "nils-pehrsson-sanne",
+      motherId: "catharina-andersdotter-krokstad",
       spouses: ["johanna-andersdotter-krokstad"],
       branch: "ff",
-      summary: "Generation 7 på farfars sida! Född 1819 i Krokstad, arbetskarl på Krokstads Prästgård (1880), gift med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951).",
-      notes: "Väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976).",
-      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"],
-      events: []
+      summary: "Generation 7 på farfars sida — och äldre bror till Edvin Sandbloms mor Maria Nilsdotter (anförlust/kusinäktenskap)! Född den 4 juni 1819 ('Kalle') på Bodilsröd i Krokstad som äldste son till torparen Nils Pehrsson och Catharina Andersdotter. Bodde på Halmstad under Prästgården vid 1:a vigseln (1842) med Sara Jönsdotter (d. 11 feb 1871 på Bodilsröd; dottern Gustafva föddes 11 maj 1866 på samma kyrkbokssida som systersonen Edvin!). Gift 2:a den 5 september 1871 med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951).",
+      notes: "Väl primärkällbelagd i skannade originalböckerna Krokstad C/7 (1866 nr 43, bildid=A0019121_00040, s. 71) och C/8 (1872 nr 57, bildid=A0019122_00022, s. 17), Folkräkningen 1880 (Krokstads Prästgård, post 118256976) samt Släktdata (F2 1819-06-04 SLD-id: 143008_F2_9810, V2 1842-05-27 & 1871-09-05 SLD-id: 143008_V2_12000). Alla åtta syskon efter Nils Pehrsson & Catharina Andersdotter har kartlagts i Krokstad F2 och bekräftar att Carl (1819) och Maria (1827) var helsyskon!",
+      sources: [
+        "Krokstads kyrkoarkiv C/7 & C/8 (bildid=A0019121_00040 nr 43 & A0019122_00022 nr 57 — lästa i original)",
+        "Släktdata: Krokstad (O)-F2 (1819-06-04, SLD-id: 143008_F2_9810) & V2 (1871-09-05, SLD-id: 143008_V2_12000)",
+        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"
+      ],
+      events: [
+        { date: "4 jun 1819", year: 1819, type: "Födelse", title: "Född på Bodilsröd i Krokstad", placeId: "krokstad", place: "Bodilsröd, Krokstad, Bohuslän", description: "Äldste son till torparen Nils Pehrsson och Catharina Andersdotter (SLD-id: 143008_F2_9810)." },
+        { date: "5 sep 1871", year: 1871, type: "Vigsel", title: "2:a vigseln med Johanna Andersdotter", placeId: "krokstad", place: "Bodilsröd, Krokstad, Bohuslän", description: "Torparen Carl Nilsson och pigan Johanna Andersdotter på Bodilsröd (SLD-id: 143008_V2_12000)." }
+      ]
     },
     {
       id: "johanna-andersdotter-krokstad",
-      name: "Johanna Andersdotter (Krokstads Prästgård)",
-      shortName: "Johanna (1833)",
+      name: "Johanna Andersdotter (Bodilsröd & Prästgården, Krokstad)",
+      shortName: "Johanna (1833–1908)",
       initials: "JA",
       gender: "F",
       birthYear: 1833,
-      birthDate: "1833",
+      birthDate: "8 mars 1833 (enl. dödbok)",
       birthPlace: "Krokstads församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
+      deathYear: 1908,
+      deathDate: "28 oktober 1908",
+      deathPlace: "Krokstad, Bohuslän",
       fatherId: null,
       motherId: null,
       spouses: ["carl-nilsson-krokstad"],
       branch: "ff",
-      summary: "Generation 7 på farfars sida! Född 1833 i Krokstad, gift med Carl Nilsson på Krokstads Prästgård och mor till Augusta Carlsdotter (1872–1951).",
-      notes: "Väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (post 118256976).",
-      sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"],
-      events: []
+      summary: "Generation 7 på farfars sida! Född 1833 (8 mars 1833 enligt dödboken), piga på Bodilsröd vid vigseln den 5 september 1871 med torparen Carl Nilsson, mor till Augusta Carlsdotter (1872–1951). Avled den 28 oktober 1908 i Krokstad som torpareänka.",
+      notes: "Väl primärkällbelagd i skannad originalbok Krokstad C/8 (1872 nr 57, bildid=A0019122_00022), Folkräkningen 1880 (post 118256976) samt Släktdata (V2 1871-09-05 SLD-id: 143008_V2_12000; D2 1908-10-28 SLD-id: 143008_D2_61150). Enda Johanna med far Anders i Krokstad F2 1833 föddes 29 april 1833 på Almtorp (Anders Larsson & Sara Johansdotter) — på grund av datumskillnaden (8 mars vs 29 april) lämnas hennes föräldrar öppna tills husförhörslängden kontrollerats.",
+      sources: [
+        "Krokstads kyrkoarkiv C/8 1870–1880 (bildid=A0019122_00022, nr 57 — läst i original)",
+        "Släktdata: Krokstad (O)-V2 (1871-09-05, SLD-id: 143008_V2_12000) & D2 (1908-10-28, SLD-id: 143008_D2_61150)",
+        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"
+      ],
+      events: [
+        { date: "28 okt 1908", year: 1908, type: "Död", title: "Avled i Krokstad (75 år)", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Torpareänkan Johanna Andersdotter, f. 8 mars 1833 enligt dödboken (SLD-id: 143008_D2_61150)." }
+      ]
     },
     {
       id: "tobias-andersson-krokstad",
       name: "Tobias Andersson (Hoffoss & Ältnäs, Krokstad)",
-      shortName: "Tobias (1833)",
+      shortName: "Tobias Andersson (1833)",
       initials: "TA",
       gender: "M",
       birthYear: 1833,
       birthDate: "4 augusti 1833",
       birthPlace: "Ältnäs (Alnäs), Krokstads församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
+      deathYear: 1899,
+      deathDate: "7 oktober 1899",
+      deathPlace: "Hoffoss, Krokstads församling, Bohuslän",
       fatherId: null,
       motherId: "elin-engelbrechtsdotter",
       spouses: ["maja-nilsdotter-krokstad"],
       branch: "ff",
-      summary: "Generation 7 — din direkta namne på farfars sida! Född den 4 augusti 1833 (döpt 5 aug) på Ältnäs i Krokstad som son till änkan Elin Engelbrechtsdotter ('oägta, fader obekant'). Blev torpare på Hoffoss (Myren Torp) i Krokstad, gift 1:a med Maja Nilsdotter (mor till Edvin Tobiasson Sandblom, f. 1866) och 2:a med Carolina Ivarsdotter (f. 1830 i Hede).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143) och Folkräkningen 1880 (post 118256575).",
+      summary: "Generation 7 på farfars Sandblom-linje! Född den 4 augusti 1833 (döpt 5 aug; 1 aug enligt dödboken) på Ältnäs i Krokstad som son till änkan Elin Engelbrechtsdotter ('oägta, fader obekant'). Dräng på Presttorp under Krokstads prästgård vid vigseln den 15 december 1854 med Maria (Maja) Nilsdotter från Halmstad, sedan torpare på Hoffoss (Myren Torp). Far till soldaten Edvin Tobiasson Sandblom (f. 1866). Gift 2:a den 22 april 1873 med Karolina Ivarsdotter (f. 1830 i Hede). Avled på Hoffoss den 7 oktober 1899.",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), C/7 (1866 nr 40, bildid=A0019121_00040, s. 71 — läst i original), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143), Folkräkningen 1880 (post 118256575) samt Släktdata (V2 1854-12-15 SLD-id: 143008_V2_8970, V2 1873-04-22 & D2 1899-10-07 SLD-id: 143008_D2_57310).",
       sources: [
-        "Krokstads kyrkoarkiv C/5 (bildid=C0041365_00085, s. 151)",
+        "Krokstads kyrkoarkiv C/5 (bildid=C0041365_00085, s. 151) & C/7 (bildid=A0019121_00040, s. 71)",
         "Krokstads kyrkoarkiv A I/13 & A I/21 (bildid=C0041344_00055 & C0041352_00142)",
+        "Släktdata: Krokstad (O)-V2 (1854-12-15, SLD-id: 143008_V2_8970) & D2 (1899-10-07, SLD-id: 143008_D2_57310)",
         "Riksarkivet Folkräkningen 1880 (Hoffoss, post 118256575)"
       ],
       events: [
-        { date: "4 aug 1833", year: 1833, type: "Födelse", title: "Född på Ältnäs i Krokstad", placeId: "krokstad", place: "Ältnäs, Krokstad, Bohuslän", description: "Född som son till änkan Elin Engelbrechtsdotter (f. 1803; Krokstad C/5 bildid=C0041365_00085)." }
+        { date: "4 aug 1833", year: 1833, type: "Födelse", title: "Född på Ältnäs i Krokstad", placeId: "krokstad", place: "Ältnäs, Krokstad, Bohuslän", description: "Född som son till änkan Elin Engelbrechtsdotter (f. 1803; Krokstad C/5 bildid=C0041365_00085)." },
+        { date: "15 dec 1854", year: 1854, type: "Vigsel", title: "Vigsel med Maria Nilsdotter", placeId: "krokstad", place: "Krokstads Prästgård, Bohuslän", description: "Drängen i Presttorp och hemmadottern Maria Nilsdotter i Halmstad under Krokstads prästgård (SLD-id: 143008_V2_8970)." },
+        { date: "7 okt 1899", year: 1899, type: "Död", title: "Avled på Hoffoss (66 år)", placeId: "krokstad", place: "Hoffoss, Krokstad, Bohuslän", description: "Avled på Hoffoss den 7 oktober 1899 (SLD-id: 143008_D2_57310)." }
       ]
     },
     {
       id: "maja-nilsdotter-krokstad",
-      name: "Maja Nilsdotter (Hoffoss, Krokstad)",
-      shortName: "Maja Nilsdotter",
+      name: "Maria (Maja) Nilsdotter (Halmstad & Hoffoss, Krokstad)",
+      shortName: "Maja Nilsdotter (1827)",
       initials: "MN",
       gender: "F",
-      birthYear: 1831,
-      birthDate: "ca 1831",
+      birthYear: 1827,
+      birthDate: "hösten 1827 (trol. 2 november 1827)",
+      birthPlace: "Krokstads Prästgård, Bohuslän",
+      deathYear: 1870,
+      deathDate: "19 maj 1870",
+      deathPlace: "Hoffoss, Krokstads församling, Bohuslän",
+      fatherId: "nils-pehrsson-sanne",
+      motherId: "catharina-andersdotter-krokstad",
+      spouses: ["tobias-andersson-krokstad"],
+      branch: "ff",
+      summary: "Generation 7 på farfars Sandblom-linje — och yngre syster till Carl Nilsson (anförlust/kusinäktenskap)! Född om hösten 1827 (2 november 1827 räknat från dödsåldern) på Krokstads Prästgård som dotter till torparen Nils Pehrsson och Catharina Andersdotter. Vigdes den 15 december 1854 från Halmstad under Prästgården med Tobias Andersson och blev mor till soldaten Edvin Tobiasson Sandblom (f. 2 maj 1866 på Hoffoss, då Maja var 38 år). Avled tidigt på Hoffoss den 19 maj 1870, bara fyra år efter Edvins födelse.",
+      notes: "Väl primärkällbelagd direkt i skannad originalbok Krokstad C/7 (1866 nr 40, bildid=A0019121_00040, s. 71: modrens ålder tydligt '38' år i maj 1866!) samt Släktdata: död 19 maj 1870 på Hoffoss, Make: Tobias Andersson, 42 år 6 mån 17 dgr = f. 2 nov 1827 (SLD-id: 143008_D2_43170); vigsel 15 dec 1854 från Halmstad u. Prästgården (SLD-id: 143008_V2_8970); födelse 'om hösten' 1827 på Prästgården (SLD-id: 143008_F2_16570). Ingen annan Maria Nilsdotter föddes i Krokstad 1826–1831 — vilket bekräftar syskonskapet med Carl Nilsson (1819)!",
+      sources: [
+        "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, s. 71, nr 40 — läst i original)",
+        "Släktdata: Krokstad (O)-F2 (1827, SLD-id: 143008_F2_16570), V2 (1854-12-15, SLD-id: 143008_V2_8970) & D2 (1870-05-19, SLD-id: 143008_D2_43170)"
+      ],
+      events: [
+        { date: "nov 1827", year: 1827, type: "Födelse", title: "Född på Krokstads Prästgård", placeId: "krokstad", place: "Krokstads Prästgård, Bohuslän", description: "Född 'om hösten' 1827 (2 nov enligt dödsåldern) som dotter till Nils Pehrsson och Catharina Andersdotter (SLD-id: 143008_F2_16570)." },
+        { date: "19 maj 1870", year: 1870, type: "Död", title: "Avled på Hoffoss (42 år)", placeId: "krokstad", place: "Hoffoss, Krokstad, Bohuslän", description: "Torparhustru till Tobias Andersson, avled 42 år 6 mån 17 dgr gammal när sonen Edvin bara var 4 år (SLD-id: 143008_D2_43170)." }
+      ]
+    },
+    {
+      id: "nils-pehrsson-sanne",
+      name: "Nils Pehrsson (Ulkeröd, Sanne & Krokstads Prästgård)",
+      shortName: "Nils Pehrsson (1793)",
+      initials: "NP",
+      gender: "M",
+      birthYear: 1793,
+      birthDate: "12 augusti 1793",
+      birthPlace: "Ulkeröd, Sanne församling, Bohuslän",
+      deathYear: 1867,
+      deathDate: "8 december 1867",
+      deathPlace: "Krokstad, Bohuslän",
+      fatherId: "per-hansson-ulkerod",
+      motherId: "marta-nilsdotter-ulkerod",
+      spouses: ["catharina-andersdotter-krokstad"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 8 på farfars sida — gemensam anfader (anförlust) till både Edvin Sandblom och hans hustru Augusta Carlsdotter! Född den 12 augusti 1793 på Ulkeröd i Sanne som son till Per Hansson och Marta Nilsdotter. Dräng och senare torpare på Bodilsröd, Krokstads Prästgård och Halmstad; vigd den 23 november 1817 med Catharina Andersdotter och far till åtta barn (bl.a. Carl f. 1819 och Maria f. 1827). Avled i Krokstad den 8 december 1867, exakt 74 år, 3 månader och 26 dagar gammal.",
+      notes: "Mycket stark kyrkbokskedja i Släktdata: dödsåldern 74 år 3 mån 26 dgr vid döden 8 dec 1867 (Krokstad D2 SLD-id: 143008_D2_41540) stämmer på dagen med födelsen 12 aug 1793 på Ulkeröd i Sanne (Sanne F2 SLD-id: 143007_F2_18480), och inga andra Nils med far Per föddes i Krokstad 1788–1797. Vigsel 23 nov 1817 i Krokstads Prästgård (SLD-id: 143008_V2_2110). Märkt 'trolig' tills husförhörslängd i skannat original kontrollerats.",
+      sources: [
+        "Släktdata: Sanne (O)-F2 (1793-08-12, SLD-id: 143007_F2_18480)",
+        "Släktdata: Krokstad (O)-V2 (1817-11-23, SLD-id: 143008_V2_2110) & D2 (1867-12-08, SLD-id: 143008_D2_41540)"
+      ],
+      events: [
+        { date: "12 aug 1793", year: 1793, type: "Födelse", title: "Född på Ulkeröd i Sanne", placeId: "sanne", place: "Ulkeröd, Sanne, Bohuslän", description: "Son till Per Hansson och Marta Nilsdotter på Ulkeröd (SLD-id: 143007_F2_18480)." },
+        { date: "23 nov 1817", year: 1817, type: "Vigsel", title: "Vigsel med Catharina Andersdotter", placeId: "krokstad", place: "Krokstads Prästgård, Bohuslän", description: "Drängen Nils Pehrsson och pigan Catharina Andersdotter på Prästgården (SLD-id: 143008_V2_2110)." },
+        { date: "8 dec 1867", year: 1867, type: "Död", title: "Avled i Krokstad (74 år)", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Torparen Nils Pehrsson, 74 år 3 mån 26 dgr — stämmer på dagen med födelsen 12 aug 1793 (SLD-id: 143008_D2_41540)." }
+      ]
+    },
+    {
+      id: "catharina-andersdotter-krokstad",
+      name: "Catharina Andersdotter (Krokstads Prästgård)",
+      shortName: "Catharina (g. 1817)",
+      initials: "CA",
+      gender: "F",
+      birthYear: null,
+      birthDate: "ca 1790-tal",
       birthPlace: "Bohuslän",
       deathYear: null,
       deathDate: "",
       fatherId: null,
       motherId: null,
-      spouses: ["tobias-andersson-krokstad"],
+      spouses: ["nils-pehrsson-sanne"],
       branch: "ff",
-      summary: "Generation 7 på farfars Sandblom-linje! Biologisk mor till Edvin Tobiasson Sandblom (f. 2 maj 1866 på Hoffoss i Krokstad, då Maja var 35 år gammal) och första hustru till torparen Tobias Andersson.",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74).",
-      sources: ["Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)"],
+      certainty: "probable",
+      summary: "Generation 8 på farfars sida — gemensam anmoder (anförlust) till både Edvin Sandblom och hans hustru Augusta Carlsdotter! Piga på Krokstads Prästgård vid vigseln den 23 november 1817 med Nils Pehrsson och mor till åtta barn i Krokstad 1819–1834, däribland Carl (1819) och Maria (1827).",
+      notes: "Källbelagd i Släktdata: vigsel 23 nov 1817 (SLD-id: 143008_V2_2110) samt samtliga åtta barn i Krokstad F2 (Kalle 1819, Anna Britta 1821, Petter 1822, Fredrik 1825, Maria 1827, Fredrik 1831, Anna Stina 1832, Christina 1834). Hennes exakta födelse- och dödsdatum återstår att kontrollera i Krokstads husförhörslängd (Prästgården/Bodilsröd).",
+      sources: [
+        "Släktdata: Krokstad (O)-V2 (1817-11-23, SLD-id: 143008_V2_2110) & F2 (SLD-id: 143008_F2_9810, 143008_F2_16570)"
+      ],
+      events: []
+    },
+    {
+      id: "per-hansson-ulkerod",
+      name: "Per Hansson (Ulkeröd, Sanne · 1753–1800)",
+      shortName: "Per Hansson (1753)",
+      initials: "PH",
+      gender: "M",
+      birthYear: 1753,
+      birthDate: "ca april 1753",
+      birthPlace: "Sanne församling, Bohuslän",
+      deathYear: 1800,
+      deathDate: "30 november 1800",
+      deathPlace: "Ulkeröd, Sanne församling, Bohuslän",
+      fatherId: null,
+      motherId: null,
+      spouses: ["marta-nilsdotter-ulkerod"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 9 på farfars sida (dubbel anfader via sonen Nils Pehrsson)! Bonde på Ulkeröd i Sanne socken, gift med Marta Nilsdotter (far till Karin 1790, Nils 1793 och Börta 1797) samt senare Britta Andersdotter (sonen Hans 1798). Avled på Ulkeröd den 30 november 1800, 47 år och 7 månader gammal.",
+      notes: "Bygger på Släktdata: Sanne F2 (SLD-id: 143007_F2_18480), Sanne D2 1800-11-30 (SLD-id: 143007_D2_7340, 47 år 7 mån -> f. ca april 1753) samt bouppteckning 15 dec 1800 i Sörbygdens häradsrätt (Tunge-Stångenäs-Sörbygdens-Sotenäs HD B11). Trolig födelse i Sanne F2 17 april 1753 på Vassbotten (Hans Bengtsson & Börta Hansdotter) — lämnad öppen tills bouppteckning/originalbok granskats.",
+      sources: [
+        "Släktdata: Sanne (O)-F2 (1793-08-12, SLD-id: 143007_F2_18480) & D2 (1800-11-30, SLD-id: 143007_D2_7340)"
+      ],
+      events: [
+        { date: "30 nov 1800", year: 1800, type: "Död", title: "Avled på Ulkeröd i Sanne (47 år)", placeId: "sanne", place: "Ulkeröd, Sanne, Bohuslän", description: "Bonde på Ulkeröd, avled 47 år 7 mån gammal; bouppteckning förrättades 15 dec 1800 (SLD-id: 143007_D2_7340)." }
+      ]
+    },
+    {
+      id: "marta-nilsdotter-ulkerod",
+      name: "Marta Nilsdotter (Ulkeröd, Sanne)",
+      shortName: "Marta Nilsdotter",
+      initials: "MN",
+      gender: "F",
+      birthYear: null,
+      birthDate: "1700-tal",
+      birthPlace: "Sanne / Bohuslän",
+      deathYear: 1797,
+      deathDate: "ca 1797",
+      deathPlace: "Ulkeröd, Sanne, Bohuslän",
+      fatherId: null,
+      motherId: null,
+      spouses: ["per-hansson-ulkerod"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 9 på farfars sida (dubbel anmoder via sonen Nils Pehrsson)! Gift med Per Hansson på Ulkeröd i Sanne och mor till Karin (1790), Nils (12 augusti 1793) och Börta (7 mars 1797). Avled sannolikt kort efter Börtas födelse 1797 eftersom maken fick ett barn med Britta Andersdotter i april 1798.",
+      notes: "Bygger på Släktdatas avskrift av Sanne F2 (SLD-id: 143007_F2_18480). Märkt 'trolig' tills skannad originalbok kontrollerats.",
+      sources: [
+        "Släktdata: Sanne (O)-F2 (1793-08-12, SLD-id: 143007_F2_18480)"
+      ],
       events: []
     },
     {
       id: "elin-engelbrechtsdotter",
       name: "Elin Engelbrechtsdotter (Gjörben & Ältnäs, Krokstad)",
-      shortName: "Elin (1803)",
+      shortName: "Elin (1803–1837)",
       initials: "EE",
       gender: "F",
       birthYear: 1803,
       birthDate: "22 september 1803",
       birthPlace: "Gjörben (Jörben), Krokstads församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
+      deathYear: 1837,
+      deathDate: "18 april 1837",
+      deathPlace: "Ältnäs (Ahlnäs), Krokstads församling, Bohuslän",
       fatherId: "engelbrecht-rasmusson",
       motherId: "catharina-jacobsdotter-krokstad",
       spouses: [],
       branch: "ff",
-      summary: "Generation 8 på farfars sida! Född den 22 september 1803 på Gjörben i Krokstad som dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter i Österbön. Blev ung änka på Ältnäs med barnen Johannes, Gabriel och Andreas — och födde där den 4 augusti 1833 sonen Tobias Andersson (farfar till Edvin Sandblom)!",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323) och A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64).",
+      summary: "Generation 8 på farfars sida! Född den 22 september 1803 på Gjörben i Krokstad som dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter i Österbön. Vigdes bara 17 år gammal (19 nov 1820) med bonden Herman Johnsson på Ältnäs och fick fem barn 1821–1829. Som ung änka födde hon på Ältnäs den 4 augusti 1833 sonen Tobias Andersson (far till Edvin Sandblom). Gifte om sig den 8 september 1836 med drängen Olof Olsson från Hede, fick sonen Engelbrekt i mars 1837 och avled en månad senare, den 18 april 1837, bara 33 år gammal.",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323), A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64) samt Släktdata: 1:a vigsel 19 nov 1820 (SLD-id: 143008_V2_2720), 2:a vigsel 8 sep 1836 (SLD-id: 143008_V2_5300) och död 18 apr 1837 på Ahlnäs, 33 år 6 mån 20 dgr (SLD-id: 143008_D2_20710).",
       sources: [
-        "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00173, s. 323)",
-        "Krokstads kyrkoarkiv A I/13 (bildid=C0041344_00055, s. 64)"
+        "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00173, s. 323) & A I/13 (bildid=C0041344_00055, s. 64)",
+        "Släktdata: Krokstad (O)-V2 (SLD-id: 143008_V2_2720 & 143008_V2_5300) & D2 (1837-04-18, SLD-id: 143008_D2_20710)"
       ],
       events: [
-        { date: "22 sep 1803", year: 1803, type: "Födelse", title: "Född på Gjörben i Krokstad", placeId: "krokstad", place: "Gjörben, Krokstad, Bohuslän", description: "Dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter (Krokstad C/4 bildid=C0041364_00173)." }
+        { date: "22 sep 1803", year: 1803, type: "Födelse", title: "Född på Gjörben i Krokstad", placeId: "krokstad", place: "Gjörben, Krokstad, Bohuslän", description: "Dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter (Krokstad C/4 bildid=C0041364_00173)." },
+        { date: "19 nov 1820", year: 1820, type: "Vigsel", title: "1:a vigseln på Ältnäs (17 år)", placeId: "krokstad", place: "Ältnäs, Krokstad, Bohuslän", description: "Hemmadotter i Österbön, vigd med bonden Herman Johnsson på Ältnäs (SLD-id: 143008_V2_2720)." },
+        { date: "18 apr 1837", year: 1837, type: "Död", title: "Avled på Ältnäs (33 år)", placeId: "krokstad", place: "Ältnäs, Krokstad, Bohuslän", description: "Avled en månad efter sonen Engelbrekts födelse, 33 år 6 mån 20 dgr gammal (SLD-id: 143008_D2_20710)." }
       ]
     },
     {
       id: "engelbrecht-rasmusson",
       name: "Engelbrecht Rasmusson (Österbön, Krokstad)",
-      shortName: "Engelbrecht (1775)",
+      shortName: "Engelbrecht (1775–1812)",
       initials: "ER",
       gender: "M",
       birthYear: 1775,
       birthDate: "26 februari 1775",
       birthPlace: "Österbön, Krokstads församling, Bohuslän",
-      deathYear: null,
-      deathDate: "",
+      deathYear: 1812,
+      deathDate: "18 oktober 1812",
+      deathPlace: "Österbön, Krokstads församling, Bohuslän",
       fatherId: "rasmus-svensson-siman",
       motherId: "elin-andersdotter-osterbon",
       spouses: ["catharina-jacobsdotter-krokstad"],
       branch: "ff",
-      summary: "Generation 9 på farfars sida! Född den 26 februari 1775 (döpt 28 feb) på Österbön i Krokstad som son till rusthållaren Rasmus Svensson Siman och Elin Andersdotter. Vigdes den 30 december 1800 i Krokstad med Catharina Jacobsdotter (även hon från Österbön) och fick bl.a. döttrarna Helena Christina (1801) och Elin (1803).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25).",
+      summary: "Generation 9 på farfars sida! Född den 26 februari 1775 (döpt 28 feb) på Österbön i Krokstad som son till rusthållaren Rasmus Svensson Fiman (Siman) och Elin Andersdotter — uppkallad efter sin farbror Engelbrekt (f. 1731 i Sanne). Vigdes den 30 december 1800 i Krokstad med Catharina Jacobsdotter och blev bonde i Österbön, far till bl.a. Andreas (1801) och Elin (1803). Avled tidigt den 18 oktober 1812 på Österbön, bara 37 år gammal.",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49), A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25) samt Släktdata (F1 SLD-id: 143008_F1_43220; V2 SLD-id: 143008_V2_80; D2 1812-10-18, 37 år 5 mån 2 dgr, SLD-id: 143008_D2_7890).",
       sources: [
-        "Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431)",
-        "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034, s. 49)",
-        "Krokstads kyrkoarkiv A I/1 (bildid=C0041332_00054, s. 25)"
+        "Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431) & C/4 (bildid=C0041364_00034, s. 49)",
+        "Krokstads kyrkoarkiv A I/1 (bildid=C0041332_00054, s. 25)",
+        "Släktdata: Krokstad (O)-F1 (143008_F1_43220), V2 (143008_V2_80) & D2 (1812-10-18, SLD-id: 143008_D2_7890)"
       ],
       events: [
-        { date: "26 feb 1775", year: 1775, type: "Födelse", title: "Född på Österbön i Krokstad", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Son till rusthållaren Rasmus Svensson Siman och Elin Andersdotter (C/3 bildid=C0041363_00224)." },
-        { date: "30 dec 1800", year: 1800, type: "Vigsel", title: "Vigsel med Catharina Jacobsdotter", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Vigda näst sista dagen på 1700-talet i Krokstad (C/4 bildid=C0041364_00034)." }
+        { date: "26 feb 1775", year: 1775, type: "Födelse", title: "Född på Österbön i Krokstad", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Son till rusthållaren Rasmus Svensson Fiman (Siman) och Elin Andersdotter (C/3 bildid=C0041363_00224)." },
+        { date: "30 dec 1800", year: 1800, type: "Vigsel", title: "Vigsel med Catharina Jacobsdotter", placeId: "krokstad", place: "Krokstad, Bohuslän", description: "Vigda näst sista dagen på 1700-talet i Krokstad (C/4 bildid=C0041364_00034; SLD-id: 143008_V2_80)." },
+        { date: "18 okt 1812", year: 1812, type: "Död", title: "Avled på Österbön (37 år)", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Bonden Engelbrekt Rasmusson avled den 18 oktober 1812 på Österbön (SLD-id: 143008_D2_7890)." }
       ]
     },
     {
       id: "catharina-jacobsdotter-krokstad",
-      name: "Catharina Jacobsdotter (Österbön, Krokstad)",
-      shortName: "Catharina (1774)",
+      name: "Catharina Jacobsdotter (Bergane Hög & Österbön, Krokstad)",
+      shortName: "Catharina (1779–1839)",
       initials: "CJ",
       gender: "F",
-      birthYear: 1774,
-      birthDate: "ca 1774",
-      birthPlace: "Krokstad, Bohuslän",
+      birthYear: 1779,
+      birthDate: "19 januari 1779 (ev. ca 1774)",
+      birthPlace: "Bergane Hög, Krokstads församling, Bohuslän",
+      deathYear: 1839,
+      deathDate: "3 december 1839",
+      deathPlace: "Österbön, Krokstads församling, Bohuslän",
+      fatherId: "jakob-jakobsson-bonberg",
+      motherId: "anna-andersdotter-bergane",
+      spouses: ["engelbrecht-rasmusson"],
+      branch: "ff",
+      summary: "Generation 9 på farfars sida! Gift 1:a den 30 december 1800 i Krokstad med Engelbrecht Rasmusson (1775–1812) i Österbön och mor till Elin Engelbrechtsdotter (1803–1837). Som änka i Österbön gifte hon om sig den 29 april 1814 med Anders Öst och avled på Österbön den 3 december 1839, 60 år, 10 månader och 14 dagar gammal — en exakt åldersuppgift som pekar direkt på Katarina, född 19 januari 1779 på Bergane Hög.",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034), A I/1 (bildid=C0041332_00054) samt Släktdata: 2:a vigsel 29 apr 1814 med Anders Öst i Österbön (SLD-id: 143008_V2_1550) och död 3 dec 1839 (SLD-id: 143008_D2_22690, 60 år 10 mån 14 dgr = f. 19 jan 1779, exakt dagsmatch med SLD-id: 143008_F1_45640). OBS: Tidigare anteckning utifrån vigseln 1800 / A I/1 angav ca 1774, så kopplingen till föräldrarna på Bergane Hög (1779) står märkt som 'trolig' tills A I/1 dubbelkollats i original.",
+      sources: [
+        "Krokstads kyrkoarkiv C/4 & A I/1 (bildid=C0041364_00034 & C0041332_00054)",
+        "Släktdata: Krokstad (O)-V2 (1814-04-29, SLD-id: 143008_V2_1550), D2 (1839-12-03, SLD-id: 143008_D2_22690) & F1 (1779-01-19, SLD-id: 143008_F1_45640)"
+      ],
+      events: [
+        { date: "19 jan 1779", year: 1779, type: "Födelse", title: "Född på Bergane Hög (trol.)", placeId: "krokstad", place: "Bergane Hög, Krokstad, Bohuslän", description: "Exakt dagsmatch med dödsåldern 1839: Katarina, dotter till Jakob Jakobsson Bönberg och Anna Andersdotter (SLD-id: 143008_F1_45640)." },
+        { date: "29 apr 1814", year: 1814, type: "Vigsel", title: "2:a vigseln med Anders Öst", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Änkan Catharina Jakobsdotter i Österbön gifte om sig med Anders Öst (SLD-id: 143008_V2_1550)." },
+        { date: "3 dec 1839", year: 1839, type: "Död", title: "Avled på Österbön (60 år)", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Hustrun Catharina Jakobsdotter, 60 år 10 mån 14 dgr, make: Anders Öst (SLD-id: 143008_D2_22690)." }
+      ]
+    },
+    {
+      id: "jakob-jakobsson-bonberg",
+      name: "Jakob Jakobsson Bönberg (Bergane Hög, Krokstad)",
+      shortName: "Jakob Bönberg",
+      initials: "JB",
+      gender: "M",
+      birthYear: null,
+      birthDate: "1700-tal",
+      birthPlace: "Bohuslän",
       deathYear: null,
       deathDate: "",
       fatherId: null,
       motherId: null,
-      spouses: ["engelbrecht-rasmusson"],
+      spouses: ["anna-andersdotter-bergane"],
       branch: "ff",
-      summary: "Generation 9 på farfars sida! Född ca 1774 (26 år vid vigseln den 30 december 1800 i Krokstad med Engelbrecht Rasmusson i Österbön) och mor till Elin Engelbrechtsdotter (f. 1803).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034) och A I/1 (bildid=C0041332_00054).",
-      sources: ["Krokstads kyrkoarkiv C/4 & A I/1 (bildid=C0041364_00034 & C0041332_00054)"],
+      certainty: "probable",
+      summary: "Generation 10 på farfars sida (trolig, via Släktdata)! Bosatt på Bergane Hög i Krokstad, gift med Anna Andersdotter och far till Katarina (född 19 januari 1779 — exakt dagsmatch med Catharina Jacobsdotters dödsålder i Österbön 1839).",
+      notes: "Bygger på Släktdatas avskrift av Krokstad F1 1779-01-19 (SLD-id: 143008_F1_45640). OBS: Ska inte förväxlas med den äldre änkemannen Jakob Jakobsson på Stora Bergane (vigd 1758 med en annan Anna Andersdotter), som avled redan 20 mars 1764 vid 64 års ålder (SLD-id: 143008_D1_33460). Märkt 'trolig' tills husförhörslängd A I/1 kontrollerats i original.",
+      sources: [
+        "Släktdata: Krokstad (O)-F1 (1779-01-19, Bergane Hög, SLD-id: 143008_F1_45640)"
+      ],
+      events: []
+    },
+    {
+      id: "anna-andersdotter-bergane",
+      name: "Anna Andersdotter (Bergane Hög, Krokstad)",
+      shortName: "Anna (Bergane Hög)",
+      initials: "AA",
+      gender: "F",
+      birthYear: null,
+      birthDate: "1700-tal",
+      birthPlace: "Bohuslän",
+      deathYear: null,
+      deathDate: "",
+      fatherId: null,
+      motherId: null,
+      spouses: ["jakob-jakobsson-bonberg"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 10 på farfars sida (trolig, via Släktdata)! Gift med Jakob Jakobsson Bönberg på Bergane Hög i Krokstad och mor till Katarina (född 19 januari 1779).",
+      notes: "Bygger på Släktdatas avskrift av Krokstad F1 1779-01-19 (SLD-id: 143008_F1_45640). Märkt 'trolig' tills husförhörslängd A I/1 kontrollerats i original.",
+      sources: [
+        "Släktdata: Krokstad (O)-F1 (1779-01-19, Bergane Hög, SLD-id: 143008_F1_45640)"
+      ],
       events: []
     },
     {
       id: "rasmus-svensson-siman",
-      name: "Rasmus Svensson Siman (Rusthållare · Österbön, ca 1730)",
-      shortName: "Rasmus Siman (1730)",
+      name: "Rasmus Svensson Fiman (Siman · Österbön, 1728–1785)",
+      shortName: "Rasmus Fiman (1728)",
       initials: "RS",
       gender: "M",
-      birthYear: 1730,
-      birthDate: "ca 1730",
-      birthPlace: "Bohuslän",
-      deathYear: 1805,
-      deathDate: "ca 1805",
+      birthYear: 1728,
+      birthDate: "döpt 6 augusti 1728 (trol.)",
+      birthPlace: "Stora Lersäter, Sanne / Österbön, Krokstad, Bohuslän",
+      deathYear: 1785,
+      deathDate: "16 januari 1785 (ev. ca 1805)",
       deathPlace: "Österbön, Krokstads församling, Bohuslän",
-      fatherId: null,
-      motherId: null,
+      fatherId: "sven-rasmusson-rannelanda",
+      motherId: "ingeborg-godesdotter-sanne",
       spouses: ["elin-andersdotter-osterbon"],
       branch: "ff",
-      summary: "Generation 10 — nu äldsta källbelagda förfadern på farfar Sandbloms bohuslänska sida (född ca 1730)! Rusthållare på Österbön i Krokstad (1775), gift med Elin Andersdotter och far till Engelbrecht Rasmusson (f. 26 feb 1775). Upptagen som 'Inhyses Rasmus Svensson, f. 1730, död' i Krokstads äldsta bevarade husförhörslängd A I/1 (1803–1805) på Österbön!",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431 — dopvittne var bl.a. rusthållaren Anders Rasmusson i Österbön) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25, där han även står med senare hustrun Kerstin Eriksdotter f. 1756).",
+      summary: "Generation 10 på farfar Sandbloms bohuslänska sida! Rusthållare på Österbön i Krokstad (i dopboken 1775 skriven 'Rasmus Svensson Fiman', även läst 'Siman' på grund av 1700-talets långa s), gift med Elin Andersdotter och far till åtta kända barn i Österbön 1754–1775 (Karin, Olof, Anna, Elin, Elin, Sven, Ingeborg och Engelbrecht). Dödsnotisen i Krokstad (16 jan 1785, 57 år -> f. ca 1728) och den exakta namnkedjan (syskonen Karin & Engelbrekt, modern Ingeborg) binder honom starkt till Rasmus, döpt den 6 augusti 1728 på Stora Lersäter i grannsocknen Sanne!",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431; Släktdata SLD-id: 143008_F1_43220, 'Rasmus, Svensson Fiman') och Släktdata Krokstad D1 (1785-01-16, Österbön, 57 år, SLD-id: 143008_D1_45000). Ingen annan Rasmus med far Sven föddes i Krokstad 1692–1755, medan grannsocknen Sanne (Stora Lersäter) har Rasmus döpt 6 aug 1728 (SLD-id: 143007_F2_5610) med syskonen Karin (1724) och Engelbrekt (1731) — exakt de namn Rasmus gav sina egna barn på Österbön! OBS: I Krokstads äldsta husförhörslängd A I/1 (1803–1805, bildid=C0041332_00054, s. 25) förekommer 'Inhyses Rasmus Svensson, f. 1730, död' vid Kerstin Eriksdotter (f. 1756), vilket kan vara antingen en överförd avliden make eller en annan namne i Österbön — föräldrakopplingen i Sanne märks därför som 'trolig' tills originalbok/bouppteckning granskats.",
       sources: [
-        "Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)",
-        "Krokstads kyrkoarkiv A I/1 1803–1805 (bildid=C0041332_00054, s. 25)"
+        "Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431) & A I/1 (bildid=C0041332_00054, s. 25)",
+        "Släktdata: Krokstad (O)-F1 (SLD-id: 143008_F1_43220) & D1 (1785-01-16, SLD-id: 143008_D1_45000)",
+        "Släktdata: Sanne (O)-F2 (dop 1728-08-06, Stora Lersäter, SLD-id: 143007_F2_5610)"
       ],
       events: [
-        { date: "ca 1730", year: 1730, type: "Födelse", title: "Född ca 1730 (Rusthållare i Österbön)", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Äldsta källbelagda förfadern på farfar Sandbloms gren (Gen 10); rusthållare i Österbön, Krokstad." }
+        { date: "6 aug 1728", year: 1728, type: "Födelse", title: "Döpt på Stora Lersäter i Sanne (trol.)", placeId: "sanne", place: "Stora Lersäter, Sanne, Bohuslän", description: "Son till Sven Rasmusson (från Härö i Rännelanda) och Ingeborg Gödesdotter (SLD-id: 143007_F2_5610)." },
+        { date: "1754–1775", year: 1754, type: "Livshändelse", title: "Rusthållare i Österbön (8 barn)", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Fick åtta barn på Österbön med Elin Andersdotter, från Karin (1754) och Ingeborg (1769) till Engelbrecht (1775)." },
+        { date: "16 jan 1785", year: 1785, type: "Död", title: "Avled på Österbön (57 år)", placeId: "krokstad", place: "Österbön, Krokstad, Bohuslän", description: "Rasmus Svensson i Österbön avled 57 år gammal (SLD-id: 143008_D1_45000)." }
       ]
     },
     {
@@ -539,8 +804,8 @@ window.FAMILY_DATA_DEFAULT = {
       shortName: "Elin (Österbön)",
       initials: "EA",
       gender: "F",
-      birthYear: 1740,
-      birthDate: "1730–1740-tal",
+      birthYear: 1730,
+      birthDate: "ca 1730-tal",
       birthPlace: "Bohuslän",
       deathYear: null,
       deathDate: "",
@@ -548,10 +813,122 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: ["rasmus-svensson-siman"],
       branch: "ff",
-      summary: "Generation 10 på farfar Sandbloms sida! Gift med rusthållaren Rasmus Svensson Siman på Österbön i Krokstad och mor till Engelbrecht Rasmusson (f. 26 feb 1775).",
-      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431).",
-      sources: ["Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)"],
+      summary: "Generation 10 på farfar Sandbloms sida! Gift med rusthållaren Rasmus Svensson Fiman (Siman) på Österbön i Krokstad och mor till åtta barn 1754–1775, däribland Engelbrecht Rasmusson (f. 26 feb 1775).",
+      notes: "Väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431) samt Släktdata Krokstad F1 (åtta barn 1754–1775 i Österbön). Vigsel och hennes exakta föräldrar har inte återfunnits i Släktdatas register för Krokstad, Sanne, Mo eller Hede (öppet spår i angränsande socken).",
+      sources: [
+        "Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)",
+        "Släktdata: Krokstad (O)-F1 (SLD-id: 143008_F1_43220)"
+      ],
       events: []
+    },
+    {
+      id: "sven-rasmusson-rannelanda",
+      name: "Sven Rasmusson (Härö i Rännelanda & Stora Lersäter)",
+      shortName: "Sven Rasmusson (g. 1722)",
+      initials: "SR",
+      gender: "M",
+      birthYear: 1698,
+      birthDate: "ca 1690–1701",
+      birthPlace: "Härö, Rännelanda församling, Dalsland",
+      deathYear: null,
+      deathDate: "",
+      fatherId: null,
+      motherId: null,
+      spouses: ["ingeborg-godesdotter-sanne"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 11 på farfars sida — här korsar Sandblom-linjen landskapsgränsen in i Dalsland! Från Härö i Rännelanda socken, vigd den 28 december 1722 i Sanne med Ingeborg Gödesdotter från Stora Lersäter. Far till Karin (1724), Rasmus (döpt 6 aug 1728), Engelbrekt (1731) på Stora Lersäter samt Hans (1735) efter flytten till Sälgfjället i Rännelanda.",
+      notes: "Bygger på Släktdatas avskrifter: Sanne V5 1722-12-28 (SLD-id: 143007_V5_920, 'X Rännelanda Härö'), Sanne F2 1728-08-06 (SLD-id: 143007_F2_5610) samt Rännelanda F2 1735-01-24 (Sälgfjället, SLD-id: 150707_F2_3820). Rännelandas födelsebok (F2) har en uttalad arkivlucka 1688–1701 som täcker Svens egen födelse — dock förekommer 'Rasmus & Anna' på Härö 1682–1706 (t.ex. sonen Hans döpt 11 apr 1706, SLD-id: 150707_F2_2320), sannolika föräldrar/syskon som ej läggs in utan direkt belägg.",
+      sources: [
+        "Släktdata: Sanne (O)-V5 (1722-12-28, SLD-id: 143007_V5_920) & F2 (1728-08-06, SLD-id: 143007_F2_5610)",
+        "Släktdata: Rännelanda (P)-F2 (1735-01-24, Sälgfjället, SLD-id: 150707_F2_3820)"
+      ],
+      events: [
+        { date: "28 dec 1722", year: 1722, type: "Vigsel", title: "Vigsel i Sanne med Ingeborg Gödesdotter", placeId: "sanne", place: "Lersäter, Sanne, Bohuslän", description: "Sven Rasmusson från Härö i Rännelanda (Dalsland) vigdes med Ingeborg Gödesdotter från Lersäter (SLD-id: 143007_V5_920)." },
+        { date: "24 jan 1735", year: 1735, type: "Livshändelse", title: "Bosatt på Sälgfjället i Rännelanda", placeId: "rannelanda", place: "Sälgfjället, Rännelanda, Dalsland", description: "Sonen Hans föddes på Sälgfjället i Rännelanda (SLD-id: 150707_F2_3820)." }
+      ]
+    },
+    {
+      id: "ingeborg-godesdotter-sanne",
+      name: "Ingeborg Gödesdotter (Stora Lersäter, Sanne · 1701–1766)",
+      shortName: "Ingeborg (1701–1766)",
+      initials: "IG",
+      gender: "F",
+      birthYear: 1701,
+      birthDate: "döpt 20 oktober 1701",
+      birthPlace: "Stora Lersäter, Sanne församling, Bohuslän",
+      deathYear: 1766,
+      deathDate: "26 juli 1766",
+      deathPlace: "Ryr, Sanne församling, Bohuslän",
+      fatherId: "gode-jonsson-lersater",
+      motherId: "karin-jonsdotter-lersater",
+      spouses: ["sven-rasmusson-rannelanda"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 11 på farfars sida (trolig, via Släktdata)! Döpt den 20 oktober 1701 på Lersäter i Sanne som dotter till Göde Jonsson och Karin Jonsdotter. Vigd 1:a den 28 december 1722 med Sven Rasmusson från Härö i Rännelanda (mor till bl.a. Rasmus f. 1728 och Engelbrekt f. 1731) och omgift 1764. Avled som änka på Ryr i Sanne den 26 juli 1766.",
+      notes: "Bygger på Släktdatas avskrifter av Sanne kyrkoarkiv: dop 20 okt 1701 (SLD-id: 143007_F2_1720), vigsel 28 dec 1722 (SLD-id: 143007_V5_920), Rasmus dop 6 aug 1728 (SLD-id: 143007_F2_5610) samt död 26 jul 1766 på Ryr (SLD-id: 143007_D2_5150, uppgiven ålder 70 år). Märkt 'trolig' tills skannade originalböcker granskats.",
+      sources: [
+        "Släktdata: Sanne (O)-F2 (1701-10-20, SLD-id: 143007_F2_1720) & V5 (1722-12-28, SLD-id: 143007_V5_920)",
+        "Släktdata: Sanne (O)-D2 (1766-07-26, Ryr, SLD-id: 143007_D2_5150)"
+      ],
+      events: [
+        { date: "20 okt 1701", year: 1701, type: "Födelse", title: "Döpt på Lersäter i Sanne", placeId: "sanne", place: "Lersäter, Sanne, Bohuslän", description: "Dotter till Göde och Karin Jonsdotter på Lersäter (SLD-id: 143007_F2_1720)." },
+        { date: "26 jul 1766", year: 1766, type: "Död", title: "Avled på Ryr i Sanne", placeId: "sanne", place: "Ryr, Sanne, Bohuslän", description: "Änkan Ingeborg Gödesdotter på Ryr avled den 26 juli 1766 (SLD-id: 143007_D2_5150)." }
+      ]
+    },
+    {
+      id: "gode-jonsson-lersater",
+      name: "Göde Jonsson (Stora Lersäter, Sanne · ca 1650–1740)",
+      shortName: "Göde Jonsson (ca 1650)",
+      initials: "GJ",
+      gender: "M",
+      birthYear: 1650,
+      birthDate: "ca 1650",
+      birthPlace: "Bohuslän (dansk-norska tiden före 1658)",
+      deathYear: 1740,
+      deathDate: "27 juni 1740",
+      deathPlace: "Lersäter, Sanne församling, Bohuslän",
+      fatherId: null,
+      motherId: null,
+      spouses: ["karin-jonsdotter-lersater"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 12 — nu den äldste spårade förfadern på farfar Sandbloms bohuslänska sida (född ca 1650, alltså när Bohuslän fortfarande tillhörde Norge/Danmark före freden i Roskilde 1658)! Bonde på Stora Lersäter i Sanne, gift med Karin Jonsdotter och far till Jon (1688), Kerstin (1694), Ingeborg (1701) och Anna (1705). Avled på Lersäter den 27 juni 1740 vid den ansenliga åldern av 90 år.",
+      notes: "Bygger på Släktdatas avskrifter av Sanne kyrkoarkiv: D2 1740-06-27 (SLD-id: 143007_D2_3150, Göde Jonsson, Lersäter, 90 år) samt barnens dop i Sanne F2 (Jon 1688, Kerstin 1694 'Göde Jonsson', Ingeborg 1701 SLD-id: 143007_F2_1720 och Anna 1705 'Göde Jonsson'). OBS: I avskriften för Ingeborgs dop 1701 står faderns patronymikon råkat skrivet 'Göde Olsson', medan syskonen 1694 & 1705 och dödboken 1740 på samma gård Lersäter med samma hustru Karin Jonsdotter anger 'Göde Jonsson' — bör kontrolleras i skannad originalbok.",
+      sources: [
+        "Släktdata: Sanne (O)-D2 (1740-06-27, Lersäter, 90 år, SLD-id: 143007_D2_3150)",
+        "Släktdata: Sanne (O)-F2 (1688–1705, bl.a. Ingeborg 1701-10-20, SLD-id: 143007_F2_1720)"
+      ],
+      events: [
+        { date: "ca 1650", year: 1650, type: "Födelse", title: "Född under norsk-danska tiden (ca 1650)", placeId: "sanne", place: "Lersäter, Sanne, Bohuslän", description: "Född omkring 1650 utifrån dödsåldern 90 år 1740 — före freden i Roskilde 1658 då Bohuslän blev svenskt." },
+        { date: "27 jun 1740", year: 1740, type: "Död", title: "Avled på Lersäter i Sanne (90 år)", placeId: "sanne", place: "Lersäter, Sanne, Bohuslän", description: "Göde Jonsson på Lersäter avled 90 år gammal (SLD-id: 143007_D2_3150)." }
+      ]
+    },
+    {
+      id: "karin-jonsdotter-lersater",
+      name: "Karin Jonsdotter (Stora Lersäter, Sanne · ca 1665–1719)",
+      shortName: "Karin (ca 1665–1719)",
+      initials: "KJ",
+      gender: "F",
+      birthYear: 1665,
+      birthDate: "ca 1665",
+      birthPlace: "Bohuslän",
+      deathYear: 1719,
+      deathDate: "3 maj 1719",
+      deathPlace: "Stora Lersäter, Sanne församling, Bohuslän",
+      fatherId: null,
+      motherId: null,
+      spouses: ["gode-jonsson-lersater"],
+      branch: "ff",
+      certainty: "probable",
+      summary: "Generation 12 på farfars sida (trolig, via Släktdata)! Född omkring 1665, gift med Göde Jonsson på Stora Lersäter i Sanne och mor till bl.a. Ingeborg Gödesdotter (döpt 20 okt 1701). Avled på Stora Lersäter den 3 maj 1719, 54 år gammal.",
+      notes: "Bygger på Släktdatas avskrifter av Sanne kyrkoarkiv: F2 1701-10-20 (SLD-id: 143007_F2_1720) och D2 1719-05-03 (Stora Lersäter, 54 år, SLD-id: 143007_D2_1650). Märkt 'trolig' tills skannade originalböcker kontrollerats.",
+      sources: [
+        "Släktdata: Sanne (O)-F2 (1701-10-20, SLD-id: 143007_F2_1720) & D2 (1719-05-03, SLD-id: 143007_D2_1650)"
+      ],
+      events: [
+        { date: "3 maj 1719", year: 1719, type: "Död", title: "Avled på Stora Lersäter (54 år)", placeId: "sanne", place: "Stora Lersäter, Sanne, Bohuslän", description: "Karin Jonsdotter på Stora Lersäter avled 54 år gammal (SLD-id: 143007_D2_1650)." }
+      ]
     },
     {
       id: "farmor",
@@ -9544,15 +9921,36 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       id: "krokstad",
-      name: "Krokstad (Österbön, Hoffoss, Näset & Röd Lilla · 1730–2022)",
+      name: "Krokstad (Österbön, Åseröd, Hoffoss & Röd Lilla · 1728–2022)",
       region: "Sörbygden, Munkedals kommun, Bohuslän",
       lat: 58.6590,
       lng: 11.7790,
-      yearSpan: "ca 1730 – 2022",
+      yearSpan: "1728 – 2022",
       branch: "ff",
-      description: "Kärnsocknen för farfar Sandbloms släkt i hela åtta generationer (ca 1730–2022)! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (1775) i Österbön, via Elin Engelbrechtsdotter (1803) på Gjörben & Ältnäs och torparen Tobias Andersson (1833) på Hoffoss, till indelte soldaten Edvin Tobiasson Sandblom (1866–1950, som tog soldatnamnet Sandblom på 1880-talet!), Anders Ragnar Sandblom (1901–1991) på Röd Lilla, Herder Natanael Sandblom (1925–1994) och farfar Tommy Sandblom (1949–2022)!",
-      peopleIds: ["rasmus-svensson-siman", "elin-andersdotter-osterbon", "engelbrecht-rasmusson", "catharina-jacobsdotter-krokstad", "elin-engelbrechtsdotter", "tobias-andersson-krokstad", "maja-nilsdotter-krokstad", "carl-nilsson-krokstad", "johanna-andersdotter-krokstad", "johannes-olofsson-krokstad", "maja-stina-sanne", "anders-andersson-mo", "anna-lisa-johannesdotter-krokstad", "edvin-tobiasson-sandblom", "augusta-carlsdotter-sandblom", "anders-ragnar-sandblom", "hulda-emilia-andersson", "herder-sandblom", "farfar-sandblom"],
-      artifactIds: ["art-krokstads-kyrka"]
+      description: "Kärnsocknen för farfar Sandbloms släkt i hela nio generationer! Från rusthållaren Rasmus Svensson Fiman (1728–1785) och Engelbrecht Rasmusson (1775–1812) i Österbön samt Jakob Bönberg på Bergane Hög, via Elin Engelbrechtsdotter (1803–1837) på Ältnäs, kusinernas gemensamma morfar/farfar Nils Pehrsson & Catharina Andersdotter på Prästgården/Bodilsröd, torparen Tobias Andersson (1833–1899) på Hoffoss och Johannes Eriksson (1822–1891) på Åseröd, till indelte soldaten Edvin Tobiasson Sandblom (1866–1950), Anders Ragnar Sandblom (1901–1991) på Röd Lilla, Herder Natanael Sandblom (1925–1994) och farfar Tommy Sandblom (1949–2022)!",
+      peopleIds: ["rasmus-svensson-siman", "elin-andersdotter-osterbon", "jakob-jakobsson-bonberg", "anna-andersdotter-bergane", "engelbrecht-rasmusson", "catharina-jacobsdotter-krokstad", "elin-engelbrechtsdotter", "nils-pehrsson-sanne", "catharina-andersdotter-krokstad", "erik-johnsson-krokstad", "brita-larsdotter-krokstad", "tobias-andersson-krokstad", "maja-nilsdotter-krokstad", "carl-nilsson-krokstad", "johanna-andersdotter-krokstad", "johannes-eriksson-aserod", "anna-maria-johansdotter-aserod", "anders-andersson-mo", "anna-lisa-johannesdotter-krokstad", "edvin-tobiasson-sandblom", "augusta-carlsdotter-sandblom", "anders-ragnar-sandblom", "hulda-emilia-andersson", "herder-sandblom", "farfar-sandblom"]
+    },
+    {
+      id: "sanne",
+      name: "Sanne (Stora Lersäter & Ulkeröd · ca 1650–1800)",
+      region: "Sörbygden, Munkedals kommun, Bohuslän",
+      lat: 58.7167,
+      lng: 11.8667,
+      yearSpan: "ca 1650 – 1800",
+      branch: "ff",
+      description: "Grannsocknen strax nordost om Krokstad i Sörbygden, där farfar Sandbloms äldsta spårade rötter nu når ca 1650 (Gen 12, under norsk-danska tiden före freden i Roskilde 1658)! På Stora Lersäter levde Göde Jonsson (ca 1650–1740) och Karin Jonsdotter (ca 1665–1719), vars dotter Ingeborg (1701–1766) blev trolig mor till Rasmus Svensson Fiman (döpt 6 aug 1728). På Ulkeröd i samma socken föddes 1793 även Nils Pehrsson (son till Per Hansson & Marta Nilsdotter), gemensam anfader till både Edvin Sandblom och Augusta Carlsdotter!",
+      peopleIds: ["gode-jonsson-lersater", "karin-jonsdotter-lersater", "ingeborg-godesdotter-sanne", "sven-rasmusson-rannelanda", "rasmus-svensson-siman", "per-hansson-ulkerod", "marta-nilsdotter-ulkerod", "nils-pehrsson-sanne"]
+    },
+    {
+      id: "rannelanda",
+      name: "Rännelanda (Härö & Sälgfjället · 1700–1735)",
+      region: "Färgelanda kommun, Dalsland",
+      lat: 58.6980,
+      lng: 12.0050,
+      yearSpan: "ca 1700 – 1735",
+      branch: "ff",
+      description: "Här korsar farfar Sandbloms släktlinje landskapsgränsen från Bohuslän in i Dalsland! Från gården Härö i Rännelanda kom Sven Rasmusson som vigdes 1722 i Sanne med Ingeborg Gödesdotter på Stora Lersäter, och paret återfinns på Sälgfjället i Rännelanda 1735.",
+      peopleIds: ["sven-rasmusson-rannelanda", "ingeborg-godesdotter-sanne"]
     },
     {
       id: "stockholm-skogskyrkogarden",
@@ -11097,7 +11495,7 @@ window.FAMILY_DATA_DEFAULT = {
       archiveRef: "Riksantikvarieämbetet · Kulturmiljöbild (KMB 16000200006828)",
       credit: "Riksantikvarieämbetet / KMB · Public domain",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Krokstads_kyrka_-_KMB_-_16000200006828.jpg",
-      summary: "Krokstads kyrka i Hedekas (Sörbygden, Munkedals kommun) — sockenkyrkan för farfars släktgren Sandblom under över tvåhundra år. Här döptes och vigdes generationer från rusthållaren Rasmus Svensson Siman (ca 1730) och soldaten Edvin Tobiasson Sandblom (f. 1866) till Herder Natanael Sandblom (f. 1925).",
+      summary: "Krokstads kyrka i Hedekas (Sörbygden, Munkedals kommun) — sockenkyrkan för farfars släktgren Sandblom under över tvåhundra år. Här döptes och vigdes generationer från rusthållaren Rasmus Svensson Fiman (1728–1785) och soldaten Edvin Tobiasson Sandblom (f. 1866) till Herder Natanael Sandblom (f. 1925).",
       peopleIds: ["herder-sandblom", "anders-ragnar-sandblom", "edvin-tobiasson-sandblom", "rasmus-svensson-siman"],
       placeId: "krokstad",
       compareWith: ["art-skogskyrkogarden"],
@@ -11812,14 +12210,15 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       id: "story-1949",
-      yearLabel: "1730–\n2022",
-      year: 1730,
-      title: "Rusthållaren i Österbön & soldatnamnet Sandblom",
-      text: "Farfars bohuslänska släktlinje är nu väl primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och torparen Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
-      peopleIds: ["rasmus-svensson-siman", "engelbrecht-rasmusson", "tobias-andersson-krokstad", "edvin-tobiasson-sandblom", "anders-ragnar-sandblom", "herder-sandblom", "farfar-sandblom"],
+      yearLabel: "1650–\n2022",
+      year: 1650,
+      title: "Från Stora Lersäter (1650) till soldatnamnet Sandblom",
+      text: "Farfars bohuslänska släktlinje i Sörbygden når nu ända ner till ca 1650 (generation 12, via Släktdata-avskrifter)! På Stora Lersäter i Sanne levde Göde Jonsson (ca 1650–1740) och Karin Jonsdotter (ca 1665–1719), vilkas dotter Ingeborg vigdes 1722 med Sven Rasmusson från Härö i Rännelanda (Dalsland) — troliga föräldrar till rusthållaren Rasmus Svensson Fiman (döpt 1728, d. 1785 i Österbön, Krokstad). Via Engelbrecht Rasmusson (1775–1812), Elin Engelbrechtsdotter (1803–1837) och torparen Tobias Andersson (1833–1899) nås sonen Edvin Tobiasson (1866–1950), som på 1880-talet tog soldatnamnet Sandblom och gifte sig med sin kusin Augusta Carlsdotter (1872–1951, barnbarn till Nils Pehrsson & Catharina Andersdotter)!",
+      peopleIds: ["gode-jonsson-lersater", "ingeborg-godesdotter-sanne", "rasmus-svensson-siman", "engelbrecht-rasmusson", "nils-pehrsson-sanne", "tobias-andersson-krokstad", "edvin-tobiasson-sandblom", "augusta-carlsdotter-sandblom", "anders-ragnar-sandblom", "herder-sandblom", "farfar-sandblom"],
+      placeId: "krokstad",
       branch: "ff",
       artifactId: "art-krokstads-kyrka",
-      icon: "shield"
+      icon: "anchor"
     },
     {
       id: "story-1976",
@@ -11957,20 +12356,23 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "ch-4b",
       branch: "ff",
-      eyebrow: "Kapitel 6 · Krokstad, Hedekas & Stockholm · 1730–2022",
-      title: "Rusthållaren i Österbön (1730) & soldatnamnet Sandblom",
+      eyebrow: "Kapitel 6 · Sanne, Rännelanda, Krokstad & Stockholm · ca 1650–2022",
+      title: "Från Stora Lersäter (1650) till soldatnamnet Sandblom",
       artifactId: "art-krokstads-kyrka",
-      artifactCaption: "Krokstads kyrka i Sörbygden, Munkedals kommun — församlingskyrka och viloplats för fem generationer på farfars Sandblom-sida (1730–2022).",
+      artifactCaption: "Krokstads kyrka i Sörbygden, Munkedals kommun — församlingskyrka och viloplats för farfars Sandblom-sida i nio generationer.",
       paragraphs: [
         {
-          text: "Genom Riksarkivets skannade originalkyrkböcker för Krokstad (SE/GLA/13290) och folkräkningarna 1880–1930 har farfars bohuslänska släktgren nu kunnat spåras hela vägen ner till ca 1730 — generation 10! I Krokstads äldsta husförhörslängd (A I/1) och födelsebok (C/3) möter vi rusthållaren [[rasmus-svensson-siman|Rasmus Svensson Siman]] (f. ca 1730) och [[elin-andersdotter-osterbon|Elin Andersdotter]] i Österbön. Deras son [[engelbrecht-rasmusson|Engelbrecht Rasmusson]] (f. 26 feb 1775) gifte sig näst sista dagen på 1700-talet (30 dec 1800) med [[catharina-jacobsdotter-krokstad|Catharina Jacobsdotter]] och blev far till [[elin-engelbrechtsdotter|Elin Engelbrechtsdotter]] (f. 22 sep 1803 på Gjörben). Som ung änka på Ältnäs födde hon den 4 augusti 1833 sonen [[tobias-andersson-krokstad|Tobias Andersson]]!"
+          text: "Genom Riksarkivets skannade originalkyrkböcker för Krokstad (SE/GLA/13290), folkräkningarna 1880–1930 och kyrkboksavskrifter i Släktdata har farfars bohuslänska släktgren nu kunnat spåras hela vägen tillbaka till omkring 1650 (generation 12) — då Bohuslän fortfarande var norskt-danskt före freden i Roskilde 1658! På Stora Lersäter i grannsocknen Sanne levde [[gode-jonsson-lersater|Göde Jonsson]] (ca 1650–1740, död vid 90 års ålder) och [[karin-jonsdotter-lersater|Karin Jonsdotter]] (ca 1665–1719). Deras dotter [[ingeborg-godesdotter-sanne|Ingeborg Gödesdotter]] (1701–1766) vigdes 1722 med [[sven-rasmusson-rannelanda|Sven Rasmusson]] från Härö i Rännelanda (Dalsland), och deras son Rasmus (döpt 6 aug 1728 på Stora Lersäter, med syskonen Karin och Engelbrekt) är troligen identisk med rusthållaren [[rasmus-svensson-siman|Rasmus Svensson Fiman]] (även läst Siman, d. 16 jan 1785, 57 år) i Österbön i Krokstad."
         },
         {
-          text: "Tobias Andersson blev torpare på Hoffoss i Krokstad och fick med sin första hustru [[maja-nilsdotter-krokstad|Maja Nilsdotter]] sonen [[edvin-tobiasson-sandblom|Edvin Tobiasson]] den 2 maj 1866. Och här avslöjar 1890 års folkräkning (Krokstads Sörgården) äntligen varifrån ditt släktnamn kommer: Edvin tog värvning som indelt soldat på 1880-talet och bar där soldatnamnet Sandblom! Senare slog han sig ner som jordägare på Näset i Krokstad med [[augusta-carlsdotter-sandblom|Augusta Carlsdotter]] (1872–1951, dotter till [[carl-nilsson-krokstad|Carl Nilsson]] & [[johanna-andersdotter-krokstad|Johanna Andersdotter]] på Krokstads Prästgård) och fick åtta barn."
+          text: "Rasmus och [[elin-andersdotter-osterbon|Elin Andersdotter]] fick åtta barn i Österbön (bl.a. Karin, Ingeborg och [[engelbrecht-rasmusson|Engelbrecht Rasmusson]], 1775–1812). Engelbrecht gifte sig näst sista dagen på 1700-talet (30 dec 1800) med [[catharina-jacobsdotter-krokstad|Catharina Jacobsdotter]] (1779–1839, troligen dotter till [[jakob-jakobsson-bonberg|Jakob Jakobsson Bönberg]] & [[anna-andersdotter-bergane|Anna Andersdotter]] på Bergane Hög). Deras dotter [[elin-engelbrechtsdotter|Elin Engelbrechtsdotter]] (1803–1837) blev ung änka på Ältnäs och födde där den 4 augusti 1833 sonen [[tobias-andersson-krokstad|Tobias Andersson]] (1833–1899)."
         },
         {
-          text: "Sonen [[anders-ragnar-sandblom|Anders Ragnar Sandblom]] (1901–1991) gifte sig med [[hulda-emilia-andersson|Hulda Emilia Andersson]] (1898–1980, dotter till [[anders-andersson-mo|Anders Andersson]] från Mo och [[anna-lisa-johannesdotter-krokstad|Anna Lisa Johannesdotter]] från Åseröd/Borgen) och brukade torpet Röd Lilla i Krokstad. Där föddes den 7 oktober 1925 farfars far [[herder-sandblom|Herder Natanael Sandblom]] (1925–1994), som senare bodde i Stockholm (Maria Magdalena) och vilar på Skogskyrkogården. Tillsammans med [[farfars-mor|farfars mor]] (rötter i Hallstahammar) blev han far till farfar [[farfar-sandblom|Tommy Frank Morgan Sandblom]] (1949–2022) i Hedekas, som vilar på Krokstad kyrkogård tillsammans med sina farföräldrar och farfars föräldrar.",
-          footnote: "Samtliga led från ca 1730 till 1994 är väl primärkällbelagda direkt i Krokstads kyrkoarkiv (C/3 bildid=C0041363_00224, C/4 C0041364_00034 & 00173, C/5 C0041365_00085, C/7 A0019121_00017 & 00040, A I/1, A I/13, A I/21), Riksarkivets folkräkningar 1880–1930 och SvenskaGravar.se."
+          text: "Tobias Andersson blev torpare på Hoffoss i Krokstad och fick med sin första hustru [[maja-nilsdotter-krokstad|Maria (Maja) Nilsdotter]] (1827–1870) sonen [[edvin-tobiasson-sandblom|Edvin Tobiasson]] den 2 maj 1866. På 1880-talet tog Edvin värvning som indelt soldat på Krokstads Sörgården under soldatnamnet Sandblom — därifrån kommer släktnamnet! En spännande upptäckt i Krokstads kyrkböcker är att Edvin och hans hustru [[augusta-carlsdotter-sandblom|Augusta Carlsdotter]] (1872–1951, född på Bodilsröd) faktiskt var kusiner: Edvins mor Maria (1827) och Augustas far [[carl-nilsson-krokstad|Carl Nilsson]] (1819) var helsyskon, barn till [[nils-pehrsson-sanne|Nils Pehrsson]] (f. 12 aug 1793 på Ulkeröd i Sanne, son till [[per-hansson-ulkerod|Per Hansson]] & [[marta-nilsdotter-ulkerod|Marta Nilsdotter]]) och [[catharina-andersdotter-krokstad|Catharina Andersdotter]] på Krokstads Prästgård!"
+        },
+        {
+          text: "På farfars farmors sida gav direkt läsning av Krokstads originalfödelseböcker (C/7 1862 & 1866) även en viktig rättelse: [[anna-lisa-johannesdotter-krokstad|Anna Lisa Johannesdotter]] (f. 28 nov 1862 på Åseröd, gift 1890 med skogvaktaren [[anders-andersson-mo|Anders Andersson]] på Östra Fjället) var dotter till torparen [[johannes-eriksson-aserod|Johannes Eriksson]] (1822–1891, son till [[erik-johnsson-krokstad|Erik Johnsson]] & [[brita-larsdotter-krokstad|Brita Larsdotter]]) och [[anna-maria-johansdotter-aserod|Anna Maria Johansdotter]] (f. ca 1825) — inte Johannes Olofsson i Borgen som tidigare antagits. Deras dotter [[hulda-emilia-andersson|Hulda Emilia Andersson]] (1898–1980) gifte sig med Edvins son [[anders-ragnar-sandblom|Anders Ragnar Sandblom]] (1901–1991) på Röd Lilla, där farfars far [[herder-sandblom|Herder Natanael Sandblom]] (1925–1994, senare i Stockholm och gravsatt på Skogskyrkogården) föddes, far till farfar [[farfar-sandblom|Tommy Frank Morgan Sandblom]] (1949–2022) i Hedekas.",
+          footnote: "Led från 1862 till 1994 samt Krokstad C/3–C/8 är lästa direkt i Riksarkivets skannade originalböcker (bl.a. C/7 bildid=A0019121_00017 & A0019121_00040, C/8 A0019122_00022) och folkräkningarna 1880–1930. De djupare leden i Krokstad, Sanne och Rännelanda (1650–1839) bygger på Släktdatas kyrkboksavskrifter och står därför öppet märkta som 'troliga' tills skannade originalböcker och husförhörslängder kontrollerats."
         }
       ]
     },
@@ -12047,7 +12449,7 @@ window.FAMILY_DATA_DEFAULT = {
   ],
 
   openLeads: [
-    { region: "Sverige · Sandblom (Krokstad 1730) & Hallstahammar", title: "Vidare bakom Rasmus Svensson Siman (ca 1730), farfars mors flicknamn (Hallstahammar) & Anna-Lisa Nyqvist", detail: "Farfars Sandblom-linje är nu väl primärkällbelagd hela vägen ner till ca 1730 (Gen 10: rusthållaren Rasmus Svensson Siman i Österbön → Engelbrecht Rasmusson 1775 → Elin 1803 → Tobias Andersson 1833 → indelte soldaten Edvin Tobiasson Sandblom 1866)! Kvarvarande spår på pappas sida: farfars mors flicknamn och familj i Hallstahammar, Anna-Lisa Nyqvists anor samt fortsatt forskning bakom Anna Matilda Ottilia Olausson Roy (nu löst: f. 1/9 1886 i Masthugget, följd till 1700-talet i Valla och båtsman Johan Svanberg!)." },
+    { region: "Sverige · Sandblom (Sanne 1650 & Krokstad) & Hallstahammar", title: "Originalkontroll i Sanne/Krokstad HFL, farfars mors släkt i Hallstahammar & Anna-Lisa Nyqvist", detail: "Farfars Sandblom-linje når nu ända ner till ca 1650 (Gen 12: Göde Jonsson & Karin Jonsdotter på Stora Lersäter i Sanne → Ingeborg 1701 & Sven Rasmusson i Rännelanda → Rasmus Svensson Fiman 1728–1785 i Österbön) och avslöjade kusinäktenskapet mellan soldaten Edvin Sandblom (1866) och Augusta Carlsdotter (1872) samt rättade Anna Lisas far på Åseröd till Johannes Eriksson (1822–1891). Kvarvarande spår: originalkontroll i Krokstads husförhörslängder för Catharina Andersdotter, Johanna Andersdotter (1833), Anna Maria Johansdotter (ca 1825, Åseröd pag. 266) och Anders Andersson (1833, Mo), samt Elin Andersdotter i Österbön, farfars mors familj i Hallstahammar och Anna-Lisa Nyqvist." },
     { region: "Finland · SSHY & Geni", title: "Kyrkbokskontroll av Väini Holmströms Geni-kedja & August Wilhelm Holmströms föräldrar", detail: "Väini Juliana Holmströms (1900–1969) dopnotis 5 september 1900 i Västanfjärd (SSHY öppna böcker slutar 1864) och kopplingen till Julia Augusta & Eva (1839) behöver ännu kontrolleras i originalkyrkbok. Evas egen födelse (17 jul 1839, oäkta) och hennes biologiska morslinje (Hedda Stina Höglund f. 9 sep 1812 → Johan Ersson 1783 & Maria Eriksdotter 1790 i Dragsfjärd) är däremot redan bekräftade i originalböckerna, medan Gustaf Adolf Laxell avförts som obevisad far (sannolik styvfar) och Ullner-spåret lämnats utanför. Även August Wilhelm Holmströms föräldrar återstår." },
     { region: "Danmark · Arkivbotten nådd på Læsø (ca 1615)", title: "Læsø nere vid 1610-talet (Gen 12) · Fastlandsspår i Hals, Kettrup & Tømmerby", detail: "Morfar Alfreds danska linje har nu nått den arkivaliska botten på Læsø (Gen 12: Poul Lauridsen Thuren ca 1610–1657 via 1725 års skifteprotokoll; Laurits Madsen Dam ca 1634–1692 & Kirsten Bæk vigda 1659; Markor Joensen & Ingeborg Nielsdatter vigda 1666) — äldre än Vesterøs kyrkbok som börjar 1646! För att gå längre bak krävs Viborg Domkapitels tidiga jordeböcker före 1640 eller fastlandskyrkböcker för skogvaktaren Espen Pedersen i Hals och bönderna i Kettrup/Tømmerby." },
     { region: "Medeltiden · Danmark & Norge", title: "1200- och 1100-talets högadel", detail: "Följ Daa, Grubbe och Ravensberg samt Green och Jernskjegg-Baden vidare bakåt i nordiska medeltidsdiplom." }
