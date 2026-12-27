@@ -85,7 +85,7 @@
           let critiqueHtml = "";
           if (ch.showCritiqueCards) {
             critiqueHtml = `
-              <h3 style="font-family:var(--font-serif);font-size:22px;font-weight:500;margin:30px 0 12px">7 källfel som rättats från originalpärmen</h3>
+              <h3 style="font-family:var(--font-serif);font-size:22px;font-weight:500;margin:30px 0 12px">${Store.data.sourceCorrections.length} källfel som rättats från originalpärmen</h3>
               <div class="critique-grid">
                 ${Store.data.sourceCorrections
                   .map(

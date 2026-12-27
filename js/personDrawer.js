@@ -138,7 +138,7 @@
                     .map((id, idx) => {
                       const node = Store.getPerson(id);
                       const arrow = idx < paths[0].length - 1 ? "<span>→</span>" : "";
-                      return `<button class="path-node-btn" data-jump-person="${id}" type="button">${node?.shortName || id}</button>${arrow}`;
+                      return `<button class="path-node-btn" data-jump-person="${id}" type="button">${node?.shortName || node?.name || id}</button>${arrow}`;
                     })
                     .join("")}</div>`
                 : ""

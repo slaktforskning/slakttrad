@@ -127,7 +127,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["farfars-mor"],
       branch: "ff",
       summary: "Utgångspersonens farfars far (generation 4)! Född den 7 oktober 1925 hos torparen Anders Ragnar Sandblom och Hulda Emilia Andersson på Röd Lilla i Krokstad (Sörbygden, Bohuslän). Far till Tommy Sandblom (1949–2022). Bodde senare i Stockholm (Maria Magdalena) och vilar på Skogskyrkogården (kv. 57, gravplats 00192).",
-      notes: "100 % primärkällbelagd via Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, församlingsboken s. 342, postid Folk_130629272) och SvenskaGravar.se (Skogskyrkogården, gravsatt 15 dec 1994). Syskon i 1930 års folkräkning: Ragnar Sigvard (f. 1926) och Ingrid Alice Viktoria (f. 1928).",
+      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, församlingsboken s. 342, postid Folk_130629272) och SvenskaGravar.se (Skogskyrkogården, gravsatt 15 dec 1994). Syskon i 1930 års folkräkning: Ragnar Sigvard (f. 1926) och Ingrid Alice Viktoria (f. 1928).",
       sources: [
         "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, s. 342, Folk_130629272)",
         "SvenskaGravar.se (Skogskyrkogården, Stockholm, kv. 57 nr 00192)"
@@ -175,7 +175,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["hulda-emilia-andersson"],
       branch: "ff",
       summary: "Utgångspersonens farfars farfar (generation 5)! Född den 20 augusti 1901 i Krokstad som son till Edvin Tobiasson Sandblom och Augusta Carlsdotter på Näset. Verkade som torpare på Röd Lilla i Krokstad (1930) tillsammans med hustrun Hulda Emilia Andersson; blev 90 år gammal och vilar på Krokstad kyrkogård (Kr02 0185a-b).",
-      notes: "100 % primärkällbelagd via Riksarkivet Folkräkningen 1910 (Krokstad moder, Näset, Folk_125680734), Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272) och SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b).",
+      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1910 (Krokstad moder, Näset, Folk_125680734), Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272) och SvenskaGravar.se (Krokstad kyrkogård Kr02 0185a-b).",
       sources: [
         "Riksarkivet Folkräkningen 1910 (Krokstad, Näset, Folk_125680734)",
         "Riksarkivet Folkräkningen 1930 (Krokstad, Röd Lilla, Folk_130629272)",
@@ -203,7 +203,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anders-ragnar-sandblom"],
       branch: "ff",
       summary: "Utgångspersonens farfars farmor (generation 5)! Född den 14 september 1898 i Krokstad som dotter till skogsarbetaren Anders Andersson (f. 1833 i Mo) och Anna Lisa Johannesdotter (f. 1862 i Krokstad) på Fjället Östra. Arbetade som piga på Lerhogen med Önne (1910), gifte sig med torparen Anders Ragnar Sandblom på Röd Lilla och blev mor till bl.a. Herder Natanael Sandblom (1925–1994). Vilar på Krokstad kyrkogård (Kr02 0185a-b).",
-      notes: "100 % primärkällbelagd via Riksarkivet Folkräkningen 1900 (Fjället Östra, Folk_110120139), 1910 (Lerhogen med Önne, Folk_125680767), 1930 (Röd Lilla, Folk_130629272) och SvenskaGravar.se (Kr02 0185a-b).",
+      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1900 (Fjället Östra, Folk_110120139), 1910 (Lerhogen med Önne, Folk_125680767), 1930 (Röd Lilla, Folk_130629272) och SvenskaGravar.se (Kr02 0185a-b).",
       sources: [
         "Riksarkivet Folkräkningen 1900 (Krokstad, Fjället Östra, Folk_110120139)",
         "Riksarkivet Folkräkningen 1910 (Krokstad, Lerhogen, Folk_125680767)",
@@ -229,7 +229,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["augusta-carlsdotter-sandblom"],
       branch: "ff",
       summary: "Generation 6 — och mannen som gav er släktnamnet Sandblom! Född den 2 maj 1866 på Hoffoss i Krokstad som son till torparen Tobias Andersson och Maja Nilsdotter. I 1890 års folkräkning står han som indelt soldat på Krokstads Sörgården under soldatnamnet 'Edwin Sandblom' — det var alltså så släktnamnet kom in i familjen! Senare jordägare på Näset i Krokstad med hustrun Augusta Carlsdotter och åtta barn (bl.a. Anders Ragnar, f. 1901).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 35 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Folkräkningen 1880 (Hoffoss, Folk_118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', Folk_102901413), Folkräkningen 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74: f. 2 maj 1866 på Hoffoss; moder Maja Nilsdotter 35 år — Carolina Ivarsdotter i 1880 års folkräkning var styvmor!), Folkräkningen 1880 (Hoffoss, Folk_118256575), Folkräkningen 1890 (Krokstads Sörgården, 'Edwin Sandblom, soldat', Folk_102901413), Folkräkningen 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
       sources: [
         "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)",
         "Riksarkivet Folkräkningen 1880, 1890 & 1910 (Folk_118256575, Folk_102901413, Folk_125680734)",
@@ -258,7 +258,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["edvin-tobiasson-sandblom"],
       branch: "ff",
       summary: "Generation 6 på farfars Sandblom-linje! Född den 20 september 1872 i Krokstad som dotter till arbetskarlen Carl Nilsson och Johanna Andersdotter på Krokstads Prästgård. Gift med soldaten och jordägaren Edvin Tobiasson Sandblom på Näset i Krokstad och mor till åtta barn (bl.a. Anders Ragnar, 1901–1991). Vilar på Krokstad kyrkogård (Kr02).",
-      notes: "100 % primärkällbelagd via Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976), 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
+      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976), 1910 (Näset, Folk_125680734) och SvenskaGravar.se (Kr02).",
       sources: [
         "Riksarkivet Folkräkningen 1880 & 1910 (Folk_118256976 & Folk_125680734)",
         "SvenskaGravar.se (Krokstad kyrkogård Kr02)"
@@ -282,7 +282,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anna-lisa-johannesdotter-krokstad"],
       branch: "ff",
       summary: "Generation 6 på farfars sida! Född 1833 i Mo socken (Bohuslän), hemmansbrukare i Budalen/Fjellet (1880) och skogsarbetare på Fjället Östra i Krokstad (1900). Gift 2:a med den 29 år yngre Anna Lisa Johannesdotter (f. 1862) och far till Hulda Emilia Andersson (f. 1898, farfars farmor).",
-      notes: "100 % primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, Folk_118255896, då gift 1:a med Elisabeth Andersdotter f. 1824 i Mo) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
+      notes: "väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, Folk_118255896, då gift 1:a med Elisabeth Andersdotter f. 1824 i Mo) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
       sources: ["Riksarkivet Folkräkningen 1880 & 1900 (Folk_118255896 & Folk_110120139)"],
       events: []
     },
@@ -302,7 +302,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["anders-andersson-mo"],
       branch: "ff",
       summary: "Generation 6 på farfars sida! Född 28 november 1862 på Åseröd i Krokstad som dotter till hemmansägaren Johannes Olofsson och Maja Stina / Anna Maria (från Sanne). Gift med skogsarbetaren Anders Andersson på Fjället Östra och mor till Hulda Emilia Andersson (1898–1980).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/7 (nr 110, bildid=A0019121_00017, s. 27), Folkräkningen 1880 (Borgen Nordgård, Folk_118255790) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (nr 110, bildid=A0019121_00017, s. 27), Folkräkningen 1880 (Borgen Nordgård, Folk_118255790) och Folkräkningen 1900 (Fjället Östra, Folk_110120139).",
       sources: [
         "Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00017, nr 110)",
         "Riksarkivet Folkräkningen 1880 & 1900 (Folk_118255790 & Folk_110120139)"
@@ -325,7 +325,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["maja-stina-sanne"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Hemmansägare på Åseröd (1862) och Borgen Nordgård (1880) i Krokstad, far till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
       sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (Folk_118255790)"],
       events: []
     },
@@ -345,7 +345,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["johannes-olofsson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1830 i Sanne, gift med hemmansägaren Johannes Olofsson i Krokstad och mor till Anna Lisa Johannesdotter (f. 1862).",
-      notes: "100 % primärkällbelagd i Krokstad C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
+      notes: "väl primärkällbelagd i Krokstad C/7 (bildid=A0019121_00017) och Folkräkningen 1880 (Folk_118255790).",
       sources: ["Krokstad C/7 (bildid=A0019121_00017)", "Riksarkivet Folkräkningen 1880 (Folk_118255790)"],
       events: []
     },
@@ -365,7 +365,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["johanna-andersdotter-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1819 i Krokstad, arbetskarl på Krokstads Prästgård (1880), gift med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951).",
-      notes: "100 % primärkällbelagd i Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976).",
+      notes: "väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976).",
       sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976)"],
       events: []
     },
@@ -385,7 +385,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["carl-nilsson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars sida! Född 1833 i Krokstad, gift med Carl Nilsson på Krokstads Prästgård och mor till Augusta Carlsdotter (1872–1951).",
-      notes: "100 % primärkällbelagd i Riksarkivet Folkräkningen 1880 (Folk_118256976).",
+      notes: "väl primärkällbelagd i Riksarkivet Folkräkningen 1880 (Folk_118256976).",
       sources: ["Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, Folk_118256976)"],
       events: []
     },
@@ -405,7 +405,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["maja-nilsdotter-krokstad"],
       branch: "ff",
       summary: "Generation 7 — din direkta namne på farfars sida! Född den 4 augusti 1833 (döpt 5 aug) på Ältnäs i Krokstad som son till änkan Elin Engelbrechtsdotter ('oägta, fader obekant'). Blev torpare på Hoffoss (Myren Torp) i Krokstad, gift 1:a med Maja Nilsdotter (mor till Edvin Tobiasson Sandblom, f. 1866) och 2:a med Carolina Ivarsdotter (f. 1830 i Hede).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143) och Folkräkningen 1880 (Folk_118256575).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/5 (1823–1837, bildid=C0041365_00085, s. 151), A I/13 (Ältnäs, bildid=C0041344_00055, s. 64), A I/21 (Hoffoss Östergård/Myren Torp, bildid=C0041352_00142, s. 143) och Folkräkningen 1880 (Folk_118256575).",
       sources: [
         "Krokstads kyrkoarkiv C/5 (bildid=C0041365_00085, s. 151)",
         "Krokstads kyrkoarkiv A I/13 & A I/21 (bildid=C0041344_00055 & C0041352_00142)",
@@ -431,7 +431,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["tobias-andersson-krokstad"],
       branch: "ff",
       summary: "Generation 7 på farfars Sandblom-linje! Biologisk mor till Edvin Tobiasson Sandblom (f. 2 maj 1866 på Hoffoss i Krokstad, då Maja var 35 år gammal) och första hustru till torparen Tobias Andersson.",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/7 (1861–1869, nr 40, bildid=A0019121_00040, s. 74).",
       sources: ["Krokstads kyrkoarkiv C/7 1861–1869 (bildid=A0019121_00040, nr 40)"],
       events: []
     },
@@ -451,7 +451,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "ff",
       summary: "Generation 8 på farfars sida! Född den 22 september 1803 på Gjörben i Krokstad som dotter till Engelbrecht Rasmusson och Catharina Jacobsdotter i Österbön. Blev ung änka på Ältnäs med barnen Johannes, Gabriel och Andreas — och födde där den 4 augusti 1833 sonen Tobias Andersson (farfar till Edvin Sandblom)!",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323) och A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (1780–1822, bildid=C0041364_00173, s. 323) och A I/13 (1830–1834, Ältnäs, bildid=C0041344_00055, s. 64).",
       sources: [
         "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00173, s. 323)",
         "Krokstads kyrkoarkiv A I/13 (bildid=C0041344_00055, s. 64)"
@@ -476,7 +476,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["catharina-jacobsdotter-krokstad"],
       branch: "ff",
       summary: "Generation 9 på farfars sida! Född den 26 februari 1775 (döpt 28 feb) på Österbön i Krokstad som son till rusthållaren Rasmus Svensson Siman och Elin Andersdotter. Vigdes den 30 december 1800 i Krokstad med Catharina Jacobsdotter (även hon från Österbön) och fick bl.a. döttrarna Helena Christina (1801) och Elin (1803).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1741–1780, bildid=C0041363_00224, s. 431), C/4 (vigsel 30 dec 1800, bildid=C0041364_00034, s. 49) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25).",
       sources: [
         "Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431)",
         "Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034, s. 49)",
@@ -503,7 +503,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["engelbrecht-rasmusson"],
       branch: "ff",
       summary: "Generation 9 på farfars sida! Född ca 1774 (26 år vid vigseln den 30 december 1800 i Krokstad med Engelbrecht Rasmusson i Österbön) och mor till Elin Engelbrechtsdotter (f. 1803).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034) och A I/1 (bildid=C0041332_00054).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/4 (bildid=C0041364_00034) och A I/1 (bildid=C0041332_00054).",
       sources: ["Krokstads kyrkoarkiv C/4 & A I/1 (bildid=C0041364_00034 & C0041332_00054)"],
       events: []
     },
@@ -524,7 +524,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["elin-andersdotter-osterbon"],
       branch: "ff",
       summary: "Generation 10 — nu äldsta källbelagda förfadern på farfar Sandbloms bohuslänska sida (född ca 1730)! Rusthållare på Österbön i Krokstad (1775), gift med Elin Andersdotter och far till Engelbrecht Rasmusson (f. 26 feb 1775). Upptagen som 'Inhyses Rasmus Svensson, f. 1730, död' i Krokstads äldsta bevarade husförhörslängd A I/1 (1803–1805) på Österbön!",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431 — dopvittne var bl.a. rusthållaren Anders Rasmusson i Österbön) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25, där han även står med senare hustrun Kerstin Eriksdotter f. 1756).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (1775, bildid=C0041363_00224, s. 431 — dopvittne var bl.a. rusthållaren Anders Rasmusson i Österbön) och A I/1 (1803–1805, Österbön, bildid=C0041332_00054, s. 25, där han även står med senare hustrun Kerstin Eriksdotter f. 1756).",
       sources: [
         "Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)",
         "Krokstads kyrkoarkiv A I/1 1803–1805 (bildid=C0041332_00054, s. 25)"
@@ -549,7 +549,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["rasmus-svensson-siman"],
       branch: "ff",
       summary: "Generation 10 på farfar Sandbloms sida! Gift med rusthållaren Rasmus Svensson Siman på Österbön i Krokstad och mor till Engelbrecht Rasmusson (f. 26 feb 1775).",
-      notes: "100 % primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431).",
+      notes: "väl primärkällbelagd i Krokstads kyrkoarkiv C/3 (bildid=C0041363_00224, s. 431).",
       sources: ["Krokstads kyrkoarkiv C/3 1741–1780 (bildid=C0041363_00224, s. 431)"],
       events: []
     },
@@ -1541,7 +1541,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["brita-svensdotter-stalhandske"],
       branch: "fm",
       summary: "Stamfar till den adliga ätten Dufva i Västergötland (nr 183). Adlades den 2 maj 1594 av kung Sigismund och innehade sätesgården Kårtorp i Kinne-Vedums socken (samt Lygnö och Boderne). Gift 1:a med Brita Svensdotter (Stålhandske i Västergötland), mor till Lars Håkansson Dufva.",
-      notes: "100 % källbelagt i Elgenstiernas Svenska adelns ättartavlor (Adelsvapen). Genom hans 1:a äktenskap med Brita Svensdotter Stålhandske öppnas en helt bevisad svensk frälsegren vidare in i ätterna Svenske och uradliga Forstenasläkten (nr 2 på Riddarhuset)!",
+      notes: "väl belagt i Elgenstiernas Svenska adelns ättartavlor (Adelsvapen). Genom hans 1:a äktenskap med Brita Svensdotter Stålhandske öppnas en väl belagd svensk frälsegren vidare in i ätterna Svenske och uradliga Forstenasläkten (nr 2 på Riddarhuset)!",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Dufva i Västergötland nr 183)"],
       artifacts: ["art-dufva-vapen", "art-kinne-vedum"],
       events: [
@@ -2195,7 +2195,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["karin-dansdotter"],
       branch: "fm",
       summary: "Väpnare av Abjörnssönernas ätt (senare känd som Bagge av Berga nr 118), som vid slutet av 1300-talet antog vapnet sparre över blad på mödernet. Gift med Karin Dansdotter och far till Märta Abjörnsdotter.",
-      notes: "100 % källbelagd i Äldre svenska frälsesläkter och Riddarhuset (Bagge av Berga nr 118).",
+      notes: "väl belagd i Äldre svenska frälsesläkter och Riddarhuset (Bagge av Berga nr 118).",
       sources: ["Äldre svenska frälsesläkter (Abjörnssönernas ätt)", "Riddarhuset (Bagge av Berga nr 118)"],
       events: []
     },
@@ -2333,7 +2333,10 @@ window.FAMILY_DATA_DEFAULT = {
       branch: "fm",
       summary: "Dansk adelsman till Vollerup på Själland, begravd i Antvorskovs kloster. Far till Inger Torbensdatter Present (belagd i domen den 18 augusti 1537).",
       notes: "",
-      sources: ["Dansk dom 18 aug 1537", "Danmarks Adels Aarbog"],
+      sources: [
+        "Dansk dom 18 augusti 1537 (refererad hos Tjörns släktforskare)",
+        "Danmarks Adels Aarbog 1909, s. 368–371"
+      ],
       events: []
     },
     {
@@ -4951,7 +4954,7 @@ window.FAMILY_DATA_DEFAULT = {
       events: []
     },
 
-    // ==================== 100 % KÄLLBELAGD VÄSTGÖTSK ADELSGREN: STÅLHANDSKE -> SVENSKE -> FORSTENASLÄKTEN (GEN 15–20) ====================
+    // ==================== VÄL BELAGD VÄSTGÖTSK ADELSGREN: STÅLHANDSKE -> SVENSKE -> FORSTENASLÄKTEN (GEN 15–20) ====================
     {
       id: "brita-svensdotter-stalhandske",
       name: "Brita Svensdotter (Stålhandske i Västergötland)",
@@ -4968,7 +4971,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["hakan-larsson-dufva"],
       branch: "fm",
       summary: "Första hustru till Håkan Larsson (adlad Dufva 1594) och mor till Lars Håkansson Dufva (Kerstin Dufvas far). Dotter till ryttmästaren Sven Andersson till Torpa (Stålhandske i Västergötland nr 66) och Brita Bengtsdotter (Svenske).",
-      notes: "100 % källbelagt i Elgenstiernas Svenska adelns ättartavlor (Dufva i Västergötland nr 183 & Stålhandske i Västergötland nr 66).",
+      notes: "väl belagt i Elgenstiernas Svenska adelns ättartavlor (Dufva i Västergötland nr 183 & Stålhandske i Västergötland nr 66).",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Adelsvapen)"],
       events: []
     },
@@ -5717,7 +5720,7 @@ window.FAMILY_DATA_DEFAULT = {
       ]
     },
 
-    // ==================== NYA 100 % KÄLLBELAGDA FINSKA SKÄRGÅRDSANOR (BOLAX & LÅNGNÄS, 1600–1742) ====================
+    // ==================== NYA VÄL BELAGDA FINSKA SKÄRGÅRDSANOR (BOLAX & LÅNGNÄS, 1600–1742) ====================
     {
       id: "sven-eriksson-bolax",
       name: "Sven Eriksson (Bolax Wästergård)",
@@ -5889,7 +5892,7 @@ window.FAMILY_DATA_DEFAULT = {
       events: []
     },
 
-    // ==================== NYA 100 % KÄLLBELAGDA SVENSKA & BOHUSLÄNSKA ADELSFYND (GEN 16–21) ====================
+    // ==================== NYA VÄL BELAGDA SVENSKA & BOHUSLÄNSKA ADELSFYND (GEN 16–21) ====================
     {
       id: "peder-svenske",
       name: "Peder Svenske (Häradshövding i Ale · d. 1534)",
@@ -5907,7 +5910,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["cecilia-bengtsdotter-sparre"],
       branch: "fm",
       summary: "Stamfar för den adliga ätten Svenske (nr 258 på Riddarhuset) och häradshövding i just Ale och Flundre härad — bokstavligen släktens egen hembygd kring Surte! Stupade i december 1534 under Grevefejden vid belägringen av Varbergs fästning. Gift 1:a med Cecilia Bengtsdotter (sparre / Lake) och far till Bengt Pedersson Svenske.",
-      notes: "100 % källbelagt i Gustaf Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3) och Riddarhuset.",
+      notes: "väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3) och Riddarhuset.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258)", "Riddarhuset"],
       events: [
         { date: "1534", year: 1534, type: "Krig", title: "Stupade vid belägringen av Varbergs fästning", placeId: "forstena", place: "Varberg / Ale härad", description: "Häradshövding i Ale och Flundre härad; stupade i december 1534 i strid vid Varbergs fästning." }
@@ -5929,7 +5932,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["peder-svenske"],
       branch: "fm",
       summary: "Peder Svenskes första hustru och mor till häradshövdingen Bengt Pedersson Svenske. Dotter till väpnaren Bengt Björnsson (sparre) och Ingrid Carlsdotter av medeltidsätten Lake (nr 53)!",
-      notes: "100 % källbelagd i Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3; Lake nr 53). Tidigare gift med Johan Rasmundsson Base.",
+      notes: "väl belagd i Elgenstiernas Svenska adelns ättartavlor (Svenske nr 258, Tab. 1 & 3; Lake nr 53). Tidigare gift med Johan Rasmundsson Base.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258 & Lake nr 53)", "Adelsvapen-Wiki"],
       events: []
     },
@@ -6011,8 +6014,8 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: ["marta-bengtsdotter-bjelke"],
       branch: "fm",
-      summary: "100 % källbelagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
-      notes: "100 % källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar.",
+      summary: "väl belagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
+      notes: "väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar.",
       sources: ["Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)", "Adelsvapen-Wiki"],
       events: [
         { date: "8 maj 1389", year: 1389, type: "Dokument", title: "Första belägget — urfejdabrev 1389", placeId: "forstena", place: "Västergötland", description: "Mottog urfejdabrev från Erengisle Bonde den 8 maj 1389; förvärvade senare sätesgården Malma (bekräftat 21 jan 1396)." },
@@ -6094,7 +6097,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       spouses: [],
       branch: "fm",
-      summary: "Generation 21 (100 % källbelagd i Äldre svenska frälsesläkter!) — stamfar för Abjörnssönernas ätt (senare känd som adliga ätten Bagge av Berga nr 118). Förde en sexuddig stjärna i sitt sigill innan ätten på mödernet övertog vapnet 'sparre över blad'!",
+      summary: "Generation 21 (väl belagd i Äldre svenska frälsesläkter!) — stamfar för Abjörnssönernas ätt (senare känd som adliga ätten Bagge av Berga nr 118). Förde en sexuddig stjärna i sitt sigill innan ätten på mödernet övertog vapnet 'sparre över blad'!",
       notes: "Står vid sidan av Nils Krumme (1362) och Sven Bäk d.ä. som ett av släktträdets äldsta helt källbelagda svenska medeltidsnamn.",
       sources: ["Äldre svenska frälsesläkter", "Riddarhuset (Bagge av Berga nr 118)"],
       events: [
@@ -6228,7 +6231,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "mm",
       summary: "Husbonde på Tynglax Västergård 1656–1680 (nämnd som son redan 1643). Uttryckligen bevisad som Erik Olofssons far via 1686 års häradsrättsdombok ('S. Fader Olof Larsson', Db 1686 s. 448 i SAY 239 s. 76) och som son till Lasse Henriksson i SAY 237 s. 64!",
-      notes: "100 % källbelagd i Kansallisarkistos Suomen asutuksen yleisluettelo (SAY Kemiö 237, 238 & 239).",
+      notes: "väl belagd i Kansallisarkistos Suomen asutuksen yleisluettelo (SAY Kemiö 237, 238 & 239).",
       sources: ["SAY Kemiö 239 (1674–1693, s. 76, cit. Db 1686 s. 448)", "SAY Kemiö 238 (s. 68)", "SAY Kemiö 237 (1634–1653, s. 64)"],
       artifacts: ["art-kimito-kyrka"],
       events: [
@@ -6293,7 +6296,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "mm",
       summary: "Husbonde i Tynglax 1587–1618 (generation 16 på mormors sida — mitt under Vasatiden!). I 1614–1618 års längder i SAY 235 s. 71 anges hans hushåll uttryckligen med '1 par, 1 son, 1 sonhustru', följt av 'enka' 1618 — varefter sonen Lasse Henriksson övertar exakt samma gård 1620.",
-      notes: "100 % belagd i Kansallisarkistos SAY Kemiö 234 (1580–1599, s. 91) & SAY Kemiö 235 (1600–1619, s. 71).",
+      notes: "väl belagd i Kansallisarkistos SAY Kemiö 234 (1580–1599, s. 91) & SAY Kemiö 235 (1600–1619, s. 71).",
       sources: ["SAY Kemiö 235 (1600–1619, s. 71)", "SAY Kemiö 234 (1580–1599, s. 91)"],
       events: [
         { date: "1587–1618", year: 1587, type: "Gård", title: "Husbonde i Tynglax under Vasatiden", placeId: "kimito", place: "Tynglax, Kimito, Finland", description: "Övertog gården 1587; bodde där med '1 son, 1 sonhustru' (Lasse Henriksson) 1614–1618." }
@@ -6508,7 +6511,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["karen-jespersdatter-laeso"],
       branch: "mf",
       summary: "Döpt på palmsöndagen den 17 mars 1695 i Vesterø Kirke på ön Læsø som son till Mads Lauritsen Dam och Else Lauridsdatter (Thuren)! Trolovad 3:e söndagen i advent 1718 och vigd 22 januari 1719 med Karen Jespersdatter; far till bl.a. Else (1721), Karen (1722) och Lars Larsen Dam (döpt 20 jun 1728).",
-      notes: "100 % källbelagd i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dnica Palmarum 1695 = 17 mar 1695 (opslag 126 col 4, fol. 140), trolovning Dom. 3tia Advent 1718 (opslag 39 col 3), vigsel 22 jan 1719, sonen Laurits dop 20 jun 1728 (opslag 235 col 2). Nämns även i Læsø Landfogedskifteprotokol 18 juni 1725 som son till sal. Else Lauridsdatter och Mads Lauridsen v. Dammen.",
+      notes: "väl belagd i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dnica Palmarum 1695 = 17 mar 1695 (opslag 126 col 4, fol. 140), trolovning Dom. 3tia Advent 1718 (opslag 39 col 3), vigsel 22 jan 1719, sonen Laurits dop 20 jun 1728 (opslag 235 col 2). Nämns även i Læsø Landfogedskifteprotokol 18 juni 1725 som son till sal. Else Lauridsdatter och Mads Lauridsen v. Dammen.",
       sources: [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 126, 39 & 235)",
         "Læsø Landfogedskifteprotokol 1725–1733 (skifte 18 jun 1725, vendsysselshistorie.dk)"
@@ -6856,8 +6859,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Riddare till Vollerup",
-      summary: "Generation 17 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr (utan att behöva passera Eberstein).",
-      notes: "Källor: Danmarks Adels Aarbog (1893, 1916) & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6. Märkt som trolig tills originalbrev kontrollerats."
+      summary: "Generation 18 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr (utan att behöva passera Eberstein).",
+      notes: "Källor: Danmarks Adels Aarbog (1893, 1916) & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6. Märkt som trolig tills originalbrev kontrollerats.",
+      sources: [
+        "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152)",
+        "Danmarks Adels Aarbog 1909, s. 368–371"
+      ]
     },
     {
       id: "inger-eriksdatter-bille",
@@ -6872,8 +6879,13 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-bentsen-bille",
       motherId: null,
       occupation: "Adelsdam (ätten Bille)",
-      summary: "Generation 17 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Diplombelagd (drygt 90 % hela vägen till Valdemar Sejr!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg.\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker."
+      summary: "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
+      notes: "Diplombelagd (drygt 90 % hela vägen till Valdemar Sejr!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg.\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker.",
+      sources: [
+        "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
+        "Danmarks Adels Aarbog 1909, s. 368–371",
+        "Peder Billes uttalande 1486 (Inger Eriksdatter i Vollerup) — obs: inget känt brev kallar henne Torbens mor rakt ut"
+      ]
     },
     {
       id: "erik-bentsen-bille",
@@ -6888,8 +6900,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "bent-jonsen-bille",
       motherId: "inger-torbensdatter-galen",
       occupation: "Herre till Solbjerg",
-      summary: "Generation 18 — herre till Solbjerg av den mäktiga danska adelsätten Bille, son till Bent Jonsen Bille och Inger Torbensdatter Galen.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      summary: "Generation 19 — herre till Solbjerg av den mäktiga danska adelsätten Bille, son till Bent Jonsen Bille och Inger Torbensdatter Galen.",
+      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018).",
+      sources: [
+        "Danmarks Adels Aarbog (Bille) & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
+        "Brev 1486 (Peder Bille om sin farbrors dotter Inger Eriksdatter)"
+      ]
     },
     {
       id: "bent-jonsen-bille",
@@ -6904,8 +6920,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: null,
       occupation: "Riddare till Solbjerg & Allindemagle",
-      summary: "Generation 19 — dansk riddare till Solbjerg och Allindemagle, gift med Inger Torbensdatter Galen.",
-      notes: "Kyrko-/diplombelagd: Diplomatarium Danicum 14010105001 (arvskifte 1401 nämner Bent Bille som svärson till Kirstine Eriksdatter) samt två brev från Åhus 6 april 1434."
+      summary: "Generation 20 — dansk riddare till Solbjerg och Allindemagle, gift med Inger Torbensdatter Galen.",
+      notes: "Kyrko-/diplombelagd: Diplomatarium Danicum 14010105001 (arvskifte 1401 nämner Bent Bille som svärson till Kirstine Eriksdatter) samt två brev från Åhus 6 april 1434.",
+      sources: [
+        "Arvskiftet 1401 (Diplomatarium Danicum 14010105001)",
+        "Två brev från Åhus 6 april 1434 (Diplomatarium Danicum)"
+      ]
     },
     {
       id: "inger-torbensdatter-galen",
@@ -6920,8 +6940,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: null,
       motherId: "kirstine-eriksdatter-skarsholm",
       occupation: "Adelsdam (ätten Galen)",
-      summary: "Generation 19 — dotter till riddaren Torbern Pedersen Galen och Kirstine Eriksdatter Skarsholm, gift med Bent Jonsen Bille.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      summary: "Generation 20 — dotter till riddaren Torbern Pedersen Galen och Kirstine Eriksdatter Skarsholm, gift med Bent Jonsen Bille.",
+      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018).",
+      sources: [
+        "Arvskiftet 1401 (Diplomatarium Danicum 14010105001)",
+        "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
+      ]
     },
     {
       id: "kirstine-eriksdatter-skarsholm",
@@ -6936,8 +6960,13 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-barnumsen-skarsholm",
       motherId: null,
       occupation: "Adelsdam (Skarsholm-ätten)",
-      summary: "Generation 20 — dotter till riddaren Erik Barnumsen på Skarsholm och Gertrud Pedersdatter Grubbe, gift med Torbern Pedersen Galen.",
-      notes: "Diplombelagd: Diplomatarium Danicum 14010105001 (1401) och 14070728001 (1407, kallar Kirstine dotter till Erik Barnumsen) samt brev från Åhus 6 april 1434."
+      summary: "Generation 21 — dotter till riddaren Erik Barnumsen på Skarsholm och Gertrud Pedersdatter Grubbe, gift med Torbern Pedersen Galen.",
+      notes: "Diplombelagd: Diplomatarium Danicum 14010105001 (1401) och 14070728001 (1407, kallar Kirstine dotter till Erik Barnumsen) samt brev från Åhus 6 april 1434.",
+      sources: [
+        "Arvskiftet 1401 (Diplomatarium Danicum 14010105001)",
+        "Brev 1407 (Diplomatarium Danicum 14070728001)",
+        "Två brev från Åhus 6 april 1434"
+      ]
     },
     {
       id: "erik-barnumsen-skarsholm",
@@ -6952,8 +6981,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "barnum-eriksen-skarsholm",
       motherId: null,
       occupation: "Riddare på Skarsholm",
-      summary: "Generation 21 — själländsk riddare på borgen Skarsholm vid Skarridsø, gift med Gertrud Pedersdatter Grubbe.",
-      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018)."
+      summary: "Generation 22 — själländsk riddare på borgen Skarsholm vid Skarridsø, gift med Gertrud Pedersdatter Grubbe.",
+      notes: "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018).",
+      sources: [
+        "Brev 1407 (Diplomatarium Danicum 14070728001)",
+        "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
+      ]
     },
     {
       id: "barnum-eriksen-skarsholm",
@@ -6968,8 +7001,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "erik-knudsen-skarsholm",
       motherId: null,
       occupation: "Adelsman (Skarsholm)",
-      summary: "Generation 22 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
-      notes: "Diplombelagd! Påven Johannes XXII:s brev 2 juni 1329 (om Knardrups kloster) kallar honom uttryckligen son till \"Erici de Scarwesyoholm ducis Halandie\" (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128."
+      summary: "Generation 23 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
+      notes: "Diplombelagd! Påven Johannes XXII:s brev 2 juni 1329 (om Knardrups kloster) kallar honom uttryckligen son till \"Erici de Scarwesyoholm ducis Halandie\" (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128.",
+      sources: [
+        "Påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128)",
+        "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
+      ]
     },
     {
       id: "erik-knudsen-skarsholm",
@@ -6984,8 +7021,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "hertig-knud-valdemarsen",
       motherId: null,
       occupation: "Drots & herre till Skarsholm",
-      summary: "Generation 23 — herre till Skarsholm på Själland, son till hertig Knud Valdemarsen och sonson till kung Valdemar II Sejr.",
-      notes: "Diplombelagd som far till Barnum i påven Johannes XXII:s brev 2 juni 1329 (\"Erici de Scarwesyoholm ducis Halandie\", Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128); medeltida gravlista visar att han vilar hos sin far hertig Knud (kung Valdemars son)."
+      summary: "Generation 24 — herre till Skarsholm på Själland, son till hertig Knud Valdemarsen och sonson till kung Valdemar II Sejr.",
+      notes: "Diplombelagd som far till Barnum i påven Johannes XXII:s brev 2 juni 1329 (\"Erici de Scarwesyoholm ducis Halandie\", Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128); medeltida gravlista visar att han vilar hos sin far hertig Knud (kung Valdemars son).",
+      sources: [
+        "Påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128)",
+        "Medeltida gravlista (vilar hos sin far hertig Knud)"
+      ]
     },
     {
       id: "hertig-knud-valdemarsen",
@@ -7000,8 +7041,12 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "valdemar-ii-sejr",
       motherId: null,
       occupation: "Hertig av Estland, Blekinge & Lolland",
-      summary: "Generation 24 — utomäktenskaplig son till kung Valdemar II Sejr (med Helena Guttormsdotter). Hertig av Estland, Blekinge och Lolland; stamfar för Skarsholm-ätten.",
-      notes: "Väl belagd i dansk medeltidshistoria; länken från Present → Bille → Galen → Skarsholm → Hertig Knud är den mest kända troliga kungalinjen i dansk släktforskning (Anton Blaabjerg, Slægtsforskeren 3/2018)."
+      summary: "Generation 25 — utomäktenskaplig son till kung Valdemar II Sejr (med Helena Guttormsdotter). Hertig av Estland, Blekinge och Lolland; stamfar för Skarsholm-ätten.",
+      notes: "Väl belagd i dansk medeltidshistoria; länken från Present → Bille → Galen → Skarsholm → Hertig Knud är den mest kända troliga kungalinjen i dansk släktforskning (Anton Blaabjerg, Slægtsforskeren 3/2018).",
+      sources: [
+        "Medeltida gravlista & dansk rikshistoria (hertig av Estland, Blekinge & Lolland)",
+        "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
+      ]
     },
     {
       id: "valdemar-ii-sejr",
@@ -7016,8 +7061,13 @@ window.FAMILY_DATA_DEFAULT = {
       fatherId: "valdemar-i-danmark",
       motherId: "sofia-av-minsk",
       occupation: "Kung av Danmark (1202–1241)",
-      summary: "Generation 25 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle utan att behöva gå via den osäkrare Eberstein-länken!",
-      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till runt 95 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum."
+      summary: "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle utan att behöva gå via den osäkrare Eberstein-länken!",
+      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till runt 95 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum.",
+      sources: [
+        "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
+        "Danmarks Adels Aarbog (1893, 1909, 1916) & Diplomatarium Danicum (1401, 1407, 1434)",
+        "Påvebrev 2 juni 1329 & brev 27 mars 1471 (helhetsbedömning ~95 %, egen bedömning)"
+      ]
     },
     // ==================== SKARSHOLM-VÄGEN VIDARE: SOFIA AV MINSK, INGEBORG AV KIEV, INGE DEN ÄLDRE & HARALD GODWINSON (TROLIG) ====================
     {
@@ -7034,7 +7084,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "richeza-av-polen-drottning",
       occupation: "Drottning av Danmark",
       isProbable: true,
-      summary: "Generation 26 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en trolig väg till Polens kungahus (Mieszko I & Bolesław I) helt utan Eberstein!",
+      summary: "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en trolig väg till Polens kungahus (Mieszko I & Bolesław I) helt utan Eberstein!",
       notes: "Trolig linje via Present → Bille → Skarsholm → Valdemar Sejr. Källa: Wikipedia (bör på sikt kontrolleras mot Dansk Biografisk Leksikon)."
     },
     {
@@ -7051,7 +7101,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Drottning av Sverige (g.m. Magnus Nilsson & Sverker d.ä.)",
       isProbable: true,
-      summary: "Generation 27 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk. OBS: En helt annan person än hennes brorsdotter Richeza av Everstein (som ligger i den hypotetiska Eberstein-linjen).",
+      summary: "Generation 28 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk. OBS: En helt annan person än hennes brorsdotter Richeza av Everstein (som ligger i den hypotetiska Eberstein-linjen).",
       notes: "Trolig linje via Valdemar Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I utan Eberstein. Källa: Wikipedia / SBL."
     },
     {
@@ -7068,7 +7118,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "kristina-ingesdotter",
       occupation: "Prinsessa av Kievriket",
       isProbable: true,
-      summary: "Generation 27 — dotter till storfurst Mstislav I av Kiev och svenska prinsessan Kristina Ingesdotter. Gift med danske hertigen Knud Lavard och mor till kung Valdemar I den store!",
+      summary: "Generation 28 — dotter till storfurst Mstislav I av Kiev och svenska prinsessan Kristina Ingesdotter. Gift med danske hertigen Knud Lavard och mor till kung Valdemar I den store!",
       notes: "Trolig linje via Present → Skarsholm → Valdemar Sejr. Förbinder trädet med både kung Inge den äldre av Sverige, kung Harald Godwinson av England (Hastings 1066) och Olof Skötkonung."
     },
     {
@@ -7085,7 +7135,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "gytha-av-wessex",
       occupation: "Storfurste av Kievriket (1125–1132)",
       isProbable: true,
-      summary: "Generation 28 — storfurste av Kievriket (i nordiska sagor kallad Harald, uppkallad efter sin morfar kung Harald Godwinson av England!). Gift med svenska kungadottern Kristina Ingesdotter.",
+      summary: "Generation 29 — storfurste av Kievriket (i nordiska sagor kallad Harald, uppkallad efter sin morfar kung Harald Godwinson av England!). Gift med svenska kungadottern Kristina Ingesdotter.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia."
     },
     {
@@ -7102,7 +7152,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Svensk prinsessa & storfurstinna av Kiev",
       isProbable: true,
-      summary: "Generation 28 — dotter till Sveriges kung Inge den äldre! Gift med storfurst Mstislav I av Kiev och mor till Ingeborg av Kiev.",
+      summary: "Generation 29 — dotter till Sveriges kung Inge den äldre! Gift med storfurst Mstislav I av Kiev och mor till Ingeborg av Kiev.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia / SBL."
     },
     {
@@ -7119,7 +7169,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Kung av Sverige (Stenkilska ätten)",
       isProbable: true,
-      summary: "Generation 29 — Sveriges kristne kung av Stenkilska ätten, som gjorde slut på blotet i Gamla Uppsala och befäste kristendomen i Sverige. Far till Kristina Ingesdotter.",
+      summary: "Generation 30 — Sveriges kristne kung av Stenkilska ätten, som gjorde slut på blotet i Gamla Uppsala och befäste kristendomen i Sverige. Far till Kristina Ingesdotter.",
       notes: "Trolig linje via Valdemar Sejr → Ingeborg av Kiev → Kristina Ingesdotter. Källa: Wikipedia / SBL."
     },
     {
@@ -7136,7 +7186,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Storfurste av Kievriket (1113–1125)",
       isProbable: true,
-      summary: "Generation 29 — en av Kievrikets mest berömda storfurstar, son till Vsevolod I och sonson till Jaroslav den vise & Ingegerd Olofsdotter. Gift med Gytha av Wessex.",
+      summary: "Generation 30 — en av Kievrikets mest berömda storfurstar, son till Vsevolod I och sonson till Jaroslav den vise & Ingegerd Olofsdotter. Gift med Gytha av Wessex.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev. Källa: Wikipedia."
     },
     {
@@ -7153,7 +7203,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Engelsk prinsessa (dotter till Harald Godwinson)",
       isProbable: true,
-      summary: "Generation 29 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
+      summary: "Generation 30 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
       notes: "Trolig linje via Valdemar Sejr & Mstislav I av Kiev. Källa: Wikipedia."
     },
     {
@@ -7170,7 +7220,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Kung av England (stupade vid Hastings 1066)",
       isProbable: true,
-      summary: "Generation 30 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
+      summary: "Generation 31 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
       notes: "Trolig linje via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia."
     },
     {
@@ -7187,7 +7237,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "ingegerd-olofsdotter",
       occupation: "Storfurste av Kievriket (1078–1093)",
       isProbable: true,
-      summary: "Generation 30 — son till Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter (dotter till Olof Skötkonung). Far till Vladimir Monomach.",
+      summary: "Generation 31 — son till Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter (dotter till Olof Skötkonung). Far till Vladimir Monomach.",
       notes: "Trolig linje via Valdemar Sejr & Ingeborg av Kiev — ger nu en trolig väg (utan Eberstein) tillbaka till Olof Skötkonung och Erik Segersäll! Källa: Wikipedia."
     },
     // ==================== ANNA MATILDA OTTILIA OLAUSSON ROYS GREN (MASTHUGGET & EFJA, VALLA) ====================
@@ -8150,7 +8200,7 @@ window.FAMILY_DATA_DEFAULT = {
       lat: 58.3290,
       lng: 12.4040,
       yearSpan: "1440 – 1597",
-      description: "Stamgods för den 100 % källbelagda svenska uradelsätten Forstenasläkten (nr 2 på Riddarhuset, från Sven Brynjulfsson 1440 och lagmannen Torsten Brunsson) samt säte för ryttmästaren Sven Andersson Stålhandske — som via dottern Brita gifte in sig med Håkan Larsson Dufva!",
+      description: "Stamgods för den väl belagda svenska uradelsätten Forstenasläkten (nr 2 på Riddarhuset, från Sven Brynjulfsson 1440 och lagmannen Torsten Brunsson) samt säte för ryttmästaren Sven Andersson Stålhandske — som via dottern Brita gifte in sig med Håkan Larsson Dufva!",
       peopleIds: ["brita-svensdotter-stalhandske", "sven-andersson-stalhandske", "brita-bengtsdotter-svenske", "bengt-pedersson-svenske", "gyrith-torstensdotter-forstena", "torsten-brunsson-forstena", "anna-gudmundsdotter-forstena", "brun-svensson-forstena", "gudmund-torbjornsson-forstena", "sven-brynjulfsson-forstena"],
       artifactIds: []
     },
@@ -8617,14 +8667,14 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-beck-friis-vapen",
       title: "Ätten Beck-Friis snidade vapensköld",
       category: "heraldry",
-      type: "Heraldiskt trävapen · 100 % belagt",
+      type: "Heraldiskt trävapen · väl belagt",
       date: "1600–1700-tal",
       year: 1550,
       imageUrl: "assets/images/beck-friis-vapen.jpg",
       archiveRef: "Joachim Becks ättlingar · Svenska grevliga ätten Beck-Friis",
       credit: "Wikimedia Commons · Public domain",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Vapen_Beck-Friis.jpg",
-      summary: "Snidat och förgyllt adelsvapen för ätten Beck-Friis — ättlingar till din 100 % källbelagda förfader, den danske kunglige rentemestern Joachim Beck (ca 1500–1572) på Førslevgaard och hans hustru Anne Jacobsdatter Ravensberg!",
+      summary: "Snidat och förgyllt adelsvapen för ätten Beck-Friis — ättlingar till din väl belagda förfader, den danske kunglige rentemestern Joachim Beck (ca 1500–1572) på Førslevgaard och hans hustru Anne Jacobsdatter Ravensberg!",
       peopleIds: ["joachim-beck", "anne-ravensberg", "kirsten-joachimsdatter-beck"],
       placeId: "ravnstrup-sj",
       compareWith: ["art-daa-vapen", "art-dufva-vapen"],
@@ -8633,7 +8683,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       parsedText: {
         sv: "JOACHIM BECK (CA 1500–1572) & ÄTTEN BECK-FRIIS\n\nKunglig rentemester under Kristian III och Fredrik II (1539–1569). Begravd med hustrun Anne Jacobsdatter Ravensberg (d. 23 juni 1573) under deras bevarade gravsten i Førslev Kirke på Själland.",
-        notes: "100 % källbelagt i Dansk Biografisk Leksikon och Danmarks Adels Aarbog."
+        notes: "väl belagt i Dansk Biografisk Leksikon och Danmarks Adels Aarbog."
       }
     },
     {
@@ -8656,7 +8706,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       parsedText: {
         sv: "KINNE-VEDUMS KYRKA, VÄSTERGÖTLAND\n\nSockenkyrka för Kårtorp, där Håkan Larsson (adlad Dufva 1594 av kung Sigismund) och sonen Lars Håkansson Dufva (introducerad på Riddarhuset 1632, d. 1647) hade sitt säte.",
-        notes: "100 % källbelagt i Gustaf Elgenstiernas Svenska adelns ättartavlor."
+        notes: "väl belagt i Gustaf Elgenstiernas Svenska adelns ättartavlor."
       }
     },
 
@@ -9271,6 +9321,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       id: "art-skogskyrkogarden",
       title: "Skogskyrkogården · Stockholm",
+      branch: "ff",
       category: "places",
       type: "Fotografi · Världsarv",
       date: "2006 (Herder Sandbloms viloplats 1994)",
@@ -9280,7 +9331,7 @@ window.FAMILY_DATA_DEFAULT = {
       credit: "Wikimedia Commons · CC BY-SA 3.0",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Skogskyrk_Grav_2006.jpg",
       summary: "Skogskyrkogården i södra Stockholm, ritad av Gunnar Asplund och Sigurd Lewerentz. Här vilar farfars far Herder Natanael Sandblom (1925–1994), som flyttade från Hedekas i Bohuslän till Stockholm.",
-      peopleIds: ["herder-natanael-sandblom", "tommy-sandblom"],
+      peopleIds: ["herder-natanael-sandblom", "anders-ragnar-sandblom"],
       placeId: "stockholm-skogskyrkogarden",
       compareWith: ["art-krokstads-kyrka"],
       hotspots: [
@@ -9310,7 +9361,7 @@ window.FAMILY_DATA_DEFAULT = {
         { id: "h1", label: "Sparre över blad", x: 0.50, y: 0.52, zoom: 2.1, note: "Övertaget ca 1390 av Jöns Abjörnsson från hans mor Ragnhild Lindormsdotter (Lindormssönernas ätt), efter att fadern Abjörn Nockesson tidigare fört en sexuddig stjärna i sitt sigill." }
       ],
       parsedText: {
-        sv: "ABJÖRNSSÖNERNAS ÄTT / BAGGE AF BERGA — SPARRE ÖVER BLAD\n\n• Abjörn Nockesson (Gen 21, nämnd 1340-talet): Förde en sexuddig stjärna i sitt personliga vaxsigill.\n• Jöns Abjörnsson (Gen 20): Förde först faderns stjärna, men bytte omkring 1390 till sin mors släktvapen — en sparre över ett blad.\n• Ättlingen Märta Abjörnsdotter (Gen 18) gifte sig med Nils Svensson Krumme och förde därmed in denna 100 % källbelagda medeltidsätt i släktträdet.",
+        sv: "ABJÖRNSSÖNERNAS ÄTT / BAGGE AF BERGA — SPARRE ÖVER BLAD\n\n• Abjörn Nockesson (Gen 21, nämnd 1340-talet): Förde en sexuddig stjärna i sitt personliga vaxsigill.\n• Jöns Abjörnsson (Gen 20): Förde först faderns stjärna, men bytte omkring 1390 till sin mors släktvapen — en sparre över ett blad.\n• Ättlingen Märta Abjörnsdotter (Gen 18) gifte sig med Nils Svensson Krumme och förde därmed in denna väl belagda medeltidsätt i släktträdet.",
         notes: "Källbelagt i Äldre svenska frälsesläkter (ÄSF)."
       }
     }
@@ -9543,7 +9594,7 @@ window.FAMILY_DATA_DEFAULT = {
       yearLabel: "1730–\n2022",
       year: 1730,
       title: "Rusthållaren i Österbön (1730) & soldatnamnet Sandblom i Krokstad (Gen 10)",
-      text: "Farfars bohuslänska släktlinje är nu 100 % primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och din namne Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
+      text: "Farfars bohuslänska släktlinje är nu väl primärkällbelagd hela vägen ner till ca 1730 (generation 10) i Krokstads kyrkoarkiv! Från rusthållaren Rasmus Svensson Siman (f. ca 1730) och Engelbrecht Rasmusson (f. 1775) i Österbön, via Elin Engelbrechtsdotter (1803) och din namne Tobias Andersson (f. 4 aug 1833), till hans son Edvin Tobiasson (1866–1950) — som på 1880-talet blev indelt soldat på Krokstads Sörgården och tog soldatnamnet Sandblom! Därifrån löper linjen via Anders Ragnar Sandblom (1901–1991) och Herder Natanael Sandblom (1925–1994, Stockholm) till farfar Tommy Sandblom (1949–2022) i Hedekas.",
       peopleIds: ["rasmus-svensson-siman", "engelbrecht-rasmusson", "tobias-andersson-krokstad", "edvin-tobiasson-sandblom", "anders-ragnar-sandblom", "herder-sandblom", "farfar-sandblom"],
       branch: "ff",
       icon: "shield"
@@ -9581,38 +9632,36 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       artifactId: "art-krumme-1362",
-      artifactCaption: "Ätten Krummes snidade begravningsvapen i Gladhammars kyrka — din äldsta helt bevisade svenska adelslinje (1362–1414)."
+      artifactCaption: "Ätten Krummes snidade begravningsvapen i Gladhammars kyrka — din äldsta väl belagda svenska adelslinje (1362–1414)."
     },
     {
       id: "ch-1b",
       branch: "fm",
       eyebrow: "Farmors sida · Europa, Danmark & Polen · Kapitel 2 · 800–1594",
-      title: "Forstenasläkten & de fyra europeiska kungaspåren",
+      title: "Forstenasläkten, Valdemar Sejr & de europeiska kungaspåren",
       paragraphs: [
         {
-          text: "När man följer de äldre adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] delar sig historien i två helt olika spår vad gäller källstyrka. På hennes fäderne — 100 % källbelagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — var hennes farfar [[hakan-larsson-dufva|Håkan Larsson (adlad Dufva 1594)]] gift i första äktenskapet med [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], dotter till ryttmästaren [[sven-andersson-stalhandske|Sven Andersson till Torpa]] (adlad 1565) och [[brita-bengtsdotter-svenske|Brita Bengtsdotter (Svenske)]]. Via [[gyrith-torstensdotter-forstena|Gyrith Torstensdotter]] och lagmannen [[torsten-brunsson-forstena|Torsten Brunsson]] (farfars far till 30-åriga krigets fältmarskalk Lennart Torstensson — Brita Svensdotter var alltså Lennarts syssling!) når trädet [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]] år 1440, och via [[peder-svenske|Peder Svenske]] (stupad vid Varberg 1534) och [[cecilia-bengtsdotter-sparre|Cecilia Bengtsdotter]] ända ner till [[harald-lake-malma|Harald Lake till Malma]] år 1389 (ätten Lake nr 53)!"
+          text: "När man följer de äldre adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] delar sig historien i flera spår med olika källstyrka. På hennes fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — var hennes farfar [[hakan-larsson-dufva|Håkan Larsson (adlad Dufva 1594)]] gift i första äktenskapet med [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], dotter till ryttmästaren [[sven-andersson-stalhandske|Sven Andersson till Torpa]] (adlad 1565) och [[brita-bengtsdotter-svenske|Brita Bengtsdotter (Svenske)]]. Via [[gyrith-torstensdotter-forstena|Gyrith Torstensdotter]] och lagmannen [[torsten-brunsson-forstena|Torsten Brunsson]] (farfars far till 30-åriga krigets fältmarskalk Lennart Torstensson) når trädet [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]] år 1440, och via [[peder-svenske|Peder Svenske]] (stupad vid Varberg 1534) ända ner till [[harald-lake-malma|Harald Lake till Malma]] år 1389 (ätten Lake nr 53)."
         },
         {
-          text: "På Kerstins möderne — via [[else-jorgensdatter-daa|Else Jörgensdatter Daa]] — öppnas ett europeiskt medeltidsspår som är starkt dokumenterat ner till 1500-talet men sedan övergår i obevisade/hypotetiska medeltidsled. En dansk dom från den 2 november 1603 bekräftar att Else var dotter till [[jorgen-eriksen-daa|Jørgen Eriksen Daa]], och en tidigare dom från 18 augusti 1537 dokumenterar Jørgens mor [[inger-torbensdatter-present|Inger Torbensdatter Present]] — den allra sista av adelsätten Present.",
-          footnote: "Domarna från 1647 (Faurås), 1603 (Else Daa) och 1537 (Inger Present) finns hänvisade i Tjörns släktforskares antavla (tjsf.se) och Danmarks Adels Aarbog."
+          text: "På Kerstins möderne — via [[else-jorgensdatter-daa|Else Jörgensdatter Daa]] — öppnas den starkaste och bäst underbyggda kungavägen i trädet. En dansk dom från 2 november 1603 bekräftar att Else var dotter till [[jorgen-eriksen-daa|Jørgen Eriksen Daa]], och en dom från 18 augusti 1537 dokumenterar Jørgens mor [[inger-torbensdatter-present|Inger Torbensdatter Present]] samt hennes far [[torben-nielsen-present|Torben Nielsen Present]] och farfar [[niels-jensen-present|Niels Jensen Present]] på Vollerup.",
+          footnote: "Domarna från 1647 (Faurås), 1603 (Else Daa) och 1537 (Inger Present) redovisas i Tjörns släktforskares antavla (tjsf.se) och Danmarks Adels Aarbog. Elgenstierna (Dufva nr 183, tab. 3) visar dessutom att Kerstin hörde till Lars Dufvas första gifte med Else Daa."
         },
         {
-          text: "Via Ingers mor [[ellen-pallesdatter-ulfeldt|Ellen Pallesdatter Ulfeldt]] klättrar linjen genom Danmarks medeltidsadel: [[regitze-olufsdatter-godov|Regitze Godov]], [[sophie-tygesdatter-basse|Sophie Basse]] och [[cecilie-jensdatter-grubbe|Cecilie Jensdatter Grubbe]]. I Danmarks Adels Aarbog (1892 & 1895) anges att Cecilies mor var [[nn-pedersdatter-eberstein|en namnlös dotter till riddaren Peder Ludvigsen von Eberstein]], son till danske riksmarsken [[ludvig-albertsen-eberstein|Ludvig Albertsen von Eberstein]] (Hammershus 1319) och sonson till greve [[albrecht-vi-everstein|Albrecht VI \"der Däne\" von Everstein]].",
-          footnote: "Källkritik: N.N. Pedersdatter von Ebersteins förnamn saknas i samtida diplom, och leden mellan Ulfeldt och Everstein vilar på sekundärdatabaser (bl.a. Finn Holbek). Därför är alla kungalinjer ovanför henne obevisade i mellanleden och ska läsas som hypotetiska rekonstruktioner — inte bevisade fakta."
+          text: "Huvudvägen till det danska kungahuset går via Inger Presents far: [[torben-nielsen-present|Torben Nielsen Present]] → [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bentsen Bille]] → [[inger-torbensdatter-galen|Inger Torbensdatter Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Eriksdatter Skarsholm]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]! Därifrån löper den allmänt godtagna danska kungalängden bakåt via [[valdemar-i-danmark|Valdemar I den store]], [[knud-lavard|Knud Lavard]], [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[estrid-svensdotter|Estrid Svensdotter]], [[sven-tveskagg|Sven Tveskägg]] och [[harald-blatand|Harald Blåtand]] till [[gorm-den-gamle|Gorm den gamle]] (d. ca 958).",
+          footnote: "Källstyrka: Väl underbyggd, runt 95 % (egen bedömning) — stöds av brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152), arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) och påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, nr 128). Osäkraste punkterna: inget brev kallar Inger Bille Torbens mor rakt ut, och att Kerstin på Olsnäs är Lars Dufvas dotter är troligt men inte helt säkert."
         },
         {
-          text: "Ovanför greve [[ludwig-i-everstein|Ludwig I von Everstein]] delar sig detta hypotetiska medeltidsspår i hela fyra europeiska kungahus! På fädernet leder grevarna von Everstein — enligt sekundärreferenser till Hans Dobbertin (1957) och Schwennickes Europäische Stammtafeln (ej kontrollerade i original) — till [[richeza-av-polen|Richeza av Polen]] (ca 1140–1185): polsk prinsessa, före detta spansk drottning och grevinna av Everstein, sonsonssons sonsons dotter (6 led) till Polens förste krönte kung [[boleslaw-i-polen|Bolesław I den tappre]] (967–1025) och [[mieszko-i-polen|Mieszko I]]. Via hennes farmor [[zbyslava-av-kiev|Zbyslava av Kiev]] går grenen vidare till [[jaroslav-den-vise|Jaroslav den vise]], svenska prinsessan [[ingegerd-olofsdotter|Ingegerd Olofsdotter]], [[olof-skotkonung|Olof Skötkonung]] och [[erik-segersall|Erik Segersäll]]."
+          text: "Via Valdemar Sejrs mor [[sofia-av-minsk|Sofia av Minsk]] och [[richeza-av-polen-drottning|Richeza av Polen (drottning av Sverige)]] samt Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] grenar samma linje vidare som troliga spår till både Polens kungahus ([[boleslaw-i-polen|Bolesław I den tappre]] & [[mieszko-i-polen|Mieszko I]]), Kievriket ([[mstislav-i-av-kiev|Mstislav I]], [[vladimir-monomach|Vladimir Monomach]] & [[jaroslav-den-vise|Jaroslav den vise]]), Sveriges kungar [[inge-den-aldre|Inge den äldre]] och [[olof-skotkonung|Olof Skötkonung]] samt Englands kung [[harald-godwinson|Harald Godwinson]] (stupad vid Hastings 1066).",
+          footnote: "Dessa sido- och bakåtlinjer (Kiev, Polen, svenska kungar och Harald Godwinson) är märkta som troliga då mellanleden ännu bygger på uppslagsverk snarare än egna originalbrevskontroller."
         },
         {
-          text: "Richezas mor [[agnes-av-babenberg|Agnes av Babenberg]] (dotter till Österrikes skyddshelgon [[leopold-iii-osterrike|Sankt Leopold III]]) leder rakt till tysk-romerske [[kejsar-henrik-iv|kejsar Henrik IV]] (Canossa 1077) — och därifrån löper tio historiskt oomtvistade led via [[kejsar-henrik-iii|kejsar Henrik III]], [[gisela-av-schwaben|Gisela av Schwaben]], [[gerberga-av-burgund|Gerberga av Burgund]], [[matilda-av-frankrike|Matilda av Frankrike]] och de karolingiska kungarna ([[ludvig-iv-frankrike|Ludvig IV]], [[karl-iii-enfaldige|Karl III]], [[ludvig-ii-stammande|Ludvig II]], [[karl-ii-skallige|Karl II]], [[ludvig-i-fromme|Ludvig den fromme]]) ända upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, generation 41)!"
-        },
-        {
-          text: "Samtidigt öppnar Ludwig I von Eversteins hustru [[adela-von-gleichen|Adela von Gleichen]] (enligt MedLands & Europäische Stammtafeln, där även källor varnar för luckor) ett andra hypotetiskt spår rakt in i det danska vikingakungahuset: via [[sophie-von-orlamunde|Sophie von Weimar-Orlamünde]] och [[sofia-av-danmark|Sofia av Danmark]] till kung [[valdemar-i-danmark|Valdemar I den store]], [[knud-lavard|Sankt Knud Lavard]], [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[estrid-svensdotter|Estrid Svensdotter]], [[sven-tveskagg|Sven Tveskägg]], [[harald-blatand|Harald Blåtand]] och Danmarks första historiska kung [[gorm-den-gamle|Gorm den gamle]] (d. ca 958, Jelling)!",
-          footnote: "Viktigt förbehåll: Alla fyra kungaspåren (Polen, Kiev/Sverige, Karl den store och Gorm den gamle) är obevisade i mellanleden på 1100–1300-talet (N.N. Eberstein samt Adela von Gleichen respektive Dobbertin/Richeza). Håller inte de, faller samtliga kungaspår — medan de källbelagda svenska och danska adelslinjerna ändå står helt stadigt nere i 1300-talet (Krumme 1362, Daa 1388, Harald Lake 1389 och Forstenasläkten 1440)."
+          text: "Vid sidan av detta finns ett separat, obevisat medeltidsspår via Inger Presents mor [[ellen-pallesdatter-ulfeldt|Ellen Pallesdatter Ulfeldt]] → [[regitze-olufsdatter-godov|Regitze Godov]] → [[sophie-tygesdatter-basse|Sophie Basse]] → [[cecilie-jensdatter-grubbe|Cecilie Grubbe]] → den namnlösa [[nn-pedersdatter-eberstein|N.N. Pedersdatter von Eberstein]] → [[ludwig-i-everstein|Ludwig I von Everstein]] → [[richeza-av-polen|Richeza av Everstein]] → [[kejsar-henrik-iv|kejsar Henrik IV]] ända upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, generation 41). Eftersom både N.N. Eberstein och kopplingen till Richeza av Everstein saknar samtida belägg ska Everstein- och Karl den store-linjen fortsatt ses som obevisad/hypotetisk.",
+          footnote: "Viktig skillnad: Medan Present–Bille–Skarsholm-vägen till Valdemar Sejr och Gorm den gamle är väl underbyggd (~95 %, egen bedömning), förblir Everstein-vägen till Karl den store helt obevisad (hypotetisk)."
         }
       ],
-      artifactId: "art-karl-den-store",
-      artifactCaption: "Albrecht Dürers porträtt av kejsar Karl den store (1512) — generation 41 och slutpunkten i den hypotetiska medeltidslinjen (obevisad i 1300-talets mellanled)."
+      artifactId: "art-boleslaw-i",
+      artifactCaption: "Medeltidens kungaspår — från den väl underbyggda Skarsholm-vägen till Valdemar Sejr och Gorm den gamle, till de troliga spåren mot Polen, Kiev och England samt det obevisade Everstein-spåret till Karl den store."
     },
     {
       id: "ch-2",
@@ -9689,7 +9738,7 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           text: "Sonen [[anders-ragnar-sandblom|Anders Ragnar Sandblom]] (1901–1991) gifte sig med [[hulda-emilia-andersson|Hulda Emilia Andersson]] (1898–1980, dotter till [[anders-andersson-mo|Anders Andersson]] från Mo och [[anna-lisa-johannesdotter-krokstad|Anna Lisa Johannesdotter]] från Åseröd/Borgen) och brukade torpet Röd Lilla i Krokstad. Där föddes den 7 oktober 1925 farfars far [[herder-sandblom|Herder Natanael Sandblom]] (1925–1994), som senare bodde i Stockholm (Maria Magdalena) och vilar på Skogskyrkogården. Tillsammans med [[farfars-mor|farfars mor]] (rötter i Hallstahammar) blev han far till farfar [[farfar-sandblom|Tommy Frank Morgan Sandblom]] (1949–2022) i Hedekas, som vilar på Krokstad kyrkogård tillsammans med sina farföräldrar och farfars föräldrar.",
-          footnote: "Samtliga led från ca 1730 till 1994 är 100 % primärkällbelagda direkt i Krokstads kyrkoarkiv (C/3 bildid=C0041363_00224, C/4 C0041364_00034 & 00173, C/5 C0041365_00085, C/7 A0019121_00017 & 00040, A I/1, A I/13, A I/21), Riksarkivets folkräkningar 1880–1930 och SvenskaGravar.se."
+          footnote: "Samtliga led från ca 1730 till 1994 är väl primärkällbelagda direkt i Krokstads kyrkoarkiv (C/3 bildid=C0041363_00224, C/4 C0041364_00034 & 00173, C/5 C0041365_00085, C/7 A0019121_00017 & 00040, A I/1, A I/13, A I/21), Riksarkivets folkräkningar 1880–1930 och SvenskaGravar.se."
         }
       ]
     },
@@ -9762,7 +9811,7 @@ window.FAMILY_DATA_DEFAULT = {
   ],
 
   openLeads: [
-    { region: "Sverige · Sandblom (Krokstad 1730) & Hallstahammar", title: "Vidare bakom Rasmus Svensson Siman (ca 1730), farfars mors flicknamn (Hallstahammar) & Anna-Lisa Nyqvist", detail: "Farfars Sandblom-linje är nu 100 % primärkällbelagd hela vägen ner till ca 1730 (Gen 10: rusthållaren Rasmus Svensson Siman i Österbön → Engelbrecht Rasmusson 1775 → Elin 1803 → Tobias Andersson 1833 → indelte soldaten Edvin Tobiasson Sandblom 1866)! Kvarvarande spår på pappas sida: farfars mors flicknamn och familj i Hallstahammar, Anna-Lisa Nyqvists anor samt Gustav Johanssons födelsenotis (24/2 1927) hos Riksarkivet för Axel Ivars hustru Annas fullständiga namn." },
+    { region: "Sverige · Sandblom (Krokstad 1730) & Hallstahammar", title: "Vidare bakom Rasmus Svensson Siman (ca 1730), farfars mors flicknamn (Hallstahammar) & Anna-Lisa Nyqvist", detail: "Farfars Sandblom-linje är nu väl primärkällbelagd hela vägen ner till ca 1730 (Gen 10: rusthållaren Rasmus Svensson Siman i Österbön → Engelbrecht Rasmusson 1775 → Elin 1803 → Tobias Andersson 1833 → indelte soldaten Edvin Tobiasson Sandblom 1866)! Kvarvarande spår på pappas sida: farfars mors flicknamn och familj i Hallstahammar, Anna-Lisa Nyqvists anor samt fortsatt forskning bakom Anna Matilda Ottilia Olausson Roy (nu löst: f. 1/9 1886 i Masthugget, följd till 1700-talet i Valla och båtsman Johan Svanberg!)." },
     { region: "Finland · SSHY & Geni", title: "Kyrkbokskontroll av Väini Holmströms Geni-kedja & August Wilhelm Holmströms föräldrar", detail: "Väini Juliana Holmströms (1900–1969) troliga morslinje är nu inlagd (markerad som trolig sekundärkälla via Geni/Geneanet: August Wilhelm Holmström & Julia Augusta Henriksdotter → Henrik Johan Pusulin & Eva Laxell → Laxell/Höglund i Hitis & Pusulin/Händell/Knapi i Pusula ner till 1750-talet). Återstår: kontrollera leden mot SSHY/HisKi-originalen samt hitta August Wilhelm Holmströms föräldrar (tips: kontakta Jari Henriksson på Geni)." },
     { region: "Danmark · Arkivbotten nådd på Læsø (ca 1615)", title: "Læsø nere vid 1610-talet (Gen 12) · Fastlandsspår i Hals, Kettrup & Tømmerby", detail: "Morfar Alfreds danska linje har nu nått den arkivaliska botten på Læsø (Gen 12: Poul Lauridsen Thuren ca 1610–1657 via 1725 års skifteprotokoll; Laurits Madsen Dam ca 1634–1692 & Kirsten Bæk vigda 1659; Markor Joensen & Ingeborg Nielsdatter vigda 1666) — äldre än Vesterøs kyrkbok som börjar 1646! För att gå längre bak krävs Viborg Domkapitels tidiga jordeböcker före 1640 eller fastlandskyrkböcker för skogvaktaren Espen Pedersen i Hals och bönderna i Kettrup/Tømmerby." },
     { region: "Medeltiden · Danmark & Norge", title: "1200- och 1100-talets högadel", detail: "Följ Daa, Grubbe och Ravensberg samt Green och Jernskjegg-Baden vidare bakåt i nordiska medeltidsdiplom." }

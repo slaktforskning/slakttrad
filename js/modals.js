@@ -65,13 +65,20 @@
         html += people
           .slice(0, q ? 12 : 6)
           .map(
-            (p) => `<button class="search-result-item" data-sr-person="${p.id}" type="button">
+            (p) => {
+              const statusTag = p.isMyth
+                ? " · Släktmyt"
+                : p.isProbable
+                ? " · Obevisad / sekundärkälla"
+                : "";
+              return `<button class="search-result-item" data-sr-person="${p.id}" type="button">
               <div>
                 <div style="font-weight:500">${p.name}</div>
-                <div style="font-size:12px;color:var(--ink-muted)">${Store.getRelationshipLabel(p.id)}${p.birthPlace ? ` · ${p.birthPlace}` : ""}</div>
+                <div style="font-size:12px;color:var(--ink-muted)">${Store.getRelationshipLabel(p.id)}${statusTag}${p.birthPlace ? ` · ${p.birthPlace}` : ""}</div>
               </div>
               <span style="font-size:12px;color:var(--ink-muted)">${Store.formatLifespan(p)}</span>
-            </button>`
+            </button>`;
+            }
           )
           .join("");
       }
