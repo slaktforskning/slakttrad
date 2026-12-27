@@ -6990,7 +6990,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Gårdman Kjeldgaard i Fjerritslev (FT 1845–1860)",
           "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
-          "description": "Bodde i Fjerritslev (husstand 36) med hustrun Ane, sex barn samt svärföräldrarna på undantag 1845."
+          "description": "Bodde i Fjerritslev (husstand 36) med hustrun Ane, sex barn samt svärföräldrarna på undantag 1845.",
+          "artifactId": "art-dk-ft1850-fjerritslev"
         },
         {
           "date": "24 okt 1902",
@@ -7001,7 +7002,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Thisted / Tved, Nordjylland",
           "description": "Begravd på Tved Kirkegård den 31 oktober 1902."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-ft1850-fjerritslev-kjeldgaard.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "ane-jensdatter-kollerup",
@@ -7176,22 +7179,23 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "MJ",
       "gender": "F",
       "birthYear": 1826,
-      "birthDate": "ca 1826",
+      "birthDate": "16 juni 1826",
       "birthPlace": "Øster Brønderslev sogn, Hjørring amt, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-jacobsen-bronderslev",
+      "motherId": "zidsel-marianne-hansdatter",
       "spouses": [
         "lars-peter-jorgensen"
       ],
       "branch": "mf",
-      "summary": "Född 1826 i Øster Brønderslev sogn (Hjørring amt), gift med Lars Peter Jørgensen i Allerup (Hellevad sogn) och mor till Jens Peter (1864), Jørgen Peter (1868) och Jakob Jørgensen (1870). Levde ännu i FT 1901 tillsammans med maken på undantag hos sonen Jakob i Allerup, och var avliden före makens död 1911.",
-      "notes": "I Øster Brønderslevs FT 1834 finns exakt två flickor födda 1826 med passande namn: (1) Maria/Marie Jensdatter (dotter till husmannen Jens Jacobsen f. 1774 & Zidsel Marieanne Hansdatter f. 1787) och (2) Anne Marie Jensdatter (dotter till husmannen Jens Laurssen f. 1799 & Maren Christensdatter f. 1795). Vigselnotisen behövs för att säkert avgöra vilken av dem som är din anmoder.",
+      "summary": "Född exakt den 16 juni 1826 i Øster Brønderslev sogn (Hjørring amt) som dotter till husmannen Jens Jacobsen (f. ca 1774) och Zidsel Marianne Hansdatter (f. ca 1787). Vigd 1863 med Lars Peter Jørgensen (senaste bostad före flytten: Hvilshøjgaard), bosatt i Allerup i Hellevad sogn och mor till Jens Peter (1864), Jørgen Peter (1868) och Jakob Jørgensen (1870). Levde ännu i FT 1901 hos sonen Jakob.",
+      "notes": "Bekräftad på exakt dag: Hellevad FT 1901 (9-167626) anger födelsedatum 16 juni 1826 i Øster Brønderslev, vilket exakt motsvarar dopnotisen 16 juni 1826 i Øster Brønderslev (12-11259984) för dottern till Jens Jacobsen & Zidsel Marianne Hansdatter (den andra 1826/27-kandidaten var född 4 feb 1827 och är avförd).",
       "sources": [
         "FT 1901 Allerup, Hellevad (Link-Lives pa/9-167624)",
         "Hellevad Ægteviede 1892 (pa/13-1037885)",
-        "Rigsarkivet / Link-Lives: FT 1901 Hellevad & Jakobs konfirmation 1884 (https://link-lives.dk/en/#/pa/9-167625/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1901 Hellevad & Jakobs konfirmation 1884 (https://link-lives.dk/en/#/pa/9-167625/related-people)",
+        "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984) & FT 1901 Hellevad (9-167626)"
       ],
       "events": []
     },
@@ -7273,12 +7277,13 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-espen-andersen"
       ],
       "branch": "mf",
-      "summary": "Född på midsommarafton 1824 i skogsbygden Dronninglund (uppvuxen i Bolle Skov och Lille Stokholm) som dotter till Hans Hansen och Læsø-födda Barbara Larsdatter. Gifte sig 1850 i Hals Kirke med Lars Espen Andersen och blev mor till Johanne Margrethe Larsen (f. 1868).",
-      "notes": "Följd genom hela livet i FT 1834 (Bolle Skov), FT 1845 (Lille Stokholm), vigsel 1850 i Hals, samt FT 1860 och 1880 i Hals.",
+      "summary": "Född och döpt den 23 juni 1824 i Dronninglund sogn (Hjørring amt) som dotter till Hans Hansen och Læsø-födda Barbara Larsdatter (f. ca 1781–1783, som bodde i Hørmen i Bolle Skov). Flyttade 1846 till Hals, vigdes den 27 februari 1850 i Hals kyrka med daglejaren Lars Espen Andersen (1827–1912) i Aalbækhusene och födde nio barn (sju levde ännu 1901!), bl.a. Johanne Margrethe Larsen (1868).",
+      "notes": "Dronninglunds dopbok 23 juni 1824 (12-11572840) anger fadern som Hans Hansen (vid konfirmationerna 1828/1832 står patronymikonet Hans Jensen). FT 1901 anger födelsedatum 24 jun 1825, men dopboken 1824 och FT 1834–1860 bekräftar 1824.",
       "sources": [
         "Dronninglund Fødte 1824 (Link-Lives pa/12-11572840)",
         "Hals Ægteviede 1850 (bsid=163298, opslag 101)",
-        "FT 1834, 1845, 1860 & 1880"
+        "FT 1834, 1845, 1860 & 1880",
+        "Rigsarkivet / Link-Lives: Dronninglund födelsebok 23 jun 1824 (12-11572840) & vigsel 27 feb 1850 Hals (13-39583)"
       ],
       "artifacts": [
         "art-hals-kirke"
@@ -7302,6 +7307,15 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals Kirke, Danmark",
           "description": "Bosatte sig med familjen i Hals.",
           "artifactId": "art-hals-kirke"
+        },
+        {
+          "date": "27 februari 1850",
+          "year": 1850,
+          "type": "Vigsel",
+          "title": "Vigsel i Hals kyrka med Lars Espen Andersen",
+          "placeId": "hals",
+          "place": "Hals sogn, Ålborg amt",
+          "description": "Vigd 27 februari 1850 med Lars Espen Andersen; paret bosatte sig i Aalbækhusene i Hals och fick nio barn."
         }
       ]
     },
@@ -7485,19 +7499,30 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Horsens sogn, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-jensen-blok",
+      "motherId": "marie-jensdatter-horsens",
       "spouses": [
         "jorgen-sorensen-horsens"
       ],
       "branch": "mf",
-      "summary": "Hustru till Jørgen Sørensen i Horsens sogn (gifta 21 december 1821) och mor till Lars Peter Jørgensen (f. 1836).",
+      "summary": "Född ca 1793–1794 i Horsens sogn (Kær herred, Ålborg amt — troligen dotter till husmannen Jens Jensen Blok & Marie Jensdatter i Horsens Bye, FT 1801). Vigd den 21 december 1821 i Horsens kyrka med Jørgen Sørensen (f. ca 1790); mor till Søren Christian (1822), Jens (1825), Marie (1831) och Lars Peter Jørgensen (1836). Som änka 1850 ägde hon en gård i Hallund sogn ('Eier af Gaarden') tillsammans med sönerna Jens och Lars Peter!",
       "notes": "",
       "sources": [
         "Horsens Ægteviede 1821 (Link-Lives pa/13-6747)",
-        "FT 1845 Horsens (pa/4-1407573)"
+        "FT 1845 Horsens (pa/4-1407573)",
+        "Rigsarkivet / Link-Lives: Vigsel 21 dec 1821 Horsens (13-6747), FT 1834–1845 Horsens & FT 1850/1860 Hallund"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "21 december 1821",
+          "year": 1821,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens kyrka med Jørgen Sørensen",
+          "placeId": "hals",
+          "place": "Horsens sogn, Ålborg amt",
+          "description": "Vigd 21 december 1821 vid 27 års ålder med Jørgen Sørensen."
+        }
+      ]
     },
     {
       "id": "anders-espensen-hals",
@@ -7613,19 +7638,20 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Vesterø sogn, ön Læsø, Danmark",
       "deathYear": 1845,
       "deathDate": "13 juli 1845",
-      "deathPlace": "Dronninglund sogn, Nordjylland, Danmark",
+      "deathPlace": "Dronninglund sogn, Hjørring amt, Danmark",
       "fatherId": "lars-larsen-dam",
       "motherId": "giertrud-hansdatter-laeso",
       "spouses": [
         "hans-hansen-dronninglund"
       ],
       "branch": "mf",
-      "summary": "Fiskardotter döpt den 15 november 1778 i Vesterø Kirke på kattegattön Læsø, bara sex mil tvärs över havet från Tjörn! Flyttade över vattnet till fastlandet i Dronninglund där hon bodde i Bolle Skov och Lille Stokholm och blev mor till Hansine Hansdatter (f. 1824).",
+      "summary": "Född ca 1779–1783 på ön Læsø i Kattegatt (dotter till fiskaren och husmannen Lars Larsen Dam & Gjertrud Margrete Hansdatter i Vesterø, FT 1787 Læsø). Flyttade över till fastlandet i Dronninglund, där hon som änka i FT 1834 bodde i huset Hørmen i Bolle Skov med 10-åriga dottern Hansine och försörjde sig genom att spinna ('ernærer sig ved spinde'). I FT 1845 bodde hon hos sonen Lars Hansen (med explicit födelseort Læsø!) och avled i Dronninglund den 13 juli 1845 (begravd 20 juli).",
       "notes": "Döpt Dom. 22 p. Trinitatis 1778 (15 nov) i Vesterø (Rigsarkivet bsid=172035, opslag 117 col 2 #10; not: prästen råkade där skriva moderns patronymikon 'Nielsdatter', medan FT 1787 tydligt visar 8-åriga Barbera hos Lars Larsen Dam & Giertrud Margrete Hansdatter). Begravd 20 juli 1845 i Dronninglund.",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 117)",
         "Folketælling 1787 Vesterø, Læsø (Link-Lives pa/0-77895)",
-        "Dronninglund Døde 1845 (pa/11-5514831)"
+        "Dronninglund Døde 1845 (pa/11-5514831)",
+        "Rigsarkivet / Link-Lives: FT 1787 Læsø (0-77895), FT 1834 & FT 1845 Dronninglund samt dödsnotis 13 jul 1845 (11-5514831)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -7649,6 +7675,15 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hellevad",
           "place": "Dronninglund, Nordjylland",
           "description": "Begravd den 20 juli 1845 i Dronninglund."
+        },
+        {
+          "date": "13 juli 1845",
+          "year": 1845,
+          "type": "Död",
+          "title": "Avled i Dronninglund (begravd 20 juli 1845)",
+          "placeId": "hellevad",
+          "place": "Dronninglund sogn, Hjørring amt",
+          "description": "Avled 13 juli 1845 i Dronninglund efter ett strävsamt liv från ön Læsø till Bolle Skov."
         }
       ],
       "photoUrl": "assets/images/vestero-laeso-kirke.jpg",
@@ -7686,7 +7721,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Från gårdman (1787) till jordlös husman (1801) i Kinderup",
           "placeId": "hals",
           "place": "Kinderup, Horsens sogn, Ålborg amt",
-          "description": "Gårdman med tre tjänstefolk 1787; 1801 jordlös daglönare med hustrun Anne Christensdatter och sonen Jørgen (11)."
+          "description": "Gårdman med tre tjänstefolk 1787; 1801 jordlös daglönare med hustrun Anne Christensdatter och sonen Jørgen (11).",
+          "artifactId": "art-dk-ft1787-kinderup"
         },
         {
           "date": "1801",
@@ -7697,7 +7733,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kinderup, Horsens sogn, Danmark",
           "description": "58 år gammal husman med hustrun Anne och sonen Jørgen i FT 1801."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-ft1787-kinderup-soren.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "anne-christensdatter-kinderup",
@@ -7771,7 +7809,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals, Ålborg amt, Danmark",
           "description": "Avled 68 år gammal och begravdes den 30 december i Hals."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-ft1801-hals-skovfoged.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "kiersten-jensdatter-hals",
@@ -13106,12 +13146,12 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": 1781,
       "birthDate": "ca 1781",
-      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "birthPlace": "Øster Kjeldgaard, Kettrup sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jeppe-iversen-kettrup",
+      "motherId": "inger-nielsdatter-kettrup",
       "spouses": [
         "lars-christensen-kettrup"
       ],
@@ -13120,7 +13160,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Bekräftad både vid sonen Niels Christians konfirmation i Kettrup 1828 och i FT 1834 för Kettrup sogn.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)",
-        "Kettrup kyrkbok, konfirmation 1828 (https://link-lives.dk/en/#/pa/14-7127171/related-people)"
+        "Kettrup kyrkbok, konfirmation 1828 (https://link-lives.dk/en/#/pa/14-7127171/related-people)",
+        "Rigsarkivet: FT 1787 Kettrup, Øster Kieldgaard (post 9579028)"
       ],
       "events": [
         {
@@ -13203,6 +13244,196 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Antecknad i Hals Bye med barnen Peder (13), Niels (5) och Ingeborg Madsdatter (3)."
         }
       ]
+    },
+    {
+      "id": "jeppe-iversen-kettrup",
+      "name": "Jeppe Iversen (Øster Kjeldgaard, Kettrup)",
+      "shortName": "Jeppe Iversen",
+      "initials": "JI",
+      "gender": "M",
+      "birthYear": 1730,
+      "birthDate": "ca 1730",
+      "birthPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "inger-nielsdatter-kettrup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 7 på morfars raka fäderne! Gårdman på gården Øster Kjeldgaard ('Øster Kieldgaard') i Kettrup sogn, född ca 1730 (57 år i FT 1787) och gift med Inger Nielsdatter (f. ca 1740). Far till Maren Jeppesdatter (7 år i FT 1787) — unik i hela Thisted amt! Härifrån fick släktgrenen både det karakteristiska gårdsnamnet Kjeldgaard (dottersonen Niels Christian Larsen Kjeldgaard) och förnamnet Jeppe (Jeppe Larsen Nielsen)!",
+      "notes": "I FT 1787 för hela Thisted amt är Maren Jepsdatter på Øster Kieldgaard (7 år) den enda Maren Jeppesdatter född ca 1779–1782 — och gårdsnamnet Kjeldgaard bekräftar kopplingen.",
+      "sources": [
+        "Rigsarkivet: FT 1787 Kettrup sogn, Øster Kieldgaard (post 9579028, soeg.rigsarkivet.dk)"
+      ],
+      "events": [
+        {
+          "date": "1787",
+          "year": 1787,
+          "type": "Folkräkning",
+          "title": "Gårdman på Øster Kjeldgaard i Kettrup (FT 1787)",
+          "placeId": "fjerritslev",
+          "place": "Øster Kjeldgaard, Kettrup sogn",
+          "description": "57-årig gårdman på Øster Kjeldgaard med hustrun Inger Nielsdatter (47) och dottern Maren Jepsdatter (7)."
+        }
+      ],
+      "photoUrl": "assets/images/kollerup-kirke.jpg",
+      "photoFit": "cover"
+    },
+    {
+      "id": "inger-nielsdatter-kettrup",
+      "name": "Inger Nielsdatter (Øster Kjeldgaard, Kettrup)",
+      "shortName": "Inger Nielsdatter",
+      "initials": "IN",
+      "gender": "F",
+      "birthYear": 1740,
+      "birthDate": "ca 1740",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jeppe-iversen-kettrup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 7 på morfars raka fäderne! Född ca 1740 (47 år i FT 1787), hustru till gårdmannen Jeppe Iversen på Øster Kjeldgaard i Kettrup sogn och mor till Maren Jeppesdatter (f. ca 1780–1781).",
+      "notes": "Belagd i FT 1787 Kettrup sogn, Øster Kieldgaard.",
+      "sources": [
+        "Rigsarkivet: FT 1787 Kettrup sogn, Øster Kieldgaard (post 9579028, soeg.rigsarkivet.dk)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-jacobsen-bronderslev",
+      "name": "Jens Jacobsen (Øster Brønderslev)",
+      "shortName": "Jens Jacobsen",
+      "initials": "JJ",
+      "gender": "M",
+      "birthYear": 1774,
+      "birthDate": "ca 1774",
+      "birthPlace": "Øster Brønderslev-trakten, Hjørring amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "zidsel-marianne-hansdatter"
+      ],
+      "branch": "mf",
+      "summary": "Generation 6 på morfars danska sida! Husman ('Huusmand, lever af sin Jordlod') i Øster Brønderslev i Vendsyssel, född ca 1774 och gift med Zidsel Marianne Hansdatter (f. ca 1787). Far till bl.a. Jens Christian (1819), Birthe Mette Johanne (1822), din anmoder Marie Jensdatter (f. exakt 16 juni 1826!) och Mette Marie (1830).",
+      "notes": "Bekräftad genom exakt överensstämmande födelsedatum 16 juni 1826 mellan Øster Brønderslevs födelsebok (12-11259984) och Hellevads FT 1901 (9-167626).",
+      "sources": [
+        "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984)",
+        "Rigsarkivet / Link-Lives: FT 1834 Øster Brønderslev (https://link-lives.dk/en/#/pa/2-151410/related-people)"
+      ],
+      "events": [
+        {
+          "date": "1834",
+          "year": 1834,
+          "type": "Folkräkning",
+          "title": "Husman i Øster Brønderslev (FT 1834)",
+          "placeId": "hellevad",
+          "place": "Øster Brønderslev, Hjørring amt",
+          "description": "Huusmand med egen jordlott, gift med Zidsel Marianne Hansdatter; fyra barn i hushållet, bl.a. Marie (f. 16 jun 1826)."
+        }
+      ],
+      "photoUrl": "assets/images/hellevad-kirke.jpg",
+      "photoFit": "cover"
+    },
+    {
+      "id": "zidsel-marianne-hansdatter",
+      "name": "Zidsel Marianne Hansdatter (Øster Brønderslev)",
+      "shortName": "Zidsel Hansdatter",
+      "initials": "ZH",
+      "gender": "F",
+      "birthYear": 1787,
+      "birthDate": "ca 1787",
+      "birthPlace": "Hjørring amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-jacobsen-bronderslev"
+      ],
+      "branch": "mf",
+      "summary": "Generation 6 på morfars danska sida! Född ca 1787, gift med husmannen Jens Jacobsen i Øster Brønderslev (Hjørring amt) och mor till Marie Jensdatter (f. 16 juni 1826) samt syskonen Jens Christian (1819), Birthe Mette Johanne (1822) och Mette Marie (1830).",
+      "notes": "Bekräftad via dopnotisen 16 juni 1826 i Øster Brønderslev och FT 1834.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984)",
+        "Rigsarkivet / Link-Lives: FT 1834 Øster Brønderslev (https://link-lives.dk/en/#/pa/2-151410/related-people)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-jensen-blok",
+      "name": "Jens Jensen Blok (Horsens Bye)",
+      "shortName": "Jens Jensen Blok",
+      "initials": "JB",
+      "gender": "M",
+      "birthYear": 1765,
+      "birthDate": "ca 1765",
+      "birthPlace": "Horsens sogn, Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "marie-jensdatter-horsens"
+      ],
+      "branch": "mf",
+      "isProbable": true,
+      "certainty": "probable",
+      "summary": "Generation 7 (trolig) på morfars danska sida! Husman med jord i Horsens Bye (Kær herred, Ålborg amt), född ca 1765 och gift med Marie Jensdatter (f. ca 1763). Deras 7-åriga dotter Maren Jensdatter i FT 1801 är den enda exakta åldersmatchen (f. 1794) i hela Horsens sogn för din anmoder Maren Anne Jensdatter (vigd 1821 i Horsens vid 27 års ålder, f. i Horsens enl. FT 1845).",
+      "notes": "Märkt som trolig tills dopnotisen för Maren Anne Jensdatter (ca 1794) i Horsens kyrkbok har lästs i original.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)"
+      ],
+      "events": [
+        {
+          "date": "1801",
+          "year": 1801,
+          "type": "Folkräkning",
+          "title": "Husman med jord i Horsens Bye (FT 1801)",
+          "placeId": "hals",
+          "place": "Horsens Bye, Ålborg amt",
+          "description": "Bosatt med hustrun Marie Jensdatter (f. ca 1763) och barnen Maren (7 år, f. ca 1794) och Jens (3 år)."
+        }
+      ]
+    },
+    {
+      "id": "marie-jensdatter-horsens",
+      "name": "Marie Jensdatter (Horsens Bye)",
+      "shortName": "Marie Jensdatter",
+      "initials": "MJ",
+      "gender": "F",
+      "birthYear": 1763,
+      "birthDate": "ca 1763",
+      "birthPlace": "Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-jensen-blok"
+      ],
+      "branch": "mf",
+      "isProbable": true,
+      "certainty": "probable",
+      "summary": "Generation 7 (trolig) på morfars danska sida! Född ca 1763, hustru till husmannen Jens Jensen Blok i Horsens Bye (FT 1801) och trolig mor till Maren (Anne) Jensdatter (f. ca 1794 i Horsens).",
+      "notes": "Märkt som trolig tills Horsens dopbok ca 1794 kontrollerats i original.",
+      "sources": [
+        "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)"
+      ],
+      "events": []
     }
   ],
   "places": [
@@ -13863,10 +14094,13 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-christensen-kettrup",
         "jens-christensen-kollerup",
         "maren-jeppesdatter-kettrup",
-        "kirsten-nielsdatter-kollerup"
+        "kirsten-nielsdatter-kollerup",
+        "jeppe-iversen-kettrup",
+        "inger-nielsdatter-kettrup"
       ],
       "artifactIds": [
-        "art-kollerup-kirke"
+        "art-kollerup-kirke",
+        "art-dk-ft1850-fjerritslev"
       ]
     },
     {
@@ -13903,7 +14137,9 @@ window.FAMILY_DATA_DEFAULT = {
         "hansine-hansdatter",
         "hans-hansen-dronninglund",
         "barbara-larsdatter-laeso",
-        "jeppe-larsen-nielsen"
+        "jeppe-larsen-nielsen",
+        "jens-jacobsen-bronderslev",
+        "zidsel-marianne-hansdatter"
       ],
       "artifactIds": [
         "art-hellevad-kirke"
@@ -13930,10 +14166,14 @@ window.FAMILY_DATA_DEFAULT = {
         "maren-jensdatter-horsens",
         "soren-jorgensen-kinderup",
         "anne-christensdatter-kinderup",
-        "karen-larsdatter-hals"
+        "karen-larsdatter-hals",
+        "jens-jensen-blok",
+        "marie-jensdatter-horsens"
       ],
       "artifactIds": [
-        "art-hals-kirke"
+        "art-hals-kirke",
+        "art-dk-ft1801-hals",
+        "art-dk-ft1787-kinderup"
       ]
     },
     {
@@ -18001,6 +18241,121 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "STORFURST VSEVOLOD I AV KIEV (RADZIWIŁŁ-KRÖNIKAN)\n\nSon till Jaroslav den vise & Ingegerd Olofsdotter; far till Vladimir Monomach.",
         "notes": "Public domain, Wikimedia Commons."
       }
+    },
+    {
+      "id": "art-dk-ft1801-hals",
+      "title": "Originalscan · Skogvaktaren Espen Pedersen i Hals (FT 1801)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalfolkräkning · Rigsarkivet Danmark",
+      "date": "1 februari 1801",
+      "year": 1801,
+      "imageUrl": "assets/images/dk-ft1801-hals-skovfoged.jpg",
+      "archiveRef": "Rigsarkivet Danmark, Folketælling 1801, Ålborg amt, Kær herred, Hals sogn, s. 78 · Syndre Skovhuus",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=26049#26049,2895460",
+      "summary": "Knivskarpt originalscan ur 1801 års danska folkräkning för Hals sogn (sida 78). Högst upp på sidan under bostadsnamnet 'Syndre Skovhuus' (Södra Skogshuset) står morfars anfar Espen Pedersen (42 år, 'Skovfoged'), hustrun Kiersten Jensdatter (41 år) och deras fem söner: Peder (16), Niels (12), Laurs (6), din anfar Anders Espensen (3) och lillbrodern Christen (1)!",
+      "peopleIds": [
+        "espen-pedersen-hals",
+        "kiersten-jensdatter-hals",
+        "anders-espensen-hals"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-ft1850-fjerritslev",
+        "art-hals-kirke"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Syndre Skovhuus · Espen Pedersen, Skovfoged (42)",
+          "x": 0.45,
+          "y": 0.42,
+          "zoom": 2.1,
+          "note": "Syndre Skovhuus: Espen Pedersen (Huusbonde, 42, Skovfoged), Kiersten Jensdatter (41) och de fem sönerna inkl. 3-årige Anders Espensen."
+        }
+      ],
+      "parsedText": {
+        "sv": "DANSKA FOLKRÄKNINGEN 1801 — HALS SOGN, KÆR HERRED, SIDA 78\n\nSyndre Skovhuus:\n• Espen Pedersen — Huusbonde — 42 år — Begge i 1te ægteskab — Skovfoged\n• Kiersten Jensdatter — hands Konne — 41 år\n• Deres Børn (ugifte): Peder Espensen (16), Niels Espensen (12), Laurs Espensen (6), Anders Espensen (3), Christen Espensen (1).\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bsid 26049, opslag 25 / bild 2895460).",
+        "notes": "Äkta danskt originalscan från 1801 (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-ft1850-fjerritslev",
+      "title": "Originalscan · Tre generationer Kjeldgaard i Fjerritslev (FT 1850)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalfolkräkning · Rigsarkivet Danmark",
+      "date": "1 februari 1850",
+      "year": 1850,
+      "imageUrl": "assets/images/dk-ft1850-fjerritslev-kjeldgaard.jpg",
+      "archiveRef": "Rigsarkivet Danmark, Folketælling 1850, Thisted amt, Kollerup sogn (Fjerritslev), s. 93 · Nr 114",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=114247#114247,17272529",
+      "summary": "Fantastiskt originaluppslag ur 1850 års danska folkräkning för Fjerritslev i Kollerup sogn (sida 93, gård nr 114) som fångar TRE hela generationer av morfar Alfreds raka fädernelinje på ett och samma papper! Längst ner står gårdmannen Niels Christian Larsen Kjeldgaard (37, f. Kettrup), hustrun Ane Jensdatter (37), 3-årige sonen Jeppe Larsen Nielsen (morfar Alfreds farfar!) — samt Anes båda gamla föräldrar på undantag: Jens Christensen (80) och Kirsten Nielsdatter (72)!",
+      "peopleIds": [
+        "niels-christian-larsen",
+        "ane-jensdatter-kollerup",
+        "jeppe-larsen-nielsen",
+        "jens-christensen-kollerup",
+        "kirsten-nielsdatter-kollerup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-ft1801-hals",
+        "art-kollerup-kirke"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 114 · Niels Christian Kjeldgaard & 3-årige Jeppe",
+          "x": 0.42,
+          "y": 0.85,
+          "zoom": 2.4,
+          "note": "Gård nr 114: Niels Christian Larsen Kjeldgaard (37, Kettrup), Ane Jensdatter (37), barnen Marie Kirstine (6), Jeppe Larsen Nielsen (3), Christiane (1) — plus svärföräldrarna Jens Christensen (80) & Kirsten Nielsdatter (72)!"
+        }
+      ],
+      "parsedText": {
+        "sv": "DANSKA FOLKRÄKNINGEN 1850 — FJERRITSLEV, KOLLERUP SOGN, SIDA 93\n\nNr 114 · En Gaard:\n• Niels Christian Larsen Kjeldgaard — 37 — gift — Kettrup Sogn — Gaardmand, Huusfader\n• Ane Jensdatter — 37 — gift — her i Sognet — hans Kone\n• Deres Børn: Marie Kirstine Nielsen (6), Jeppe Larsen Nielsen (3), Christiane Nielsen (1)\n• Aftægtsfolk: Jens Christensen (80, gift, Aftægtsmand) & Kirsten Nielsdatter (72, hans Kone)\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bsid 114247, opslag 14 / bild 17272529).",
+        "notes": "Äkta danskt originalscan från 1850 (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-ft1787-kinderup",
+      "title": "Originalscan · Søren Jørgensen & Anne Christensdatter i Kinderup (FT 1787)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalfolkräkning · Rigsarkivet Danmark",
+      "date": "1 juli 1787",
+      "year": 1787,
+      "imageUrl": "assets/images/dk-ft1787-kinderup-soren.jpg",
+      "archiveRef": "Rigsarkivet Danmark, Folketælling 1787, Ålborg amt, Kær herred, Horsens sogn (Kinderup), s. 74 · Fam. 5",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=591#591,52189",
+      "summary": "Originalscan från Danmarks allra första allmänna folkräkning år 1787! På sida 74 under byn Kinderup (Horsens sogn, familj nr 5) står din 1700-talsanfar Søren Jørgensen (40 år, 'Bonde og Gaardmand') och hans hustru Anne Christensdatter (26 år), båda i första äktenskapet — tre år innan deras son Jørgen Sørensen föddes.",
+      "peopleIds": [
+        "soren-jorgensen-kinderup",
+        "anne-christensdatter-kinderup"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-ft1801-hals",
+        "art-dk-ft1850-fjerritslev"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Fam. 5 · Søren Jørgensen (40) & Anne Christensdatter (26)",
+          "x": 0.42,
+          "y": 0.48,
+          "zoom": 2.3,
+          "note": "Kinderup, Fam. 5: Søren Jørgensen (Mand, 40, Bonde og Gaardmand) & Anne Christensdatter (hands Konne, 26), med tre tjänstefolk."
+        }
+      ],
+      "parsedText": {
+        "sv": "DANSKA FOLKRÄKNINGEN 1787 — KINDERUP BYE, HORSENS SOGN, SIDA 74\n\nFamilj nr 5:\n• Søren Jørgensen — Mand — 40 år — Begge i 1te Ægteskab — Bonde og Gaardmand\n• Anne Christensdatter — hands Konne — 26 år\n• Tjenestefolk: Jørgen Rasmussen (19), Peder Rasmussen (11), Karen Christensdatter (28)\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bsid 591, opslag 11 / bild 52189).",
+        "notes": "Äkta originalscan från Danmarks första folkräkning 1787 (Public domain)."
+      }
     }
   ],
   "stories": [
@@ -18454,6 +18809,25 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "anchor"
     },
     {
+      "id": "story-1801-hals",
+      "yearLabel": "1730–\n1850",
+      "year": 1801,
+      "title": "Skogvaktarhuset i Hals & gården Øster Kjeldgaard",
+      "text": "I Danmarks öppna folkräkningar (1787–1850) kliver morfar Alfreds nordjylländska 1700-talsrötter fram i klara originalscans! På gården Øster Kjeldgaard i Kettrup bodde redan 1787 gårdmannen Jeppe Iversen (f. ca 1730) och Inger Nielsdatter (f. ca 1740) — ursprunget till både släktnamnet Kjeldgaard och namnet Jeppe på morfars raka fädernelinje. Samtidigt bodde skogvaktaren Espen Pedersen (f. ca 1759) med hustrun Kiersten och fem söner i Syndre Skovhuus (Södra Skogshuset) i Hals — och på 1850 års folkräkningsblad från Fjerritslev syns tre hela generationer samlade på samma gård!",
+      "peopleIds": [
+        "jeppe-iversen-kettrup",
+        "maren-jeppesdatter-kettrup",
+        "niels-christian-larsen",
+        "jeppe-larsen-nielsen",
+        "espen-pedersen-hals",
+        "anders-espensen-hals"
+      ],
+      "placeId": "hals",
+      "branch": "mf",
+      "artifactId": "art-dk-ft1801-hals",
+      "icon": "document"
+    },
+    {
       "id": "story-1839",
       "yearLabel": "1687–1839",
       "year": 1839,
@@ -18785,7 +19159,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 bland syskonen Julie Margrethe, Ingemand, Jenny, Inger, Poul Hermand samt ett yngre syskon. Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
         },
         {
-          "text": "Genom danska Rigsarkivets folkräkningar 1787–1901 har även flera av morfars fastlandsrötter på Nordjylland nu klivit rakt ut ur arkiven med tydliga människoöden. På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1781) — troligen namngivaren bakom sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]]! När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog paret över hennes föräldrars — [[jens-christensen-kollerup|Jens Christensens]] och [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]] — gård, där svärföräldrarna bodde kvar på undantag. Samtidigt visar folkräkningarna 1801–1850 i Hals hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus med fem söner, hur hans svärdotter [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till den jordlösa huskvinnan [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn redan före 1834 och slet med handarbete för att behålla sitt hus i Hals — samt hur smeden [[jens-christian-sorensen|Jens Christian Sørensen]] i Kjæret i Lild gifte sig med den morlösa gårdmansdottern [[elisabeth-madsdatter|Elisabeth Madsdatter]] från Tømmerby!"
+          "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
