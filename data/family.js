@@ -1484,7 +1484,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Född på Sønderhede i Ørum sogn (Dronninglund herred, Hjørring amt på Nordjylland) som ett av sju syskon till husmannen Martin Andersen Nielsen och Sine Jørgensen. Döpt i Ørum Kirke den 7 maj 1933. Flyttade till Sverige, bosatte sig med hustrun Eira Viola i Surte och blev svensk medborgare den 13 maj 1976.",
-      "notes": "Syskon (enligt Folketælling 1940 i Ørum Sønderhede, matr. nr 19 c, samt familjeuppgifter): Julie Margrethe (f. 1924), Ingemand (f. 1927), Jenny (f. 1930), Alfred (1933), Inger (f. 1934), Poul Hermand (f. 1937) samt ett yngre syskon (f. efter nov 1940; namn dolt av integritetsskäl). Fem barn med Eira Viola (födda 1959–1972; namn och datum dolda av integritetsskäl).",
+      "notes": "Född som ett av sju syskon i Folketælling 1940 på Ørum Sønderhede (matr. nr 19 c); syskonens namn och exakta födelsedatum (1924–efter 1940) är dolda av integritetsskäl eftersom flera kan vara i livet. Fem barn med Eira Viola (födda 1959–1972; namn och datum dolda av integritetsskäl).",
       "sources": [
         "Ørum Sogn Kontraministerialbog 1933–1953 (Rigsarkivet bsid=173910, opslag 2, nr 1)",
         "Folketælling 1940 Ørum Sogn (Rigsarkivet bsid=226817, opslag 5–6, skema 501)",
@@ -1782,7 +1782,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Småbrukare i den svenskspråkiga skärgårdsbygden Västanfjärd på Kimitoön i Åboland. Gifte sig den 22 maj 1920 med Väini Juliana Holmström och fick hela 16 barn, inklusive två tvillingpar.",
-      "notes": "Alla 16 barn (enligt 1936 års ämbetsbetyg + handskriven komplettering): Greta Maria (1921, †), tvillingarna Gertrud Elise (1923–2017, gift Leppänen, utvandrade till Toronto i Kanada) & Gunnel Elvira (27/8 1923), Gunnar Erland (1926–1976), Gunvor Elisabeth (6/4 1927–9/6 1995, gravsatt på Oskarströms kyrkogård i Halland — korset i marginalen var alltså en senare bortgångsmarkering, inte spädbarnsdöd!), Gretel Linnea (1928), Allan Erik (1929), Karl Gustav (1930), Göta Ingeborg (1931), Svea Marita (1933), Östen Edvard (1935), Eira Viola (1936–2026), syskon (f. 1938, namn dolt), tvillingarna Henry Viking (1939, †) & tvillingbror (f. 1939, namn dolt), samt yngsta syskonet (f. 1941, namn dolt av integritetsskäl). (På MyHeritage/Geni förekommer även 'Gösta Edvin' och 'Gerda Elisabeth', sannolikt dubbletter/felstavningar.)\n\nGustaf Edvins 7 syskon: Anna Lovisa, Henrik Julius (19/1 1888–11/11 1918, emigrerade till Kanada och dog i spanska sjukan i Hedley, BC), Emil Alexander, Edvard Magnus, Axel Walfrid (1899–1969), Sven Samuel och Otto Bernhard.",
+      "notes": "Alla 16 barn (enligt 1936 års ämbetsbetyg + handskriven komplettering; endast bekräftat avlidna namnges av integritetsskäl): Greta Maria (1921, †), tvillingarna Gertrud Elise (1923–2017, gift Leppänen, utvandrade till Toronto i Kanada) & tvillingsyster (f. 1923), Gunnar Erland (1926–1976), Gunvor Elisabeth (1927–1995, gravsatt på Oskarströms kyrkogård i Halland), sex syskon födda 1928–1935 (namn dolda), Eira Viola (1936–2026), syskon (f. 1938), tvillingarna Henry Viking (1939, †) & tvillingbror (f. 1939), samt yngsta syskonet (f. 1941).\n\nGustaf Edvins 7 syskon: Anna Lovisa, Henrik Julius (19/1 1888–11/11 1918, emigrerade till Kanada och dog i spanska sjukan i Hedley, BC), Emil Alexander, Edvard Magnus, Axel Walfrid (1899–1969), Sven Samuel och Otto Bernhard.",
       "sources": [
         "Ämbetsbetyg Pastorsämbetet i Västanfjärd 29 jan 1936 (kh Bertel Glade)",
         "Västanfjärds rippikirja 1902–1911"
@@ -4648,11 +4648,11 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Gunderslevholm, Själland, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
+      "fatherId": "johannes-mogensen-grubbe",
       "motherId": null,
       "spouses": [],
       "branch": "fm",
-      "summary": "Själländsk uradelsman av ätten Grubbe på sätesgården Gunderslevholm under 1300-talet. Far till Cecilie Jensdatter Grubbe (som i äldre litteratur ibland kopplades till en obevisad Eberstein-hypotes, vilken av källkritiska skäl numera är avförd ur trädet).",
+      "summary": "Själländsk uradelsman av ätten Grubbe på sätesgården Gunderslevholm under 1300-talet. Son till landsdomaren Johannes Mogensen Grubbe (d. 1345) och far till Cecilie Jensdatter Grubbe.",
       "notes": "",
       "sources": [
         "Danmarks Adels Aarbog 1895 (Grubbe)"
@@ -4752,7 +4752,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Sveriges förste kristne kung (regerade ca 995–1022) och den som lät prägla Sveriges allra första mynt i Sigtuna med texten \"OLFA REX\". Son till Erik Segersäll och far till prinsessan Ingegerd Olofsdotter. Anfader (ca 90 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr → Valdemar I → Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise & Ingegerd Olofsdotter!",
-      "notes": "Anfader (ca 90 %, egen bedömning) via huvudvägen genom Valdemar II Sejr och Ingeborg av Kiev (helt utan det obevisade Everstein-spåret). Bygger i de medeltida leden på uppslagsverk (ej lästa i original).",
+      "notes": "Anfader (ca 90 %, egen bedömning) via huvudvägen genom Valdemar II Sejr och Ingeborg av Kiev. Bygger i de medeltida leden på uppslagsverk (ej lästa i original).",
       "sources": [
         "Adam av Bremen",
         "Sigtunas silvermynt (ca 995)",
@@ -4924,7 +4924,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — anfader (ca 90–95 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk och drottning Richeza av Polen!",
-      "notes": "Anfader (ca 90–95 %, egen bedömning) via huvudvägen Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II (helt oberoende av det obevisade Everstein-spåret).",
+      "notes": "Anfader (ca 90–95 %, egen bedömning) via huvudvägen Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II.",
       "sources": [
         "Piast-dynastins kungalängd",
         "Hans Dobbertin 1957 (sekundärreferens – ej kontrollerad i original)",
@@ -4962,7 +4962,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Den förste historiskt kände härskaren över Polen (hertig ca 960–992) som lät döpa sig år 966 och lade grunden till den polska staten. Far till kung Bolesław I den tappre.",
-      "notes": "Generation 34 — anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I (helt utan Everstein).",
+      "notes": "Generation 34 — anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I.",
       "sources": [
         "Piast-dynastins kungalängd"
       ],
@@ -8357,7 +8357,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Danmarks berömde kung (1157–1182), som avslutade inbördeskrigen och inledde \"Valdemarstiden\" — Danmarks medeltida storhetstid tillsammans med ärkebiskop Absalon. Född bara en vecka efter mordet på sin far Knud Lavard! Far till Sofia Valdemarsdotter.",
-      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr (helt oberoende av det obevisade Everstein-spåret).",
+      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
       "sources": [
         "Saxo Grammaticus: Gesta Danorum",
         "Dansk Biografisk Leksikon"
@@ -8530,7 +8530,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Vikingakungen som enade Danmark, lät kristna danskarna och reste den berömda stora Jellingstenen ca 965 (\"Danmarks dopattest\"). Tusen år senare fick den trådlösa tekniken Bluetooth både sitt namn och sin logotyp (runorna ᚼ och ᛒ) efter honom!",
-      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr (helt oberoende av det obevisade Everstein-spåret).",
+      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
       "sources": [
         "Stora Jellingstenen (ca 965)",
         "Adam av Bremen",
@@ -8571,7 +8571,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Danmarks äldste historiskt säkrade kung (regerade från Jelling på 930–950-talet) och stamfar till Nordens äldsta kungahus! Reste lilla Jellingstenen över sin hustru drottning Thyra (\"Danmarks bot\") — det äldsta belägget för namnet Danmark inom landets egna gränser.",
-      "notes": "Generation 34 från utgångspersonen — anfader (ca 97 %, egen bedömning) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present (helt oberoende av Everstein-spåret).",
+      "notes": "Generation 34 från utgångspersonen — anfader (ca 97 %, egen bedömning) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
       "sources": [
         "Lilla & stora Jellingstenen (950–965)",
         "Adam av Bremen"
@@ -8612,8 +8612,8 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "fm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Rom på juldagen år 800 (\"Europas fader\"). Nu knuten till ditt träd via en mycket trolig väg genom Bolesław III, Böhmen, Schweinfurt och grevarna av Vermandois (40 generationer — helt utan den obevisade Everstein-linjen)!",
-      "notes": "Mycket trolig (fem möjliga medeltida vägar — ingen enskild är helt bevisad; det gamla obevisade Everstein-spåret har avförts ur trädet). Huvudvägen inlagd led för led: Bolesław III → Judit av Böhmen → Vratislav II → Judit av Schweinfurt → Gerberga → Heribert i Kinziggau (omstridd) → N.N. av Vermandois (Flodoard 946) → Heribert I av Vermandois → Pippin → Bernhard av Italien → Pippin av Italien → Karl den store. Fyra andra möjliga vägar (ej inlagda led för led): a) Irmintrud (Heriberts hustru) → Gerberga → Ermentrud (kanske dotter till Karl den enfaldige); b) Kejsarinnan Adelheid → Bertha av Schwaben → Regelinda (uppges härstamma från Ludvig den fromme); c) Richeza av Polen → Salomea av Berg → Adelheid av Mochental → Liutgard → Richwara av Zähringen; d) Henrik Fågelfängaren → Hathui → kanske Ingeltrude av Friuli (svagast, tiden tveksam).",
+      "summary": "Frankerrikets kung och västerlandets förste kejsare, krönt av påven Leo III i Rom på juldagen år 800 (\"Europas fader\"). Nu knuten till ditt träd via en trolig väg genom Bolesław III, Böhmen, Schweinfurt och grevarna av Vermandois (40 generationer)!",
+      "notes": "Trolig linje (fem möjliga medeltida vägar finns, men två mellanled kring Gerberga av Gleiberg och Heribert av Kinziggau är omstridda bland historiker). Huvudvägen inlagd led för led via Bolesław III → Judit av Böhmen → Vratislav II → Judit av Schweinfurt → Gerberga → Heribert av Kinziggau → N.N. av Vermandois (Flodoards annaler 946) → Heribert I → Pippin → Bernhard av Italien → Pippin av Italien → Karl den store. Källor: Wikipedia, Medieval Lands (FMG) & Stewart Baldwin (Henry Project).",
       "sources": [
         "Einhard: Vita Karoli Magni",
         "Medieval Lands (Franconia): https://fmg.ac/Projects/MedLands/FRANCONIA.htm",
@@ -10269,7 +10269,7 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": null,
       "motherId": null,
       "occupation": "Riddare till Vollerup",
-      "summary": "Generation 18 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr (utan att behöva passera Eberstein).",
+      "summary": "Generation 18 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr.",
       "notes": "Bekräftad via brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152) och Danmarks Adels Aarbog 1909, s. 368–371 (samt DAA 1893, 1916 & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6).",
       "sources": [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152)",
@@ -10508,7 +10508,7 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": "valdemar-i-danmark",
       "motherId": "sofia-av-minsk",
       "occupation": "Kung av Danmark (1202–1241)",
-      "summary": "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle utan att behöva gå via den osäkrare Eberstein-länken!",
+      "summary": "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle!",
       "notes": "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till ca 97 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
       "sources": [
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
@@ -10569,7 +10569,7 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": null,
       "motherId": "richeza-av-polen-drottning",
       "occupation": "Drottning av Danmark",
-      "summary": "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en väl underbyggd väg (anfader, ca 90–95 %) till Polens kungahus (Mieszko I & Bolesław I) helt utan Eberstein!",
+      "summary": "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en väl underbyggd väg (anfader, ca 90–95 %) till Polens kungahus (Mieszko I & Bolesław I)!",
       "notes": "Anfader (ca 90–95 %, egen bedömning) via Present → Bille → Skarsholm → Valdemar Sejr. Källa: Wikipedia (bör på sikt kontrolleras mot Dansk Biografisk Leksikon).",
       "sources": [
         "Wikipedia / Dansk Biografisk Leksikon (drottning Sofia av Minsk)",
@@ -10595,7 +10595,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Drottning av Sverige (g.m. Magnus Nilsson & Sverker d.ä.)",
       "summary": "Generation 28 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk.",
-      "notes": "Anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I utan Eberstein. Källa: Wikipedia / SBL.",
+      "notes": "Anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I. Källa: Wikipedia / SBL.",
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (drottning Rikissa av Polen)",
         "Anfader (ca 90–95 %, egen bedömning) via Sofia av Minsk & Valdemar Sejr"
@@ -11879,7 +11879,7 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": "vratislav-ii-bohmen",
       "motherId": null,
       "occupation": "Böhmisk prinsessa & hertiginna av Polen",
-      "summary": "Generation 30 — dotter till Böhmens förste kung Vratislav II, gift med Polens hertig Władysław I Herman och mor till Bolesław III! Öppnar den nya, starkare vägen till Karl den store utan Everstein.",
+      "summary": "Generation 30 — dotter till Böhmens förste kung Vratislav II, gift med Polens hertig Władysław I Herman och mor till Bolesław III! Öppnar den troliga medeltida linjen till Karl den store via Böhmen och Vermandois.",
       "notes": "Väl belagd i polsk och böhmisk medeltidshistoria.",
       "sources": [
         "Wikipedia (Judith of Bohemia)"
@@ -13026,7 +13026,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "isProbable": true,
-      "certainty": "hypothetical",
+      "certainty": "secondary",
       "summary": "Generation 7 på mormors sida (trolig sekundärkälla via Geni)! Gift med Margareta Mariasdotter Pusulin (1808–1857) och far till bl.a. Henrik Johan Henriksson (1838–1887).",
       "notes": "Källkritik: På vissa Geni-profiler kallas han 'Henrik Henriksson Storm' och på andra 'Karl Henrik Henriksson' — tillnamnet Storm bör kontrolleras direkt i Pusula kyrkbok innan det antas som säkert.",
       "sources": [
@@ -13434,6 +13434,54 @@ window.FAMILY_DATA_DEFAULT = {
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)"
       ],
       "events": []
+    },
+    {
+      "id": "johannes-mogensen-grubbe",
+      "name": "Johannes Mogensen Grubbe (till Gunderslevholm)",
+      "shortName": "Johannes Grubbe",
+      "initials": "JG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "nämnd 1327–1345",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1345,
+      "deathDate": "1345",
+      "deathPlace": "Gunderslevholm, Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "photoUrl": "assets/images/grubbe-vapen.jpg",
+      "photoFit": "contain",
+      "summary": "Generation 23 — själländsk storman och landsdomare på Själland (belagd 1327 och 1333) av uradelsätten Grubbe! Han köpte huvudgården Gunderslevholm (Gunderslevmagle) år 1333 och lät omkring 1335 uppföra en befäst borg på voldstedet vid Susåen. Under inbördesstriderna 1345 mot kung Valdemar Atterdag stormades och raserades Gunderslevholm till grunden — och Johannes Mogensen Grubbe avled kort därefter (på tredjedagen efter striderna). Far till bl.a. Jens Johannesen Grubbe (samt rikshovmästaren Bent Byg Grubbe och biskop Mogens Grubbe).",
+      "notes": "Gift med Benedicte (d. före 1340). Väl belagd i Danmarks Adels Aarbog 1895 och Trap Danmark (Gunderslev Sogn).",
+      "sources": [
+        "Danmarks Adels Aarbog 1895, s. 154–155 (Grubbe)",
+        "Trap Danmark (5. udg.), Gunderslev Sogn: https://trap5.lex.dk/sogn/gunderslev-sogn-oester-flakkebjerg-herred/"
+      ],
+      "artifacts": [
+        "art-grubbe-vapen"
+      ],
+      "events": [
+        {
+          "date": "1333",
+          "year": 1333,
+          "type": "Egendom",
+          "title": "Landsdomare på Själland & köpet av Gunderslevholm",
+          "placeId": "snedinge",
+          "place": "Gunderslevholm, Själland",
+          "description": "Landsdomare på Själland (1327, 1333); förvärvade Gunderslevholm 1333 och byggde en befäst borg vid Susåen ca 1335."
+        },
+        {
+          "date": "1345",
+          "year": 1345,
+          "type": "Krig",
+          "title": "Gunderslevholm stormas & Johannes Grubbe dör",
+          "placeId": "snedinge",
+          "place": "Gunderslevholm, Själland",
+          "description": "Under oroligheterna 1345 stormades och raserades den nya borgen på Gunderslevholm; Johannes avled på tredjedagen efter kampen."
+        }
+      ]
     }
   ],
   "places": [
@@ -14242,7 +14290,8 @@ window.FAMILY_DATA_DEFAULT = {
       "yearSpan": "1511",
       "description": "Här styrde Karen Nielsdatter Grubbe som en av Danmarks få kvinnliga länsherrar (bispelensman 1511).",
       "peopleIds": [
-        "karen-nielsdatter-grubbe"
+        "karen-nielsdatter-grubbe",
+        "johannes-mogensen-grubbe"
       ],
       "artifactIds": [
         "art-grubbe-vapen"
@@ -14975,7 +15024,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Jan Matejko · Poczet królów i książąt polskich",
       "credit": "Jan Matejko (1890), Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boleslaus_I.jpg",
-      "summary": "Polens allra förste krönte kung — Bolesław I Chrobry (967–1025), krönt påsken 1025! Avbildad av Jan Matejko med S:t Mauritius lans. Anfader (ca 90–95 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk, drottning Richeza av Polen och Bolesław III (helt oberoende av Everstein-spåret).",
+      "summary": "Polens allra förste krönte kung — Bolesław I Chrobry (967–1025), krönt påsken 1025! Avbildad av Jan Matejko med S:t Mauritius lans. Anfader (ca 90–95 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk, drottning Richeza av Polen och Bolesław III.",
       "peopleIds": [
         "boleslaw-i-polen",
         "mieszko-i-polen"
@@ -14989,7 +15038,7 @@ window.FAMILY_DATA_DEFAULT = {
           "x": 0.52,
           "y": 0.22,
           "zoom": 2.2,
-          "note": "Krönt till Polens förste kung år 1025 — 33 generationer före utgångspersonen via den hypotetiska Everstein/Piast-linjen."
+          "note": "Krönt till Polens förste kung år 1025 — 33 generationer före utgångspersonen via Valdemar II Sejr, drottning Sofia av Minsk och drottning Richeza av Polen."
         },
         {
           "id": "h2",
@@ -15001,7 +15050,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "BOLESŁAW I DEN TAPPRE (967–1025) — POLENS FÖRSTE KUNG (ANFADER, CA 90–95 %)\n\nHuvudvägen från Valdemar II Sejr (helt utan Everstein):\nValdemar II Sejr (Gen 26) → Sofia av Minsk (27) → Richeza av Polen, drottning av Sverige (28) → Bolesław III (29) → Władysław I Herman (30) → Kasimir I (31) → Mieszko II (32) → Kung Bolesław I den tappre (Gen 33) → Hertig Mieszko I (Gen 34).",
+        "sv": "BOLESŁAW I DEN TAPPRE (967–1025) — POLENS FÖRSTE KUNG (ANFADER, CA 90–95 %)\n\nHuvudvägen från Valdemar II Sejr:\nValdemar II Sejr (Gen 26) → Sofia av Minsk (27) → Richeza av Polen, drottning av Sverige (28) → Bolesław III (29) → Władysław I Herman (30) → Kasimir I (31) → Mieszko II (32) → Kung Bolesław I den tappre (Gen 33) → Hertig Mieszko I (Gen 34).",
         "notes": "Till skillnad från den gamla pärmens Birger Jarl-myt bygger detta spår på verklig europeisk adelsforskning."
       }
     },
@@ -15047,7 +15096,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "JELLINGSTENARNA (CA 955–965) — ANFÄDER (CA 97 %, EGEN BEDÖMNING)\n\nHuvudvägen från Valdemar II Sejr (Gen 26) bakåt:\nValdemar II Sejr (Gen 26) → Kung Valdemar I den store (Gen 27) → Knud Lavard (Gen 28) → Erik Ejegod (Gen 29) → Sven Estridsen (Gen 30) → Estrid Svensdotter (Gen 31) → Sven Tveskägg (Gen 32) → Harald Blåtand (Gen 33) → Gorm den gamle (Gen 34).\n\nKällnotis: Huvudvägen går via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr (ca 97 %, helt oberoende av Everstein-spåret).",
+        "sv": "JELLINGSTENARNA (CA 955–965) — ANFÄDER (CA 97 %, EGEN BEDÖMNING)\n\nHuvudvägen från Valdemar II Sejr (Gen 26) bakåt:\nValdemar II Sejr (Gen 26) → Kung Valdemar I den store (Gen 27) → Knud Lavard (Gen 28) → Erik Ejegod (Gen 29) → Sven Estridsen (Gen 30) → Estrid Svensdotter (Gen 31) → Sven Tveskägg (Gen 32) → Harald Blåtand (Gen 33) → Gorm den gamle (Gen 34).\n\nKällnotis: Huvudvägen går via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr (ca 97 %).",
         "notes": "Foto av båda Jellingstenarna i sina skyddande glasmontrar, Public domain."
       }
     },
@@ -15062,7 +15111,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Germanisches Nationalmuseum, Nürnberg · Kröningsregalierna",
       "credit": "Albrecht Dürer (1512) · Wikimedia Commons, CC BY-SA 3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duerer_Karl_der_Grosse.jpg",
-      "summary": "Albrecht Dürers berömda oljeporträtt från 1512 av kejsar Karl den store (747/748–814) i tysk-romersk kejsarkrona med riksäpplet och rikssvärdet. Generation 40 via den nya troliga huvudvägen (Bolesław III → Böhmen → Schweinfurt → Kinziggau → Vermandois, utan Everstein). Observera: Albrecht Dürers målning från 1512 är en senare fantasibild, ej samtida porträtt.",
+      "summary": "Albrecht Dürers berömda oljeporträtt från 1512 av kejsar Karl den store (747/748–814) i tysk-romersk kejsarkrona med riksäpplet och rikssvärdet. Generation 40 via den nya troliga huvudvägen (Bolesław III → Böhmen → Schweinfurt → Kinziggau → Vermandois). Observera: Albrecht Dürers målning från 1512 är en senare fantasibild, ej samtida porträtt.",
       "peopleIds": [
         "karl-den-store"
       ],
@@ -15089,7 +15138,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "KARL DEN STORE (747/748–814) — TROLIG HUVUDVÄG UTAN EVERSTEIN (GEN 40)\n\nHuvudvägen (märkt Trolig eftersom två mellanled kring Kinziggau/Vermandois är omstridda i forskningen):\nBolesław III (Gen 29) → Judit av Böhmen (30) → Vratislav II (31) → Judit av Schweinfurt (32) → Gerberga (33) → Heribert i Kinziggau (34, omstridd) → N.N. av Vermandois (35, Flodoard 946) → Heribert I av Vermandois (36) → Pippin (37) → Bernhard av Italien (38) → Pippin av Italien (39) → Kejsar Karl den store (Gen 40).",
+        "sv": "KARL DEN STORE (747/748–814) — TROLIG HUVUDVÄG (GEN 40)\n\nHuvudvägen (märkt Trolig eftersom två mellanled kring Kinziggau/Vermandois är omstridda i forskningen):\nBolesław III (Gen 29) → Judit av Böhmen (30) → Vratislav II (31) → Judit av Schweinfurt (32) → Gerberga (33) → Heribert i Kinziggau (34, omstridd) → N.N. av Vermandois (35, Flodoard 946) → Heribert I av Vermandois (36) → Pippin (37) → Bernhard av Italien (38) → Pippin av Italien (39) → Kejsar Karl den store (Gen 40).",
         "notes": "Albrecht Dürer målade porträttet för staden Nürnberg 1512."
       }
     },
@@ -15740,7 +15789,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "ØRUM KIRKE, DRONNINGLUND HERRED (NORDJYLLAND)\n\n• 1 maj 1923: Martin Andersen Nielsen (f. 1899 i Fjerritslev) och Sine Jørgensen (f. 1899 i Allerup) vigs i Ørum Kirke.\n• 6 januari 1933: Morfar Alfred Nielsen föds på Sønderhede i Ørum sogn och döps i Ørum Kirke 7 maj 1933.\n• 5 november 1940: Folketælling 1940 visar hushållet på Ørum Sønderhede (matr. nr 19 c) med barnen Julie Margrethe, Ingemand, Jenny, Alfred, Inger och Poul Hermand.",
+        "sv": "ØRUM KIRKE, DRONNINGLUND HERRED (NORDJYLLAND)\n\n• 1 maj 1923: Martin Andersen Nielsen (f. 1899 i Fjerritslev) och Sine Jørgensen (f. 1899 i Allerup) vigs i Ørum Kirke.\n• 6 januari 1933: Morfar Alfred Nielsen föds på Sønderhede i Ørum sogn och döps i Ørum Kirke 7 maj 1933.\n• 5 november 1940: Folketælling 1940 visar hushållet på Ørum Sønderhede (matr. nr 19 c) med sonen Alfred och hans fem äldre/yngre syskon (syskonens namn maskerade av integritetsskäl).",
         "notes": "Verifierat direkt i Rigsarkivet Arkivalieronline (bsid=173909, 173910 & 226817)."
       }
     },
@@ -16019,7 +16068,7 @@ window.FAMILY_DATA_DEFAULT = {
           "x": 0.45,
           "y": 0.44,
           "zoom": 2.5,
-          "note": "Gertrud Elise och Gunnel Elvira, f. 27/8 1923. En av dem emigrerade till Toronto."
+          "note": "Gertrud Elise (1923–2017, utvandrade till Toronto) och hennes tvillingsyster, f. 1923."
         },
         {
           "id": "h3",
@@ -16031,8 +16080,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "PASTORSÄMBETET I VÄSTANFJÄRD (BORGÅ STIFT) — 29 JANUARI 1936\n\nSmåbrukaren Gustaf Edvin Henriksson (f. 11/9 1896) & hustrun Väini Juliana f. Holmström (f. 5/9 1900). Vigda 22 maj 1920.\n\nBarnlista (inkl. handskriven komplettering på baksidan):\n1. Greta Maria (20/9 1921, †)  •  2–3. Gertrud Elise & Gunnel Elvira (27/8 1923, tvillingar)\n4. Gunnar Erland (9/1 1926 – 6/4 1976)  •  5. Gunvor Elisabeth (6/4 1927, †)\n6. Gretel Linnea (19/6 1928)  •  7. Allan Erik (30/8 1929)  •  8. Karl Gustav (15/9 1930)\n9. Göta Ingeborg (17/12 1931)  •  10. Svea Marita (10/8 1933)  •  11. Östen Edvard (3/7 1935)\n12. Eira Viola (29/12 1936)  •  13. Syskon (f. 1938)\n14–15. Henry Viking (†) & tvillingbror (f. 1939)  •  16. Yngsta syskonet (f. 1941, namn dolt)",
-        "notes": "Kors i marginalen markerar de barn som avlidit. Namn och exakta datum på eventuellt levande yngre syskon (f. 1938–1941) är maskerade av integritetsskäl."
+        "sv": "PASTORSÄMBETET I VÄSTANFJÄRD (BORGÅ STIFT) — 29 JANUARI 1936\n\nSmåbrukaren Gustaf Edvin Henriksson (f. 11/9 1896) & hustrun Väini Juliana f. Holmström (f. 5/9 1900). Vigda 22 maj 1920.\n\nBarnlista (endast bekräftat avlidna syskon namnges av integritetsskäl):\n1. Greta Maria (1921, †)  •  2–3. Gertrud Elise (1923–2017) & tvillingsyster (f. 1923, namn dolt)\n4. Gunnar Erland (1926–1976)  •  5. Gunvor Elisabeth (1927–1995)\n6–11. Sex syskon födda 1928–1935 (namn och exakta datum dolda av integritetsskäl)\n12. Eira Viola (1936–2026)  •  13. Syskon (f. 1938, namn dolt)\n14–15. Henry Viking (†) & tvillingbror (f. 1939, namn dolt)  •  16. Yngsta syskonet (f. 1941, namn dolt)",
+        "notes": "Kors i marginalen markerar barn som avlidit. Namn och exakta födelsedatum på syskon utan bekräftat dödsår är maskerade av integritetsskäl."
       }
     },
     {
@@ -18366,7 +18415,7 @@ window.FAMILY_DATA_DEFAULT = {
       "certainty": "probable",
       "certaintyLabel": "Trolig huvudväg · Gen 40",
       "title": "Kejsar Karl den store kröns i Rom",
-      "text": "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. Nu finns en mycket trolig väg dit utan Everstein: via Bolesław III, Judit av Böhmen, Judit av Schweinfurt, Gerberga, greve Heribert och grevarna av Vermandois (plus fyra alternativa sidovägar — även om ingen enskild väg är helt oomtvistad).",
+      "text": "På juldagen år 800 kröns Karl den store till västerlandets förste kejsare i Rom. En trolig medeltida väg dit löper via Bolesław III, Judit av Böhmen, Judit av Schweinfurt, Gerberga, greve Heribert och grevarna av Vermandois (plus fyra alternativa sidovägar — även om ingen enskild väg är helt oomtvistad).",
       "peopleIds": [
         "karl-den-store",
         "pippin-av-italien",
@@ -18502,7 +18551,7 @@ window.FAMILY_DATA_DEFAULT = {
       "certainty": "strong",
       "certaintyLabel": "Anfader · ca 90–95 %",
       "title": "Polens förste krönte kung",
-      "text": "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper en väl underbyggd linje (anfader, ca 90–95 %) direkt in i Valdemar II Sejrs danska kungahus — helt oberoende av den hypotetiska Everstein-vägen!",
+      "text": "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper en väl underbyggd linje (anfader, ca 90–95 %) direkt in i Valdemar II Sejrs danska kungahus!",
       "peopleIds": [
         "boleslaw-i-polen",
         "boleslaw-iii-polen",
@@ -18954,14 +19003,11 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "artifactId": "art-krumme-1362",
-      "artifactCaption": "Ätten Krummes snidade begravningsvapen i Gladhammars kyrka — din äldsta väl belagda svenska adelslinje (1362–1414).",
-      "chapterNumber": "Kapitel 1"
+      "artifactCaption": "Ätten Krummes snidade begravningsvapen i Gladhammars kyrka — din äldsta väl belagda svenska adelslinje (1362–1414)."
     },
     {
       "id": "ch-1b",
       "branch": "fm",
-      "chapterNumber": "Kapitel 2",
-      "era": "950–1550",
       "title": "Valdemar Sejr, Skjalm Hvide & vikingakungarna i Jelling",
       "artifactId": "art-valdemar-sofia-1157",
       "artifactCaption": "Samtida silverbrakteat från 1157 (Nationalmuseet) präglad vid Valdemar I den stores och drottning Sofia av Minsks bröllop — två av dina direkta anor i generation 27.",
@@ -18978,13 +19024,12 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "text": "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra stor dansk medeltidslinje (~90 %): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (som stupade den 31 januari 1208 i slaget vid Lena i Västergötland!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon tillhörde en sidogren)."
         }
-      ]
+      ],
+      "eyebrow": "Kapitel 2 · 950–1550"
     },
     {
       "id": "ch-1c",
       "branch": "fm",
-      "chapterNumber": "Kapitel 3",
-      "era": "800–1157",
       "title": "Hastings 1066, Kiev, Polen & kejsarhovets Bysans",
       "artifactId": "art-otto-ii-theophanu",
       "artifactCaption": "Samtida bysantinsk elfenbensrelief (982–983, Musée de Cluny): Kristus kröner dina förfäder kejsar Otto II och kejsarinnan Theophanu av Bysans.",
@@ -18999,14 +19044,15 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Via Valdemar den stores hustru [[sofia-av-minsk|Sofia av Minsk]] och hennes mor [[richeza-av-polen-drottning|drottning Richeza av Polen]] (som också varit drottning av Sverige) öppnar sig tre stora centraleuropeiska dynastier: 1) Polens första kungaätt Piast via [[boleslaw-iii-polen|Bolesław III]], [[wladyslaw-i-herman|Władysław I Herman]], [[kasimir-i-polen|Kasimir I]], [[mieszko-ii-polen|Mieszko II]] och [[boleslaw-i-polen|Bolesław I den tappre]] (Polens förste krönte kung 1025) till [[mieszko-i-polen|Mieszko I]]; 2) Böhmen via [[dobrawa-av-bohmen|Dobrawa]] (Polens kristnande 966), [[boleslav-i-bohmen|Boleslav I]] och [[vratislav-i-bohmen|Vratislav I]] till [[borivoj-i-bohmen|Bořivoj I]] och Tjeckiens skyddshelgon [[heliga-ludmila|Heliga Ludmila]] (d. 921); samt 3) Det tysk-romerska kejsarhuset och Bysans via [[richeza-av-lothringen|Richeza av Lothringen]] → [[matilda-av-tyskland|Matilda]] → [[kejsar-otto-ii|kejsar Otto II]] & [[theophanu-av-bysans|kejsarinnan Theophanu av Bysans]] (bevarat purpurfärgat vigselbrev från Rom 972!) → [[kejsar-otto-i|kejsar Otto I den store]] & [[adelheid-av-burgund|Adelheid av Burgund]] → [[henrik-fagelfangaren|kung Henrik I Fågelfängaren]] & [[heliga-matilda|Heliga Matilda]]."
         },
         {
-          "text": "Slutligen leder en helt ny, mycket trolig linje från [[boleslaw-iii-polen|Bolesław III]] via [[judit-av-bohmen|Judit av Böhmen]] → [[vratislav-ii-bohmen|Vratislav II]] → [[judit-av-schweinfurt|Judit av Schweinfurt]] → [[gerberga-av-gleiberg|Gerberga]] → [[heribert-av-kinziggau|greve Heribert i Kinziggau]] → [[nn-av-vermandois|N.N. av Vermandois]] (Flodoards annaler 946) → [[heribert-i-vermandois|Heribert I av Vermandois]] → [[pippin-av-vermandois|Pippin]] → [[bernhard-av-italien|Bernhard av Italien]] → [[pippin-av-italien|Pippin av Italien]] hela vägen upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, gen 40). Eftersom de två mellanleden kring Gerberga och Heribert är omstridda bland historiker märks Gen 34–40 strängt som troliga (den äldre, obevisade Everstein-hypotesen har helt rensats bort ur trädet)."
+          "text": "Slutligen leder en trolig linje från [[boleslaw-iii-polen|Bolesław III]] via [[judit-av-bohmen|Judit av Böhmen]] → [[vratislav-ii-bohmen|Vratislav II]] → [[judit-av-schweinfurt|Judit av Schweinfurt]] → [[gerberga-av-gleiberg|Gerberga]] → [[heribert-av-kinziggau|greve Heribert i Kinziggau]] → [[nn-av-vermandois|N.N. av Vermandois]] (Flodoards annaler 946) → [[heribert-i-vermandois|Heribert I av Vermandois]] → [[pippin-av-vermandois|Pippin]] → [[bernhard-av-italien|Bernhard av Italien]] → [[pippin-av-italien|Pippin av Italien]] hela vägen upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, gen 40). Eftersom de två mellanleden kring Gerberga och Heribert är omstridda bland historiker märks Gen 34–40 strängt som troliga."
         }
-      ]
+      ],
+      "eyebrow": "Kapitel 3 · 800–1157"
     },
     {
       "id": "ch-2",
       "branch": "fm",
-      "eyebrow": "Kapitel 3 · Tjörn & Bohuslän · 1529–1638",
+      "eyebrow": "Kapitel 4 · Tjörn & Bohuslän · 1529–1638",
       "title": "Amiralen på Olsnäs och borgen med tjugo silverflöjlar",
       "paragraphs": [
         {
@@ -19027,13 +19073,12 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactId": "art-bohus-1713",
       "artifactCaption": "Bohus fästning och Kungälv i kopparstick 1713 (Suecia Antiqua et Hodierna) — där Peder Knutsson var kommendant 1592.",
       "mapIllustration": "tjorn",
-      "mapCaption": "Måneskölds och Greens kärnbygd på Tjörn — från Sundsby och Olsnäs till Sunna, Stenkyrka och Tolleby.",
-      "chapterNumber": "Kapitel 4"
+      "mapCaption": "Måneskölds och Greens kärnbygd på Tjörn — från Sundsby och Olsnäs till Sunna, Stenkyrka och Tolleby."
     },
     {
       "id": "ch-3",
       "branch": "fm",
-      "eyebrow": "Kapitel 4 · Olsnäs & Sunna · 1637–1867",
+      "eyebrow": "Kapitel 5 · Olsnäs & Sunna · 1637–1867",
       "title": "Börta Greens strid på tinget & 130 års väntan",
       "paragraphs": [
         {
@@ -19047,13 +19092,12 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "artifactId": "art-dombok-1680",
-      "artifactCaption": "Utdrag och källkritisk kommentar kring Orusts och Tjörns dombok i december 1680.",
-      "chapterNumber": "Kapitel 5"
+      "artifactCaption": "Utdrag och källkritisk kommentar kring Orusts och Tjörns dombok i december 1680."
     },
     {
       "id": "ch-4",
       "branch": "fm",
-      "eyebrow": "Kapitel 5 · Tolleby, Bö & Hedekas · 1880–1948",
+      "eyebrow": "Kapitel 6 · Tolleby, Bö & Hedekas · 1880–1948",
       "title": "Släktpärmen från Tolleby",
       "paragraphs": [
         {
@@ -19068,20 +19112,17 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "artifactId": "art-slaktparmen",
-      "artifactCaption": "Återskapad översikt av Niklas Albin Johanssons maskinskrivna släktpärm — startpunkten som höll Tjörn-minnet levande.",
-      "chapterNumber": "Kapitel 6"
+      "artifactCaption": "Återskapad översikt av Niklas Albin Johanssons maskinskrivna släktpärm — startpunkten som höll Tjörn-minnet levande."
     },
     {
       "id": "ch-4a",
       "branch": "fm",
-      "chapterNumber": "Kapitel 7",
-      "era": "1798–1927",
       "title": "Målardottern från Masthugget & båtsman Svanberg",
       "artifactId": "art-masthugget",
       "artifactCaption": "Masthugget i Göteborg — där farmors farmor Anna Matilda Ottilia Olausson Roy föddes den 1 september 1886 som dotter till målaren Karl Olausson Roy.",
       "paragraphs": [
         {
-          "text": "Under många år var morfar [[gustav-johansson|Gustav Johanssons]] (1927–2016) mamma på Tolleby mellangård bara ett otydligt namn i släktpärmen — i en första läsning av 1927 års födelsebok såg efternamnet till och med ut som 'Clausson'. Men när vigselboken för Valla församling i september 1915 (SCB, bild A0031172_00097) och folkräkningarna 1900–1930 lades bredvid varandra klarnade en helt ny, orörd gren av släkten: [[anna-tolleby|Anna Matilda Ottilia Olausson Roy]], född den 1 september 1886 i Göteborgs Masthugg (SCB nr 432, bild A0036366_00462)!"
+          "text": "Under många år var farmors far [[gustav-johansson|Gustav Johanssons]] (1927–2016) mamma på Tolleby mellangård bara ett otydligt namn i släktpärmen — i en första läsning av 1927 års födelsebok såg efternamnet till och med ut som 'Clausson'. Men när vigselboken för Valla församling i september 1915 (SCB, bild A0031172_00097) och folkräkningarna 1900–1930 lades bredvid varandra klarnade en helt ny, orörd gren av släkten: [[anna-tolleby|Anna Matilda Ottilia Olausson Roy]], född den 1 september 1886 i Göteborgs Masthugg (SCB nr 432, bild A0036366_00462)!"
         },
         {
           "text": "År 1900 bodde fjortonåriga Anna hemma i Masthugget med sina fem syskon, modern [[josefina-matilda-svensdotter|Josefina Matilda Svensdotter]] (f. 1854 i Skepplanda) och fadern — målaren [[karl-olausson-roy|Karl Olausson Roy]] (f. 10 juni 1863 på gården Efja/Ävja i Valla på Tjörn, d. troligen 1928). Tio år senare, i 1910 års folkräkning, hade Anna flyttat tillbaka till faderns hemö och stod som fosterdotter på Efja hos sin faster Ingegärd Kristina — och fem år senare gifte hon sig i Valla kyrka med hemmansägaren [[axel-ivar-johansson|Axel Ivar Johansson]] på Tolleby mellangård, där de 1930 bodde med sex barn."
@@ -19089,12 +19130,13 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "text": "Genom Riksarkivets skannade originalböcker för Valla kyrkoarkiv (SE/GLA/13608) kunde Annas fäderne följas fyra generationer rakt ner i 1700-talets Tjörn: från Karls föräldrar på Efja — hemmansägaren [[olaus-johansson-efja|Olaus Johansson]] (f. 9 nov 1835 på Mellby mark) och [[britta-maria-jonasdotter-efja|Britta Maria Jonasdotter]] (f. 11 jan 1830 i Övre Bråland) — till torparen [[johannes-johansson-mellby|Johannes Johansson]] (f. 30 nov 1798 på Munkerholm) & [[britta-olsdotter-mellby|Britta (Börta) Olsdotter]] (f. 7 dec 1794 på Ödegärdet) samt åbon [[jonas-mattsson-braland|Jonas Mattsson]] (1801–1848) & [[christina-andersdotter-braland|Christina Andersdotter]] (troligen f. 29 dec 1807 i Lind). Längst bak i 1700-talet dök dessutom ett färgstarkt yrke upp i dopboken: Johannes far [[johan-svanberg|Johan Svanberg]] (gift med [[cecilia-torbjornsdotter|Cecilia Torbjörnsdotter]]) var indelt båtsman i flottan på Munkerholm och Svanviks mark!"
         }
-      ]
+      ],
+      "eyebrow": "Kapitel 7 · Masthugget & Valla · 1798–1934"
     },
     {
       "id": "ch-4b",
       "branch": "ff",
-      "eyebrow": "Kapitel 6 · Sanne, Rännelanda, Krokstad & Stockholm · ca 1650–2022",
+      "eyebrow": "Kapitel 8 · Sanne, Rännelanda, Krokstad & Stockholm · ca 1650–2022",
       "title": "Från Stora Lersäter (1650) till soldatnamnet Sandblom",
       "artifactId": "art-edvin-dop-1866",
       "artifactCaption": "Originalscan ur Krokstads födelsebok 1866 (Riksarkivet, C/7 s. 71): rad nr 40 visar Edvin Tobiasson (f. 2 maj) på Hoffoss — på samma sida står även hans anfamiljer på Åseröd (nr 38) och Bodilsröd (nr 43)!",
@@ -19112,17 +19154,16 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "På farfars farmors sida gav direkt läsning av Krokstads originalfödelseböcker (C/7 1862 & 1866) även en viktig rättelse: [[anna-lisa-johannesdotter-krokstad|Anna Lisa Johannesdotter]] (f. 28 nov 1862 på Åseröd, gift 1890 med skogvaktaren [[anders-andersson-mo|Anders Andersson]] på Östra Fjället) var dotter till torparen [[johannes-eriksson-aserod|Johannes Eriksson]] (1822–1891, son till [[erik-johnsson-krokstad|Erik Johnsson]] & [[brita-larsdotter-krokstad|Brita Larsdotter]]) och [[anna-maria-johansdotter-aserod|Anna Maria Johansdotter]] (f. ca 1825) — inte Johannes Olofsson i Borgen som tidigare antagits. Deras dotter [[hulda-emilia-andersson|Hulda Emilia Andersson]] (1898–1980) gifte sig med Edvins son [[anders-ragnar-sandblom|Anders Ragnar Sandblom]] (1901–1991) på Röd Lilla, där farfars far [[herder-sandblom|Herder Natanael Sandblom]] (1925–1994, senare i Stockholm och gravsatt på Skogskyrkogården) föddes, far till farfar [[farfar-sandblom|Tommy Frank Morgan Sandblom]] (1949–2022) i Hedekas.",
           "footnote": "Led från 1862 till 1994 samt Krokstad C/3–C/8 är lästa direkt i Riksarkivets skannade originalböcker (bl.a. C/7 bildid=A0019121_00017 & A0019121_00040, C/8 A0019122_00022) och folkräkningarna 1880–1930. De djupare leden i Krokstad, Sanne och Rännelanda (1650–1839) bygger på Släktdatas kyrkboksavskrifter och står därför öppet märkta som 'troliga' tills skannade originalböcker och husförhörslängder kontrollerats."
         }
-      ],
-      "chapterNumber": "Kapitel 8"
+      ]
     },
     {
       "id": "ch-5",
       "branch": "mm",
-      "eyebrow": "Kapitel 7 · Kimitoön & Åboland, Finland · 1540–1976",
+      "eyebrow": "Kapitel 9 · Kimitoön & Åboland, Finland · 1540–1976",
       "title": "Över havet från Kimitoön: Tynglax (1540), Bolax & Västanfjärd",
       "paragraphs": [
         {
-          "text": "På mormors sida sträcker sig dina finlandssvenska skärgårdsrötter ända ner till Gustav Vasas tid år 1540 — generation 19! Genom Finska Riksarkivets generalregister över bosättningen (SAY Kemiö 1540–1713) och 1686 års häradsrättsdombok kan släktgården Tynglax Västergård följas i obruten linje i över 320 år: från [[gudmund-jonsson-tynglax|Gudmund Jönsson]] (i 1540 års jordebok) via [[thomas-gudmundsson-tynglax|Thomas Gudmundsson]] (1553–1574), [[knut-thomasson-tynglax|Knut Thomasson]] (1568–1582), [[henrik-knutsson-tynglax|Henrik Knutsson]] (1587–1618), [[lasse-henriksson-tynglax|Lasse Henriksson]] & [[walborg-thomasdotter-tynglax|Walborg Thomasdotter]] (1620–1639) och [[olof-larsson-tynglax|Olof Larsson]] (1656–1680) till [[erik-olofsson-tynglax|Erik Olofsson]] (d. 1715 under Stora ofreden), [[lars-eriksson-tynglax|Lars Eriksson]], [[henrik-larsson-tynglax|Henrik Larsson]] (1704–1775) och [[lisa-henriksdotter-tynglax|Lisa Henriksdotter]] (f. 1734). Ute på Bolax Västergård i Hitis ytterskärgård når linjen samtidigt ända ner till [[nils-henriksson-bolax|Nils Henriksson & Kirstin]] (1659–1679) och [[erik-mattsson-bolax|Erik Mattsson]]!",
+          "text": "På mormors sida sträcker sig dina finlandssvenska skärgårdsrötter ända ner till Gustav Vasas tid år 1540 — generation 19! Genom Finska Riksarkivets generalregister över bosättningen (SAY Kemiö 1540–1713) och 1686 års häradsrättsdombok kan släktgården Tynglax Västergård följas obrutet i över 320 år (själva faderskapen före ca 1620 är dock troliga snarare än direkt belagda): från [[gudmund-jonsson-tynglax|Gudmund Jönsson]] (i 1540 års jordebok) via [[thomas-gudmundsson-tynglax|Thomas Gudmundsson]] (1553–1574), [[knut-thomasson-tynglax|Knut Thomasson]] (1568–1582), [[henrik-knutsson-tynglax|Henrik Knutsson]] (1587–1618), [[lasse-henriksson-tynglax|Lasse Henriksson]] & [[walborg-thomasdotter-tynglax|Walborg Thomasdotter]] (1620–1639) och [[olof-larsson-tynglax|Olof Larsson]] (1656–1680) till [[erik-olofsson-tynglax|Erik Olofsson]] (d. 1715 under Stora ofreden), [[lars-eriksson-tynglax|Lars Eriksson]], [[henrik-larsson-tynglax|Henrik Larsson]] (1704–1775) och [[lisa-henriksdotter-tynglax|Lisa Henriksdotter]] (f. 1734). Ute på Bolax Västergård i Hitis ytterskärgård når linjen samtidigt ända ner till [[nils-henriksson-bolax|Nils Henriksson & Kirstin]] (1659–1679) och [[erik-mattsson-bolax|Erik Mattsson]]!",
           "footnote": "Leden på Tynglax från 1620 till 1860 är väl belagda genom domboken 1686 (s. 448), SAY (Kemiö 236–240) och SSHY:s originalkyrkböcker. De äldsta 1500-talsleden 1540–1582 (där Thomas Gudmundsson 1553–1574 och Knut Thomasson 1568–1582 överlappar med sex år i skattelängderna) saknar kyrkböcker och är därför märkta som troliga."
         },
         {
@@ -19139,13 +19180,12 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactId": "art-dragsfjard-kyrka",
       "artifactCaption": "Dragsfjärds röda korskyrka i trä (1755) på Kimitoön — kyrksocken för fem generationer på mormors sida.",
       "mapIllustration": "nordic",
-      "mapCaption": "Resan över havet: från Åbolands skärgård (Kimitoön & Hitis) till Surte.",
-      "chapterNumber": "Kapitel 9"
+      "mapCaption": "Resan över havet: från Åbolands skärgård (Kimitoön & Hitis) till Surte."
     },
     {
       "id": "ch-5b",
       "branch": "mf",
-      "eyebrow": "Kapitel 8 · Læsø & Nordjylland, Danmark · 1615–1976",
+      "eyebrow": "Kapitel 10 · Læsø & Nordjylland, Danmark · 1615–1976",
       "title": "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
       "paragraphs": [
         {
@@ -19156,28 +19196,26 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Parallellt når svärdottern [[giertrud-hansdatter-laeso|Giertrud Margrete Hansdatters]] linje också ända ner till generation 12: via [[hans-svensson-laeso|Hans Svendsen Drage]] (1727–1767), [[svend-hansen-drage|Svend Hansen Drage]] & [[gjertrud-pedersdatter-buch|Gjertrud Pedersdatter Buch]] (1694–1754) samt [[peder-olufsen-buch|Peder Olufsen Buch]] & [[barbara-markorsdatter|Barbara Markorsdatter]] (1668–1753) hela vägen till [[markor-joensen-laeso|Markor Joensen]] och [[ingeborg-nielsdatter-laeso|Ingeborg Nielsdatter]], vigda den 7 januari 1666 i Vesterø Kirke! Via dottern [[barbara-larsdatter-laeso|Barbara Larsdatter]] (döpt 1778) knöts Læsø samman med skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] i Hals vid Limfjorden (ca 1758–1826), husmannen [[soren-jorgensen-kinderup|Søren Jørgensen]] i Kinderup (f. ca 1743) samt nordjylländska bondesläkter i Fjerritslev (Kollerup), Lild vid Jammerbugten och Allerup i Hellevad."
         },
         {
-          "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 bland syskonen Julie Margrethe, Ingemand, Jenny, Inger, Poul Hermand samt ett yngre syskon. Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
+          "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 som ett av sju syskon (övriga syskons namn utelämnas av integritetsskäl). Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
         },
         {
           "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
-      "artifactCaption": "Vesterø Kirke på ön Læsø mitt i Kattegatt — där fyra generationer av morfars danska förfäder döptes och vigdes 1659–1778.",
-      "chapterNumber": "Kapitel 10"
+      "artifactCaption": "Vesterø Kirke på ön Læsø mitt i Kattegatt — där fyra generationer av morfars danska förfäder döptes och vigdes 1659–1778."
     },
     {
       "id": "ch-6",
       "branch": "shared",
-      "eyebrow": "Kapitel 9 · Källkritik & forskning",
+      "eyebrow": "Kapitel 11 · Källkritik & forskning",
       "title": "Pärmens misstag, Birger Jarl-myten & olåsta spår",
       "paragraphs": [
         {
           "text": "En bra släktkrönika skiljer alltid på väl belagda källor och släkttradition. De allra första sidorna i den gamla släktpärmen bygger på Magda Måneskjölds bok Våra vikingaförfäder (1959), som förväxlade den dansk-norska ätten Månesköld med den svenska Bjälboättens Magnus Minnesköld (Birger Jarls far) och hävdade härstamning från både Heliga Birgitta och Harald Hårfager. Den kedjan saknar samtida belägg — men den riktiga, källbelagda historien ner till 1300-talets Småland och Danmark är minst lika dramatisk."
         }
       ],
-      "showCritiqueCards": true,
-      "chapterNumber": "Kapitel 11"
+      "showCritiqueCards": true
     }
   ],
   "sourceCorrections": [

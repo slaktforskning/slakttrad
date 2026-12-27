@@ -148,6 +148,23 @@
       return s || rawName;
     },
 
+    getClusterDisplayName(places, main) {
+      if (places.length <= 1) return main.name;
+      const ids = new Set(places.map((p) => p.id));
+      const tjornIds = ["tolleby", "bo-tjorn", "olsnas", "sunna", "sundsby", "stenkyrka", "hovlanda", "tyfta", "valla-tjorn"];
+      const westSeIds = [...tjornIds, "krokstad", "sanne", "rannelanda", "hedekas", "bohus", "dragsmark", "surte", "masthugget", "kallandso", "kartorp", "forstena", "falkenberg", "arlosa"];
+      const dkNorthIds = ["orum", "fjerritslev", "lild", "hellevad", "hals", "laeso"];
+      const dkZealandIds = ["soro", "snedinge", "ravnstrup-sj", "kopenhamn", "skarsholm", "malmo"];
+      const fiAbolandIds = ["vastanfjard", "dragsfjard", "kimito", "hitis", "nagu", "dalsbruk", "pusula"];
+
+      if (places.every((p) => tjornIds.includes(p.id))) return "Tjörn";
+      if (places.length >= 6 && places.filter((p) => westSeIds.includes(p.id)).length >= 5) return "Bohuslän med omnejd";
+      if (places.length >= 3 && places.filter((p) => dkNorthIds.includes(p.id)).length >= 3) return "Nordjylland & Læsø";
+      if (places.length >= 3 && places.filter((p) => dkZealandIds.includes(p.id)).length >= 3) return "Själland & Öresund";
+      if (places.length >= 3 && places.filter((p) => fiAbolandIds.includes(p.id)).length >= 3) return "Åbolands skärgård";
+      return this.cleanClusterName(main.name);
+    },
+
     // Screen-space clustering so Tjörn's 7 close villages smoothly merge at regional zoom and split as you zoom in!
     renderClusters() {
       if (!this.map || !this.markersLayer) return;
@@ -195,7 +212,7 @@
         cl.places.sort((a, b) => (b.peopleIds?.length || 0) - (a.peopleIds?.length || 0));
         const main = cl.places.find((p) => p.id === this.selectedPlaceId) || cl.places[0];
         const isSelected = cl.places.some((p) => p.id === this.selectedPlaceId);
-        const baseName = cl.places.length > 1 ? this.cleanClusterName(main.name) : main.name;
+        const baseName = this.getClusterDisplayName(cl.places, main);
         const label = cl.places.length > 1 ? `${baseName} (+${cl.places.length - 1})` : baseName;
         const activeBranch = Store.state.placesBranch;
         const mainInfo = this.getPlaceBranchInfo(main);
@@ -204,14 +221,14 @@
             ? Store.BRANCHES[activeBranch].color
             : mainInfo.meta.color;
 
-        // Simple screen-space bounding-box collision avoidance for pin labels at overview zoom
-        const estW = Math.min(200, Math.max(60, label.length * 6.5));
-        const box = { x1: cl.pt.x - estW / 2, x2: cl.pt.x + estW / 2, y1: cl.pt.y + 8, y2: cl.pt.y + 30 };
+        // Generous screen-space bounding-box collision avoidance so nearby pins (e.g. Jelling & Skarsholm) never overlap
+        const estW = Math.min(230, Math.max(82, label.length * 7.6 + 24));
+        const box = { x1: cl.pt.x - estW / 2, x2: cl.pt.x + estW / 2, y1: cl.pt.y - 16, y2: cl.pt.y + 34 };
         const collides =
           !isSelected &&
           zoom < 9 &&
           placedLabelBoxes.some(
-            (b) => !(box.x2 < b.x1 - 4 || box.x1 > b.x2 + 4 || box.y2 < b.y1 - 2 || box.y1 > b.y2 + 2)
+            (b) => !(box.x2 < b.x1 - 10 || box.x1 > b.x2 + 10 || box.y2 < b.y1 - 6 || box.y1 > b.y2 + 6)
           );
         if (!collides) placedLabelBoxes.push(box);
 

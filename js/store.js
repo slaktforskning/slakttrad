@@ -1,6 +1,6 @@
 // LocalStorage-backed state & genealogy helper store
 (function () {
-  const STORAGE_KEY = "sandblom_slakttrad_v63";
+  const STORAGE_KEY = "sandblom_slakttrad_v64";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));
@@ -17,6 +17,7 @@
       }
       // Migrate any user-uploaded artifacts from previous versions
       const oldRaw =
+        localStorage.getItem("sandblom_slakttrad_v63") ||
         localStorage.getItem("sandblom_slakttrad_v62") ||
         localStorage.getItem("sandblom_slakttrad_v61") ||
         localStorage.getItem("sandblom_slakttrad_v60") ||
@@ -276,13 +277,14 @@
         const ggp = `${p4?.gender === "F" ? "mor" : "far"}${person.gender === "F" ? "mor" : "far"}`;
         return `${gp} ${ggp} · Gen 5`;
       }
+      const anc = person.gender === "F" ? "Anmoder" : "Anfader";
       if (person.isMyth) return `Släktmyt · Gen ${gen}`;
       if (person.isProbable) {
         if (person.certainty === "hypothetical") return `Obevisat spår · Gen ${gen}`;
         if (person.certainty === "secondary") return `Sekundärkälla · Gen ${gen}`;
-        return `Trolig anfader · Gen ${gen}`;
+        return `Trolig ${anc.toLowerCase()} · Gen ${gen}`;
       }
-      return `Anfader · Gen ${gen}`;
+      return `${anc} · Gen ${gen}`;
     },
 
     formatLifespan(p) {
