@@ -583,7 +583,7 @@ window.FAMILY_DATA_DEFAULT = {
       birthDate: "6 januari 1933",
       birthPlace: "Ørum, Nordjylland, Danmark",
       deathYear: null,
-      deathDate: "",
+      deathDate: "avliden",
       fatherId: "martin-nielsen",
       motherId: "sine-nielsen",
       spouses: ["eira-viola-henriksson"],
@@ -608,7 +608,7 @@ window.FAMILY_DATA_DEFAULT = {
       birthDate: "29 december 1936",
       birthPlace: "Västanfjärd, Kimitoön, Finland",
       deathYear: null,
-      deathDate: "",
+      deathDate: "avliden",
       fatherId: "gustaf-edvin-henriksson",
       motherId: "vaini-juliana-holmstrom",
       spouses: ["alfred-nielsen"],
@@ -1431,7 +1431,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: ["knut-pedersson-maneskold"],
       branch: "fm",
       summary: "Länge en släktforskningsgåta — i den gamla pärmen felaktigt kallad \"Kjerstin Jörgensdotter Due\". År 2003 bevisade Sture Svengren via Faurås härads dombok (19 juni 1647) att hon var Kerstin Larsdotter Dufva, vilket öppnade hela den danska högadelslinjen (Daa, Grubbe, Beck, Ravensberg) ner till 1388.",
-      notes: "Efter Knut Pederssons död gifte hon om sig med Peder Krabbe, som misskötte förmynderskapet och fick sönerna Peder och Jörgen att fly till släktingar i Norge. Modersfrågan avgjord via Elgenstierna (Dufva i Västergötland nr 183, tab. 3): dottern Christina \"i Östnäs i Norge [?]\" förs till Lars Håkanssons första gifte med Else Daa; andra hustrun Ingeborg Store kan uteslutas då hennes förre man Erik Sting levde 1633 och hon var troligen barnlös (Sting nr 124, tab. 2).",
+      notes: "Efter Knut Pederssons död gifte hon om sig med Peder Krabbe, som misskötte förmynderskapet och fick sönerna Peder och Jörgen att fly till släktingar i Norge. Modersfrågan avgjord via Elgenstierna (Dufva i Västergötland nr 183, tab. 3): dottern Christina \"i Östnäs i Norge [?]\" förs till Lars Håkanssons första gifte med Else Daa; andra hustrun Ingeborg Store kan uteslutas då hennes förre man Erik Sting levde 1633 och hon var troligen barnlös (Sting nr 124, tab. 2). Ytterligare stöd: en stamtavla från 1740 anger \"Kirstin Due\" som dotter till Else Daa (dock med felskriven far Jörgen Due), och Kerstins son fick namnet Jörgen efter morfadern Jørgen Daa. Obs: Faurås dombok 1647 är läst i referat, ej original.",
       sources: ["Sture Svengren (2003) via Faurås härads dombok 19 juni 1647", "Svenska adelns ättartavlor (supplement 2008)"],
       artifacts: ["art-dombok-1647"],
       events: [
@@ -5338,7 +5338,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Danmarks berömde kung (1157–1182), som avslutade inbördeskrigen och inledde \"Valdemarstiden\" — Danmarks medeltida storhetstid tillsammans med ärkebiskop Absalon. Född bara en vecka efter mordet på sin far Knud Lavard! Far till Sofia Valdemarsdotter.",
-      notes: "Ingår i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
+      notes: "Ingår i den källbelagda Skarsholm-linje (~97 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
       sources: ["Saxo Grammaticus: Gesta Danorum", "Dansk Biografisk Leksikon"],
       events: [
         { date: "1157", year: 1157, type: "Kröning", title: "Kung av Danmark — Valdemarstiden börjar", placeId: "jelling", place: "Danmark / Ringsted", description: "Blev ensam kung över Danmark 1157 efter slaget på Grathe Hede." }
@@ -5469,7 +5469,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Vikingakungen som enade Danmark, lät kristna danskarna och reste den berömda stora Jellingstenen ca 965 (\"Danmarks dopattest\"). Tusen år senare fick den trådlösa tekniken Bluetooth både sitt namn och sin logotyp (runorna ᚼ och ᛒ) efter honom!",
-      notes: "Ingår i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
+      notes: "Ingår i den källbelagda Skarsholm-linje (~97 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) via Adela von Gleichen & N.N. Eberstein.",
       sources: ["Stora Jellingstenen (ca 965)", "Adam av Bremen", "Dansk Biografisk Leksikon"],
       artifacts: ["art-jelling-runesten"],
       events: [
@@ -5495,7 +5495,7 @@ window.FAMILY_DATA_DEFAULT = {
       spouses: [],
       branch: "fm",
       summary: "Danmarks äldste historiskt säkrade kung (regerade från Jelling på 930–950-talet) och stamfar till Nordens äldsta kungahus! Reste lilla Jellingstenen över sin hustru drottning Thyra (\"Danmarks bot\") — det äldsta belägget för namnet Danmark inom landets egna gränser.",
-      notes: "Generation 36 från utgångspersonen i den källbelagda Skarsholm-linje (~95 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) (via Adela von Gleichen & N.N. Eberstein).",
+      notes: "Generation 36 från utgångspersonen i den källbelagda Skarsholm-linje (~97 % via Present → Bille → Valdemar Sejr) (obevisad i mellanleden) (via Adela von Gleichen & N.N. Eberstein).",
       sources: ["Lilla & stora Jellingstenen (950–965)", "Adam av Bremen"],
       artifacts: ["art-jelling-runesten"],
       events: [
@@ -6911,7 +6911,7 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: null,
       occupation: "Adelsdam (ätten Bille)",
       summary: "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      notes: "Diplombelagd (drygt 90 % hela vägen till Valdemar Sejr!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg.\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker.",
+      notes: "Diplombelagd (ca 97 % hela vägen till Valdemar Sejr (egen bedömning)!): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup en tomt till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille (och Inger satt som hans änka på Vollerup 1486, då Peder Bille kallar henne sin farbrors dotter). Fru Valborg faller därmed bort. Källa: Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354 nr 83 (Lunds ärkestifts urkundsbok 4:152).\"Inger Eriksdatter i Vollerup\") och hon var då änka efter Niels Jensen Present (DAA 1909, s. 369–370). Starkt nytt indicium: Ingers morbror Truid Dues arvingar gav gods till Helligåndshuset i Malmö 1471 (DAA 1896, Ulfstand, s. 429–437), och 1472 gav Niels Jensen Present gods till samma hus med sin hustrus medarvingar (DAA 1909, s. 369). Vollerupgaards historia (1944) föreslår dock fru Valborg.\"Inger Eriksdatter i Vollerup\"), och Danmarks Adels Aarbog 1909 (s. 369–370) anger henne som mor till Torben Nielsen Present. Dock föreslår Vollerupgaards historia (1944, s. 34) istället fru Valborg. Håller Inger är kungavägen ~80 % säker. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) anger Valborg Lagesdatter Brok som Niels Jensens hustru, men det går inte ihop — Inger var Niels änka 1486 och levde ännu 1495 medan Valborg levde 1488 (Niels kan inte ha haft två hustrur samtidigt). Stöd för Inger: DAA 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Ingers farbror Torben Bille & farmors far Torben Galen → sonen Torben Present → dottern Inger).",
       sources: [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
         "Danmarks Adels Aarbog 1909, s. 368–371",
@@ -7121,11 +7121,11 @@ window.FAMILY_DATA_DEFAULT = {
       motherId: "sofia-av-minsk",
       occupation: "Kung av Danmark (1202–1241)",
       summary: "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle utan att behöva gå via den osäkrare Eberstein-länken!",
-      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till runt 95 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
+      notes: "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till ca 97 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
       sources: [
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
         "Danmarks Adels Aarbog (1893, 1909, 1916) & Diplomatarium Danicum (1401, 1407, 1434)",
-        "Påvebrev 2 juni 1329 & brev 27 mars 1471 (helhetsbedömning ~95 %, egen bedömning)"
+        "Påvebrev 2 juni 1329 & brev 27 mars 1471 (helhetsbedömning ~97 %, egen bedömning)"
       ]
     },
     // ==================== SKARSHOLM-VÄGEN VIDARE: SOFIA AV MINSK, INGEBORG AV KIEV, INGE DEN ÄLDRE & HARALD GODWINSON (TROLIG) ====================
@@ -9536,7 +9536,7 @@ window.FAMILY_DATA_DEFAULT = {
       lat: 55.6470,
       lng: 11.3540,
       yearSpan: "1170 – 1432",
-      description: "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (~95 %) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
+      description: "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (~97 %) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
       peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm", "erik-barnumsen-skarsholm", "kirstine-eriksdatter-skarsholm", "bent-jonsen-bille", "inger-torbensdatter-galen", "erik-bentsen-bille", "sofia-av-minsk", "torben-pedersen-galen", "peder-torbernsen-galen"],
       artifactIds: ["art-valdemar-ii-sejr", "art-valdemar-sejr-karta"]
     },
@@ -9848,7 +9848,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-boleslaw-i",
       title: "Kung Bolesław I den tappre (Polens förste kung)",
       category: "heraldry",
-      type: "Historiskt porträtt · Jan Matejko",
+      type: "Senare fantasibild (målad 1890, ej samtida porträtt)",
       date: "1890 (avbildar 967–1025)",
       year: 1025,
       imageUrl: "assets/images/boleslaw-i.jpg",
@@ -9919,7 +9919,7 @@ window.FAMILY_DATA_DEFAULT = {
       id: "art-karl-den-store",
       title: "Kejsar Karl den store · Albrecht Dürer (1512)",
       category: "heraldry",
-      type: "Historiskt porträtt · Albrecht Dürer",
+      type: "Senare fantasibild (målad 1512, ej samtida porträtt)",
       date: "1512 (avbildar 747–814)",
       year: 800,
       imageUrl: "assets/images/karl-den-store-durer.jpg",
@@ -10717,7 +10717,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Bayeux-tapeten · Kung Harald Godwinson vid Hastings 1066",
       branch: "fm",
       category: "heraldry",
-      type: "Medeltida broderi · ca 1070-tal",
+      type: "Nästan samtida broderi · ca 1070-tal (Bayeux-tapeten)",
       date: "14 oktober 1066 (Bayeux-tapeten, scen 57)",
       year: 1066,
       imageUrl: "assets/images/bayeux-harald-1066.jpg",
@@ -10741,14 +10741,14 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Kung Valdemar II Sejrs silvermynt · 1200-tal",
       branch: "fm",
       category: "heraldry",
-      type: "Medeltida silvermynt · Nationalmuseet Danmark",
+      type: "Samtida silvermynt · 1200-tal (Nationalmuseet)",
       date: "1202–1241 (Valdemar Sejrs regeringstid)",
       year: 1220,
       imageUrl: "assets/images/valdemar-ii-sejr.jpg",
       archiveRef: "Nationalmuseet, Köpenhamn · Valdemar II Sejrs rigsmønt",
       credit: "Nationalmuseet Danmark · CC BY 4.0",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Valdemar_II_Sejrs_rigsm%C3%B8nt,_1200-tallet.jpg",
-      summary: "Äkta 1200-tals silvermynt präglade av kung Valdemar II Sejr av Danmark (\"VALDEMARUS REX DANORUM\"). Valdemar Sejr är nyckelgestalten i den väl underbyggda (~95 %, egen bedömning) kungalinjen via sonen hertig Knud, Skarsholm-ätten, Galen, Bille och Present.",
+      summary: "Äkta 1200-tals silvermynt präglade av kung Valdemar II Sejr av Danmark (\"VALDEMARUS REX DANORUM\"). Valdemar Sejr är nyckelgestalten i den väl underbyggda (~97 %, egen bedömning) kungalinjen via sonen hertig Knud, Skarsholm-ätten, Galen, Bille och Present.",
       peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "erik-knudsen-skarsholm", "barnum-eriksen-skarsholm"],
       placeId: "skarsholm",
       compareWith: ["art-valdemar-sejr-karta", "art-jelling-runesten"],
@@ -10756,7 +10756,7 @@ window.FAMILY_DATA_DEFAULT = {
         { id: "h1", label: "VALDEMARUS REX DANORUM", x: 0.65, y: 0.25, zoom: 2.3, note: "Kung Valdemar II Sejr regerade Danmark 1202–1241 och byggde ett Östersjövälde från Holstein till Estland." }
       ],
       parsedText: {
-        sv: "KUNG VALDEMAR II SEJRS RIGSMØNT (1200-TALET)\n\nKedjan från Tjörn (väl underbyggd, ca 95 %, egen bedömning):\nKerstin Dufva → Else Daa → Jørgen Daa → Inger Present → Torben Present (dom 1537) → Inger Bille (brev 1471) → Erik Bille → Inger Galen → Kirstine Skarsholm (arvskifte 1401) → Erik Barnumsen (brev 1407) → Barnum Eriksen (påvebrev 1329) → hertig Erik Knudsen → hertig Knud → Kung Valdemar II Sejr.",
+        sv: "KUNG VALDEMAR II SEJRS RIGSMØNT (1200-TALET)\n\nKedjan från Tjörn (väl underbyggd, ca 97 %, egen bedömning):\nKerstin Dufva → Else Daa → Jørgen Daa → Inger Present → Torben Present (dom 1537) → Inger Bille (brev 1471) → Erik Bille → Inger Galen → Kirstine Skarsholm (arvskifte 1401) → Erik Barnumsen (brev 1407) → Barnum Eriksen (påvebrev 1329) → hertig Erik Knudsen → hertig Knud → Kung Valdemar II Sejr.",
         notes: "Föremål i Nationalmuseet i Köpenhamn."
       }
     },
@@ -10837,7 +10837,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Kejsar Otto II & Theophanu av Bysans · Elfenbensrelief 982",
       branch: "fm",
       category: "heraldry",
-      type: "Bysantinsk elfenbensrelief · Musée de Cluny",
+      type: "Samtida bysantinsk elfenbensrelief · ca 982",
       date: "982–983 (vigselbrev 972)",
       year: 982,
       imageUrl: "assets/images/otto-ii-theophanu.jpg",
@@ -10861,7 +10861,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Kejsar Otto I den store · Magdeburgryttaren",
       branch: "fm",
       category: "places",
-      type: "Medeltida ryttarstaty · ca 1240",
+      type: "Senare skulptur (ej samtida porträtt) · ca 1240",
       date: "ca 1240 (avbildar Otto den store, 912–973)",
       year: 962,
       imageUrl: "assets/images/otto-i-den-store.jpg",
@@ -10885,7 +10885,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Vladimir den stores silvermynt (Srebrenik · ca 1000)",
       branch: "fm",
       category: "heraldry",
-      type: "Vikingatida silvermynt · Kievriket",
+      type: "Samtida silvermynt (srebrenik) · ca 988–1015",
       date: "ca 988–1015 (Kievrikets kristnande)",
       year: 988,
       imageUrl: "assets/images/vladimir-den-store.jpg",
@@ -10933,7 +10933,7 @@ window.FAMILY_DATA_DEFAULT = {
       title: "Heliga Ludmila av Böhmen · Tjeckiens skyddshelgon",
       branch: "fm",
       category: "heraldry",
-      type: "Glasmålning · S:ta Ludmila",
+      type: "Senare konstverk (modern glasmålning, ej samtida porträtt)",
       date: "ca 860–921 (Bořivoj I & Heliga Ludmila)",
       year: 921,
       imageUrl: "assets/images/heliga-ludmila.jpg",
@@ -10990,8 +10990,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-0965",
       yearLabel: "965",
       year: 965,
-      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (~95 % via Valdemar Sejr)",
-      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (~95 %) hela vägen ner till Kerstin Dufva på Tjörn.",
+      title: "Jellingstenarna: Gorm den gamle & Harald Blåtand (~97 % via Valdemar Sejr)",
+      text: "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (~97 %) hela vägen ner till Kerstin Dufva på Tjörn.",
       peopleIds: ["gorm-den-gamle", "harald-blatand", "sven-tveskagg", "valdemar-i-danmark", "valdemar-ii-sejr", "hertig-knud-valdemarsen"],
       artifactId: "art-jelling-runesten",
       icon: "crown"
@@ -11100,8 +11100,8 @@ window.FAMILY_DATA_DEFAULT = {
       id: "story-1202",
       yearLabel: "1202–1241",
       year: 1202,
-      title: "Kung Valdemar II Sejr & Östersjöväldet (~95 % anfader)",
-      text: "Valdemar II Sejr (\"Segraren\") regerar Danmark och bygger ett Östersjövälde från Holstein till Estland. Hans son hertig Knud Valdemarsen blir stamfar för Skarsholm-ätten — och öppnar den väl underbyggda (~95 %, egen bedömning) kungalinjen hela vägen ner till Tjörn via Present, Bille och Galen.",
+      title: "Kung Valdemar II Sejr & Östersjöväldet (~97 % anfader)",
+      text: "Valdemar II Sejr (\"Segraren\") regerar Danmark och bygger ett Östersjövälde från Holstein till Estland. Hans son hertig Knud Valdemarsen blir stamfar för Skarsholm-ätten — och öppnar den väl underbyggda (~97 %, egen bedömning) kungalinjen hela vägen ner till Tjörn via Present, Bille och Galen.",
       peopleIds: ["valdemar-ii-sejr", "hertig-knud-valdemarsen", "valdemar-i-danmark"],
       artifactId: "art-valdemar-ii-sejr",
       icon: "crown"
@@ -11332,7 +11332,7 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           text: "På Kerstins möderne — via [[else-jorgensdatter-daa|Else Daa]], [[jorgen-eriksen-daa|Jørgen Daa]] (g.m. [[kirsten-joachimsdatter-beck|Kirsten Beck]]), [[inger-torbensdatter-present|Inger Present]] och hennes far [[torben-nielsen-present|Torben Nielsen Present]] — går huvudvägen till det danska kungahuset genom [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bille]] → [[inger-torbensdatter-galen|Inger Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Skarsholm]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]! Därifrån löper den danska kungalängden bakåt via [[valdemar-i-danmark|Valdemar I den store]], [[knud-lavard|Knud Lavard]], [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[sven-tveskagg|Sven Tveskägg]] och [[harald-blatand|Harald Blåtand]] till [[gorm-den-gamle|Gorm den gamle]] (d. ca 958).",
-          footnote: "Källstyrka: Väl underbyggd, runt 95 % (egen bedömning) — stöds av Elgenstierna (Dufva nr 183, tab. 3), brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152), arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) och påven Johannes XXII:s brev 2 juni 1329. Notera att Birger jarl och Magnus Ladulås INTE är anfäder (bara sidogrenssläktingar via Valdemar Sejrs syster Rikissa)."
+          footnote: "Källstyrka: Väl underbyggd, ca 97 % (egen bedömning) — stöds av Elgenstierna (Dufva nr 183, tab. 3), brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152), arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) och påven Johannes XXII:s brev 2 juni 1329. Notera att Birger jarl och Magnus Ladulås INTE är anfäder (bara sidogrenssläktingar via Valdemar Sejrs syster Rikissa)."
         },
         {
           text: "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra dansk stormannalinje (~90 %): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (stupad i slaget vid Lena i Västergötland 1208!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] rakt upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon är sidogrenssläkting).",
@@ -11340,7 +11340,7 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           text: "Bakom kung Valdemar II Sejr och Valdemar I den store exploderar släktträdet ut över hela Europa (ca 90–95 %): via [[ingeborg-av-kiev|Ingeborg av Kiev]] och [[mstislav-i-av-kiev|Mstislav I]] går grenen till svenska kungarna [[inge-den-aldre|Inge den äldre]] och [[olof-skotkonung|Olof Skötkonung]], till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]] (stupad vid Hastings 1066, via [[gytha-av-wessex|Gytha av Wessex]]) samt genom Kievriket — [[vladimir-monomach|Vladimir Monomach]], [[jaroslav-den-vise|Jaroslav den vise]] och [[vladimir-den-store|Vladimir den store]] (988) — ända till [[svjatoslav-i-kiev|Svjatoslav I]], [[igor-av-kiev|Igor]] och [[olga-av-kiev|Heliga Olga av Kiev]]!",
-          footnote: "Svagaste punkten i Kiev-kedjan är att Gytha av Wessex äktenskap med Vladimir Monomach främst är känt från Saxo (ca 1200) och andra nordiska källor. Rurik och kejsar Konstantin IX räknas inte som säkra anfäder."
+          footnote: "Källtyp: Många av leden för Kiev, Polen, Otto den store och Böhmen bygger på uppslagsverk (Wikipedia, Lex.dk) och sekundära släktsidor snarare än egna originalhandlingar — märkningen \"anfader\" betyder här väl underbyggd, inte absolut bevisad. Svagast i Kiev-kedjan är att Gythas äktenskap främst är känt från Saxo (ca 1200). Rurik och kejsar Konstantin IX räknas inte som säkra anfäder."
         },
         {
           text: "Via Valdemar Sejrs mor [[sofia-av-minsk|Sofia av Minsk]] och [[richeza-av-polen-drottning|drottning Richeza av Polen]] öppnas dessutom tre stora centraleuropeiska dynastier: 1) Polens kungahus ner till [[boleslaw-i-polen|Bolesław I den tappre]] (1025) och [[mieszko-i-polen|Mieszko I]]; 2) Böhmen via [[dobrawa-av-bohmen|Dobrawa]] (Polens kristnande 966), [[boleslav-i-bohmen|Boleslav I]] och [[vratislav-i-bohmen|Vratislav I]] till [[borivoj-i-bohmen|Bořivoj I]] och Tjeckiens skyddshelgon [[heliga-ludmila|Heliga Ludmila]] (d. 921); samt 3) Tysk-romerska kejsardynastin och Bysans via [[richeza-av-lothringen|Richeza av Lothringen]] → [[matilda-av-tyskland|Matilda]] → [[kejsar-otto-ii|kejsar Otto II]] & [[theophanu-av-bysans|kejsarinnan Theophanu av Bysans]] (vigselbrev 972!) → [[kejsar-otto-i|kejsar Otto I den store]] & [[adelheid-av-burgund|Adelheid av Burgund]] → [[henrik-fagelfangaren|kung Henrik I Fågelfängaren]] & [[heliga-matilda|Heliga Matilda]]!",
@@ -11494,7 +11494,7 @@ window.FAMILY_DATA_DEFAULT = {
     { topic: "Birger Jarl / Magnus Minnesköld", binder: "Påstår härstamning från Bjälboätten och Harald Hårfager", reality: "Namnförväxling mellan Minnesköld och Månesköld (Magda Måneskjöld 1959). Saknar samtida belägg." },
     { topic: "Birger Jarl via Karl Dansson & Torpa", binder: "Senare hypotes om Bengt Arvidsson till Torpa (SDHK 10606) som sonson till Karl Dansson & Ingeborg Magnusdotter", reality: "Avfärdat via Riksarkivets medeltidsbrev SDHK 7289 (arvskiftet 1358): ingen son Arvid nämns bland barnen, och Bengt Arvidssons föräldrar är okända." },
     { topic: "Knut Pederssons födelseår", binder: "Anges som 1550 i Arlöse", reality: "Verkligt ca 1580 på Olsnäs (annars hade han varit 87 år när sonen Jörgen föddes)." },
-    { topic: "Kerstin Dufvas namn", binder: "Kallas \"Kjerstin Jörgensdotter Due\"", reality: "Kerstin Larsdotter Dufva (bevisat 2003 via Faurås härads dombok 1647)." },
+    { topic: "Kerstin Dufvas namn", binder: "Kallas \"Kjerstin Jörgensdotter Due\"", reality: "Kerstin Larsdotter Dufva (mycket troligt enligt Sture Svengren 2003 via referat av Faurås härads dombok 1647, samt Elgenstierna Dufva nr 183 tab. 3)." },
     { topic: "Jörgen Knutsson Månesköld", binder: "Skönmålas som driftig godsförvaltare", reality: "Domboken 1680 uppger att han ej kunde företräda sig själv; hustrun Börta Green räddade gårdarna." },
     { topic: "Birgittas dödsår", binder: "Skrivmaskinsfel: \"1947\"", reality: "1647 (begravd i Stala kyrka på Orust)." },
     { topic: "Rutger Olssons födelseår", binder: "Står 1756 på förstasidan", reality: "1749 (1756 var hustrun Helena Persdotters födelseår; rätt angivet på detaljsidan)." },
