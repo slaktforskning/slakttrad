@@ -3874,8 +3874,9 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Dansk adelsman av den sönderjyska uradelsätten Daa, son till riddaren och riksrådet Claus Daa till Ravnstrup. Far till Erik Sørensen Daa (gift med Inger Torbensdatter Present), vars son Jørgen Daa knyter den danska adelsgrenen till Dufva i Västergötland.",
-      "notes": "Verifierad som son till Claus Christiernsen Daa till Ravnstrup och Dorte Herlufsdatter Snekken i Danmarks Adels Aarbog 1944 (II, s. 6 ff.) och Trap 5 (Ørslev/Snedinge). Genom modern var Søren Daa halvbror till Roskildebiskopen Niels Skave — vilket förklarar att han blev biskoplig lensman på Snedinge!",
+      "notes": "Verifierad i Dansk Biografisk Leksikon (art. Niels Skave: nämner biskopens halvbröder Joachim, Oluf och Severin [Søren] Daa genom modern Dorte Herlufsdatter Snekken, d. 1492, gift 2:o med Claus Daa till Ravnstrup) samt Danmarks Adels Aarbog 1944 (II, s. 6 ff.).",
       "sources": [
+        "Dansk Biografisk Leksikon: Niels Skave (https://biografiskleksikon.lex.dk/Niels_Skave)",
         "Danmarks Adels Aarbog",
         "Danmarks Adels Aarbog 1944 (II, s. 6 ff.: Søren Clausen Daa, son till Claus Daa & Dorte Snekken)",
         "Trap 5: Ørslev sogn (Snedinge), lex.dk"
@@ -4073,10 +4074,11 @@ window.FAMILY_DATA_DEFAULT = {
         "dorte-herlufsdatter-snekken"
       ],
       "branch": "fm",
-      "summary": "Riddare och danskt riksråd till Ravnstrup på Själland (död omkring 1496). Son till Christiern Daa (nämnd 1439 & 1443 — tidigare felaktigt kopplad till Henrik Daa 1388!). Gift med Dorte Herlufsdatter Snekken (d. 1486) som förde Ravnstrup med sig i arv, och far till Søren Daa.",
+      "summary": "Riddare och danskt riksråd till Ravnstrup på Själland (död omkring 1496). Son till Christiern Daa (nämnd 1439 & 1443 — tidigare felaktigt kopplad till Henrik Daa 1388!). Gift med Dorte Herlufsdatter Snekken (d. 1492) som förde Ravnstrup med sig i arv, och far till Søren Daa.",
       "notes": "Rättad 28 dec 2026 mot Danmarks Adels Aarbog 1944 & lex.dk/Daa: Claus Daa till Ravnstrup var son till Christiern Daa, inte Henrik Daa.",
       "sources": [
-        "Danmarks Adels Aarbog"
+        "Danmarks Adels Aarbog",
+        "Dansk Biografisk Leksikon: Niels Skave (https://biografiskleksikon.lex.dk/Niels_Skave)"
       ],
       "events": [
         {
@@ -16287,15 +16289,15 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "dorte-herlufsdatter-snekken",
-      "name": "Dorte Herlufsdatter Snekken (d. 1486)",
+      "name": "Dorte Herlufsdatter Snekken (d. 1492)",
       "shortName": "Dorte Snekken",
       "initials": "DS",
       "gender": "F",
       "birthYear": null,
       "birthDate": "1400-tal",
       "birthPlace": "Själland, Danmark",
-      "deathYear": 1486,
-      "deathDate": "1486",
+      "deathYear": 1492,
+      "deathDate": "1492",
       "deathPlace": "Ravnstrup, Själland",
       "fatherId": "herluf-nielsen-snekken",
       "motherId": "gyde-jensdatter-krumpen",
@@ -16306,6 +16308,7 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Dotter till Herluf Nielsen Snekken till Englerup och Gyde Jensdatter (Krumpen). Förde herresätet Ravnstrup på Själland som arv till sin andra make Claus Daa (mor till bl.a. Søren Daa och Birgitte Clausdatter Daa).",
       "notes": "",
       "sources": [
+        "Dansk Biografisk Leksikon: Niels Skave (https://biografiskleksikon.lex.dk/Niels_Skave)",
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk",
         "Gravsten i Landet kirke, Lolland (ca 1622)"
       ],
