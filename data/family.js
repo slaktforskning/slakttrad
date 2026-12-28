@@ -4601,7 +4601,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Till Gunderslevholm på Själland. Gift 1:a med Henneke Grubendal och 2:a ca 1403 med riddaren Tyge Steensen Basse. Äldre litteratur (bl.a. Danmarks Adels Aarbog) har föreslagit att hennes mor var en dotter till Peder Ludvigsen von Eberstein, men den kopplingen saknar säkra primärbelägg och har därför avförts ur trädet.",
-      "notes": "Avfört sidospår: Den äldre hypotesen om att Cecilies mor var en N.N. Pedersdatter von Eberstein (och via Everstein vidare till Henrik IV/Karl den store) har prövats och rensats bort ur trädet eftersom den vilar på obevisade mellanled (~5 %). Din väl underbyggda kungalinje (~97 %) går i stället via Inger Presents far (Present → Bille → Galen → Skarsholm → Valdemar II Sejr).",
+      "notes": "Märkt som trolig (ca 60–75 %): Danmarks Adels Aarbog (1886 Basse & 1895 Grubbe) anger Cecilie Jensdatter Grubbe som gift 2:o med Tyge Steensen Basse och mor till bl.a. Sophie och Maren (som ärvde Gunderslevholm), men inget samtida medeltidsbrev kallar henne rakt ut för Sophies mor, och modern dansk adelskritik (Steen Thomsen) har ifrågasatt äktenskapet. Påverkar varken kungalinjen eller din huvudsakliga Grubbe-gren (via Karen Nielsdatter Grubbe). Avfört sidospår: äldre hypotes om N.N. Pedersdatter von Eberstein som hennes mor är helt borttagen ur trädet.",
       "sources": [
         "Danmarks Adels Aarbog 1895 (Grubbe)",
         "Danmarks Adels Aarbog 1892 (Eberstein)"
@@ -4609,7 +4609,9 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-grubbe-vapen"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "jens-johannesen-grubbe",
@@ -4627,11 +4629,13 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Själländsk uradelsman av ätten Grubbe på sätesgården Gunderslevholm under 1300-talet. Son till landsdomaren Johannes Mogensen Grubbe (d. 1345) och far till Cecilie Jensdatter Grubbe.",
-      "notes": "",
+      "notes": "Märkt som trolig länk eftersom kopplingen till Sophie Tygesdatter Basse går via dottern Cecilie Jensdatter Grubbe (ifrågasatt i modern dansk adelskritik; DAA 1886/1895 vs Steen Thomsen).",
       "sources": [
         "Danmarks Adels Aarbog 1895 (Grubbe)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "jaroslav-den-vise",
@@ -14025,7 +14029,7 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/grubbe-vapen.jpg",
       "photoFit": "contain",
       "summary": "Generation 23 — själländsk storman och landsdomare på Själland (belagd 1327 och 1333) av uradelsätten Grubbe! Han köpte huvudgården Gunderslevholm (Gunderslevmagle) år 1333 och lät omkring 1335 uppföra en befäst borg på voldstedet vid Susåen. Under inbördesstriderna 1345 mot kung Valdemar Atterdag stormades och raserades Gunderslevholm till grunden — och Johannes Mogensen Grubbe avled kort därefter (på tredjedagen efter striderna). Far till bl.a. Jens Johannesen Grubbe (samt rikshovmästaren Bent Byg Grubbe och biskop Mogens Grubbe).",
-      "notes": "Gift med Benedicte (d. före 1340). Väl belagd i Danmarks Adels Aarbog 1895 och Trap Danmark (Gunderslev Sogn).",
+      "notes": "Gift med Benedicte (d. före 1340). Väl belagd i Danmarks Adels Aarbog 1895 och Trap Danmark (Gunderslev Sogn). Märkt som trolig länk eftersom kopplingen till Sophie Tygesdatter Basse går via dottern Cecilie Jensdatter Grubbe (ifrågasatt i modern dansk adelskritik; DAA 1886/1895 vs Steen Thomsen).",
       "sources": [
         "Danmarks Adels Aarbog 1895, s. 154–155 (Grubbe)",
         "Trap Danmark (5. udg.), Gunderslev Sogn: https://trap5.lex.dk/sogn/gunderslev-sogn-oester-flakkebjerg-herred/"
@@ -14052,7 +14056,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Gunderslevholm, Själland",
           "description": "Under oroligheterna 1345 stormades och raserades den nya borgen på Gunderslevholm; Johannes avled på tredjedagen efter kampen."
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "jens-jensen-horsens-1733",
