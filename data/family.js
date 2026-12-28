@@ -611,7 +611,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Krokstads Prästgård, Bohuslän",
           "description": "Drängen Erik Jansson och änkan Brita Larsdotter på Prästgården (Krokstad V2)."
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "brita-larsdotter-krokstad",
@@ -636,7 +637,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Släktdata: Krokstad (O)-F2 (1822-06-07, SLD-id: 143008_F2_13720) & V2 (1809-12-23)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true
     },
     {
       "id": "carl-nilsson-krokstad",
@@ -939,7 +941,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Ulkeröd, Sanne, Bohuslän",
           "description": "Bonde på Ulkeröd, avled 47 år 7 mån gammal; bouppteckning förrättades 15 dec 1800 (SLD-id: 143007_D2_7340)."
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "marta-nilsdotter-ulkerod",
@@ -965,7 +968,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Släktdata: Sanne (O)-F2 (1793-08-12, SLD-id: 143007_F2_18480)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true
     },
     {
       "id": "elin-engelbrechtsdotter",
@@ -1151,7 +1155,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Släktdata: Krokstad (O)-F1 (1779-01-19, Bergane Hög, SLD-id: 143008_F1_45640)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true
     },
     {
       "id": "anna-andersdotter-bergane",
@@ -1176,7 +1181,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Släktdata: Krokstad (O)-F1 (1779-01-19, Bergane Hög, SLD-id: 143008_F1_45640)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true
     },
     {
       "id": "rasmus-svensson-siman",
@@ -1305,7 +1311,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/rannelanda-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true
     },
     {
       "id": "ingeborg-godesdotter-sanne",
@@ -1353,7 +1360,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/sanne-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true
     },
     {
       "id": "gode-jonsson-lersater",
@@ -1401,7 +1409,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/sanne-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true
     },
     {
       "id": "karin-jonsdotter-lersater",
@@ -1439,7 +1448,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/sanne-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true
     },
     {
       "id": "farmor",
@@ -11634,10 +11644,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Adelsman (ätten Galen)",
       "summary": "Generation 22 — nämnd från 1316, död före 1364. Gift med Gyde Lagesdatter och far till Torben Pedersen Galen.",
-      "notes": "Redovisad i Danmarks Adels Aarbog (avskrifter hos Claus Bechgaard & Finn Holbek).",
+      "notes": "Primärkällebelagd 24 mars 1316 på Själlands landsting i Ringsted (Diplomatarium Danicum 2. rk. VII nr. 361), där modern fru Kristine (dotter av herr Jens Sjællandsfar d.ä.) med samtycke av sonen 'Petro Thørbænsun filio suo' och svärsonen Anders Jensen skötte sitt gods i Vindinge (Sværdborg sogn, Hammer herred) till S:t Agnete kloster i Roskilde. Redovisad i Danmarks Adels Aarbog 1893, s. 157–158.",
       "sources": [
-        "Danmarks Adels Aarbog (Galen)",
-        "Corpus Nobiliorum (gen 21–29)"
+        "Diplomatarium Danicum 2. rk. VII nr. 361 (24 mars 1316, Ringsted): https://tekstnet.dk/books/dipdan/1316/dd_13160324001/",
+        "Danmarks Adels Aarbog 1893, s. 157–158 & 1897, s. 500 (Galen)"
       ]
     },
     {
@@ -11657,11 +11667,11 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Dansk storman",
       "summary": "Generation 23 — nämnd 1299–1306, son till kungliga rådet och gældkern Jon Jonsen Litle och far till Peder Torbernsen Galen.",
-      "notes": "Anfader i Skjalm Hvide-linjen (~90 %).",
+      "notes": "Primärkällebelagd som son till Jon Jonsen Litle i gåvobrevet till Esrum kloster 25 mars 1299 (Diplomatarium Danicum 2. rk. V nr. 27: 'ac filiorum nostrorum Thorberni, Iohannis et Iacobi'). Nämns 2 okt 1306 (Dipl. Dan. 2. rk. VI nr. 27) som tidigare ägare av gods i Vindinge (Sværdborg sogn, Hammer herred) — samma gods som änkan fru Kristine (Jens Sjællandsfars dotter) skötte 1316 med samtycke av sonen Peder Torbernsen. Torbern dog sannolikt före sin far 1307 (vilket förklarar att DBL kallar systern Cæcilie faderns enda efterlevande barn 1307).",
       "sources": [
-        "Corpus Nobiliorum",
-        "Vikingekonger.dk (Navneopkald i Hvideslægten)",
-        "Danmarks Adels Aarbog"
+        "Diplomatarium Danicum 2. rk. V nr. 27 (25 mars 1299, Slangerup): https://tekstnet.dk/books/dipdan/1299/dd_12990325001/",
+        "Diplomatarium Danicum 2. rk. VI nr. 27 (2 okt 1306, Vordingborg): https://tekstnet.dk/books/dipdan/1306/dd_13061002001/",
+        "Danmarks Adels Aarbog 1893, s. 157–158 (Galen, Litle-linien)"
       ]
     },
     {
@@ -11681,10 +11691,12 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "cecilie-ebbesdatter-hvide",
       "occupation": "Kungligt råd & gældker i Skåne (1264)",
       "summary": "Generation 24 — en av Danmarks mäktigaste stormän under 1200-talets slut: kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264. Ärvde stora Hvide-gods (bl.a. Hørningsholm) genom sin mor Cecilie Ebbesdatter.",
-      "notes": "Kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264 enligt Dansk Biografisk Leksikon (lex.dk). Son till Jon Reimodsen och Cecilie Ebbesdatter Hvide.",
+      "notes": "Kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264 enligt Dansk Biografisk Leksikon. Primärkällebelagd i Diplomatarium Danicum: 18 nov 1248 (nr. 289) som son till Jon Reinmodsen och Cecilie (med morbrodern Peder Ebbesen), 25 mars 1299 (nr. 27) då han med hustrun Ingefred och sönerna Thorbern, Johannes och Jacob beseglar sin donation till Esrum kloster, samt 25 juli 1306 (nr. 17) då han skänker byn Uvelse och nämner kusinen fru Cecilie, dotter till herr Peder Ebbesen.",
       "sources": [
-        "Lex.dk / Dansk Biografisk Leksikon (Jon Jonsen Litle)",
-        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)"
+        "Diplomatarium Danicum 1. rk. VII nr. 289 (18 nov 1248): https://tekstnet.dk/books/dipdan/1248/dd_12481118001/",
+        "Diplomatarium Danicum 2. rk. V nr. 27 (25 mars 1299): https://tekstnet.dk/books/dipdan/1299/dd_12990325001/",
+        "Diplomatarium Danicum 2. rk. VI nr. 17 (25 juli 1306): https://tekstnet.dk/books/dipdan/1306/dd_13060725002/",
+        "Dansk Biografisk Leksikon (Jon Jonsen Litle): https://biografiskleksikon.lex.dk/Jon_Jonsen_Litle"
       ]
     },
     {
@@ -11704,11 +11716,11 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Adelsdam (Hvide-ätten)",
       "summary": "Generation 25 — dotter till Ebbe Sunesen Hvide (som stupade vid Lena 1208), gift med den skånske stormannen Jon Reimodsen och mor till Jon Jonsen Litle.",
-      "notes": "Källkritik: Vikingekonger.dk sätter frågetecken vid länken till Cecilie Ebbesdatter; stamtavlan av Michael Kræmmer i Danmarks Adels Aarbog 2009–2011 bör kontrolleras i original. Arvet av Hørningsholm talar starkt för kopplingen.",
+      "notes": "Primärkällebekräftad i medeltidsbrev: i mageskiftet 18 november 1248 i Ringsted (Diplomatarium Danicum 1. rk. VII nr. 289) uppger sonen Jon Jonsen ('Ion, filius Ion filii Ræynmoth') att han ärvt jord i Lille Værløse efter sin avlidna mor Cecilie ('post mortem matris nostre pie recordacionis Cecilie') och kallar samtidigt Peder Ebbesen (son till Ebbe Sunesen Hvide) för 'vår käraste morbror' ('domini Petri filii Ebbonis karissimi auunculi nostri'). Tidigare notis om frågetecken på Vikingekonger.dk avsåg i själva verket namneopkald på sondottern Cecilie (#432.711), inte denna länk.",
       "sources": [
-        "Corpus Nobiliorum",
-        "Vikingekonger.dk (med frågetecken-notis)",
-        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)"
+        "Diplomatarium Danicum 1. rk. VII nr. 289 (18 nov 1248, Ringsted): https://tekstnet.dk/books/dipdan/1248/dd_12481118001/",
+        "Dansk Biografisk Leksikon (Jon Jonsen Litle): https://biografiskleksikon.lex.dk/Jon_Jonsen_Litle",
+        "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, efterslægtstavle för Skjalm Hvide, i referat)"
       ]
     },
     {
