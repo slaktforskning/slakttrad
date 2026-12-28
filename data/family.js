@@ -7111,7 +7111,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "NL",
       "gender": "M",
       "birthYear": 1813,
-      "birthDate": "25 december 1813",
+      "birthDate": "26 december 1813",
       "birthPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
       "deathYear": 1902,
       "deathDate": "24 oktober 1902",
@@ -7129,7 +7129,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tved Døde 1902 (pa/11-983840)",
         "FT 1845, 1850, 1860 & 1880",
         "Kettrup konfirmation 1828 (https://link-lives.dk/en/#/pa/14-7127171/related-people)",
-        "Rigsarkivet: FT 1845, 1850 & 1860 Fjerritslev, Kollerup (https://link-lives.dk/en/#/life-course/3.0-681029)"
+        "Rigsarkivet: FT 1845, 1850 & 1860 Fjerritslev, Kollerup (https://link-lives.dk/en/#/life-course/3.0-681029)",
+        "Rigsarkivet Arkivalieronline: Kettrup Sogn FKVD 1805–1814, opslag 31/91, fol. 53 (f. 26 dec 1813, kyrkdöpt 30 jan 1814, bild 94776705)"
       ],
       "artifacts": [
         "art-kollerup-kirke"
@@ -7394,7 +7395,8 @@ window.FAMILY_DATA_DEFAULT = {
         "FT 1901 Allerup, Hellevad (Link-Lives pa/9-167624)",
         "Hellevad Ægteviede 1892 (pa/13-1037885)",
         "Rigsarkivet / Link-Lives: FT 1901 Hellevad & Jakobs konfirmation 1884 (https://link-lives.dk/en/#/pa/9-167625/related-people)",
-        "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984) & FT 1901 Hellevad (9-167626)"
+        "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984) & FT 1901 Hellevad (9-167626)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev Fødte Kvinder 1819–1834, opslag 20/47, nr 10 (f. 16 jun, kyrkdöpt 20 aug 1826, bild 76617865)"
       ],
       "events": []
     },
@@ -7467,7 +7469,7 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": 1824,
       "birthDate": "23 juni 1824",
-      "birthPlace": "Dronninglund sogn, Hjørring amt, Danmark",
+      "birthPlace": "Hørmen, Bolle Skov, Dronninglund sogn, Hjørring amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "fatherId": "hans-hansen-dronninglund",
@@ -7482,7 +7484,9 @@ window.FAMILY_DATA_DEFAULT = {
         "Dronninglund Fødte 1824 (Link-Lives pa/12-11572840)",
         "Hals Ægteviede 1850 (bsid=163298, opslag 101)",
         "FT 1834, 1845, 1860 & 1880",
-        "Rigsarkivet / Link-Lives: Dronninglund födelsebok 23 jun 1824 (12-11572840) & vigsel 27 feb 1850 Hals (13-39583)"
+        "Rigsarkivet / Link-Lives: Dronninglund födelsebok 23 jun 1824 (12-11572840) & vigsel 27 feb 1850 Hals (13-39583)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Fødte Kvinder 1813–1829, opslag 105/158, nr 28 (f. 23 jun 1824, bild 75931860)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Konfirmerede Kvinder 1830–1849, opslag 33/79, nr 15 (7 apr 1839, bild 75932699)"
       ],
       "artifacts": [
         "art-hals-kirke"
@@ -7496,6 +7500,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hellevad",
           "place": "Dronninglund sogn, Nordjylland",
           "description": "Dotter till Hans Hansen och Barbara Larsdatter (från ön Læsø)."
+        },
+        {
+          "date": "23 juni 1824",
+          "year": 1824,
+          "type": "Födelse",
+          "title": "Föds postumt i Hørmen, Bolle Skov (Dronninglund)",
+          "placeId": "hellevad",
+          "place": "Hørmen, Bolle Skov, Dronninglund",
+          "description": "Född och hemdöpt 23 juni, kyrkdöpt 8 aug 1824 — dotter till avlidne husfästaren Hans Jensen Langbak och änkan Barbara Larsdatter.",
+          "artifactId": "art-dk-dronninglund-1824"
         },
         {
           "date": "27 feb 1850",
@@ -7516,32 +7530,57 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals sogn, Ålborg amt",
           "description": "Vigd 27 februari 1850 med Lars Espen Andersen; paret bosatte sig i Aalbækhusene i Hals och fick nio barn."
         }
-      ]
+      ],
+      "photoUrl": "assets/images/dk-dronninglund-1824-hansine.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "lars-christensen-kettrup",
-      "name": "Lars Christensen (Kettrup)",
-      "shortName": "Lars Christensen",
+      "name": "Lars Christensen Thorup (Aggersborg & Øster Kjeldgaard, Kettrup)",
+      "shortName": "Lars Thorup",
       "initials": "LC",
       "gender": "M",
       "birthYear": 1773,
-      "birthDate": "ca 1773",
-      "birthPlace": "Vester Han herred, Nordjylland, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "birthDate": "1 juli 1773",
+      "birthPlace": "Thorup, Aggersborg sogn, Øster Han herred, Danmark",
+      "deathYear": 1840,
+      "deathDate": "18 december 1840",
+      "fatherId": "christen-nielsen-thorup",
+      "motherId": "bergitte-bentsdatter-thorup",
       "spouses": [
         "maren-jeppesdatter-kettrup"
       ],
       "branch": "mf",
-      "summary": "Fästebonde ('Fæstegaardmand') i Kettrup sogn i Vester Han Herred, född ca 1773 (troligen den 27-årige ogifte drängen Laurs Christensen i Kiættrup Bye i FT 1801). Gift med Maren Jeppesdatter (f. ca 1781) och far till Niels Christian Larsen Kjeldgaard (f. 25 dec 1813), morfars raka fädernelinje!",
+      "summary": "Generation 7 på morfar Alfreds raka fädernelinje — nu 100 % spårad till Thorup i Aggersborg sogn (intill vikingaborgen Aggersborg)! Född och hemdöpt 1 juli 1773 (kyrkdöpt 4 jul i Aggersborg) som son till Christen Nielsen (~1706–1786) och Bergitte Bentsdatter i Thorup. Var 1801 'storm-rytter' och tjänstekarl i Ullerup By, vigdes 9 augusti 1805 i Kettrup ('Ungkarl Lars Christensen Thorup fra Aggersborg') med Maren Jeppesdatter i Øster Kjeldgaard, blev smed och gårdman där (sonen Niels Christian f. 26 dec 1813) och avled i Kettrup den 18 december 1840, 67 år gammal.",
       "notes": "",
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095952)",
-        "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)",
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn FVD 1743–1804, opslag 57/185 (f. 1 jul, döpt 4 jul 1773, bild 91412054)",
+        "Rigsarkivet Arkivalieronline: Kettrup Sogn FKVD 1805–1814, opslag 48/91 (vigsel 9 aug 1805, bild 94776722) & opslag 31/91 (Niels Christian 26 dec 1813)",
+        "Link-Lives 11-5520824: Kettrup död 18 dec 1840 (67 år)"
       ],
       "events": [
+        {
+          "date": "1 juli 1773",
+          "year": 1773,
+          "type": "Födelse",
+          "title": "Född i Thorup, Aggersborg (vid Limfjorden)",
+          "placeId": "fjerritslev",
+          "place": "Thorup, Aggersborg sogn",
+          "description": "Hemdöpt 1 juli och kyrkdöpt 4 juli 1773 i Aggersborg som son till Christen Nielsen och Bergitte Bentsdatter af Thorup.",
+          "artifactId": "art-dk-aggersborg-1773"
+        },
+        {
+          "date": "9 augusti 1805",
+          "year": 1805,
+          "type": "Vigsel",
+          "title": "Vigsel i Kettrup kirke med Maren Jeppesdatter",
+          "placeId": "fjerritslev",
+          "place": "Kettrup sogn, Vester Han herred",
+          "description": "'Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard' vigda 9 aug 1805 i Kettrup kirke.",
+          "artifactId": "art-dk-kettrup-1805"
+        },
         {
           "date": "1834",
           "year": 1834,
@@ -7551,7 +7590,10 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kettrup sogn, Thisted amt",
           "description": "Fæstegaardmand i Kettrup med hustrun Maren Jeppesdatter (f. ca 1781) och sonen Niels Christian (f. 1813)."
         }
-      ]
+      ],
+      "deathPlace": "Kettrup sogn, Vester Han herred, Thisted amt, Danmark",
+      "photoUrl": "assets/images/dk-kettrup-1805-vigsel.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "jens-christensen-kollerup",
@@ -7884,28 +7926,44 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "hans-hansen-dronninglund",
-      "name": "Hans Hansen (Dronninglund)",
-      "shortName": "Hans Hansen",
-      "initials": "HH",
+      "name": "Hans Jensen Langbak (Hørmen, Bolle Skov, Dronninglund)",
+      "shortName": "Hans Jensen Langbak",
+      "initials": "HL",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1780–1790-tal",
-      "birthPlace": "Dronninglund, Nordjylland, Danmark",
-      "deathYear": null,
-      "deathDate": "",
+      "birthYear": 1763,
+      "birthDate": "ca 1763",
+      "birthPlace": "Dronninglund-trakten, Hjørring amt, Danmark",
+      "deathYear": 1823,
+      "deathDate": "2 november 1823",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "barbara-larsdatter-laeso"
       ],
       "branch": "mf",
-      "summary": "Gift med Læsø-födda Barbara Larsdatter i Dronninglund (Bolle Skov) och far till Hansine Hansdatter (f. 1824).",
+      "summary": "Stor kyrkboksrättelse! Hansine Hansdatters far hette INTE 'Hans Hansen', utan Hans Jensen Langbak (f. ca 1763) — husfästare i huset Hørmen i Bolle Skov, Dronninglund sogn, gift med Læsø-födda Barbara Larsdatter! Han avled den 2 november 1823 (begravd 9 nov, 60 år gammal) — sju och en halv månad INNAN dottern Hansine föddes den 23 juni 1824, varför prästen i både dopboken 1824 och konfirmationsboken 1839 skrev 'Afdøde Huusfæster Hans Jensen Langbak og Hustrue Barbara Larsdt. i Hørmen i Bolle Skov'!",
       "notes": "",
       "sources": [
         "Dronninglund Fødte 1824 (Link-Lives pa/12-11572840)",
-        "FT 1834 Bolle Skov, Dronninglund (pa/2-117705)"
+        "FT 1834 Bolle Skov, Dronninglund (pa/2-117705)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Døde Mænd 1813–1829, opslag 51/86, nr 32 (död 2 nov, begr. 9 nov 1823, 60 år, bild 75931964)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Fødte Kvinder 1813–1829, opslag 105/158, nr 28 (Hansines dop 23 jun 1824, bild 75931860)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "2 november 1823",
+          "year": 1823,
+          "type": "Död",
+          "title": "Avlider i Bolle Skov, 60 år — 7,5 månader före dotterns födelse",
+          "placeId": "hellevad",
+          "place": "Bolle Skov, Dronninglund sogn",
+          "description": "Nr 32 (1823): Hans Jensen Langbak, Huusfæster af et Huus i Bolle Skov, död 2 nov, begravd 9 nov 1823 (60 år).",
+          "artifactId": "art-dk-dronninglund-1823"
+        }
+      ],
+      "deathPlace": "Hørmen, Bolle Skov, Dronninglund sogn, Danmark",
+      "photoUrl": "assets/images/dk-dronninglund-1823-langbak.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "barbara-larsdatter-laeso",
@@ -7931,7 +7989,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 117)",
         "Folketælling 1787 Vesterø, Læsø (Link-Lives pa/0-77895)",
         "Dronninglund Døde 1845 (pa/11-5514831)",
-        "Rigsarkivet / Link-Lives: FT 1787 Læsø (0-77895), FT 1834 & FT 1845 Dronninglund samt dödsnotis 13 jul 1845 (11-5514831)"
+        "Rigsarkivet / Link-Lives: FT 1787 Læsø (0-77895), FT 1834 & FT 1845 Dronninglund samt dödsnotis 13 jul 1845 (11-5514831)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Fødte 1824 (bild 75931860) & Konfirmerede 1839 (bild 75932699)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -7991,9 +8050,19 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, s. 118, fam. 84)",
         "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Kinderup, Horsens sogn (https://link-lives.dk/en/#/pa/0-795991/related-people)",
-        "Langholt Godsarkiv: Fästebrev 29 maj 1782 (Vester Kinderup)"
+        "Langholt Godsarkiv: Fästebrev 29 maj 1782 (Vester Kinderup)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 72/111 (trolovning 29 aug / vigsel 11 nov 1781, bild 97151547)"
       ],
       "events": [
+        {
+          "date": "11 november 1781",
+          "year": 1781,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens kirke (Kinderup)",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup."
+        },
         {
           "date": "1787–1801",
           "year": 1787,
@@ -8037,9 +8106,20 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Hustru till husmannen Søren Jørgensen i Kinderup by i Horsens sogn (FT 1801) och mor till Jørgen Sørensen.",
       "notes": "",
       "sources": [
-        "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, fam. 84)"
+        "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, fam. 84)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 72/111 (trolovning 29 aug / vigsel 11 nov 1781, bild 97151547)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "11 november 1781",
+          "year": 1781,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens kirke (Kinderup)",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup."
+        }
+      ]
     },
     {
       "id": "espen-pedersen-hals",
@@ -13115,14 +13195,14 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "IH",
       "gender": "M",
       "birthYear": 1729,
-      "birthDate": "25 februari 1729",
+      "birthDate": "23 februari 1729",
       "birthPlaceId": "dragsfjard",
       "birthPlace": "Dragsfjärd (Rosendal Mellangård), Finland",
       "deathYear": 1794,
       "deathDate": "16 januari 1794",
       "deathPlace": "Rosendal Mellangård, Dragsfjärd",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "hindrich-hindersson-rosendal",
+      "motherId": "ingeborg-rosendal",
       "spouses": [
         "maria-ericsdotter-rosendal"
       ],
@@ -13133,7 +13213,9 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Kyrkbokskontrollerad på SSHY: Kallas uttryckligen 'Rosendahl Mellangd Mågen Isac Henricsson' i sonen Erics dopnotis 17 jan 1755 (bild 56) och i RK 1753–1759 (bild 59), sedan 'Bde Isac Henricsson' i RK 1763–1768 s. 55 (bild 131), RK 1786–1790 s. 42 (bild 204) och RK 1791–1796 s. 53 (bild 56, 'Obiit 16/1 1794'). Öppet spår: I Dragsfjärds dopbok 23 feb 1729 (bild 87) föds en 'Isaac' i Kärra som son till Hindrich Hindrichsson och Ingeborg — mycket trolig kandidat men ej inlagd förrän vigseln bekräftats.",
       "sources": [
         "SSHY Dragsfjärd SVK 1730–1782, bild 56 (17 jan 1755)",
-        "SSHY Dragsfjärd rippikirja 1753–1759 bild 59, 1763–1768 bild 131, 1786–1790 bild 204 & 1791–1796 bild 56"
+        "SSHY Dragsfjärd rippikirja 1753–1759 bild 59, 1763–1768 bild 131, 1786–1790 bild 204 & 1791–1796 bild 56",
+        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 87 (23 feb 1729: Rossa Hindrich Hindersson & Ingeborg)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 131 (Rosendal Mellangård: f. 23/2 1729)"
       ],
       "events": [
         {
@@ -13339,9 +13421,19 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Bonde på Stusnäs Västergård i Dragsfjärd, gift med Carin Carlsdotter (1687–1765) och far till Henric Ersson (f. 1727). Avled den 9 december 1754.",
       "notes": "Kyrkbokskontrollerad på SSHY: 'Bde Eric Hindrichsson, död d. 9 Dec 1754' överst på Stusnäs Wästergård i Dragsfjärd RK 1753–1759 (bild 67), med hustrun Carin Carlsdotter och sonen Henric Ersson.",
       "sources": [
-        "SSHY Dragsfjärd rippikirja 1753–1759, bild 67 (Stusnäs Wästergård)"
+        "SSHY Dragsfjärd rippikirja 1753–1759, bild 67 (Stusnäs Wästergård)",
+        "SSHY: Kemiö Vihityt 1695–1753 (JK609), Kuva 195 (vigsel 28 dec 1723: Stusnäs Eric Henricsson & Carin Carlsdr)"
       ],
       "events": [
+        {
+          "date": "28 december 1723",
+          "year": 1723,
+          "type": "Vigsel",
+          "title": "Vigsel i Kemiö (Stusnäs Västergård)",
+          "placeId": "dragsfjard",
+          "place": "Stusnäs, Dragsfjärd / Kimito",
+          "description": "'Dec. d 28 [1723]: Stusnäs dräng Eric Henricsson med pig. Carin Carlsdr.'"
+        },
         {
           "year": 1754,
           "date": "9 dec 1754",
@@ -13377,7 +13469,8 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 10 april 1687 — under Karl XI:s regeringstid! Gift med bonden Eric Hindrichsson på Stusnäs Västergård och mor till Henric Ersson (f. 1727). Avled 25 november 1765, 78 år gammal.",
       "notes": "Kyrkbokskontrollerad på SSHY: Införd som 'H. Cajsa Carlsdr' i RK 1753–1759 (bild 67) och som 'Mod. Carin Carlsdr, f. 10/4 1687, d. 25/11 1765' hos sonen Henric Ersson på Stusnäs Wästergård i RK 1763–1768 s. 69 (bild 145).",
       "sources": [
-        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67 & 1763–1768 s. 69 (bild 145, Stusnäs Wästergård)"
+        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67 & 1763–1768 s. 69 (bild 145, Stusnäs Wästergård)",
+        "SSHY: Kemiö Vihityt 1695–1753 (JK609), Kuva 195 (vigsel 28 dec 1723: Stusnäs Eric Henricsson & Carin Carlsdr)"
       ],
       "events": [
         {
@@ -13388,6 +13481,15 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Stusnäs Västergård, Dragsfjärd",
           "description": "Födelse- och dödsdatum (10/4 1687 – 25/11 1765) bevarade i Dragsfjärds husförhörslängd 1763–1768 s. 69."
+        },
+        {
+          "date": "28 december 1723",
+          "year": 1723,
+          "type": "Vigsel",
+          "title": "Vigsel i Kemiö (Stusnäs Västergård)",
+          "placeId": "dragsfjard",
+          "place": "Stusnäs, Dragsfjärd / Kimito",
+          "description": "'Dec. d 28 [1723]: Stusnäs dräng Eric Henricsson med pig. Carin Carlsdr.'"
         }
       ]
     },
@@ -13765,13 +13867,24 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 6 på morfars danska sida! Född ca 1774–1775 i Hallund sogn (bekräftat i FT 1845), husman ('Huusmand, lever af sin Jordlod') i Øster Brønderslev, gift med Zidsel Marianne Hansdatter (d. 1836). Far till bl.a. Jens Christian (1819), Birthe Mette Johanne (1822), din anmoder Marie Jensdatter (f. 16 jun 1826) och Mette Marie (1830). I FT 1845 bodde han som 70-årig änkling på undantag hos sonen Jens Christian och levde ännu 1855 (81 år).",
-      "notes": "Bekräftad genom exakt överensstämmande födelsedatum 16 juni 1826 mellan Øster Brønderslevs födelsebok (12-11259984) och Hellevads FT 1901 (9-167626).",
+      "notes": "Vigdes 24 mars 1811 i Øster Brønderslev ('Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter begge af Hvilshøy', opslag 200/301, bild 99990211); dottern Marie född 16 jun 1826 i Øster Brønderslev (bild 76617865). Starkt forskningsspår om föräldrar (ej inlagt som 100 %-nod): enda Jens döpt till en Jacob i Hallund 1772–1776 är Jens (Dom. 11 p. Trin. = 27 aug 1775, OB–Hallund opslag 107/271, bild 90901639), son till Jacob Jensen & Mette Mathisdatter af Hvilshøj — stämmer på både byn Hvilshøj och ålder i FT 1834/1840, men föräldrarna saknas i FT 1787 så länken dokumenteras här som troligt spår.",
       "sources": [
         "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984)",
         "Rigsarkivet / Link-Lives: FT 1834 Øster Brønderslev (https://link-lives.dk/en/#/pa/2-151410/related-people)",
-        "Rigsarkivet / Link-Lives: FT 1840 & FT 1845 Øster Brønderslev (https://link-lives.dk/en/#/pa/4-178518/related-people)"
+        "Rigsarkivet / Link-Lives: FT 1840 & FT 1845 Øster Brønderslev (https://link-lives.dk/en/#/pa/4-178518/related-people)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund FKVD 1778–1824, opslag 200/301, nr 4 (vigsel 24 mar 1811, bild 99990211)"
       ],
       "events": [
+        {
+          "date": "24 mars 1811",
+          "year": 1811,
+          "type": "Vigsel",
+          "title": "Vigsel i Øster Brønderslev med Zidsel Mariane Hansdatter",
+          "placeId": "hellevad",
+          "place": "Øster Brønderslev sogn",
+          "description": "'Den 24de Martii [1811] copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy.'",
+          "artifactId": "art-dk-bronderslev-1811"
+        },
         {
           "date": "1834",
           "year": 1834,
@@ -13782,7 +13895,7 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Huusmand med egen jordlott, gift med Zidsel Marianne Hansdatter; fyra barn i hushållet, bl.a. Marie (f. 16 jun 1826)."
         }
       ],
-      "photoUrl": "assets/images/hellevad-kirke.jpg",
+      "photoUrl": "assets/images/dk-bronderslev-1811-vigsel.jpg",
       "photoFit": "cover"
     },
     {
@@ -13809,7 +13922,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Rigsarkivet / Link-Lives: Øster Brønderslev födelsebok 16 jun 1826 (12-11259984)",
         "Rigsarkivet / Link-Lives: FT 1834 Øster Brønderslev (https://link-lives.dk/en/#/pa/2-151410/related-people)",
         "Rigsarkivet / Link-Lives: Dödsnotis 5 jun 1836 Øster Brønderslev (11-5464325)",
-        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund Enesteministerialbog 1666–1824, opslag 24/301 (dop 6 jul 1788, bild 99990035)"
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund Enesteministerialbog 1666–1824, opslag 24/301 (dop 6 jul 1788, bild 99990035)",
+        "Rigsarkivet Arkivalieronline: Øster Brønderslev–Hallund FKVD 1778–1824, opslag 200/301 (vigsel 24 mar 1811, bild 99990211)"
       ],
       "events": [
         {
@@ -13855,9 +13969,19 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
-        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 77/111 (trolovning 19 jun / vigsel 3 aug 1794, bild 97151552)"
       ],
       "events": [
+        {
+          "date": "3 augusti 1794",
+          "year": 1794,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens (Striben / Langholt)",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt."
+        },
         {
           "date": "1801",
           "year": 1801,
@@ -13891,9 +14015,20 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
-        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 77/111 (trolovning 19 jun / vigsel 3 aug 1794, bild 97151552)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "3 augusti 1794",
+          "year": 1794,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens (Striben / Langholt)",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt."
+        }
+      ]
     },
     {
       "id": "johannes-mogensen-grubbe",
@@ -14506,25 +14641,27 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Hans Mattsson",
       "initials": "HM",
       "gender": "M",
-      "birthYear": 1743,
-      "birthDate": "1743",
-      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "birthYear": 1736,
+      "birthDate": "27 juni 1736",
+      "birthPlace": "Illo, Västanfjärd / Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "matts-andersson-illo",
+      "motherId": "caisa-ersdotter-illo",
       "spouses": [
         "maria-eriksdotter-magsholm"
       ],
       "branch": "mm",
-      "photoUrl": "assets/images/fi-magsholm-1774-lisa.jpg",
+      "photoUrl": "assets/images/fi-magsholm-1764-hfl.jpg",
       "photoFit": "cover",
-      "summary": "Torpare på Pörtsnäs Mågsholm i Västanfjärd (född 1743 enligt Västanfjärd Rippikirja 1780–1791, Kuva 42). Gift med Maria Eriksdotter (f. 1742) och far till Elisabet (Lisa) Hansdotter (f. 6 oktober 1774 på Mågsholm, som gifte ut sig till ön Bolax i Hitis ytterskärgård).",
+      "summary": "Generation 9 på mormor Eiras sida — nu spårad ett helt led längre bak med exakt födelsedatum! Född 27 juni 1736 i byn Illo i Västanfjärd som son till Matts Andersson och Caisa Eriksdotter (senare 1780-talets HFL avrundade året till 1743). Vigdes 6 april 1763 som 'Illo Mellangård Drängen Hans Mattsson' med Maria Eriksdotter på Pörtsnäs Mågsholm, där han blev måg och torpare hos svärfar Eric Hindersson (f. 1705)!",
       "notes": "Direkt verifierad i Kimito/Västanfjärd Syntyneet 1774 (JK610, Kuva 138) och Västanfjärd Rippikirja 1780–1791 (Kuva 42).",
       "sources": [
         "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (dop 6/9 okt 1774, Mågsholm)",
-        "SSHY: Västanfjärd Rippikirja 1780–1791 (JK631), Kuva 42 (Pörtsnäs Mågsholm)"
+        "SSHY: Västanfjärd Rippikirja 1780–1791 (JK631), Kuva 42 (Pörtsnäs Mågsholm)",
+        "SSHY: Västanfjärd Rippikirja 1764–1774 (JK631), Kuva 42 (Pörtsnäs Mågsholm: Mågen Hans Mattsson f. 27/6 1736)",
+        "SSHY: Kemiö Vihityt 1747–1766 (JK609), Kuva 213 (vigsel 6 apr 1763) & Syntyneet 1719–1756 (Kuva 131, f. 27 jun 1736 Illo)"
       ],
       "events": [
         {
@@ -14545,24 +14682,28 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Maria Eriksdotter",
       "initials": "ME",
       "gender": "F",
-      "birthYear": 1742,
-      "birthDate": "1742",
-      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "birthYear": 1740,
+      "birthDate": "1 augusti 1740 (döpt 13 aug 1740)",
+      "birthPlace": "Norrvik Nedergård / Mågsholm, Västanfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "eric-hindersson-magsholm",
+      "motherId": "maria-eriksdotter-magsholm-mor",
       "spouses": [
         "hans-mattsson-magsholm"
       ],
       "branch": "mm",
-      "summary": "Torparhustru på Pörtsnäs Mågsholm i Västanfjärd (född 1742 enligt Västanfjärd Rippikirja 1780–1791, Kuva 42). Gift med torparen Hans Mattsson (f. 1743) och mor till Elisabet (Lisa) Hansdotter (f. 6 oktober 1774 på Mågsholm).",
+      "summary": "Generation 9 på mormor Eiras sida! Född 1 augusti 1740 (döpt 13 aug i Norrvik Nedergård, i senare HFL avrundad till 1742) som dotter till torparen Eric Hindersson (f. 18 maj 1705) och Maria Eriksdotter d.ä. (f. 1702) på Pörtsnäs Mågsholm i Västanfjärd. Vigdes 6 april 1763 med Hans Mattsson från Illo och blev mor till bl.a. Elisabet/Lisa Hansdotter (f. 6 okt 1774).",
       "notes": "Verifierad i Kimito/Västanfjärd Syntyneet 1774 (Kuva 138) och Västanfjärd Rippikirja 1780–1791 (Kuva 42).",
       "sources": [
-        "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (6 okt 1774)"
+        "SSHY: Kimito/Västanfjärd Syntyneet 1767–1779 (JK610), Kuva 138 (6 okt 1774)",
+        "SSHY: Västanfjärd Rippikirja 1764–1774 (JK631), Kuva 42 (Pörtsnäs Mågsholm: H:u Maria Eriksdotter f. 1/8 1740)",
+        "SSHY: Kemiö Syntyneet 1695–1753 (JK609), Kuva 150 (13 aug 1740) & Vihityt 6 apr 1763 (Kuva 213)"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/fi-magsholm-1764-hfl.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "soren-christian-jensen-soe",
@@ -15088,7 +15229,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1777,
       "deathDate": "21 mars 1777",
       "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
-      "fatherId": null,
+      "fatherId": "anders-henricsson-venoxa",
       "motherId": "lisa-ericsdotter-venoxa",
       "spouses": [
         "brita-andersdotter-venoxa"
@@ -15100,9 +15241,20 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierad i Hitis Syntyneet 1768 (JK723, Kuva 182) samt Hitis Rippikirja 1761–1778 (JK721, Kuva 93, 186 & 287: f. 3/2 1732 [2 mars], d. 21/3 1777).",
       "sources": [
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (5/7 okt 1768: Vänoxa Mellangård Bonden Henrich Andersson & Brita Andersdr)",
-        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Henrich Andersson f. 2/3 1732, d. 21/3 1777, Modr Lisa Ericsdr f. 21/8 1706)"
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Henrich Andersson f. 2/3 1732, d. 21/3 1777, Modr Lisa Ericsdr f. 21/8 1706)",
+        "SSHY: Hitis Syntyneet 1698–1787 (JK723), Kuva 148 (2 mar 1732: Wänöx Anders Henricsson & Lisa Andersdotter)",
+        "SSHY: Hitis Vihityt 1698–1787 (JK723), Kuva 127 (vigsel 24 maj 1767 med Brita Andersdotter från Hitis)"
       ],
       "events": [
+        {
+          "date": "24 maj 1767",
+          "year": 1767,
+          "type": "Vigsel",
+          "title": "Andra vigseln i Hitis med Brita Andersdotter",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "'1767. Maji den 24. Wänoxa Bonde S. Henric Andersson med Bonde Dottren Brita Andersdotter från Hitis.'"
+        },
         {
           "date": "5 oktober 1768",
           "year": 1768,
@@ -15136,8 +15288,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-andersson-hitis",
+      "motherId": "brita-gabrielsdotter-hitis",
       "spouses": [
         "henrich-andersson-venoxa"
       ],
@@ -15146,15 +15298,19 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierad i Hitis Syntyneet 1768 (JK723, Kuva 182) och Hitis Rippikirja 1761–1778 (JK721, Kuva 186 & 287: f. 14/9 1744).",
       "sources": [
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (dop 5/7 okt 1768)",
-        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Brita Andersdr f. 14/9 1744)"
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 & 287 (Vänoxa Mellangård: Brita Andersdr f. 14/9 1744)",
+        "SSHY: Hitis Syntyneet 1698–1787 (JK723), Kuva 158 (14 sep 1744: Hitis Anders Andersson & Brita Gabrielsdotter)",
+        "SSHY: Hitis Vihityt 1698–1787 (JK723), Kuva 127 (vigsel 24 maj 1767)"
       ],
-      "events": []
+      "events": [],
+      "photoUrl": "assets/images/fi-hitis-1744-brita.jpg",
+      "photoFit": "cover"
     },
     {
       "id": "lisa-ericsdotter-venoxa",
-      "name": "Lisa Ericsdotter (Vänoxa Mellangård · f. 1706)",
-      "shortName": "Lisa Ericsdotter",
-      "initials": "LE",
+      "name": "Lisa Andersdotter (även skriven Ericsdotter · Vänoxa, f. 1706)",
+      "shortName": "Lisa Andersdotter",
+      "initials": "LA",
       "gender": "F",
       "birthYear": 1706,
       "birthDate": "21 augusti 1706",
@@ -15164,12 +15320,15 @@ window.FAMILY_DATA_DEFAULT = {
       "deathPlace": "",
       "fatherId": null,
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "anders-henricsson-venoxa"
+      ],
       "branch": "mm",
-      "summary": "Generation 10 på mormor Eiras sida — nyupptäckt anmoder född under stora nordiska kriget (21 augusti 1706)! I Hitis husförhörslängd 1761–1778 för Vänoxa Mellangård står hon inskriven hos sin son bonden Henrich Andersson (f. 1732) som 'Modr Lisa Ericsdr, född 21/8 1706'.",
+      "summary": "Generation 10 på mormor Eiras sida — född 21 augusti 1706 under stora nordiska kriget! Vigdes annandag pingst 18 maj 1730 i Hitis som 'Pigan Lisa Andersdotter från Lammala' med Anders Henricsson på Vänoxa, och fick sonen Henrich Andersson 2 mars 1732 (i både vigseln 1730 och dopet 1732 skrivs hon Andersdotter, medan hon i sonens senare husförhörslängd 1761–1778 står som 'Modr Lisa Ericsdr, f. 21/8 1706' — möjligtvis dotter till Anders Ersson på Vänoxa, döpt aug 1706).",
       "notes": "Direkt verifierad i Hitis Rippikirja 1761–1778 (JK721, Kuva 186, Vänoxa Mellangård). Hennes make hette Anders (utifrån sonens patronymikon Andersson).",
       "sources": [
-        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 (Vänoxa Mellangård: Modr Lisa Ericsdr f. 21/8 1706)"
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 (Vänoxa Mellangård: Modr Lisa Ericsdr f. 21/8 1706)",
+        "SSHY: Hitis Vihityt 18 maj 1730 (JK723, Kuva 122) & Syntyneet 2 mar 1732 (Kuva 148)"
       ],
       "events": []
     },
@@ -15180,13 +15339,13 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "ML",
       "gender": "M",
       "birthYear": 1729,
-      "birthDate": "25 februari 1729",
-      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "birthDate": "25 september 1729 (i HFL 25/2 1729)",
+      "birthPlace": "Kaasnäs, Hitis, Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "lars-andersson-kaasnas",
+      "motherId": "anna-isacsdotter-kaasnas",
       "spouses": [
         "maria-andersdotter-hitis"
       ],
@@ -15194,10 +15353,11 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/fi-hitis-1753-henrik.jpg",
       "photoFit": "cover",
       "summary": "Generation 9 på mormor Eiras sida — 100 % kyrkboksbelagd skärgårdsbonde på Hitis Nybondas! Född 25 februari 1729, gift med den tio år äldre Maria Andersdotter (f. 8 jan 1719) och far till Henrik Mattsson (född 5 april och döpt 8 april 1753 på Hitis Nybondas).",
-      "notes": "Dubbelt verifierad i Hitis Syntyneet 1753 (JK723, Kuva 163: 'Hitis Matts Larssons son Henricus') och Hitis Rippikirja 1761–1778 (JK721, Kuva 8, Hitis Nybondas: Matts Larsson f. 25/2 1729).",
+      "notes": "Ärlig datumnotis: Hitis originaldopbok 1729 (JK723, Kuva 146) ger exakt dop 25 september 1729 ('Kaasnäs Lars Anderssons barn Matts, Mod. Anna Isacsdotter'), medan 1761 års husförhörslängd på Hitis Nybondas skriver '25/2 1729' — en klassisk prästfelskrivning (9→2) eftersom Kaasnäs-notisen är den enda Matts Larsson född i Hitis 1729.",
       "sources": [
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 (5/8 apr 1753: Hitis Matts Larsson & Maria Andersdotter)",
-        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas 1761–1766: Matts Larsson f. 25/2 1729)"
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas 1761–1766: Matts Larsson f. 25/2 1729)",
+        "SSHY: Hitis Syntyneet 1698–1787 (JK723), Kuva 146 (25 sep 1729: Kaasnäs Lars Andersson & Anna Isacsdotter)"
       ],
       "events": [
         {
@@ -15220,12 +15380,12 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": 1719,
       "birthDate": "8 januari 1719",
-      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "birthPlace": "Biskopsö, Hitis, Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-andersson-biskopso",
+      "motherId": "lisa-joransdotter-biskopso",
       "spouses": [
         "matts-larsson-hitis"
       ],
@@ -15234,7 +15394,504 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Verifierad i både Hitis Syntyneet 1753 (JK723, Kuva 163) och Hitis Rippikirja 1761–1778 (JK721, Kuva 8: f. 8/1 1719).",
       "sources": [
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 163 (5/8 apr 1753)",
-        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas: Maria Andersdotter f. 8/1 1719)"
+        "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 8 (Hitis Nybondas: Maria Andersdotter f. 8/1 1719)",
+        "SSHY: Hitis Syntyneet 1698–1787 (JK723), Kuva 141 (8 jan 1719: Biskopsö Anders Andersson & Lisa Jöransdotter)"
+      ],
+      "events": [],
+      "photoUrl": "assets/images/fi-hitis-1719-maria.jpg",
+      "photoFit": "cover"
+    },
+    {
+      "id": "christen-nielsen-thorup",
+      "name": "Christen Nielsen (Thorup, Aggersborg · ca 1706–1786)",
+      "shortName": "Christen Nielsen",
+      "initials": "CN",
+      "gender": "M",
+      "birthYear": 1706,
+      "birthDate": "ca 1706",
+      "birthPlace": "Aggersborg-trakten, Øster Han herred, Danmark",
+      "deathYear": 1786,
+      "deathDate": "begr. 25 juni 1786",
+      "deathPlace": "Thorup, Aggersborg sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "bergitte-bentsdatter-thorup"
+      ],
+      "branch": "mf",
+      "photoUrl": "assets/images/dk-aggersborg-1773-lars.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 8 på morfar Alfreds raka fädernelinje — nu spårad ända till början av 1700-talet i Thorup, Aggersborg sogn (granne med Harald Blåtands väldiga vikingaringborg Aggersborg vid Limfjorden)! Med hustrun Bergitte Bentsdatter fick han sonen Laurids (Lars Christensen Thorup, född 1 juli 1773 i Thorup, senare smed och gårdman på Øster Kjeldgaard i Kettrup). Begravdes i Aggersborg den 25 juni 1786 ('gl. ungefær 80 aar').",
+      "notes": "100 % kyrkboksbelagd via sonens dop i Aggersborg 1/4 juli 1773 (opslag 57/185, bild 91412054), sonens vigsel 9 aug 1805 i Kettrup ('fra Aggersborg', bild 94776722) och egen begravning 25 juni 1786 (opslag 112/185, bild 91412109).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 57/185, s. 102 (sonen Laurids dop 1/4 jul 1773, bild 91412054)",
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 112/185 (begr. 25 jun 1786, ~80 år, bild 91412109)"
+      ],
+      "events": [
+        {
+          "date": "1 juli 1773",
+          "year": 1773,
+          "type": "Dop",
+          "title": "Sonen Laurids (Lars Thorup) föds i Thorup, Aggersborg",
+          "placeId": "fjerritslev",
+          "place": "Thorup, Aggersborg sogn",
+          "description": "'Christen Nielssøn og Bergitte Bentsd. af Thorup deres Søn hjemmedøbt den 1 Julii, hans Daab publiceret i Agersborg Kirke d. 4de dito.'",
+          "artifactId": "art-dk-aggersborg-1773"
+        },
+        {
+          "date": "25 juni 1786",
+          "year": 1786,
+          "type": "Död",
+          "title": "Begravs i Aggersborg, omkring 80 år gammal",
+          "placeId": "fjerritslev",
+          "place": "Thorup, Aggersborg sogn",
+          "description": "'Dom 2da p. Trinit. [25 jun 1786] blev Christen Nielsen af Thorup begravet gl. ungefær 80 aar.'"
+        }
+      ]
+    },
+    {
+      "id": "bergitte-bentsdatter-thorup",
+      "name": "Bergitte / Berthe Bentsdatter (Thorup, Aggersborg)",
+      "shortName": "Bergitte Bentsdatter",
+      "initials": "BB",
+      "gender": "F",
+      "birthYear": 1738,
+      "birthDate": "ca 1737–1741",
+      "birthPlace": "Nordjylland, Danmark",
+      "deathYear": null,
+      "deathDate": "efter 1801",
+      "deathPlace": "Thorup, Aggersborg sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "christen-nielsen-thorup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds raka fädernelinje! Hustru till den omkring trettio år äldre Christen Nielsen i Thorup, Aggersborg sogn, och mor till Lars Christensen Thorup (f. 1 juli 1773). Efter makens död 1786 levde hon ensam som änka i Thorup By i både FT 1787 (50 år, 'nyder almisse og gaar i dagløn') och FT 1801 (60 år, 'jordløs huskone').",
+      "notes": "Verifierad i Aggersborg FVD 1743–1804 (opslag 57/185, 1 jul 1773) samt Aggersborg FT 1787 och FT 1801 för Thorup By.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 57/185 (dop 1/4 jul 1773, bild 91412054)",
+        "Rigsarkivet FT 1787 & FT 1801: Thorup By, Aggersborg sogn, Øster Han herred"
+      ],
+      "events": []
+    },
+    {
+      "id": "lars-andersson-kaasnas",
+      "name": "Lars Andersson (Kaasnäs, Hitis)",
+      "shortName": "Lars Andersson",
+      "initials": "LA",
+      "gender": "M",
+      "birthYear": 1695,
+      "birthDate": "1690-tal",
+      "birthPlace": "Kaasnäs, Hitis / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-isacsdotter-kaasnas"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-hitis-1729-matts.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida (Fagerström-linjen)! Vigdes i Kemiö den 30 december 1719 under stora ofreden ('Kaasnäs Lars Andersson med Pig. Anna Isacsdr ibm') och fick med henne sonen Matts Larsson (döpt 25 september 1729 i Kaasnäs, Hitis — senare bonde på Hitis Nybondas).",
+      "notes": "Verifierad i Kemiö vigselbok 30 dec 1719 (JK609, Kuva 195) och Hitis dopbok 25 sep 1729 (JK723, Kuva 146). Obs: 1761 års HFL anger 25/2 1729 för Matts Larsson, sannolikt en felskrivning av 25/9 1729 då Kaasnäs-posten är enda Matts Larsson född i Hitis 1729.",
+      "sources": [
+        "SSHY: Kemiö Syntyneet-vihityt-kuolleet 1695–1753 (JK609), Kuva 195 (vigsel 30 dec 1719: Kaasnäs Lars Andersson & Anna Isacsdr)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 146 (dop 25 sep 1729: Kaasnäs Lars Anderssons barn Matts)"
+      ],
+      "events": [
+        {
+          "date": "30 december 1719",
+          "year": 1719,
+          "type": "Vigsel",
+          "title": "Vigsel med Anna Isacsdotter i Kaasnäs (under stora ofreden)",
+          "placeId": "hitis",
+          "place": "Kaasnäs, Hitis / Kimito",
+          "description": "'Dec. d 30 [1719]: Kaasnäs Lars Andersson med Pig. Anna Isacsdr ibm.'"
+        },
+        {
+          "date": "25 september 1729",
+          "year": 1729,
+          "type": "Dop",
+          "title": "Sonen Matts döps i Kaasnäs, Hitis",
+          "placeId": "hitis",
+          "place": "Kaasnäs, Hitis",
+          "description": "'d. 25 Dito [Sept 1729]: Kaasnäs Lars Anderssons barn Matts, Mod. Anna Isacsdotter.'",
+          "artifactId": "art-fi-hitis-1729"
+        }
+      ]
+    },
+    {
+      "id": "anna-isacsdotter-kaasnas",
+      "name": "Anna Isacsdotter (Kaasnäs, Hitis)",
+      "shortName": "Anna Isacsdotter",
+      "initials": "AI",
+      "gender": "F",
+      "birthYear": 1698,
+      "birthDate": "1690-tal",
+      "birthPlace": "Kaasnäs, Hitis / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lars-andersson-kaasnas"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida! Piga i Kaasnäs som vigdes 30 december 1719 med Lars Andersson i Kaasnäs och blev mor till Matts Larsson (döpt 25 september 1729 i Hitis, senare bonde på Hitis Nybondas).",
+      "notes": "Verifierad i Kemiö vigselbok 30 dec 1719 (JK609, Kuva 195) och Hitis dopbok 25 sep 1729 (JK723, Kuva 146).",
+      "sources": [
+        "SSHY: Kemiö Vihityt 1695–1753 (JK609), Kuva 195 (30 dec 1719)",
+        "SSHY: Hitis Syntyneet 1698–1787 (JK723), Kuva 146 (25 sep 1729)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-andersson-biskopso",
+      "name": "Anders Andersson (Biskopsö, Hitis)",
+      "shortName": "Anders Andersson",
+      "initials": "AA",
+      "gender": "M",
+      "birthYear": 1690,
+      "birthDate": "1680–1690-tal",
+      "birthPlace": "Biskopsö, Hitis skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lisa-joransdotter-biskopso"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-hitis-1719-maria.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida! Skärgårdsbonde på ön Biskopsö i Hitis under stora ofreden, gift med Lisa Jöransdotter. Den 8 januari 1719 döptes deras dotter Maria Andersdotter i Hitis (senare husmor på Hitis Nybondas).",
+      "notes": "Direkt verifierad i Hitis Syntyneet 1698–1787 (JK723, Kuva 141, 8 jan 1719).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 141 (8 jan 1719: Biskopsö Anders Anderssons barn Maria, Mod. Lisa Jöransdr)"
+      ],
+      "events": [
+        {
+          "date": "8 januari 1719",
+          "year": 1719,
+          "type": "Dop",
+          "title": "Dottern Maria döps på Biskopsö under stora ofreden",
+          "placeId": "hitis",
+          "place": "Biskopsö, Hitis",
+          "description": "'d. 8 Jan. [1719]: Biskopsö Anders Anderssons barn: Maria, Mod. Lisa Jöransdr.'",
+          "artifactId": "art-fi-hitis-1719"
+        }
+      ]
+    },
+    {
+      "id": "lisa-joransdotter-biskopso",
+      "name": "Lisa Jöransdotter (Biskopsö, Hitis)",
+      "shortName": "Lisa Jöransdotter",
+      "initials": "LJ",
+      "gender": "F",
+      "birthYear": 1692,
+      "birthDate": "1680–1690-tal",
+      "birthPlace": "Hitis skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-andersson-biskopso"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida! Hustru till Anders Andersson på ön Biskopsö i Hitis och mor till Maria Andersdotter (döpt 8 januari 1719 under stora ofreden, senare husmor på Hitis Nybondas).",
+      "notes": "Direkt verifierad i Hitis Syntyneet 1698–1787 (JK723, Kuva 141, 8 jan 1719).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 141 (8 jan 1719)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-henricsson-venoxa",
+      "name": "Anders Henricsson (Vänoxa, Hitis)",
+      "shortName": "Anders Henricsson",
+      "initials": "AH",
+      "gender": "M",
+      "birthYear": 1700,
+      "birthDate": "ca 1700",
+      "birthPlace": "Vänoxa, Hitis skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "före 1761",
+      "deathPlace": "Vänoxa, Hitis, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lisa-ericsdotter-venoxa"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-hitis-1732-henrich.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida — nyupptäckt anfader på skärgårdsön Vänoxa i Hitis! Vigdes annandag pingst den 18 maj 1730 i Hitis med Lisa Andersdotter från Lammala, och fick med henne sonen Henrich Andersson (döpt 2 mars 1732 på Vänoxa, senare bonde på Vänoxa Mellangård).",
+      "notes": "Verifierad i Hitis Vihityt 18 maj 1730 (JK723, Kuva 122) och Hitis Syntyneet 2 mar 1732 (JK723, Kuva 148).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 122 (vigsel 18 maj 1730: Wänöx Anders Henricsson & Lisa Andersdotter från Lammala)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 148 (dop 2 mar 1732: Wänöx Anders Henricssons barn Henrich)"
+      ],
+      "events": [
+        {
+          "date": "18 maj 1730",
+          "year": 1730,
+          "type": "Vigsel",
+          "title": "Vigsel i Hitis med Lisa Andersdotter från Lammala",
+          "placeId": "hitis",
+          "place": "Vänoxa, Hitis",
+          "description": "'Fer. II Pentecostes Eller d. 18. Maji [1730]: Wänöx Anders Henricsson och Pigan Lisa Andersdotter från Lammala.'"
+        },
+        {
+          "date": "2 mars 1732",
+          "year": 1732,
+          "type": "Dop",
+          "title": "Sonen Henrich döps på Vänoxa",
+          "placeId": "hitis",
+          "place": "Vänoxa, Hitis",
+          "description": "'d: 2. Martij [1732]: Wänöx Anders Henricssons barn Henrich, Mod. Lisa Andersdotter.'",
+          "artifactId": "art-fi-hitis-1732"
+        }
+      ]
+    },
+    {
+      "id": "anders-andersson-hitis",
+      "name": "Anders Andersson (Hitis by)",
+      "shortName": "Anders Andersson",
+      "initials": "AA",
+      "gender": "M",
+      "birthYear": 1715,
+      "birthDate": "1710-tal",
+      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "brita-gabrielsdotter-hitis"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-hitis-1744-brita.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida! Bonde i Hitis by, gift med Brita Gabrielsdotter och far till Brita Andersdotter (döpt 14 september 1744 i Hitis, som 24 maj 1767 gifte sig med Henrich Andersson på Vänoxa Mellangård).",
+      "notes": "Verifierad i Hitis Syntyneet 14 sep 1744 (JK723, Kuva 158) och dotterns vigsel 24 maj 1767 (Kuva 127).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 158 (14 sep 1744: Hitis Anders Anderssons barn Brita, Mod. Brita Gabrielsdotter)"
+      ],
+      "events": [
+        {
+          "date": "14 september 1744",
+          "year": 1744,
+          "type": "Dop",
+          "title": "Dottern Brita döps i Hitis",
+          "placeId": "hitis",
+          "place": "Hitis by, Åboland",
+          "description": "'d. 14. Septembris [1744]: Hitis Anders Anderssons barn Brita, Mod. Brita Gabrielsdotter.'",
+          "artifactId": "art-fi-hitis-1744"
+        }
+      ]
+    },
+    {
+      "id": "brita-gabrielsdotter-hitis",
+      "name": "Brita Gabrielsdotter (Hitis by)",
+      "shortName": "Brita Gabrielsdotter",
+      "initials": "BG",
+      "gender": "F",
+      "birthYear": 1718,
+      "birthDate": "1710–1720-tal",
+      "birthPlace": "Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-andersson-hitis"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida! Hustru till bonden Anders Andersson i Hitis by och mor till Brita Andersdotter (döpt 14 september 1744, senare husmor på Vänoxa Mellangård).",
+      "notes": "Verifierad i Hitis Syntyneet 14 sep 1744 (JK723, Kuva 158).",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 158 (14 sep 1744)"
+      ],
+      "events": []
+    },
+    {
+      "id": "hindrich-hindersson-rosendal",
+      "name": "Hindrich Hindersson (Rosendal, Dragsfjärd)",
+      "shortName": "Hindrich Hindersson",
+      "initials": "HH",
+      "gender": "M",
+      "birthYear": 1700,
+      "birthDate": "ca 1695–1705",
+      "birthPlace": "Rosendal (Rossa), Dragsfjärd, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingeborg-rosendal"
+      ],
+      "branch": "mm",
+      "isProbable": true,
+      "certainty": "probable",
+      "summary": "Generation 11 i Rosendal ('Rossa') i Dragsfjärd! Själva 1729-länken är 100 % kyrkboksbelagd (sonen Isac Henricsson döptes 23 februari 1729 i Rossa som son till Hindrich Hindersson och hustru Ingeborg), men hela grenen märks trolig i väntan på mormors mors dopbok 1900 i Västanfjärd.",
+      "notes": "Verifierad i Dragsfjärd Syntyneet 1705–1729 (JK626, Kuva 87: 'Feb: d. 23 [1729]: Rossa. Hindrich Hindersson, och H: Ingeborg — Isaac') och Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 131).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 87 (23 feb 1729: Rossa Hindrich Hindersson & H: Ingeborg — Isaac)"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingeborg-rosendal",
+      "name": "Ingeborg (Rosendal, Dragsfjärd)",
+      "shortName": "Ingeborg (Rosendal)",
+      "initials": "IR",
+      "gender": "F",
+      "birthYear": 1702,
+      "birthDate": "ca 1695–1708",
+      "birthPlace": "Dragsfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hindrich-hindersson-rosendal"
+      ],
+      "branch": "mm",
+      "isProbable": true,
+      "certainty": "probable",
+      "summary": "Generation 11 i Rosendal ('Rossa') i Dragsfjärd! Hustru till Hindrich Hindersson och mor till Isac Henricsson (döpt 23 februari 1729 i Rossa). Grenen märks trolig i väntan på Väinis dopbok 1900.",
+      "notes": "Verifierad i Dragsfjärd Syntyneet 1705–1729 (JK626, Kuva 87, 23 feb 1729).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 87 (23 feb 1729)"
+      ],
+      "events": []
+    },
+    {
+      "id": "matts-andersson-illo",
+      "name": "Matts Andersson (Illo, Västanfjärd)",
+      "shortName": "Matts Andersson",
+      "initials": "MA",
+      "gender": "M",
+      "birthYear": 1708,
+      "birthDate": "1700–1710-tal",
+      "birthPlace": "Illo, Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "caisa-ersdotter-illo"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida i Västanfjärd! Bonde i byn Illo, gift med Caisa Eriksdotter och far till Hans Mattsson (född 27 juni 1736 i Illo, som 6 april 1763 gifte sig till torpet Pörtsnäs Mågsholm).",
+      "notes": "Verifierad i Kemiö Syntyneet 1719–1756 (JK609, Kuva 131: 'd. 27 [Junij 1736]: Illo Matts Anderssons och Caisa Ersdotters B: Hans') och sonens vigsel 6 apr 1763 (JK609, Kuva 213).",
+      "sources": [
+        "SSHY: Kemiö Syntyneet 1719–1756 (JK609), Kuva 131 (27 jun 1736: Illo Matts Andersson & Caisa Ersdotter — Hans)",
+        "SSHY: Kemiö Vihityt 1747–1766 (JK609), Kuva 213 (6 apr 1763: Illo Mellangård Drängen Hans Mattsson)"
+      ],
+      "events": []
+    },
+    {
+      "id": "caisa-ersdotter-illo",
+      "name": "Caisa Eriksdotter (Illo, Västanfjärd)",
+      "shortName": "Caisa Eriksdotter",
+      "initials": "CE",
+      "gender": "F",
+      "birthYear": 1710,
+      "birthDate": "1700–1710-tal",
+      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "matts-andersson-illo"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida i Västanfjärd! Hustru till Matts Andersson i byn Illo och mor till Hans Mattsson (född 27 juni 1736 i Illo, senare torpare på Pörtsnäs Mågsholm).",
+      "notes": "Verifierad i Kemiö Syntyneet 1719–1756 (JK609, Kuva 131, 27 jun 1736).",
+      "sources": [
+        "SSHY: Kemiö Syntyneet 1719–1756 (JK609), Kuva 131 (27 jun 1736)"
+      ],
+      "events": []
+    },
+    {
+      "id": "eric-hindersson-magsholm",
+      "name": "Eric Hindersson (Torpare · Pörtsnäs Mågsholm · f. 1705)",
+      "shortName": "Eric Hindersson",
+      "initials": "EH",
+      "gender": "M",
+      "birthYear": 1705,
+      "birthDate": "18 maj 1705",
+      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maria-eriksdotter-magsholm-mor"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-magsholm-1764-hfl.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida — född 18 maj 1705 under stora nordiska kriget! Torpare på Pörtsnäs Mågsholm i Västanfjärd, gift med Maria Eriksdotter d.ä. (f. 1702) och far till Maria Eriksdotter (f. 1 aug 1740, döpt 13 aug i Norrvik Nedergård), vars make Hans Mattsson står inskriven som 'Mågen Hans Mattsson' direkt under honom i 1764–1774 års husförhörslängd!",
+      "notes": "Verifierad i Västanfjärd Rippikirja 1764–1774 (JK631, Kuva 42, Pörtsnäs Mågsholm: Torp. Eric Hindersson 5/18 1705) och Kemiö Syntyneet 13 aug 1740 (JK609, Kuva 150).",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1764–1774 (JK631), Kuva 42 (Pörtsnäs Mågsholm: Torp. Eric Hindersson f. 18/5 1705 & Maria Eriksdotter f. 1702)",
+        "SSHY: Kemiö Syntyneet 1695–1753 (JK609), Kuva 150 (13 aug 1740: Norvik Nedergård Dr. Eric Hindrichsson & Maria Ersdr — Maria)"
+      ],
+      "events": [
+        {
+          "date": "1764–1774",
+          "year": 1764,
+          "type": "Bostad",
+          "title": "Torpare på Pörtsnäs Mågsholm med hustru och måg",
+          "placeId": "vastanfjard",
+          "place": "Pörtsnäs Mågsholm, Västanfjärd",
+          "description": "Hela trefamiljshushållet på Pörtsnäs Mågsholm: Eric Hindersson (f. 18/5 1705), Maria Eriksdotter (f. 1702), mågen Hans Mattsson (f. 27/6 1736) och dottern Maria Eriksdotter (f. 1/8 1740).",
+          "artifactId": "art-fi-magsholm-1764"
+        }
+      ]
+    },
+    {
+      "id": "maria-eriksdotter-magsholm-mor",
+      "name": "Maria Eriksdotter d.ä. (Pörtsnäs Mågsholm · f. 1702)",
+      "shortName": "Maria Eriksdotter d.ä.",
+      "initials": "ME",
+      "gender": "F",
+      "birthYear": 1702,
+      "birthDate": "1702",
+      "birthPlace": "Västanfjärd / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eric-hindersson-magsholm"
+      ],
+      "branch": "mm",
+      "photoUrl": "assets/images/fi-magsholm-1764-hfl.jpg",
+      "photoFit": "cover",
+      "summary": "Generation 10 på mormor Eiras sida — född 1702! Hustru till torparen Eric Hindersson (f. 1705) på Pörtsnäs Mågsholm i Västanfjärd och mor till Maria Eriksdotter d.y. (f. 1 aug 1740).",
+      "notes": "Verifierad i Västanfjärd Rippikirja 1764–1774 (JK631, Kuva 42: H:u Maria Eriksdotter f. 1702) och Kemiö Syntyneet 13 aug 1740 (JK609, Kuva 150).",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1764–1774 (JK631), Kuva 42 (Pörtsnäs Mågsholm)",
+        "SSHY: Kemiö Syntyneet 1695–1753 (JK609), Kuva 150 (13 aug 1740)"
       ],
       "events": []
     }
@@ -15698,13 +16355,18 @@ window.FAMILY_DATA_DEFAULT = {
         "anders-ersson-galtarby",
         "brita-andersdotter-galtarby",
         "hans-mattsson-magsholm",
-        "maria-eriksdotter-magsholm"
+        "maria-eriksdotter-magsholm",
+        "matts-andersson-illo",
+        "caisa-ersdotter-illo",
+        "eric-hindersson-magsholm",
+        "maria-eriksdotter-magsholm-mor"
       ],
       "artifactIds": [
         "art-vastanfjard-kyrka",
         "art-vastanfjard-1936",
         "art-dodsannons-1969",
-        "art-fi-magsholm-1774"
+        "art-fi-magsholm-1774",
+        "art-fi-magsholm-1764"
       ]
     },
     {
@@ -15768,7 +16430,9 @@ window.FAMILY_DATA_DEFAULT = {
         "stina-olofsdotter-brygge",
         "eric-andersson-olmos",
         "anna-mattsdotter-olmos",
-        "carin-larsdotter-brygge"
+        "carin-larsdotter-brygge",
+        "hindrich-hindersson-rosendal",
+        "ingeborg-rosendal"
       ],
       "artifactIds": [
         "art-dragsfjard-kyrka",
@@ -15845,7 +16509,14 @@ window.FAMILY_DATA_DEFAULT = {
         "brita-andersdotter-venoxa",
         "lisa-ericsdotter-venoxa",
         "matts-larsson-hitis",
-        "maria-andersdotter-hitis"
+        "maria-andersdotter-hitis",
+        "lars-andersson-kaasnas",
+        "anna-isacsdotter-kaasnas",
+        "anders-andersson-biskopso",
+        "lisa-joransdotter-biskopso",
+        "anders-henricsson-venoxa",
+        "anders-andersson-hitis",
+        "brita-gabrielsdotter-hitis"
       ],
       "artifactIds": [
         "art-hitis-kyrka",
@@ -15853,7 +16524,11 @@ window.FAMILY_DATA_DEFAULT = {
         "art-fi-venoxa-1809",
         "art-fi-venoxa-1768",
         "art-fi-hitis-1753",
-        "art-fi-hitis-1804"
+        "art-fi-hitis-1804",
+        "art-fi-hitis-1719",
+        "art-fi-hitis-1729",
+        "art-fi-hitis-1732",
+        "art-fi-hitis-1744"
       ]
     },
     {
@@ -15931,7 +16606,9 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-jepsen-graver",
         "maren-poulsdatter-kettrup",
         "niels-larsen-fjerritslev",
-        "maren-mortensdatter-fjerritslev"
+        "maren-mortensdatter-fjerritslev",
+        "christen-nielsen-thorup",
+        "bergitte-bentsdatter-thorup"
       ],
       "artifactIds": [
         "art-kollerup-kirke",
@@ -15940,7 +16617,9 @@ window.FAMILY_DATA_DEFAULT = {
         "art-dk-kettrup-1740",
         "art-dk-kettrup-1769",
         "art-dk-kollerup-1802",
-        "art-dk-kollerup-1813"
+        "art-dk-kollerup-1813",
+        "art-dk-aggersborg-1773",
+        "art-dk-kettrup-1805"
       ]
     },
     {
@@ -15996,7 +16675,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-hellevad-kirke",
-        "art-dk-hallund-1788"
+        "art-dk-hallund-1788",
+        "art-dk-dronninglund-1824",
+        "art-dk-dronninglund-1823",
+        "art-dk-bronderslev-1811"
       ]
     },
     {
@@ -21292,6 +21974,383 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "NAGU (NAUVO) FÖDELSEBOK 1779 (JK529, Kuva 297) — NR 65\n\n21/24 Octob. 1779 (Walmo): Torpparen Abraham Mårtensson, H:o Brita Mattsdr — barn: Abraham.\nTestes: Kyrkioherd: H:r Abrah: Mjödh, Mademois. Magdel: Gottskalk, Klock: Friedric Bergman...\n\nKälla: SSHY, Nagu JK529, Kuva 297.",
         "notes": "Autentiskt 1779-originalscan från Nagu på SSHY (Public domain)."
       }
+    },
+    {
+      "id": "art-dk-aggersborg-1773",
+      "title": "Originalscan · Lars Christensen Thorups dop i Aggersborg (1 jul 1773)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "1 & 4 juli 1773",
+      "year": 1773,
+      "imageUrl": "assets/images/dk-aggersborg-1773-lars.jpg",
+      "archiveRef": "Aggersborg Sogn Enesteministerialbog 1743–1804, s. 102, opslag 57/185 · Bild 91412054",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393561#582904,91412054",
+      "summary": "Översta posten på sida 102 i Aggersborgs originalkyrkbok 1773 — ett genombrott på morfar Alfreds raka fädernelinje! 'Laurids — Christen Nielssøn og Bergitte Bentsd. af Thorup deres Søn hjemmedøbt den 1 Julii, hans Daab publiceret i Agersborg Kirke d. 4de dito.' Thorup ligger intill Harald Blåtands berömda vikingaringborg Aggersborg vid Limfjorden!",
+      "peopleIds": [
+        "lars-christensen-kettrup",
+        "christen-nielsen-thorup",
+        "bergitte-bentsdatter-thorup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-kettrup-1805",
+        "art-dk-kettrup-1740"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1/4 juli 1773 · Laurids (Christen Nielsen & Bergitte Bentsdatter af Thorup)",
+          "x": 0.45,
+          "y": 0.16,
+          "zoom": 2.3,
+          "note": "'Laurids: Christen Nielssøn og Bergitte Bentsd. af Thorup deres Søn hjemmedøbt den 1 Julii 1773'."
+        }
+      ],
+      "parsedText": {
+        "sv": "AGGERSBORG SOGN FÖDELSEBOK 1773 — SIDA 102 (opslag 57/185)\n\nLaurids: Christen Nielssøn og Bergitte Bentsd. af Thorup deres Søn hjemmedøbt den 1 Julii, hans Daab publiceret i Agersborg Kirke d. 4de dito [1773].\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91412054).",
+        "notes": "Äkta 1700-talskyrkbok i färg från Aggersborg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-kettrup-1805",
+      "title": "Originalscan · Vigselnotisen i Kettrup: Lars Thorup fra Aggersborg & Maren (1805)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "9 augusti 1805",
+      "year": 1805,
+      "imageUrl": "assets/images/dk-kettrup-1805-vigsel.jpg",
+      "archiveRef": "Kettrup Sogn Enesteministerialbog 1805–1814, s. 204, opslag 48/91 · Bild 94776722",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23756086#630018,94776722",
+      "summary": "Nyckeln som knöt morfar Alfreds raka fädernelinje från Kettrup till Aggersborg! Mitt på sida 204 står vigseln den 9 augusti 1805 i Kettrup kirke: 'Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard'!",
+      "peopleIds": [
+        "lars-christensen-kettrup",
+        "maren-jeppesdatter-kettrup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [
+        "art-dk-aggersborg-1773",
+        "art-dk-kettrup-1769"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "9 aug 1805 · Ungkarl Lars Christensen Thorup fra Aggersborg & Maren Jeppesdatter",
+          "x": 0.48,
+          "y": 0.48,
+          "zoom": 2.3,
+          "note": "'Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard... fuldbyrdet den 9 August 1805 i Kiettrup Kirke'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KETTRUP SOGN VIGSELBOK 1805 — SIDA 204 (opslag 48/91)\n\nSøndagen d. 7de Julie 1805 meldte sig til Ægteskab: Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard.\nDette Ægteskab blev fuldbyrdet den 9 August 1805 i Kiettrup Kirke.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 94776722).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-dronninglund-1824",
+      "title": "Originalscan · Hansine Hansdatters dop i Dronninglund (23 jun 1824)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "23 juni & 8 augusti 1824",
+      "year": 1824,
+      "imageUrl": "assets/images/dk-dronninglund-1824-hansine.jpg",
+      "archiveRef": "Dronninglund Sogn Kontraministerialbog 1813–1829, opslag 105/158, nr 28 · Bild 75931860",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21585644#410868,75931860",
+      "summary": "Längst ner på uppslaget (nr 28): 'den 23de Junii 1824 — Hansine Hansdt. — Afdøde Huusfæster Hans Jensen Langbak og Hustrue Barbara Larsdt. i Hørmen i Bolle Skov' — som både rättade faderns riktiga namn och avslöjade att Hansine föddes sju och en halv månad efter sin fars död!",
+      "peopleIds": [
+        "hansine-hansdatter",
+        "hans-hansen-dronninglund",
+        "barbara-larsdatter-laeso"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronninglund-1823",
+        "art-dk-laeso-1751"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 28 · 23 jun 1824 · Hansine Hansdt. ('Afdøde Huusfæster Hans Jensen Langbak & Barbara Larsdt.')",
+          "x": 0.45,
+          "y": 0.87,
+          "zoom": 2.3,
+          "note": "'28 | den 23de Junii | Hansine Hansdt. | Afdøde Huusfæster Hans Jensen Langbak og Hustrue Barbara Larsdt. i Hørmen i Bolle Skov'."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND SOGN FØDTE QVINDEKIØN 1824 — NR 28 (opslag 105/158)\n\nden 23de Junii 1824: Hansine Hansdt. (hemdöpt 23 jun, kyrkdöpt 8 aug 1824).\nFöräldrar: Afdøde Huusfæster Hans Jensen Langbak og Hustrue Barbara Larsdt. i Hørmen i Bolle Skov.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 75931860).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-dronninglund-1823",
+      "title": "Originalscan · Hans Jensen Langbaks död i Bolle Skov (2 nov 1823)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "2 & 9 november 1823",
+      "year": 1823,
+      "imageUrl": "assets/images/dk-dronninglund-1823-langbak.jpg",
+      "archiveRef": "Dronninglund Sogn Døde Mænd 1813–1829, opslag 51/86, nr 32 · Bild 75931964",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21585644#410869,75931964",
+      "summary": "Längst ner på sidan (nr 32) i Dronninglunds dödbok 1823: 'Den 2den Novbr. (begr. 9 Nov) — Hans Jensen Langbak — Huusfæster af et Huus i Bolle Skov — 60 Aar' — sju och en halv månad innan dottern Hansine föddes!",
+      "peopleIds": [
+        "hans-hansen-dronninglund",
+        "barbara-larsdatter-laeso",
+        "hansine-hansdatter"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronninglund-1824"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 32 · 2 nov 1823 · Hans Jensen Langbak (Huusfæster i Bolle Skov, 60 år)",
+          "x": 0.45,
+          "y": 0.85,
+          "zoom": 2.3,
+          "note": "'32 | Den 2den Novbr. | 9de Nov. | Hans Jensen Langbak | Huusfæster af et Huus i Bolle Skov | 60'."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND SOGN DØDE MANDKIØN 1823 — NR 32 (opslag 51/86)\n\nDöd 2 november, begravd 9 november 1823: Hans Jensen Langbak, Huusfæster af et Huus i Bolle Skov, 60 år.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 75931964).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-dk-bronderslev-1811",
+      "title": "Originalscan · Vigseln i Øster Brønderslev: Jens Jacobsen & Zidsel Mariane (1811)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
+      "date": "24 mars 1811",
+      "year": 1811,
+      "imageUrl": "assets/images/dk-bronderslev-1811-vigsel.jpg",
+      "archiveRef": "Øster Brønderslev–Hallund Enesteministerialbog 1778–1824, fol. 268, opslag 200/301 · Bild 99990211",
+      "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23858296#659409,99990211",
+      "summary": "Under '1811' (fjärde posten) i Øster Brønderslevs vigselbok: 'Den 24de Martii copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy'!",
+      "peopleIds": [
+        "jens-jacobsen-bronderslev",
+        "zidsel-marianne-hansdatter"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-hallund-1788"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "24 mars 1811 · Jens Jacobsen & Zidsel Mariane Hansdatter af Hvilshøy",
+          "x": 0.45,
+          "y": 0.65,
+          "zoom": 2.3,
+          "note": "'Den 24de Martii [1811] copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy'."
+        }
+      ],
+      "parsedText": {
+        "sv": "ØSTER BRØNDERSLEV VIGSELBOK 1811 — FOL. 268 (opslag 200/301)\n\nDen 24de Martii [1811] copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 99990211).",
+        "notes": "Äkta originalkyrkbok i färg (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1719",
+      "title": "Originalscan · Maria Andersdotters dop på Biskopsö under stora ofreden (8 jan 1719)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "8 januari 1719",
+      "year": 1719,
+      "imageUrl": "assets/images/fi-hitis-1719-maria.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 141 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/141.htm",
+      "summary": "Överst till vänster under 'Barn Christnade anno 1719' — mitt under stora ofreden i Finland (drygt en månad efter Karl XII:s död vid Fredrikshald!): 'd. 8 Jan. Biskopsö Anders Anderssons barn: Maria, Mod. Lisa Jöransdr.' — din över 307 år gamla originalkälla på mormors Fagerström-linje!",
+      "peopleIds": [
+        "maria-andersdotter-hitis",
+        "anders-andersson-biskopso",
+        "lisa-joransdotter-biskopso"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1729",
+        "art-fi-hitis-1753"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "8 jan 1719 · Biskopsö · Maria (Anders Andersson & Lisa Jöransdotter)",
+          "x": 0.25,
+          "y": 0.14,
+          "zoom": 2.4,
+          "note": "'d. 8 Jan. [1719]: Biskopsö Anders Anderssons barn: Maria, Mod. Lisa Jöransdr.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1719 (JK723, Kuva 141)\n\nBarn Christnade anno 1719, d. 8 Jan.:\nBiskopsö Anders Anderssons barn: Maria, Mod. Lisa Jöransdr.\nTestes: Henrich Erichsson med H:o, Hust: Brita Mårtensdotter, Johan Jöransson, Hemma i Biskopsö Hust: Catharina Blom.\n\nKälla: SSHY, Hitis JK723, Kuva 141.",
+        "notes": "Över 307 år gammal originalkyrkbok från stora ofreden (SSHY, Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1729",
+      "title": "Originalscan · Matts Larssons dop i Kaasnäs, Hitis (25 sep 1729)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "25 september 1729",
+      "year": 1729,
+      "imageUrl": "assets/images/fi-hitis-1729-matts.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 146 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/146.htm",
+      "summary": "Nere i vänsterkolumnen under september 1729 i Hitis födelsebok: 'd. 25 Dito [Sept 1729]: Kaasnäs Lars Anderssons barn Matts, Mod. Anna Isacsdotter' — föräldrarna som gifte sig i Kemiö den 30 dec 1719!",
+      "peopleIds": [
+        "matts-larsson-hitis",
+        "lars-andersson-kaasnas",
+        "anna-isacsdotter-kaasnas"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1719",
+        "art-fi-hitis-1753"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "25 sep 1729 · Kaasnäs · Matts (Lars Andersson & Anna Isacsdotter)",
+          "x": 0.28,
+          "y": 0.74,
+          "zoom": 2.4,
+          "note": "'d. 25 Dito [Sept 1729]: Kaasnäs Lars Anderssons barn Matts, Mod. Anna Isacsdotter.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1729 (JK723, Kuva 146)\n\nd. 25 Dito [Septembris 1729]: Kaasnäs Lars Anderssons barn Matts, Mod. Anna Isacsdotter.\n\nKälla: SSHY, Hitis JK723, Kuva 146.",
+        "notes": "Autentiskt 1729-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1732",
+      "title": "Originalscan · Henrich Anderssons dop på Vänoxa (2 mars 1732)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "2 mars 1732",
+      "year": 1732,
+      "imageUrl": "assets/images/fi-hitis-1732-henrich.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 148 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/148.htm",
+      "summary": "Mitt i högerkolumnen under 'Anno 1732': 'd: 2. Martij. Wänöx Anders Henricssons barn Henrich — Mod. Lisa Andersdotter' — som både bevisar fadern Anders Henricsson på Vänoxa och moderns riktiga patronymikon Andersdotter (vigda 18 maj 1730)!",
+      "peopleIds": [
+        "henrich-andersson-venoxa",
+        "anders-henricsson-venoxa",
+        "lisa-ericsdotter-venoxa"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-venoxa-1768",
+        "art-fi-hitis-1744"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "2 mars 1732 · Wänöx · Henrich (Anders Henricsson & Lisa Andersdotter)",
+          "x": 0.72,
+          "y": 0.48,
+          "zoom": 2.4,
+          "note": "'d: 2. Martij [1732]: Wänöx Anders Henricssons barn Henrich, Mod. Lisa Andersdotter.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1732 (JK723, Kuva 148)\n\nAnno 1732, d: 2. Martij:\nWänöx Anders Henricssons barn Henrich — Mod. Lisa Andersdotter.\nTestes: Jacob Sirelius senior, Drängen Anders Ersson, Hustro Lisa Henrichsd., Pigan Anna Ericsdotter.\n\nKälla: SSHY, Hitis JK723, Kuva 148.",
+        "notes": "Autentiskt 1732-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1744",
+      "title": "Originalscan · Brita Andersdotters dop i Hitis (14 sep 1744)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "14 september 1744",
+      "year": 1744,
+      "imageUrl": "assets/images/fi-hitis-1744-brita.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 158 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/158.htm",
+      "summary": "Överst till vänster under 'Barn Christnade år 1744': 'd. 14. Septembris. Hitis Anders Anderssons barn Brita, Mod. Brita Gabrielsdotter' — föräldrarna till Brita Andersdotter som 1767 gifte sig till Vänoxa Mellangård!",
+      "peopleIds": [
+        "brita-andersdotter-venoxa",
+        "anders-andersson-hitis",
+        "brita-gabrielsdotter-hitis"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1732",
+        "art-fi-venoxa-1768"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "14 sep 1744 · Hitis · Brita (Anders Andersson & Brita Gabrielsdotter)",
+          "x": 0.25,
+          "y": 0.14,
+          "zoom": 2.4,
+          "note": "'d. 14. Septembris [1744]: Hitis Anders Anderssons barn Brita, Mod. Brita Gabrielsdotter.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS FÖDELSEBOK 1744 (JK723, Kuva 158)\n\nBarn Christnade år 1744, d. 14. Septembris:\nHitis Anders Anderssons barn Brita, Mod. Brita Gabrielsdotter.\n\nKälla: SSHY, Hitis JK723, Kuva 158.",
+        "notes": "Autentiskt 1744-originalscan från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-magsholm-1764",
+      "title": "Originalscan · Husförhörslängd för Pörtsnäs Mågsholm (1764–1774)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalhusförhörslängd · SSHY Finland",
+      "date": "1764–1774",
+      "year": 1764,
+      "imageUrl": "assets/images/fi-magsholm-1764-hfl.jpg",
+      "archiveRef": "Västanfjärd Rippikirja 1764–1774 (JK631), s. 39, Kuva 42 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vastanfjard/rippikirja_1764-1774_jk631/42.htm",
+      "summary": "Uppslaget för 'Pörtsnäs Mågs Holm' i Västanfjärds husförhörslängd 1764–1774 som både rättade Hans Mattssons (f. 27/6 1736 i Illo) & Maria Eriksdotters (f. 1/8 1740) födelsedatum och avslöjade svärföräldrarna direkt ovanför dem: 'Torp. Eric Hindersson (f. 18/5 1705)' och 'H:u Maria Eriksdotter (f. 1702)'!",
+      "peopleIds": [
+        "eric-hindersson-magsholm",
+        "maria-eriksdotter-magsholm-mor",
+        "hans-mattsson-magsholm",
+        "maria-eriksdotter-magsholm"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-fi-magsholm-1774",
+        "art-vastanfjard-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Pörtsnäs Mågs Holm · Eric Hindersson (1705), Maria (1702), Mågen Hans Mattsson (1736), Maria (1740)",
+          "x": 0.3,
+          "y": 0.45,
+          "zoom": 2.2,
+          "note": "Torp. Eric Hindersson (5/18 1705), H:u Maria Eriksdotter (1702), Mågen Hans Mattsson (6/27 1736), H:u Maria Eriksdotter (8/1 1740)."
+        }
+      ],
+      "parsedText": {
+        "sv": "VÄSTANFJÄRD RIPPIKIRJA 1764–1774 (JK631, Kuva 42) — PÖRTSNÄS MÅGSHOLM\n\nTorp. Eric Hindersson | 18/5 1705\nH:u Maria Eriksdotter | 1702\nMågen Hans Mattsson | 27/6 1736\nH:u Maria Eriksdotter | 1/8 1740\n\nKälla: SSHY, Västanfjärd JK631, Kuva 42.",
+        "notes": "Autentisk 1760-talshusförhörslängd från SSHY (Public domain)."
+      }
     }
   ],
   "stories": [
@@ -21748,6 +22807,22 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "document"
     },
     {
+      "id": "story-1773-aggersborg",
+      "yearLabel": "1773",
+      "year": 1773,
+      "title": "Morfars raka fäderne vid vikingaborgen Aggersborg",
+      "text": "På morfar Alfreds raka fädernelinje ledde Kettrups vigselbok 1805 ('Lars Christensen Thorup fra Aggersborg') raka vägen till Aggersborg sogn vid Limfjorden — bokstavligen granne med Harald Blåtands väldiga vikingaringborg! Den 1 juli 1773 döptes Laurids (Lars Thorup) i Thorup som son till den nära 70-årige Christen Nielsen (~1706–1786) och Bergitte Bentsdatter.",
+      "peopleIds": [
+        "lars-christensen-kettrup",
+        "christen-nielsen-thorup",
+        "bergitte-bentsdatter-thorup"
+      ],
+      "placeId": "fjerritslev",
+      "branch": "mf",
+      "artifactId": "art-dk-aggersborg-1773",
+      "icon": "document"
+    },
+    {
       "id": "story-1779-wallmo-kyrkoherde",
       "yearLabel": "1779",
       "year": 1779,
@@ -21810,6 +22885,22 @@ window.FAMILY_DATA_DEFAULT = {
       "placeId": "hals",
       "branch": "mf",
       "artifactId": "art-dk-ft1801-hals",
+      "icon": "document"
+    },
+    {
+      "id": "story-1824-bolle-skov",
+      "yearLabel": "1824",
+      "year": 1824,
+      "title": "Det postuma barnet i Bolle Skov",
+      "text": "I Dronninglunds kyrkböcker avslöjades ett gripande människoöde: den 2 november 1823 avled 60-årige husfästaren Hans Jensen Langbak i det lilla skogshuset Hørmen i Bolle Skov. Sju och en halv månad senare, den 23 juni 1824, födde hans Læsø-födda änka Barbara Larsdatter dottern Hansine Hansdatter — som aldrig fick träffa sin far, men som växte upp hos sin spinnande mor och förde släkten vidare till Hals.",
+      "peopleIds": [
+        "hansine-hansdatter",
+        "hans-hansen-dronninglund",
+        "barbara-larsdatter-laeso"
+      ],
+      "placeId": "hellevad",
+      "branch": "mf",
+      "artifactId": "art-dk-dronninglund-1824",
       "icon": "document"
     },
     {
@@ -22106,7 +23197,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719)."
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719). Under stora ofreden (1719) spåras grenen ännu längre tillbaka till [[anders-andersson-biskopso|Anders Andersson]] & [[lisa-joransdotter-biskopso|Lisa Jöransdotter]] på Biskopsö och [[lars-andersson-kaasnas|Lars Andersson]] & [[anna-isacsdotter-kaasnas|Anna Isacsdotter]] i Kaasnäs — medan Västanfjärds Mågsholm-linje når [[eric-hindersson-magsholm|Eric Hindersson]] (f. 1705) och [[maria-eriksdotter-magsholm-mor|Maria Eriksdotter]] (f. 1702)!"
         },
         {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
@@ -22141,7 +23232,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         },
         {
-          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. I Hals vid Limfjorden avslöjade originalkyrkböckerna dessutom [[ingeborg-madsdatter-hals|Ingeborg Madsdatters]] far [[mads-pedersen-kierkegaard-hals|Mads Pedersen Kierkegaard]] och morfar [[lars-larsen-hals-1715|Lars Larsen]] (f. ca 1715), medan Kollerups vigselbok 1802 bevisade [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatters]] föräldrar [[niels-larsen-fjerritslev|Niels Larsen]] och [[maren-mortensdatter-fjerritslev|Maren Mortensdatter]] i Fjerritslev. Därmed är samtliga sjuttiofyra danska anor i trädet nu 100 % kyrkboks- eller folkräkningsbelagda!"
+          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. I Hals vid Limfjorden avslöjade originalkyrkböckerna dessutom [[ingeborg-madsdatter-hals|Ingeborg Madsdatters]] far [[mads-pedersen-kierkegaard-hals|Mads Pedersen Kierkegaard]] och morfar [[lars-larsen-hals-1715|Lars Larsen]] (f. ca 1715), medan Kollerups vigselbok 1802 bevisade [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatters]] föräldrar [[niels-larsen-fjerritslev|Niels Larsen]] och [[maren-mortensdatter-fjerritslev|Maren Mortensdatter]] i Fjerritslev. På morfars raka fädernelinje spårades [[lars-christensen-kettrup|Lars Christensen Thorup]] (f. 1 juli 1773) ända tillbaka till [[christen-nielsen-thorup|Christen Nielsen]] (ca 1706–1786) och [[bergitte-bentsdatter-thorup|Bergitte Bentsdatter]] i Thorup vid vikingaborgen Aggersborg — och i Dronninglund rättades [[hansine-hansdatter|Hansine Hansdatters]] far till [[hans-hansen-dronninglund|Hans Jensen Langbak]] (d. 2 nov 1823, 7,5 månader före dotterns födelse!). Därmed är samtliga sjuttiosex danska anor i trädet 100 % kyrkboks- eller folkräkningsbelagda!"
         }
       ],
       "artifactId": "art-vestero-laeso-kirke",
