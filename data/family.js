@@ -3874,9 +3874,11 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Dansk adelsman av den sönderjyska uradelsätten Daa, son till riddaren och riksrådet Claus Daa till Ravnstrup. Far till Erik Sørensen Daa (gift med Inger Torbensdatter Present), vars son Jørgen Daa knyter den danska adelsgrenen till Dufva i Västergötland.",
-      "notes": "",
+      "notes": "Verifierad som son till Claus Christiernsen Daa till Ravnstrup och Dorte Herlufsdatter Snekken i Danmarks Adels Aarbog 1944 (II, s. 6 ff.) och Trap 5 (Ørslev/Snedinge). Genom modern var Søren Daa halvbror till Roskildebiskopen Niels Skave — vilket förklarar att han blev biskoplig lensman på Snedinge!",
       "sources": [
-        "Danmarks Adels Aarbog"
+        "Danmarks Adels Aarbog",
+        "Danmarks Adels Aarbog 1944 (II, s. 6 ff.: Søren Clausen Daa, son till Claus Daa & Dorte Snekken)",
+        "Trap 5: Ørslev sogn (Snedinge), lex.dk"
       ],
       "events": []
     },
@@ -3915,8 +3917,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "henneke-bosendal",
+      "motherId": "edel-jensdatter-grib",
       "spouses": [
         "niels-grubbe"
       ],
@@ -4099,8 +4101,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Själland, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "ingemar-grubbe",
+      "motherId": "christine-tygesdatter-due",
       "spouses": [],
       "branch": "fm",
       "summary": "Dansk medeltida adelsman, nämnd 1418–1440. Äldsta kända ledet i Grubbe-grenen i denna sammanställning.",
@@ -4564,7 +4566,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Tybjerg, Själland, Danmark",
       "deathYear": null,
       "deathDate": "efter 1408",
-      "fatherId": null,
+      "fatherId": "steen-basse",
       "motherId": null,
       "spouses": [
         "cecilie-jensdatter-grubbe"
@@ -16721,12 +16723,14 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Jylländsk storman och jarl (far till drottning Bodil samt stamfar för den mäktiga Thrugot-ätten som gav Danmark två ärkebiskopar i Lund, Asser och Eskil!).",
-      "notes": "",
+      "notes": "Märkt som trolig efter granskning: Knytlingesaga och Saxo nämner Thrugot Fagerskind som drottning Bodils far, men modern dansk forskning (Lex.dk/DBL & Abbed Wilhelms Genealogia) framhåller att hennes exakta härkomst är osäker.",
       "sources": [
         "Dansk Biografisk Leksikon: Bodil & Thrugot-slægten",
         "Saxo Grammaticus"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "ulf-jarl",
@@ -18684,6 +18688,208 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "",
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "steen-basse",
+      "name": "Steen Basse (riksråd 1365, d. senast 1383)",
+      "shortName": "Steen Basse",
+      "initials": "SB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1383,
+      "deathDate": "senast 1383",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Riddare och danskt riksråd (nämnd 1356, riksråd vid förlikningen i Kolding 1365, ägde Svenstrupgård 1364, död senast 1383). Far till bröderna Peder Steensen Basse och Tyge Steensen Basse till Tybjerg och Hverringe!",
+      "notes": "",
+      "sources": [
+        "Trap 5: Vejlø sogn (Svenstrupgård) & Våbensted sogn (Peder & Tyge Steensen Basse), lex.dk",
+        "Danmarks Adels Aarbog (Basse)"
+      ],
+      "events": []
+    },
+    {
+      "id": "henneke-bosendal",
+      "name": "Henneke Timmesen Bosendal (till Nåby · 1416–1427)",
+      "shortName": "Henneke Bosendal",
+      "initials": "HB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "levde 30 okt 1427",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "timme-bosendal",
+      "motherId": null,
+      "spouses": [
+        "edel-jensdatter-grib"
+      ],
+      "branch": "fm",
+      "summary": "Själländsk väpnare till Nåby av tysk-dansk lavadelssläkt (son till Timme Bosendal). Gift med Edel Jensdatter Grib (som 30 okt 1427 fick gods pantsatt av sin far som Henneke Bosendals hustru) och far till Kirsten Hennekesdatter Bosendal.",
+      "notes": "",
+      "sources": [
+        "Diplomatarium Danicum 30 okt 1427 (Flakkebjergs herredsting: 'Henneke Bosendals hustru')",
+        "Danmarks Adels Aarbog 1890 (Bosendal)",
+        "Gravsten i Antvorskov (antvorskov.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "timme-bosendal",
+      "name": "Timme Bosendal (Kalundborg · nämnd 1425–1430)",
+      "shortName": "Timme Bosendal",
+      "initials": "TB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Själland / Holstein",
+      "deathYear": null,
+      "deathDate": "nämnd 1430",
+      "deathPlace": "Kalundborg, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Tyskättad lavadelsman i Kalundborg (nämnd som kungligt vittne 1425 och ännu 1430) och far till Henneke Timmesen Bosendal.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1890 (Bosendal)",
+        "Gravsten i Antvorskov (antvorskov.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "edel-jensdatter-grib",
+      "name": "Edel Jensdatter Grib (nämnd 30 okt 1427)",
+      "shortName": "Edel Grib",
+      "initials": "EG",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "omkring 1400",
+      "birthPlace": "Rislev, Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1427",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "jens-gribsen",
+      "motherId": null,
+      "spouses": [
+        "henneke-bosendal"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till väpnaren Jens Gribsen till Rislev (100 % belagd i Flakkebjergs häradstings vittne 30 oktober 1427, då fadern pantsatte gods till sin dotter 'Edel Jensdatter, Henneke Bosendals hustru'). Mor till Kirsten Hennekesdatter Bosendal.",
+      "notes": "",
+      "sources": [
+        "Diplomatarium Danicum 30 okt 1427 (tekstnet.dk/books/dipdan/1427/)",
+        "Gravsten i Antvorskov (antvorskov.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-gribsen",
+      "name": "Jens Gribsen till Rislev (nämnd 1411–1427)",
+      "shortName": "Jens Gribsen",
+      "initials": "JG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Rislev, Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1411–1427",
+      "deathPlace": "Rislev, Själland",
+      "fatherId": "grib-gunnersen",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Väpnare av den själländska uradelsätten Grib till Køberup (1411) och Rislev (1416–1427), son till Grib Gunnersen och far till Edel Jensdatter Grib.",
+      "notes": "",
+      "sources": [
+        "Diplomatarium Danicum 30 okt 1427",
+        "Trap 5: Rislev sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "grib-gunnersen",
+      "name": "Grib Gunnersen (Vilgrib) till Rislev (nämnd 1382)",
+      "shortName": "Grib Gunnersen",
+      "initials": "GG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1382",
+      "deathPlace": "Rislev, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Ägare av Rislev på Själland 1382 ('Vilgrib el. Grib Gunnersen') och far till väpnaren Jens Gribsen.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Rislev sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingemar-grubbe",
+      "name": "Ingemar Grubbe till Tersløse (d. senast 1417)",
+      "shortName": "Ingemar Grubbe",
+      "initials": "IG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1417,
+      "deathDate": "senast 1417",
+      "deathPlace": "Tersløse, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "christine-tygesdatter-due"
+      ],
+      "branch": "fm",
+      "summary": "Själländsk adelsman av ätten Grubbe till Tersløse (död senast 1417), gift med Christine Tygesdatter (Due) och far till Oluf Grubbe till Sponager och Snedinge.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1895 (Grubbe)",
+        "Roskildehistorie: Grubbe",
+        "Gravsten i Antvorskov (antvorskov.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "christine-tygesdatter-due",
+      "name": "Christine Tygesdatter (Due · änka 1417)",
+      "shortName": "Christine Due",
+      "initials": "CD",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "änka 1417",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingemar-grubbe"
+      ],
+      "branch": "fm",
+      "summary": "Av ätten Due, gift med Ingemar Grubbe till Tersløse (änka 1417) och mor till Oluf Grubbe.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1895 (Grubbe)",
+        "Roskildehistorie: Grubbe",
+        "Gravsten i Antvorskov (antvorskov.htm)"
       ],
       "events": []
     }
