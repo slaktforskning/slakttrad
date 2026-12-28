@@ -2940,8 +2940,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Rossö, Orust",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "reer-olofsson-green",
+      "motherId": "ingeborg-trulsdotter-hjalmvik",
       "spouses": [
         "anna-jonsdotter-bjorn"
       ],
@@ -2965,8 +2965,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Kärrslätt, Bohuslän",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jon-helgesson-karrslatt",
+      "motherId": "siri-henningsdotter-tronnum",
       "spouses": [
         "olov-hermansson-green"
       ],
@@ -3473,8 +3473,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Halland / Norge",
       "deathYear": 1581,
       "deathDate": "före aug 1581",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-nielsen-baden",
+      "motherId": "bodil-skottorp",
       "spouses": [
         "laurits-olausson-green"
       ],
@@ -3787,8 +3787,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Själland, Danmark",
       "deathYear": 1512,
       "deathDate": "1512",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jep-jensen-ravensberg",
+      "motherId": "ellene-albrektsdatter-krag",
       "spouses": [
         "dorte-christoffersdatter-basse"
       ],
@@ -3812,7 +3812,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Beldringe, Själland, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
+      "fatherId": "christoffer-jensen-basse",
       "motherId": null,
       "spouses": [
         "jacob-ravensberg"
@@ -3870,7 +3870,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1511,
       "deathDate": "före 1511",
       "fatherId": "claus-daa",
-      "motherId": null,
+      "motherId": "dorte-herlufsdatter-snekken",
       "spouses": [],
       "branch": "fm",
       "summary": "Dansk adelsman av den sönderjyska uradelsätten Daa, son till riddaren och riksrådet Claus Daa till Ravnstrup. Far till Erik Sørensen Daa (gift med Inger Torbensdatter Present), vars son Jørgen Daa knyter den danska adelsgrenen till Dufva i Västergötland.",
@@ -4063,14 +4063,16 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": null,
       "birthDate": "1400-tal",
       "birthPlace": "Ravnstrup, Själland, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": "henrik-daa",
+      "deathYear": 1496,
+      "deathDate": "omkring 1496",
+      "fatherId": "christiern-daa",
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "dorte-herlufsdatter-snekken"
+      ],
       "branch": "fm",
-      "summary": "Riddare och danskt riksråd till sätesgården Ravnstrup på Själland, av den sönderjyska uradelsätten Daa (som förde en spets i vapnet). Son till riddaren Henrik Daa (nämnd 1388) och far till Søren Daa; central gestalt i den danska högadelns krets under 1400-talet.",
-      "notes": "",
+      "summary": "Riddare och danskt riksråd till Ravnstrup på Själland (död omkring 1496). Son till Christiern Daa (nämnd 1439 & 1443 — tidigare felaktigt kopplad till Henrik Daa 1388!). Gift med Dorte Herlufsdatter Snekken (d. 1486) som förde Ravnstrup med sig i arv, och far till Søren Daa.",
+      "notes": "Rättad 28 dec 2026 mot Danmarks Adels Aarbog 1944 & lex.dk/Daa: Claus Daa till Ravnstrup var son till Christiern Daa, inte Henrik Daa.",
       "sources": [
         "Danmarks Adels Aarbog"
       ],
@@ -4176,7 +4178,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": "klaus-apellegard",
-      "motherId": null,
+      "motherId": "estrid-arvidsdotter-pik",
       "spouses": [
         "sven-bak-nilsson"
       ],
@@ -4212,38 +4214,6 @@ window.FAMILY_DATA_DEFAULT = {
         "Riddarhuset (Bagge av Berga nr 118)"
       ],
       "events": []
-    },
-    {
-      "id": "henrik-daa",
-      "name": "Henrik Daa (riddare)",
-      "shortName": "Henrik Daa",
-      "initials": "HD",
-      "gender": "M",
-      "birthYear": null,
-      "birthDate": "nämnd 1388 & 1411",
-      "birthPlace": "Sönderjylland, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
-      "spouses": [],
-      "branch": "fm",
-      "summary": "Riddare av den sönderjyska uradelsätten Daa, nämnd 1388 och 1411. Äldsta helt belagda förfadern i den danska högadelsgrenen.",
-      "notes": "",
-      "sources": [
-        "Danmarks Adels Aarbog"
-      ],
-      "events": [
-        {
-          "date": "1388",
-          "year": 1388,
-          "type": "Dokument",
-          "title": "Riddaren Henrik Daa nämns i källorna",
-          "placeId": "ravnstrup-sj",
-          "place": "Danmark",
-          "description": "Äldsta dokumenterade årtalet i Daa-grenen (nämnd 1388 och 1411)."
-        }
-      ]
     },
     {
       "id": "nils-krumme",
@@ -4436,7 +4406,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Fyn, Danmark",
       "deathYear": 1528,
       "deathDate": "efter 1528",
-      "fatherId": null,
+      "fatherId": "anders-eriksen-ulfeldt",
       "motherId": null,
       "spouses": [
         "regitze-olufsdatter-godov"
@@ -4512,8 +4482,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "henning-grubendal",
+      "motherId": "eline-folmersdatter-lunge",
       "spouses": [
         "oluf-pedersen-godov"
       ],
@@ -4716,7 +4686,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "10 februari 1050",
       "deathPlace": "Novgorod",
       "fatherId": "olof-skotkonung",
-      "motherId": null,
+      "motherId": "drottning-estrid-obotrit",
       "spouses": [
         "jaroslav-den-vise"
       ],
@@ -4837,7 +4807,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1102,
       "deathDate": "4 juni 1102",
       "fatherId": "kasimir-i-polen",
-      "motherId": null,
+      "motherId": "maria-dobroniega-av-kiev",
       "spouses": [],
       "branch": "fm",
       "summary": "Hertig av Polen 1079–1102 av den polska kungaätten Piast, son till Kasimir I Förnyaren och yngre bror till kung Bolesław II. Gift med Judit av Böhmen (dotter till kung Vratislav II) och far till Bolesław III Snedmynt — länken som förenar den polska linjen med både Böhmen och den troliga karolingiska grenen.",
@@ -4893,7 +4863,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1034,
       "deathDate": "10 maj 1034",
       "fatherId": "boleslaw-i-polen",
-      "motherId": null,
+      "motherId": "emnilda",
       "spouses": [],
       "branch": "fm",
       "summary": "Kung av Polen (krönt juldagen 1025). Son till Polens förste krönte kung Bolesław I den tappre och gift med Richeza av Lothringen (dotterdotter till kejsar Otto II).",
@@ -8490,8 +8460,8 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Västergötland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "rasmus-nilsson-ruuth",
+      "motherId": "ingrid-andersdotter-oxe",
       "spouses": [
         "lars-hakansson-kartorp"
       ],
@@ -8634,7 +8604,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1545,
       "deathDate": "efter 1545",
       "fatherId": "brun-svensson-forstena",
-      "motherId": null,
+      "motherId": "gyrit-bengtsdotter-ryting",
       "spouses": [
         "anna-gudmundsdotter-forstena"
       ],
@@ -8669,7 +8639,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": "gudmund-torbjornsson-forstena",
-      "motherId": null,
+      "motherId": "ragnhild-svensdotter-halv-lilja",
       "spouses": [
         "torsten-brunsson-forstena"
       ],
@@ -8807,7 +8777,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "7 januari 1131",
       "deathPlace": "Haraldsted Skov, Själland",
       "fatherId": "erik-ejegod",
-      "motherId": null,
+      "motherId": "drottning-bodil",
       "spouses": [],
       "branch": "fm",
       "summary": "Hertig av Slesvig och kung av obotriterna, mördad i bakhåll i Haraldsted Skov den 7 januari 1131 (vilket utlöste Danmarks långa tronstrider). Helgonförklarad av påven 1169! Far till Valdemar I den store.",
@@ -8856,7 +8826,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1076,
       "deathDate": "28 april 1076",
       "deathPlace": "Søderup (begravd i Roskilde domkyrka)",
-      "fatherId": null,
+      "fatherId": "ulf-jarl",
       "motherId": "estrid-svensdotter",
       "spouses": [],
       "branch": "fm",
@@ -8944,7 +8914,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "ca 986",
       "deathPlace": "Jomsborg / Danmark",
       "fatherId": "gorm-den-gamle",
-      "motherId": null,
+      "motherId": "drottning-thyra-danebod",
       "spouses": [],
       "branch": "fm",
       "summary": "Vikingakungen som enade Danmark, lät kristna danskarna och reste den berömda stora Jellingstenen ca 965 (\"Danmarks dopattest\"). Tusen år senare fick den trådlösa tekniken Bluetooth både sitt namn och sin logotyp (runorna ᚼ och ᛒ) efter honom!",
@@ -10705,8 +10675,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "före 1486",
       "birthPlaceId": "malmo",
       "birthPlace": "Vollerup / Malmö, Danmark",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-pedersen-present",
+      "motherId": "karen-nielsdatter-bild",
       "occupation": "Riddare till Vollerup",
       "summary": "Generation 18 — dansk riddare till Vollerup, gift med Inger Eriksdatter Bille och far till Torben Nielsen Present. Öppnar den starkare Skarsholm-vägen till Valdemar Sejr.",
       "notes": "Bekräftad via brevet 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152) och Danmarks Adels Aarbog 1909, s. 368–371 (samt DAA 1893, 1916 & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6).",
@@ -10729,14 +10699,16 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "malmo",
       "birthPlace": "Vollerup / Skåne, Danmark",
       "fatherId": "erik-bentsen-bille",
-      "motherId": null,
+      "motherId": "else-jensdatter-due",
       "occupation": "Adelsdam (ätten Bille)",
       "summary": "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
       "notes": "Diplombelagd (ca 97 % hela vägen till Valdemar Sejr, egen bedömning): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
       "sources": [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
         "Danmarks Adels Aarbog 1909, s. 368–371",
-        "Peder Billes uttalande 1486 (Inger Eriksdatter i Vollerup) — obs: inget känt brev kallar henne Torbens mor rakt ut"
+        "Peder Billes uttalande 1486 (Inger Eriksdatter i Vollerup) — obs: inget känt brev kallar henne Torbens mor rakt ut",
+        "W. Mollerup, Bille-ættens Historie (1889): Inger Eriksdatter Bille gift med Niels Jensen Present på Vollerup",
+        "Gravsten över Karen Rud (ca 1622) i Landet kirke, Lolland (Bille-vapnet för Anne Nielsdatters mor Inger)"
       ],
       "photoUrl": "assets/images/bille-vapen.jpg",
       "photoFit": "contain"
@@ -10779,7 +10751,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "ca 1441",
       "birthPlaceId": "skarsholm",
       "birthPlace": "Solbjerg & Allindemagle, Själland",
-      "fatherId": null,
+      "fatherId": "jon-nielsen-bille",
       "motherId": null,
       "occupation": "Riddare till Solbjerg & Allindemagle",
       "summary": "Generation 20 — dansk riddare till Solbjerg och Allindemagle, gift med Inger Torbensdatter Galen.",
@@ -10875,7 +10847,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "skarsholm",
       "birthPlace": "Skarsholm, Själland, Danmark",
       "fatherId": "erik-knudsen-skarsholm",
-      "motherId": null,
+      "motherId": "elisabeth-av-halland",
       "occupation": "Adelsman (Skarsholm)",
       "summary": "Generation 23 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
       "notes": "Diplombelagd! Påven Johannes XXII:s brev 2 juni 1329 (om Knardrups kloster) kallar honom uttryckligen son till \"Erici de Scarwesyoholm ducis Halandie\" (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128.",
@@ -10898,7 +10870,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "skarsholm",
       "birthPlace": "Skarsholm, Själland, Danmark",
       "fatherId": "hertig-knud-valdemarsen",
-      "motherId": null,
+      "motherId": "hedvig-hertiginna",
       "occupation": "Drots & herre till Skarsholm",
       "summary": "Generation 24 — herre till Skarsholm på Själland, son till hertig Knud Valdemarsen och sonson till kung Valdemar II Sejr.",
       "notes": "Diplombelagd som far till Barnum i påven Johannes XXII:s brev 2 juni 1329 (\"Erici de Scarwesyoholm ducis Halandie\", Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128); medeltida gravlista visar att han vilar hos sin far hertig Knud (kung Valdemars son).",
@@ -10921,7 +10893,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "skarsholm",
       "birthPlace": "Danmark (Ringsted)",
       "fatherId": "valdemar-ii-sejr",
-      "motherId": null,
+      "motherId": "helena-guttormsdotter",
       "occupation": "Hertig av Estland, Blekinge & Lolland",
       "summary": "Generation 25 — utomäktenskaplig son till kung Valdemar II Sejr (med Helena Guttormsdotter). Hertig av Estland, Blekinge och Lolland; stamfar för Skarsholm-ätten.",
       "notes": "Väl belagd i dansk medeltidshistoria; länken från Present → Bille → Galen → Skarsholm → Hertig Knud är den mest kända troliga kungalinjen i dansk släktforskning (Anton Blaabjerg, Slægtsforskeren 3/2018).",
@@ -11031,7 +11003,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "krakow",
       "birthPlace": "Polen / Sverige",
       "fatherId": "boleslaw-iii-polen",
-      "motherId": null,
+      "motherId": "salomea-av-berg",
       "occupation": "Drottning av Sverige (g.m. Magnus Nilsson & Sverker d.ä.)",
       "summary": "Generation 28 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk.",
       "notes": "Anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I. Källa: Wikipedia / SBL.",
@@ -11124,7 +11096,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "ca 1105",
       "birthPlaceId": "sigtuna",
       "birthPlace": "Sverige",
-      "fatherId": null,
+      "fatherId": "kung-stenkil",
       "motherId": null,
       "occupation": "Kung av Sverige (Stenkilska ätten)",
       "summary": "Generation 30 — Sveriges kristne kung av Stenkilska ätten, som gjorde slut på blotet i Gamla Uppsala och befäste kristendomen i Sverige. Far till Kristina Ingesdotter.",
@@ -11194,8 +11166,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "14 oktober 1066",
       "birthPlaceId": "hastings",
       "birthPlace": "Wessex / Hastings, England",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "godwin-av-wessex",
+      "motherId": "gytha-thorkelsdotter",
       "occupation": "Kung av England (stupade vid Hastings 1066)",
       "summary": "Generation 31 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
       "notes": "Anfader (ca 90 %, egen bedömning) via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia.",
@@ -11628,7 +11600,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "skarsholm",
       "birthPlace": "Lyngbygaard, Danmark",
       "fatherId": "peder-torbernsen-galen",
-      "motherId": null,
+      "motherId": "gyde-lagesdatter",
       "occupation": "Riddare till Lyngbygaard",
       "summary": "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; öppnar den väl underbyggda (~90 %) vägen till Skjalm Hvide.",
       "notes": "Huvudvägen till Skjalm Hvide (ca 90 %). Bör i likhet med övriga Hvide-led på sikt kontrolleras i original mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
@@ -11697,7 +11669,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "1307",
       "birthPlaceId": "malmo",
       "birthPlace": "Tommerup (Skåne) & Hørningsholm",
-      "fatherId": null,
+      "fatherId": "jon-reinmodsen",
       "motherId": "cecilie-ebbesdatter-hvide",
       "occupation": "Kungligt råd & gældker i Skåne (1264)",
       "summary": "Generation 24 — en av Danmarks mäktigaste stormän under 1200-talets slut: kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264. Ärvde stora Hvide-gods (bl.a. Hørningsholm) genom sin mor Cecilie Ebbesdatter.",
@@ -11938,7 +11910,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "21 mars 1063",
       "birthPlaceId": "magdeburg",
       "birthPlace": "Lothringen / Polen",
-      "fatherId": null,
+      "fatherId": "ezzo-av-lothringen",
       "motherId": "matilda-av-tyskland",
       "occupation": "Drottning av Polen (g.m. Mieszko II)",
       "summary": "Generation 32 — dotter till pfalzgreve Ezzo av Lothringen och kejsardottern Matilda! Gift med Polens kung Mieszko II och mor till Kasimir I; öppnar vägen direkt till kejsar Otto den store och Bysans.",
@@ -12132,8 +12104,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "16 december 999",
       "birthPlaceId": "magdeburg",
       "birthPlace": "Burgund / Seltz",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "rudolf-ii-burgund",
+      "motherId": "berta-av-schwaben",
       "occupation": "Tysk-romersk kejsarinna, regent & helgon",
       "summary": "Generation 35 — dotter till kung Rudolf II av Burgund och Bertha av Schwaben. Gift 951 med Otto I den store, krönt till kejsarinna 962 och regent för sonsonen Otto III. Helgonförklarad 1097.",
       "notes": "Via hennes mor Bertha av Schwaben → Regelinda finns även en av de fyra alternativa sidovägarna mot Ludvig den fromme och Karl den store.",
@@ -12156,8 +12128,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "2 juli 936",
       "birthPlaceId": "magdeburg",
       "birthPlace": "Sachsen / Quedlinburg",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "otto-den-hoge-sachsen",
+      "motherId": "hadwig-sachsen",
       "occupation": "Kung av Östfrankiska riket (919–936)",
       "summary": "Generation 36 — hertig av Sachsen och grundare av den ottonska kunga- och kejsardynastin (ofta kallad det medeltida Tysklands förste kung). Gift med Heliga Matilda och far till kejsar Otto I den store.",
       "notes": "Begravd i stiftskyrkan i Quedlinburg.",
@@ -12180,8 +12152,8 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "14 mars 968",
       "birthPlaceId": "magdeburg",
       "birthPlace": "Enger / Quedlinburg, Sachsen",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "dietrich-av-westfalen",
+      "motherId": "reinhild-av-westfalen",
       "occupation": "Tysk drottning & helgon",
       "summary": "Generation 36 — gift med kung Henrik I Fågelfängaren och mor till kejsar Otto I den store. Grundade det berömda klostret i Quedlinburg och vördas som helgon.",
       "notes": "Enligt medeltida tradition härstammade Matilda från sachsarnas berömde ledare Widukind (Karl den stores motståndare), men leden emellan är inte källbelagda och läggs därför inte in.",
@@ -12227,7 +12199,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "prag",
       "birthPlace": "Prag, Böhmen",
       "fatherId": "vratislav-i-bohmen",
-      "motherId": null,
+      "motherId": "drahomira-av-bohmen",
       "occupation": "Hertig av Böhmen (935–972)",
       "summary": "Generation 35 — hertig av Böhmen (\"den grymme\"), som 935 grep makten genom att låta mörda sin äldre bror Sankt Wenzel (\"Good King Wenceslas\") och sedan byggde upp en stark böhmisk stat. Far till Dobrawa.",
       "notes": "Son till Vratislav I och sonson till Bořivoj I och Heliga Ludmila.",
@@ -12316,7 +12288,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "prag",
       "birthPlace": "Prag / Kraków",
       "fatherId": "vratislav-ii-bohmen",
-      "motherId": null,
+      "motherId": "adelheid-av-ungern",
       "occupation": "Böhmisk prinsessa & hertiginna av Polen",
       "summary": "Generation 30 — dotter till Böhmens förste kung Vratislav II, gift med Polens hertig Władysław I Herman och mor till Bolesław III! Öppnar den troliga medeltida linjen till Karl den store via Böhmen och Vermandois.",
       "notes": "Väl belagd i polsk och böhmisk medeltidshistoria.",
@@ -12337,7 +12309,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "14 januari 1092",
       "birthPlaceId": "prag",
       "birthPlace": "Prag, Böhmen",
-      "fatherId": null,
+      "fatherId": "bretislav-i-bohmen",
       "motherId": "judit-av-schweinfurt",
       "occupation": "Böhmens förste kung (krönt 1085)",
       "summary": "Generation 31 — son till hertig Břetislav I och Judit av Schweinfurt; Böhmens allra förste kung (krönt 1085 av kejsar Henrik IV)! Far till Judit av Böhmen.",
@@ -12361,7 +12333,7 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "2 augusti 1058",
       "birthPlaceId": "prag",
       "birthPlace": "Schweinfurt, Franken",
-      "fatherId": null,
+      "fatherId": "henrik-av-schweinfurt",
       "motherId": "gerberga-av-gleiberg",
       "occupation": "Hertiginna av Böhmen (g.m. Břetislav I)",
       "summary": "Generation 32 — dotter till markgreve Henrik av Schweinfurt och Gerberga; enligt krönikorna rövad ur ett kloster av prins Břetislav I av Böhmen 1021! Mor till kung Vratislav II av Böhmen.",
@@ -12629,7 +12601,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlaceId": "forstena",
       "birthPlace": "Västergötland, Sverige",
       "fatherId": "lindorm-jonsson",
-      "motherId": null,
+      "motherId": "margareta-sixtensdotter",
       "occupation": "Frälsedam (g.m. Sven Brynjulfsson)",
       "summary": "Generation 20 — dotter till Lindorm Jönsson, gift med Sven Brynjulfsson (Forstenasläkten nr 2). Genom henne övertog Forstenasläkten vapnet sparre över blad!",
       "notes": "Väl belagd i Tjörns släktforskares antavla och svensk medeltidsgenealogi.",
@@ -15894,6 +15866,2826 @@ window.FAMILY_DATA_DEFAULT = {
         "SSHY: Kemiö Syntyneet 1695–1753 (JK609), Kuva 150 (13 aug 1740)"
       ],
       "events": []
+    },
+    {
+      "id": "jens-pedersen-present",
+      "name": "Jens Pedersen Present till Vollerup",
+      "shortName": "Jens Present",
+      "initials": "JP",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1462,
+      "deathDate": "1462",
+      "deathPlace": "Vollerup, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "karen-nielsdatter-bild"
+      ],
+      "branch": "fm",
+      "summary": "Dansk adelsman till Vollerup på Själland (död 1462), gift med Karen Nielsdatter (Bild) och far till riddaren Niels Jensen Present.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1909, s. 368–371 (släkten Present)"
+      ],
+      "events": []
+    },
+    {
+      "id": "karen-nielsdatter-bild",
+      "name": "Karen Nielsdatter (Bild)",
+      "shortName": "Karen Bild",
+      "initials": "KB",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "änka 1463",
+      "deathPlace": "Vollerup, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-pedersen-present"
+      ],
+      "branch": "fm",
+      "summary": "Tillhörde den danska uradelsätten Bild, gift med Jens Pedersen Present till Vollerup (änka 1463) och mor till Niels Jensen Present.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1909, s. 368–371 (släkten Present)"
+      ],
+      "events": []
+    },
+    {
+      "id": "else-jensdatter-due",
+      "name": "Else Jensdatter (Due / Glob)",
+      "shortName": "Else Due",
+      "initials": "ED",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Danmark",
+      "deathYear": 1455,
+      "deathDate": "omkring 1455",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "jens-truidsen-due",
+      "motherId": null,
+      "spouses": [
+        "erik-bentsen-bille"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Jens Truidsen (Due) till Svendstrup och syster till dekanen Trued Jensen (Due) i Lund. Erik Bentsen Billes andra hustru och mor till bl.a. Inger Eriksdatter Bille (som genom arvet efter morbrodern Trued 1471 knyter Present till Bille!).",
+      "notes": "",
+      "sources": [
+        "Kenth Hansen, Medeltida stadsaristokrati (Lund 2020), s. 354, nr 83 (Lunds ärkestifts urkundsbok 4:152)",
+        "W. Mollerup, Bille-ættens Historie (1889)",
+        "Gravsten i Landet kirke, Lolland (ca 1622)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-truidsen-due",
+      "name": "Jens Truidsen (Due) till Svendstrup",
+      "shortName": "Jens Truidsen Due",
+      "initials": "JD",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1417",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Dansk adelsman av ätten Due (Glob) till Svendstrup, levde 1417. Far till Else Jensdatter (Due), dekanen Trued Jensen i Lund och Kirsten Jensdatter (Due).",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1891 (Due)",
+        "Gravsten i Mørkøv kirke (gravstenogepitafier.dk/moerkoev.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-eriksen-ulfeldt",
+      "name": "Anders Eriksen Ulfeldt till Kogsbølle",
+      "shortName": "Anders Ulfeldt",
+      "initials": "AU",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-talets slut",
+      "birthPlace": "Kogsbølle, Fyn, Danmark",
+      "deathYear": 1456,
+      "deathDate": "1456",
+      "deathPlace": "Fyn, Danmark",
+      "fatherId": "erik-andersen-ulfeldt",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Dansk högadel av ätten Ulfeldt till Kogsbølle på Fyn (skrivs till Kogsbølle 1414–1438, död 1456). Far till Palle Andersen Ulfeldt.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Vindinge sogn (Kogsbølle), lex.dk",
+        "Elgenstierna / Adelsvapen: Ulfeldt nr 19"
+      ],
+      "events": []
+    },
+    {
+      "id": "erik-andersen-ulfeldt",
+      "name": "Erik Andersen Ulfeldt till Kogsbølle",
+      "shortName": "Erik Ulfeldt",
+      "initials": "EU",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Danmark",
+      "deathYear": 1420,
+      "deathDate": "1420",
+      "deathPlace": "Fyn, Danmark",
+      "fatherId": "anders-jacobsen-ulfeldt",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Förste kände ägaren av ätten Ulfeldt som 1386 skrev sig till Kogsbølle på Fyn (död 1420). Son till Anders Jacobsen Ulfeldt och far till Anders Eriksen Ulfeldt.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Vindinge sogn (Kogsbølle), lex.dk",
+        "Danmarks Adels Aarbog (Ulfeldt)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-jacobsen-ulfeldt",
+      "name": "Anders Jacobsen Ulfeldt",
+      "shortName": "Anders J. Ulfeldt",
+      "initials": "AJ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Danmark",
+      "deathYear": 1383,
+      "deathDate": "senast 1383",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Tidig medlem av den mäktiga danska adelsätten Ulfeldt (död senast 1383) och far till Erik Andersen Ulfeldt till Kogsbølle.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Vindinge sogn (Kogsbølle), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "henning-grubendal",
+      "name": "Henning Grubendal till Skørringe",
+      "shortName": "Henning Grubendal",
+      "initials": "HG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-talets slut",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1433",
+      "deathPlace": "Falster, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eline-folmersdatter-lunge"
+      ],
+      "branch": "fm",
+      "summary": "Dansk adelsman till Skørringegård på Falster (levde 1433), gift med Eline Folmersdatter Lunge och far till Elsebe Henningsdatter Grubendal.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Falkerslev sogn (Skørringe), lex.dk",
+        "Danske Herregårde: Skørringe"
+      ],
+      "events": []
+    },
+    {
+      "id": "eline-folmersdatter-lunge",
+      "name": "Eline Folmersdatter Lunge",
+      "shortName": "Eline Lunge",
+      "initials": "EL",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "omkring 1400",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1447",
+      "deathPlace": "Danmark",
+      "fatherId": "folmer-jakobsen-lunge",
+      "motherId": null,
+      "spouses": [
+        "henning-grubendal"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till riddaren Folmer Jakobsen Lunge. Gift 1:o med Henning Grubendal till Skørringe (mor till Elsebe Henningsdatter Grubendal) och 2:o med greve Hans av Eberstein.",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 16567)",
+        "Trap 5: Falkerslev sogn (Skørringe), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "folmer-jakobsen-lunge",
+      "name": "Folmer Jakobsen Lunge (riddare & hövitsman)",
+      "shortName": "Folmer Lunge",
+      "initials": "FL",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Danmark",
+      "deathYear": 1412,
+      "deathDate": "mellan 1411 och 1413",
+      "deathPlace": "Danmark",
+      "fatherId": "jakob-olufsen-lunge",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Riddare och hövitsman på Gurre slott under drottning Margareta, son till Jakob Olufsen Lunge och far till Eline Folmersdatter Lunge.",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 16567)",
+        "Dansk Biografisk Leksikon: Jakob Olufsen Lunge"
+      ],
+      "events": []
+    },
+    {
+      "id": "jakob-olufsen-lunge",
+      "name": "Jakob Olufsen Lunge (lensman)",
+      "shortName": "Jakob Lunge",
+      "initials": "JL",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1387,
+      "deathDate": "1387",
+      "deathPlace": "Danmark",
+      "fatherId": "oluf-lunge",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Framstående dansk storman och lensman på Själland (död 1387), son till Oluf Lunge och far till Folmer Jakobsen Lunge.",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Jakob Olufsen Lunge (lex.dk)",
+        "Trap 5: Rye sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "oluf-lunge",
+      "name": "Oluf Lunge (levde 1321)",
+      "shortName": "Oluf Lunge",
+      "initials": "OL",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1200-tal",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1321",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Tidig stamfar för den själländska högadelssläkten Lunge (belagd 1321) och far till Jakob Olufsen Lunge.",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Jakob Olufsen Lunge (lex.dk)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jon-nielsen-bille",
+      "name": "Jon Nielsen Bille till Solbjerg",
+      "shortName": "Jon Nielsen Bille",
+      "initials": "JB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1370",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "niels-jonsen-bille",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Son till Niels Jonsen (Bille). Med hans söner — däribland Bent Jonsen Bille och ärkebiskop Peder Lykke (d. 1436) — steg ätten Bille upp i den danska högadeln!",
+      "notes": "",
+      "sources": [
+        "Lex.dk: Bille",
+        "Danmarks Adels Aarbog (Bille)"
+      ],
+      "events": []
+    },
+    {
+      "id": "niels-jonsen-bille",
+      "name": "Niels Jonsen (Bille · nämnd 1316)",
+      "shortName": "Niels Jonsen Bille",
+      "initials": "NB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1200-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1316",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Äldste helt säkert belagde stamfadern för den mäktiga danska adelsätten Bille ('en sikker stamtavle lader sig først opstille med Niels Jonsens sønner Jon og Esbern').",
+      "notes": "",
+      "sources": [
+        "Lex.dk: Bille"
+      ],
+      "events": []
+    },
+    {
+      "id": "gyde-lagesdatter",
+      "name": "Gyde Lagesdatter",
+      "shortName": "Gyde Lagesdatter",
+      "initials": "GL",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "tidigt 1300-tal",
+      "birthPlace": "Skåne / Danmark",
+      "deathYear": 1379,
+      "deathDate": "före 1379",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "peder-torbernsen-galen"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Peder Torbernsen Galen till Lyngbygaard och mor till Torben Pedersen Galen. Död före 1379, då barnen skiftade hennes gods i Skåne emellan sig.",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog (Galen, via avskrift clausbechgaard.dk/1860.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jon-reinmodsen",
+      "name": "Jon Reinmodsen",
+      "shortName": "Jon Reinmodsen",
+      "initials": "JR",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 1200-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1248,
+      "deathDate": "före 1248",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "cecilie-ebbesdatter-hvide"
+      ],
+      "branch": "fm",
+      "summary": "Själländsk storman (död före 1248), gift med Cecilie Ebbesdatter av Hvidesläkten och far till det kungliga rådet Jon Jonsen Litle (d. 1307).",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Jon Jonsen Litle (lex.dk)"
+      ],
+      "events": []
+    },
+    {
+      "id": "christiern-daa",
+      "name": "Christiern Daa (nämnd 1439 & 1443)",
+      "shortName": "Christiern Daa",
+      "initials": "CD",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "omkring 1405",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1439–1443",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Rättad far till riksrådet Claus Daa till Ravnstrup (d. ca 1496)! Tillhörde den själländska linjen av den sönderjyska uradelsätten Daa (från brodern Claus Daas linje, inte Henrik Daas).",
+      "notes": "",
+      "sources": [
+        "Danmarks Adels Aarbog 1944 (Daa, slaegtsbibliotek.dk/922210.pdf)",
+        "Lex.dk: Daa"
+      ],
+      "events": []
+    },
+    {
+      "id": "dorte-herlufsdatter-snekken",
+      "name": "Dorte Herlufsdatter Snekken (d. 1486)",
+      "shortName": "Dorte Snekken",
+      "initials": "DS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1486,
+      "deathDate": "1486",
+      "deathPlace": "Ravnstrup, Själland",
+      "fatherId": "herluf-nielsen-snekken",
+      "motherId": "gyde-jensdatter-krumpen",
+      "spouses": [
+        "claus-daa"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Herluf Nielsen Snekken till Englerup och Gyde Jensdatter (Krumpen). Förde herresätet Ravnstrup på Själland som arv till sin andra make Claus Daa (mor till bl.a. Søren Daa och Birgitte Clausdatter Daa).",
+      "notes": "",
+      "sources": [
+        "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk",
+        "Gravsten i Landet kirke, Lolland (ca 1622)"
+      ],
+      "events": []
+    },
+    {
+      "id": "herluf-nielsen-snekken",
+      "name": "Herluf Nielsen Snekken till Englerup",
+      "shortName": "Herluf Snekken",
+      "initials": "HS",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "omkring 1400",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "1400-tal",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "gyde-jensdatter-krumpen"
+      ],
+      "branch": "fm",
+      "summary": "Riddare till Englerup av den själländska ätten Snekken, gift med Gyde Jensdatter (Krumpen) och far till Dorte Herlufsdatter Snekken.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "gyde-jensdatter-krumpen",
+      "name": "Gyde Jensdatter (Krumpen)",
+      "shortName": "Gyde Krumpen",
+      "initials": "GK",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "omkring 1400",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "1400-tal",
+      "deathPlace": "Danmark",
+      "fatherId": "jens-esbernsen-krumpen",
+      "motherId": null,
+      "spouses": [
+        "herluf-nielsen-snekken"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till väpnaren Jens Esbernsen Krumpen, ärvde Ravnstrup och förde godset vidare via äktenskapet med Herluf Nielsen Snekken till dottern Dorte.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-esbernsen-krumpen",
+      "name": "Jens Esbernsen Krumpen till Ravnstrup",
+      "shortName": "Jens Krumpen",
+      "initials": "JK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "levde 1438",
+      "deathPlace": "Danmark",
+      "fatherId": "esbern-pedersen-krumpen",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Väpnare till Ravnstrup på Själland (levde 1438), son till Esbern Pedersen Krumpen och far till Gyde Jensdatter (Krumpen).",
+      "notes": "",
+      "sources": [
+        "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "esbern-pedersen-krumpen",
+      "name": "Esbern Pedersen Krumpen till Ravnstrup",
+      "shortName": "Esbern Krumpen",
+      "initials": "EK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1396–1407",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Ägare av Ravnstrup på Själland (nämnd 1396–1407) och far till väpnaren Jens Esbernsen Krumpen.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "jep-jensen-ravensberg",
+      "name": "Jep Jensen Ravensberg (riksråd, d. 1481)",
+      "shortName": "Jep Ravensberg",
+      "initials": "JR",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": 1481,
+      "deathDate": "1481",
+      "deathPlace": "Kindholm, Själland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ellene-albrektsdatter-krag"
+      ],
+      "branch": "fm",
+      "summary": "Danskt riksråd till Kindholm/Kyndby på Själland (död 1481), gift med Ellene Albrektsdatter Krag och far till bl.a. Jacob Ravensberg (d. 1512) och Roskildebiskopen Johan Jepsen Ravensberg.",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Johan Jepsen Ravensberg (lex.dk)",
+        "Trap 5: Kyndby sogn, lex.dk",
+        "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "ellene-albrektsdatter-krag",
+      "name": "Ellene Albrektsdatter Krag",
+      "shortName": "Ellene Krag",
+      "initials": "EK",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Kyndby, Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "1400-tal",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "albrekt-hemmingsen-krag",
+      "motherId": "elsebe-jensdatter-present",
+      "spouses": [
+        "jep-jensen-ravensberg"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Albrekt Hemmingsen Krag och Elsebe Jensdatter (Present). Förde Kyndby (Kindholm) in i ätten Ravensberg genom giftet med riksrådet Jep Jensen Ravensberg; mor till Jacob Ravensberg.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Kyndby sogn, lex.dk",
+        "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "albrekt-hemmingsen-krag",
+      "name": "Albrekt Hemmingsen Krag till Kyndby",
+      "shortName": "Albrekt Krag",
+      "initials": "AK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Kyndby, Själland, Danmark",
+      "deathYear": 1453,
+      "deathDate": "före 1453",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "hemming-jensen-krag",
+      "motherId": null,
+      "spouses": [
+        "elsebe-jensdatter-present"
+      ],
+      "branch": "fm",
+      "summary": "Själländsk adelsman till Kyndby (nämnd 1416–1429), son till Hemming Jensen Krag, gift med Elsebe Jensdatter (Present) och far till Ellene Albrektsdatter Krag.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Kyndby sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "elsebe-jensdatter-present",
+      "name": "Elsebe Jensdatter (Present)",
+      "shortName": "Elsebe Present",
+      "initials": "EP",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "omkring 1400",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "änka 1453",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "albrekt-hemmingsen-krag"
+      ],
+      "branch": "fm",
+      "summary": "Av ätten Present, gift med Albrekt Hemmingsen Krag till Kyndby (nämnd som änka 1453) och mor till Ellene Albrektsdatter Krag.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Kyndby sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "hemming-jensen-krag",
+      "name": "Hemming Jensen Krag till Kyndby",
+      "shortName": "Hemming Krag",
+      "initials": "HK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Kyndby, Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1379–1401",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": "jens-nielsen-krag",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Själländsk adelsman till Kyndby (nämnd 1379–1401), son till Jens Nielsen Krag och far till Albrekt Hemmingsen Krag.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Kyndby sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "jens-nielsen-krag",
+      "name": "Jens Nielsen Krag till Kyndby (nämnd 1364)",
+      "shortName": "Jens Nielsen Krag",
+      "initials": "JK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 1300-tal",
+      "birthPlace": "Själland, Danmark",
+      "deathYear": null,
+      "deathDate": "nämnd 1364",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Förste kände ägaren av den själländska adelsätten Krag till Kyndby (nämnd 1364) och far till Hemming Jensen Krag.",
+      "notes": "",
+      "sources": [
+        "Trap 5: Kyndby sogn, lex.dk"
+      ],
+      "events": []
+    },
+    {
+      "id": "christoffer-jensen-basse",
+      "name": "Christoffer Jensen Basse till Vetterslev",
+      "shortName": "Christoffer Basse",
+      "initials": "CB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Vetterslev, Själland, Danmark",
+      "deathYear": 1494,
+      "deathDate": "före 1494",
+      "deathPlace": "Själland, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Dansk adelsman av de 'nya Bassarna' till Vetterslev på Själland (död före 1494) och far till Dorte Christoffersdatter Basse (gift med Jacob Ravensberg).",
+      "notes": "",
+      "sources": [
+        "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)",
+        "Danmarks Adels Aarbog (Basse)"
+      ],
+      "events": []
+    },
+    {
+      "id": "helena-guttormsdotter",
+      "name": "Helena Guttormsdotter",
+      "shortName": "Helena Guttormsdotter",
+      "initials": "HG",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1100-tal",
+      "birthPlace": "Sverige",
+      "deathYear": null,
+      "deathDate": "änka 1204, nämnd 1205",
+      "deathPlace": "Danmark",
+      "fatherId": "guttorm-jarl",
+      "motherId": null,
+      "spouses": [
+        "valdemar-ii-sejr"
+      ],
+      "branch": "fm",
+      "summary": "Svensk jarladotter (dotter till jarl Guttorm), gift med den mäktige danske stormannen Esbern Snare (änka 1204). Fick med kung Valdemar II Sejr den utomäktenskaplige sonen hertig Knud Valdemarsen.",
+      "notes": "",
+      "sources": [
+        "Lex.dk: Knud Valdemarsen",
+        "Dansk Biografisk Leksikon"
+      ],
+      "events": []
+    },
+    {
+      "id": "guttorm-jarl",
+      "name": "Guttorm (svensk jarl, 1100-tal)",
+      "shortName": "Guttorm jarl",
+      "initials": "GJ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1100-tal",
+      "birthPlace": "Sverige",
+      "deathYear": null,
+      "deathDate": "sent 1100-tal",
+      "deathPlace": "Sverige",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Svensk jarl under 1100-talets senare del (nämnd i kung Knut Erikssons brev ca 1167–1174) och far till Helena Guttormsdotter.",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon / Dansk Biografisk Leksikon (Esbern Snare & Knud Valdemarsen)"
+      ],
+      "events": []
+    },
+    {
+      "id": "hedvig-hertiginna",
+      "name": "Hedvig (hertig Knuds hustru)",
+      "shortName": "Hedvig",
+      "initials": "HE",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "tidigt 1200-tal",
+      "birthPlace": "Nordeuropa",
+      "deathYear": null,
+      "deathDate": "1200-tal",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hertig-knud-valdemarsen"
+      ],
+      "branch": "fm",
+      "summary": "Gift med hertig Knud Valdemarsen och mor till hertig Erik Knudsen till Skarsholm och Svantepolk Knutsson. (Hennes faders härkomst — ofta angiven som hertig Svantepolk II av Pommerellen — är omtvistad i nyare forskning och fadern läggs därför inte in.)",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 34741: Svantepolk Knutsson)",
+        "Lex.dk: Knud Valdemarsen"
+      ],
+      "events": []
+    },
+    {
+      "id": "elisabeth-av-halland",
+      "name": "Elisabeth (hertiginna av Halland)",
+      "shortName": "Elisabeth av Halland",
+      "initials": "EH",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1200-tal",
+      "birthPlace": "Nordeuropa",
+      "deathYear": null,
+      "deathDate": "levde 1317",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-knudsen-skarsholm"
+      ],
+      "branch": "fm",
+      "summary": "Hustru till hertig Erik Knudsen av Södra Halland (levde ännu 1317 som änka) och mor till Barnum Eriksen till Skarsholm.",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon (1:a uppl., Bricka: Erik, Hertug i Sønderhalland)"
+      ],
+      "events": []
+    },
+    {
+      "id": "drottning-bodil",
+      "name": "Drottning Bodil Thrugotsdatter av Danmark",
+      "shortName": "Drottning Bodil",
+      "initials": "DB",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "ca 1060–1070",
+      "birthPlace": "Danmark",
+      "deathYear": 1103,
+      "deathDate": "1103",
+      "deathPlace": "Oljeberget, Jerusalem",
+      "fatherId": "thrugot-fagerskind",
+      "motherId": null,
+      "spouses": [
+        "erik-ejegod"
+      ],
+      "branch": "fm",
+      "summary": "Drottning av Danmark, dotter till jarlen Thrugot Fagerskind och gift med kung Erik I Ejegod (mor till Sankt Knud Lavard). Följde maken på pilgrimsfärd till det Heliga landet och avled på Oljeberget vid Jerusalem 1103.",
+      "notes": "",
+      "sources": [
+        "Lex.dk: Knud Lavard & Bodil",
+        "Dansk Biografisk Leksikon"
+      ],
+      "events": []
+    },
+    {
+      "id": "thrugot-fagerskind",
+      "name": "Thrugot Fagerskind (dansk jarl)",
+      "shortName": "Thrugot Fagerskind",
+      "initials": "TF",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1000-tal",
+      "birthPlace": "Danmark",
+      "deathYear": null,
+      "deathDate": "sent 1000-tal",
+      "deathPlace": "Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Jylländsk storman och jarl (far till drottning Bodil samt stamfar för den mäktiga Thrugot-ätten som gav Danmark två ärkebiskopar i Lund, Asser och Eskil!).",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Bodil & Thrugot-slægten",
+        "Saxo Grammaticus"
+      ],
+      "events": []
+    },
+    {
+      "id": "ulf-jarl",
+      "name": "Ulf jarl (d. 1026 i Roskilde)",
+      "shortName": "Ulf jarl",
+      "initials": "UJ",
+      "gender": "M",
+      "birthYear": 993,
+      "birthDate": "omkring 993",
+      "birthPlace": "Skandinavien",
+      "deathYear": 1026,
+      "deathDate": "1026",
+      "deathPlace": "Roskilde, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "estrid-svensdotter"
+      ],
+      "branch": "fm",
+      "summary": "Mäktig nordisk vikingajarl i England och Danmark, bror till Gytha Thorkelsdotter (Harald Godwinsons mor!) och gift med Estrid Svensdotter — far till kung Sven II Estridsen! Mördades julen 1026 i Trefaldighetskyrkan i Roskilde på order av sin svåger kung Knut den store.",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Ulf – jarl (lex.dk)",
+        "Lex.dk: Svend Estridsen"
+      ],
+      "events": []
+    },
+    {
+      "id": "drottning-thyra-danebod",
+      "name": "Drottning Thyra Danebod av Danmark",
+      "shortName": "Thyra Danebod",
+      "initials": "TD",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "tidigt 900-tal",
+      "birthPlace": "Danmark",
+      "deathYear": 958,
+      "deathDate": "före 958",
+      "deathPlace": "Jelling, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "gorm-den-gamle"
+      ],
+      "branch": "fm",
+      "summary": "Kung Gorm den gamles drottning och mor till kung Harald Blåtand! Hedrad på båda Jellingstenarna ('Gorm gjorde dessa kummel efter Thyra sin hustru, Danmarks prydnad') — en av vikingatidens mest berömda kvinnor.",
+      "notes": "",
+      "sources": [
+        "Lex.dk: Jellingstenene & Thyra Danebod",
+        "Stora och lilla Jellingstenen (ca 955–965)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kung-stenkil",
+      "name": "Kung Stenkil av Sverige",
+      "shortName": "Kung Stenkil",
+      "initials": "KS",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "ca 1030",
+      "birthPlace": "Västergötland, Sverige",
+      "deathYear": 1066,
+      "deathDate": "omkring 1066",
+      "deathPlace": "Sverige",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Kung av Sverige (ca 1060–1066), grundare av Stenkilska ätten och far till kung Inge den äldre. Hyllad av Adam av Bremen för sin fromhet och sitt stöd till kristendomen i Västergötland.",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon / Nationalencyklopedin: Stenkil",
+        "Adam av Bremen, Gesta Hammaburgensis"
+      ],
+      "events": []
+    },
+    {
+      "id": "drottning-estrid-obotrit",
+      "name": "Drottning Estrid av Sverige (obotritisk furstedotter)",
+      "shortName": "Drottning Estrid",
+      "initials": "DE",
+      "gender": "F",
+      "birthYear": 979,
+      "birthDate": "omkring 979",
+      "birthPlace": "Obotriternas land (Mecklenburg)",
+      "deathYear": 1035,
+      "deathDate": "omkring 1035",
+      "deathPlace": "Sverige",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "olof-skotkonung"
+      ],
+      "branch": "fm",
+      "summary": "Obotritisk furstedotter, gift med Olof Skötkonung och drottning av Sverige — mor till kung Anund Jakob och till Ingegerd Olofsdotter (storfurstinna av Kiev).",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 7749: Ingegerd)",
+        "Medieval Princesses (SPbU): Ingegerd Olofsdotter"
+      ],
+      "events": []
+    },
+    {
+      "id": "godwin-av-wessex",
+      "name": "Godwin, earl av Wessex (d. 1053)",
+      "shortName": "Godwin av Wessex",
+      "initials": "GW",
+      "gender": "M",
+      "birthYear": 1001,
+      "birthDate": "omkring 1001",
+      "birthPlace": "England",
+      "deathYear": 1053,
+      "deathDate": "15 april 1053",
+      "deathPlace": "Winchester, England",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "gytha-thorkelsdotter"
+      ],
+      "branch": "fm",
+      "summary": "Englands mäktigaste storman under kung Knut den store och Edvard Bekännaren, earl av Wessex, gift med den danska stormannadottern Gytha Thorkelsdotter (Ulf jarls syster) och far till kung Harald Godwinson!",
+      "notes": "",
+      "sources": [
+        "Encyclopedia.com / Oxford DNB: Harold II & Godwin",
+        "Anglo-Saxon Chronicle"
+      ],
+      "events": []
+    },
+    {
+      "id": "gytha-thorkelsdotter",
+      "name": "Gytha Thorkelsdotter (mor till Harald Godwinson)",
+      "shortName": "Gytha Thorkelsdotter",
+      "initials": "GT",
+      "gender": "F",
+      "birthYear": 997,
+      "birthDate": "omkring 997",
+      "birthPlace": "Skandinavien",
+      "deathYear": 1069,
+      "deathDate": "omkring 1069",
+      "deathPlace": "Flandern / Europa",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "godwin-av-wessex"
+      ],
+      "branch": "fm",
+      "summary": "Syster till Ulf jarl (Sven Estridsens far — därmed skapas en mäktig koppling mellan dina danska och engelska anor!), gift med earl Godwin av Wessex och mor till Englands siste anglosaxiske kung Harald Godwinson (stupad vid Hastings 1066).",
+      "notes": "",
+      "sources": [
+        "Dansk Biografisk Leksikon: Ulf – jarl (lex.dk)",
+        "Oxford DNB / Historic UK: Harold II Godwinson"
+      ],
+      "events": []
+    },
+    {
+      "id": "salomea-av-berg",
+      "name": "Salomea av Berg (hertiginna av Polen)",
+      "shortName": "Salomea av Berg",
+      "initials": "SB",
+      "gender": "F",
+      "birthYear": 1099,
+      "birthDate": "omkring 1099",
+      "birthPlace": "Schwaben, Tyskland",
+      "deathYear": 1144,
+      "deathDate": "27 juli 1144",
+      "deathPlace": "Łęczyca, Polen",
+      "fatherId": "henrik-i-av-berg",
+      "motherId": "adelheid-av-mochental",
+      "spouses": [
+        "boleslaw-iii-polen"
+      ],
+      "branch": "fm",
+      "summary": "Tysk grevedotter av Berg i Schwaben, gift med hertig Bolesław III Snedmynt av Polen och mor till drottning Richeza av Polen (drottning av Sverige).",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 6754: Rikissa)",
+        "Manfred Hiebl / Lexikon des Mittelalters: Salome von Berg"
+      ],
+      "events": []
+    },
+    {
+      "id": "henrik-i-av-berg",
+      "name": "Greve Henrik I av Berg",
+      "shortName": "Henrik I av Berg",
+      "initials": "HB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1000-tal",
+      "birthPlace": "Schwaben, Tyskland",
+      "deathYear": 1116,
+      "deathDate": "före 1116",
+      "deathPlace": "Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "adelheid-av-mochental"
+      ],
+      "branch": "fm",
+      "summary": "Schwabisk greve av Berg, gift med Adelheid av Mochental och far till hertiginnan Salomea av Berg (Polen).",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Salome von Berg",
+        "Wikipedia: Henry I, Count of Berg"
+      ],
+      "events": []
+    },
+    {
+      "id": "adelheid-av-mochental",
+      "name": "Adelheid av Mochental",
+      "shortName": "Adelheid av Mochental",
+      "initials": "AM",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1000-tal",
+      "birthPlace": "Schwaben, Tyskland",
+      "deathYear": 1125,
+      "deathDate": "1125 eller 1127",
+      "deathPlace": "Kloster Zwiefalten, Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "henrik-i-av-berg"
+      ],
+      "branch": "fm",
+      "summary": "Gift med greve Henrik I av Berg och mor till Salomea av Berg (hertiginna av Polen).",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Salome von Berg",
+        "Wikipedia: Salomea of Berg"
+      ],
+      "events": []
+    },
+    {
+      "id": "maria-dobroniega-av-kiev",
+      "name": "Maria Dobroniega av Kiev (hertiginna av Polen)",
+      "shortName": "Maria Dobroniega",
+      "initials": "MD",
+      "gender": "F",
+      "birthYear": 1012,
+      "birthDate": "omkring 1012",
+      "birthPlace": "Kievriket",
+      "deathYear": 1087,
+      "deathDate": "1087",
+      "deathPlace": "Polen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kasimir-i-polen"
+      ],
+      "branch": "fm",
+      "summary": "Furstinna av Rurikätten i Kiev, syster till Jaroslav den vise (fadern Vladimir den store utelämnas som separat länk p.g.a. källäget). Gift med hertig Kasimir I Förnyaren av Polen och mor till Władysław I Herman.",
+      "notes": "",
+      "sources": [
+        "Wikipedia / Encyclopedia.com: Maria Dobroniega of Kiev"
+      ],
+      "events": []
+    },
+    {
+      "id": "emnilda",
+      "name": "Emnilda av Lausitz (hertiginna av Polen)",
+      "shortName": "Emnilda",
+      "initials": "EM",
+      "gender": "F",
+      "birthYear": 973,
+      "birthDate": "omkring 973",
+      "birthPlace": "Lausitz (västslaviskt furstendöme)",
+      "deathYear": 1017,
+      "deathDate": "1017",
+      "deathPlace": "Polen",
+      "fatherId": "dobromir",
+      "motherId": null,
+      "spouses": [
+        "boleslaw-i-polen"
+      ],
+      "branch": "fm",
+      "summary": "Västslavisk furstedotter (dotter till furst Dobromir), tredje hustru till Polens förste kung Bolesław I den tappre och mor till kung Mieszko II Lambert. Prisad av krönikören Thietmar av Merseburg för sin mildhet och sitt politiska inflytande.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Mieszko II. / Richeza",
+        "Thietmar av Merseburg, Chronicon"
+      ],
+      "events": []
+    },
+    {
+      "id": "dobromir",
+      "name": "Dobromir (västslavisk furste)",
+      "shortName": "Dobromir",
+      "initials": "DO",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "900-tal",
+      "birthPlace": "Lausitz / Centraleuropa",
+      "deathYear": null,
+      "deathDate": "sent 900-tal",
+      "deathPlace": "Centraleuropa",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Västslavisk furste ('venerabilis senior Dobromir' hos krönikören Thietmar av Merseburg), far till drottning Emnilda av Polen.",
+      "notes": "",
+      "sources": [
+        "Thietmar av Merseburg, Chronicon (via Manfred Hiebl / Wikipedia: Emnilda)"
+      ],
+      "events": []
+    },
+    {
+      "id": "adelheid-av-ungern",
+      "name": "Adelheid av Ungern (hertiginna av Böhmen)",
+      "shortName": "Adelheid av Ungern",
+      "initials": "AU",
+      "gender": "F",
+      "birthYear": 1040,
+      "birthDate": "omkring 1040",
+      "birthPlace": "Ungern",
+      "deathYear": 1062,
+      "deathDate": "27 januari 1062",
+      "deathPlace": "Böhmen",
+      "fatherId": "andreas-i-av-ungern",
+      "motherId": null,
+      "spouses": [
+        "vratislav-ii-bohmen"
+      ],
+      "branch": "fm",
+      "summary": "Ungersk kungadotter av Árpád-ätten (dotter till kung Andreas I av Ungern), gift med Vratislav II av Böhmen och mor till Judit av Böhmen (hertiginna av Polen).",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Vratislav II.",
+        "Wikipedia: Judith of Bohemia"
+      ],
+      "events": []
+    },
+    {
+      "id": "andreas-i-av-ungern",
+      "name": "Kung Andreas I av Ungern",
+      "shortName": "Andreas I av Ungern",
+      "initials": "AI",
+      "gender": "M",
+      "birthYear": 1015,
+      "birthDate": "omkring 1015",
+      "birthPlace": "Ungern",
+      "deathYear": 1060,
+      "deathDate": "1060",
+      "deathPlace": "Zirc, Ungern",
+      "fatherId": "vazul-av-ungern",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Kung av Ungern (1046–1060) av Árpád-ätten, son till furst Vazul. Återupprättade kristendomen i Ungern och blev far till Adelheid av Ungern.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Vratislav II.",
+        "FMG MedLands: Hungary"
+      ],
+      "events": []
+    },
+    {
+      "id": "vazul-av-ungern",
+      "name": "Vazul (Vászoly · ungersk furste)",
+      "shortName": "Vazul",
+      "initials": "VA",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 900-tal",
+      "birthPlace": "Ungern",
+      "deathYear": 1031,
+      "deathDate": "1031 eller 1032",
+      "deathPlace": "Nitra, Ungern",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Ungersk furste av Árpád-ätten (kusin till kung Stefan den helige) och far till kung Andreas I av Ungern.",
+      "notes": "",
+      "sources": [
+        "FMG MedLands: Hungary",
+        "Wikipedia: Andrew I of Hungary"
+      ],
+      "events": []
+    },
+    {
+      "id": "bretislav-i-bohmen",
+      "name": "Hertig Břetislav I av Böhmen",
+      "shortName": "Břetislav I",
+      "initials": "BR",
+      "gender": "M",
+      "birthYear": 1003,
+      "birthDate": "mellan 1002 och 1005",
+      "birthPlace": "Böhmen",
+      "deathYear": 1055,
+      "deathDate": "10 januari 1055",
+      "deathPlace": "Chrudim, Böhmen",
+      "fatherId": "oldrich-av-bohmen",
+      "motherId": "bozena-av-bohmen",
+      "spouses": [
+        "judit-av-schweinfurt"
+      ],
+      "branch": "fm",
+      "summary": "Hertig av Böhmen (1035–1055), 'Böhmens Akilles', son till Oldřich och Božena. Enleverade enligt krönikan Judit av Schweinfurt ur ett kloster och blev far till kung Vratislav II av Böhmen.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB/ADB): Bretislav I. (gnd12252943X)"
+      ],
+      "events": []
+    },
+    {
+      "id": "oldrich-av-bohmen",
+      "name": "Hertig Oldřich (Udalrich) av Böhmen",
+      "shortName": "Oldřich av Böhmen",
+      "initials": "OL",
+      "gender": "M",
+      "birthYear": 975,
+      "birthDate": "omkring 975",
+      "birthPlace": "Böhmen",
+      "deathYear": 1034,
+      "deathDate": "9 november 1034",
+      "deathPlace": "Böhmen",
+      "fatherId": "boleslav-ii-bohmen",
+      "motherId": null,
+      "spouses": [
+        "bozena-av-bohmen"
+      ],
+      "branch": "fm",
+      "summary": "Hertig av Böhmen (1012–1034) av Přemyslid-ätten, son till Boleslav II den fromme och far till Břetislav I.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (gnd12252943X)",
+        "Lexikon des Mittelalters / Manfred Hiebl: Udalrich"
+      ],
+      "events": []
+    },
+    {
+      "id": "bozena-av-bohmen",
+      "name": "Božena av Böhmen",
+      "shortName": "Božena",
+      "initials": "BO",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 900-tal",
+      "birthPlace": "Böhmen",
+      "deathYear": 1052,
+      "deathDate": "1052 eller senare",
+      "deathPlace": "Böhmen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "oldrich-av-bohmen"
+      ],
+      "branch": "fm",
+      "summary": "Enligt Kosmas böhmiska krönika en vacker bonddotter som hertig Oldřich tog till gemål; mor till hertig Břetislav I av Böhmen.",
+      "notes": "",
+      "sources": [
+        "Kosmas av Prag, Chronica Boemorum (via Manfred Hiebl: Bretislav I.)"
+      ],
+      "events": []
+    },
+    {
+      "id": "boleslav-ii-bohmen",
+      "name": "Hertig Boleslav II den fromme av Böhmen",
+      "shortName": "Boleslav II",
+      "initials": "B2",
+      "gender": "M",
+      "birthYear": 932,
+      "birthDate": "ca 932",
+      "birthPlace": "Böhmen",
+      "deathYear": 999,
+      "deathDate": "7 februari 999",
+      "deathPlace": "Prag, Böhmen",
+      "fatherId": "boleslav-i-bohmen",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Hertig av Böhmen (972–999), grundade Prags biskopsdöme 973! Son till Boleslav I (som redan finns i trädet via dottern Dobrawa — en anförlust på 900-talet!) och far till hertig Oldřich.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Udalrich",
+        "Deutsche Biographie / Wikipedia: Boleslav II."
+      ],
+      "events": []
+    },
+    {
+      "id": "drahomira-av-bohmen",
+      "name": "Drahomíra av Stodor (hertiginna av Böhmen)",
+      "shortName": "Drahomíra",
+      "initials": "DR",
+      "gender": "F",
+      "birthYear": 890,
+      "birthDate": "omkring 890",
+      "birthPlace": "Hevellernas land (Brandenburg)",
+      "deathYear": 935,
+      "deathDate": "efter 934",
+      "deathPlace": "Böhmen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "vratislav-i-bohmen"
+      ],
+      "branch": "fm",
+      "summary": "Furstinna av det västslaviska folket hevellerna, gift med hertig Vratislav I av Böhmen och mor till både helgonet Wenzel (Václav) och hertig Boleslav I.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Drahomira von Stodor",
+        "Wikipedia: Drahomíra"
+      ],
+      "events": []
+    },
+    {
+      "id": "henrik-av-schweinfurt",
+      "name": "Markgreve Henrik av Schweinfurt",
+      "shortName": "Henrik av Schweinfurt",
+      "initials": "HS",
+      "gender": "M",
+      "birthYear": 970,
+      "birthDate": "omkring 970",
+      "birthPlace": "Bayern, Tyskland",
+      "deathYear": 1017,
+      "deathDate": "18 september 1017",
+      "deathPlace": "Schweinfurt, Tyskland",
+      "fatherId": "berthold-av-schweinfurt",
+      "motherId": "eila-av-walbeck",
+      "spouses": [
+        "gerberga-av-gleiberg"
+      ],
+      "branch": "fm",
+      "summary": "Markgreve i bayerska Nordgau (död 1017), son till greve Berthold och Eila av Walbeck, gift med Gerberga (av Gleiberg/Kinziggau) och far till Judit av Schweinfurt.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (gnd12252943X)",
+        "Lexikon des Mittelalters / Manfred Hiebl: Heinrich von Schweinfurt"
+      ],
+      "events": []
+    },
+    {
+      "id": "berthold-av-schweinfurt",
+      "name": "Greve Berthold av Schweinfurt",
+      "shortName": "Berthold av Schweinfurt",
+      "initials": "BS",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "900-tal",
+      "birthPlace": "Franken / Bayern, Tyskland",
+      "deathYear": 980,
+      "deathDate": "15 januari 980",
+      "deathPlace": "Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eila-av-walbeck"
+      ],
+      "branch": "fm",
+      "summary": "Mäktig greve i bayerska Nordgau (död 980), gift med Eila av Walbeck och far till markgreve Henrik av Schweinfurt.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Heinrich von Schweinfurt"
+      ],
+      "events": []
+    },
+    {
+      "id": "eila-av-walbeck",
+      "name": "Eila (Eilika) av Walbeck",
+      "shortName": "Eila av Walbeck",
+      "initials": "EW",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "900-tal",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": 1015,
+      "deathDate": "19 augusti 1015",
+      "deathPlace": "Schweinfurt, Tyskland",
+      "fatherId": "lothar-ii-av-walbeck",
+      "motherId": "mathilde-av-arneburg",
+      "spouses": [
+        "berthold-av-schweinfurt"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till greve Lothar II av Walbeck och Mathilde av Arneburg (faster till den berömde krönikören Thietmar av Merseburg!), gift med Berthold av Schweinfurt och mor till Henrik av Schweinfurt.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Eilika von Walbeck",
+        "Thietmar av Merseburg, Chronicon"
+      ],
+      "events": []
+    },
+    {
+      "id": "lothar-ii-av-walbeck",
+      "name": "Greve Lothar II av Walbeck",
+      "shortName": "Lothar II av Walbeck",
+      "initials": "LW",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 900-tal",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": 964,
+      "deathDate": "964 (el. 986)",
+      "deathPlace": "Sachsen, Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "mathilde-av-arneburg"
+      ],
+      "branch": "fm",
+      "summary": "Sachsisk greve av Walbeck, gift med Mathilde av Arneburg och far till Eila av Walbeck (samt farfar till krönikören Thietmar av Merseburg).",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Lothar II. von Walbeck"
+      ],
+      "events": []
+    },
+    {
+      "id": "mathilde-av-arneburg",
+      "name": "Mathilde av Arneburg",
+      "shortName": "Mathilde av Arneburg",
+      "initials": "MA",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "900-tal",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": 991,
+      "deathDate": "omkring 991",
+      "deathPlace": "Sachsen, Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lothar-ii-av-walbeck"
+      ],
+      "branch": "fm",
+      "summary": "Gift med greve Lothar II av Walbeck och mor till Eila av Walbeck.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Lothar II. von Walbeck"
+      ],
+      "events": []
+    },
+    {
+      "id": "ezzo-av-lothringen",
+      "name": "Pfalzgreve Ezzo av Lothringen",
+      "shortName": "Ezzo av Lothringen",
+      "initials": "EZ",
+      "gender": "M",
+      "birthYear": 955,
+      "birthDate": "omkring 955",
+      "birthPlace": "Rhenlandet, Tyskland",
+      "deathYear": 1034,
+      "deathDate": "21 maj 1034",
+      "deathPlace": "Saalfeld, Tyskland",
+      "fatherId": "hermann-pusillus",
+      "motherId": null,
+      "spouses": [
+        "matilda-av-tyskland"
+      ],
+      "branch": "fm",
+      "summary": "Pfalzgreve av Lothringen, son till Hermann Pusillus. Gift med kejsardottern Matilda (kejsar Otto II:s och Theophanus dotter) och far till drottning Richeza av Polen.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Ezzo / Richeza (sfz30920)"
+      ],
+      "events": []
+    },
+    {
+      "id": "hermann-pusillus",
+      "name": "Pfalzgreve Hermann 'Pusillus' av Lothringen",
+      "shortName": "Hermann Pusillus",
+      "initials": "HP",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "900-tal",
+      "birthPlace": "Rhenlandet, Tyskland",
+      "deathYear": 996,
+      "deathDate": "996",
+      "deathPlace": "Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Pfalzgreve av Lothringen (död 996), far till pfalzgreve Ezzo av Lothringen.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Hermann Pusillus (124283209)"
+      ],
+      "events": []
+    },
+    {
+      "id": "otto-den-hoge-sachsen",
+      "name": "Hertig Otto den höge (der Erlauchte) av Sachsen",
+      "shortName": "Otto den höge",
+      "initials": "OS",
+      "gender": "M",
+      "birthYear": 835,
+      "birthDate": "mellan 830 och 851",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": 912,
+      "deathDate": "30 november 912",
+      "deathPlace": "Sachsen, Tyskland",
+      "fatherId": "liudolf-av-sachsen",
+      "motherId": "oda-av-sachsen",
+      "spouses": [
+        "hadwig-sachsen"
+      ],
+      "branch": "fm",
+      "summary": "Hertig av Sachsen (880–912), son till greve Liudolf och Oda, gift med Hadwig och far till Tysklands förste sachsiske kung Henrik I Fågelfängaren!",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Otto der Erlauchte (pnd138460744)",
+        "The Henry Project (FASG): Otto, Duke of Saxony"
+      ],
+      "events": []
+    },
+    {
+      "id": "hadwig-sachsen",
+      "name": "Hadwig (hertiginna av Sachsen)",
+      "shortName": "Hadwig",
+      "initials": "HA",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "800-tal",
+      "birthPlace": "Tyskland",
+      "deathYear": 903,
+      "deathDate": "24 dec omkring 903",
+      "deathPlace": "Sachsen, Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "otto-den-hoge-sachsen"
+      ],
+      "branch": "fm",
+      "summary": "Gift med hertig Otto den höge av Sachsen och mor till kung Henrik I Fågelfängaren. (Hennes fars exakta identitet är omstridd och läggs inte in.)",
+      "notes": "",
+      "sources": [
+        "The Henry Project (FASG): Otto, Duke of Saxony (fasg.org/projects/henryproject/data/otto0000.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "liudolf-av-sachsen",
+      "name": "Greve Liudolf av Sachsen (ca 805–866)",
+      "shortName": "Liudolf av Sachsen",
+      "initials": "LS",
+      "gender": "M",
+      "birthYear": 805,
+      "birthDate": "omkring 805",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": 866,
+      "deathDate": "12 mars 866",
+      "deathPlace": "Gandersheim, Sachsen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "oda-av-sachsen"
+      ],
+      "branch": "fm",
+      "summary": "Stamfar för den berömda Liudolfingska (Ottonska) kejsarätten! Greve i östra Sachsen, grundade klostret Gandersheim med sin hustru Oda (som blev över 100 år gammal) och blev far till hertig Otto den höge.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Liudolf & Otto der Erlauchte (pnd138460744)",
+        "The Henry Project (FASG)"
+      ],
+      "events": []
+    },
+    {
+      "id": "oda-av-sachsen",
+      "name": "Oda av Sachsen (ca 806–913 · blev över 100 år!)",
+      "shortName": "Oda av Sachsen",
+      "initials": "OD",
+      "gender": "F",
+      "birthYear": 806,
+      "birthDate": "omkring 806",
+      "birthPlace": "Franken / Sachsen",
+      "deathYear": 913,
+      "deathDate": "17 maj 913",
+      "deathPlace": "Gandersheim, Sachsen",
+      "fatherId": "billung",
+      "motherId": "aeda",
+      "spouses": [
+        "liudolf-av-sachsen"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Billung och Aeda, gift med greve Liudolf av Sachsen och mor till hertig Otto den höge. Enligt samtida källor nådde hon den häpnadsväckande åldern 107 år (död 913) och fick uppleva sonsonen Henrik Fågelfängarens uppgång!",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (ADB/NDB): Liudolf & Oda (sfz53551)",
+        "The Henry Project (FASG)"
+      ],
+      "events": []
+    },
+    {
+      "id": "billung",
+      "name": "Billung (frankisk storman · 800-tal)",
+      "shortName": "Billung",
+      "initials": "BI",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 700-tal",
+      "birthPlace": "Franken / Sachsen",
+      "deathYear": null,
+      "deathDate": "800-tal",
+      "deathPlace": "Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "aeda"
+      ],
+      "branch": "fm",
+      "summary": "Adelsman av frankisk börd, gift med Aeda och far till Oda av Sachsen (enligt Hrotsvits krönika om klostret Gandersheim).",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (ADB): Liudolf (sfz53551)"
+      ],
+      "events": []
+    },
+    {
+      "id": "aeda",
+      "name": "Aeda (800-tal)",
+      "shortName": "Aeda",
+      "initials": "AE",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 700-tal",
+      "birthPlace": "Franken / Sachsen",
+      "deathYear": null,
+      "deathDate": "800-tal",
+      "deathPlace": "Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "billung"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Billung och mor till Oda av Sachsen (nämnd i Gandersheims grundningskrönika).",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (ADB): Liudolf (sfz53551)"
+      ],
+      "events": []
+    },
+    {
+      "id": "dietrich-av-westfalen",
+      "name": "Greve Dietrich av Westfalen (Immedinger)",
+      "shortName": "Dietrich av Westfalen",
+      "initials": "DW",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "800-tal",
+      "birthPlace": "Westfalen, Sachsen",
+      "deathYear": 929,
+      "deathDate": "levde 929",
+      "deathPlace": "Westfalen, Tyskland",
+      "fatherId": null,
+      "motherId": "matilda-av-herford",
+      "spouses": [
+        "reinhild-av-westfalen"
+      ],
+      "branch": "fm",
+      "summary": "Sachsisk greve av Immedingernas ätt i Westfalen (levde 929), son till abbedissan Matilda av Herford, gift med Reinhild och far till den heliga drottning Matilda av Ringelheim.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Mathilde (sfz70643)",
+        "The Henry Project (FASG)"
+      ],
+      "events": []
+    },
+    {
+      "id": "reinhild-av-westfalen",
+      "name": "Reinhild (dansk-frisisk börd · levde 929)",
+      "shortName": "Reinhild",
+      "initials": "RE",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "800-tal",
+      "birthPlace": "Frisland / Danmark",
+      "deathYear": null,
+      "deathDate": "levde 929",
+      "deathPlace": "Westfalen, Tyskland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "dietrich-av-westfalen"
+      ],
+      "branch": "fm",
+      "summary": "Av dansk-frisisk stormannabörd, gift med greve Dietrich av Westfalen och mor till heliga Matilda av Ringelheim (kejsar Otto I:s mor).",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Mathilde (sfz70643)"
+      ],
+      "events": []
+    },
+    {
+      "id": "matilda-av-herford",
+      "name": "Matilda, abbedissa i Herford",
+      "shortName": "Matilda av Herford",
+      "initials": "MH",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "800-tal",
+      "birthPlace": "Sachsen, Tyskland",
+      "deathYear": null,
+      "deathDate": "levde omkring 909",
+      "deathPlace": "Herford, Westfalen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Mor till greve Dietrich av Westfalen och som änka abbedissa i det förnäma klostret Herford — där hon personligen uppfostrade sin sondotter, den blivande tyska drottningen heliga Matilda!",
+      "notes": "",
+      "sources": [
+        "The Henry Project (FASG): Mathilde, Abbess of Herford (fasg.org/projects/henryproject/data/mathi004.htm)"
+      ],
+      "events": []
+    },
+    {
+      "id": "rudolf-ii-burgund",
+      "name": "Kung Rudolf II av Burgund och Italien",
+      "shortName": "Rudolf II av Burgund",
+      "initials": "R2",
+      "gender": "M",
+      "birthYear": 880,
+      "birthDate": "omkring 880",
+      "birthPlace": "Övre Burgund",
+      "deathYear": 937,
+      "deathDate": "11 juli 937",
+      "deathPlace": "Burgund",
+      "fatherId": "rudolf-i-burgund",
+      "motherId": null,
+      "spouses": [
+        "berta-av-schwaben"
+      ],
+      "branch": "fm",
+      "summary": "Kung av Övre Burgund (912–937), kung av Italien (922–926) och från 933 kung av det enade kungariket Burgund (Arelat). Gift med Berta av Schwaben och far till kejsarinnan och helgonet Adelheid av Burgund!",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Adelheid (sfz69286)",
+        "Historisches Lexikon der Schweiz: Rudolf I./II."
+      ],
+      "events": []
+    },
+    {
+      "id": "berta-av-schwaben",
+      "name": "Drottning Berta av Schwaben ('Spinnerskan')",
+      "shortName": "Berta av Schwaben",
+      "initials": "BS",
+      "gender": "F",
+      "birthYear": 907,
+      "birthDate": "omkring 907",
+      "birthPlace": "Schwaben",
+      "deathYear": 960,
+      "deathDate": "mellan 957 och 961",
+      "deathPlace": "Payerne, Schweiz",
+      "fatherId": "burchard-ii-schwaben",
+      "motherId": "reginlinde-av-schwaben",
+      "spouses": [
+        "rudolf-ii-burgund"
+      ],
+      "branch": "fm",
+      "summary": "Drottning av Burgund och Italien, dotter till hertig Burchard II av Schwaben och Reginlinde — mor till kejsarinnan Adelheid! Berömd i schweizisk tradition som 'drottning Berta spinnerskan' och grundare av klostret Payerne.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Adelheid (sfz69286)",
+        "Historisches Lexikon der Schweiz: Berta von Schwaben"
+      ],
+      "events": []
+    },
+    {
+      "id": "burchard-ii-schwaben",
+      "name": "Hertig Burchard II av Schwaben",
+      "shortName": "Burchard II",
+      "initials": "B2",
+      "gender": "M",
+      "birthYear": 885,
+      "birthDate": "omkring 885",
+      "birthPlace": "Schwaben",
+      "deathYear": 926,
+      "deathDate": "29 april 926",
+      "deathPlace": "Novara, Italien",
+      "fatherId": "burchard-i-ratien",
+      "motherId": null,
+      "spouses": [
+        "reginlinde-av-schwaben"
+      ],
+      "branch": "fm",
+      "summary": "Hertig av Schwaben (917–926), son till markgreve Burchard I av Rätien, gift med Reginlinde och far till drottning Berta av Schwaben. Stupade i ett bakhåll vid Novara 926.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Burchard I./II. (pnd121574490)",
+        "Historisches Lexikon der Schweiz & Liechtenstein: Burchardinger"
+      ],
+      "events": []
+    },
+    {
+      "id": "reginlinde-av-schwaben",
+      "name": "Hertiginnan Reginlinde av Schwaben",
+      "shortName": "Reginlinde",
+      "initials": "RG",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 800-tal",
+      "birthPlace": "Schwaben / Zürichgau",
+      "deathYear": 958,
+      "deathDate": "958",
+      "deathPlace": "Ufenau, Zürichsjön, Schweiz",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "burchard-ii-schwaben"
+      ],
+      "branch": "fm",
+      "summary": "Hertiginna av Schwaben, gift med hertig Burchard II och mor till drottning Berta av Schwaben. Slutade sina dagar som abbedissa i Fraumünster i Zürich och på ön Ufenau.",
+      "notes": "",
+      "sources": [
+        "Historisches Lexikon der Schweiz: Reginlinde / Berta von Schwaben"
+      ],
+      "events": []
+    },
+    {
+      "id": "burchard-i-ratien",
+      "name": "Markgreve Burchard I av Rätien (d. 911)",
+      "shortName": "Burchard I av Rätien",
+      "initials": "B1",
+      "gender": "M",
+      "birthYear": 855,
+      "birthDate": "omkring 855",
+      "birthPlace": "Schwaben / Rätien",
+      "deathYear": 911,
+      "deathDate": "5/23 november 911",
+      "deathPlace": "Schwaben",
+      "fatherId": "adalbert-den-hoge",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Markgreve av Churrätien och stamfar för hertigarna av Schwaben (Burchardingerna), son till greve Adalbert den höge och far till hertig Burchard II.",
+      "notes": "",
+      "sources": [
+        "Deutsche Biographie (NDB): Burchard (pnd121574490)",
+        "Historisches Lexikon des Fürstentums Liechtenstein: Burchardinger"
+      ],
+      "events": []
+    },
+    {
+      "id": "adalbert-den-hoge",
+      "name": "Greve Adalbert den höge (nämnd 854–893)",
+      "shortName": "Adalbert den höge",
+      "initials": "AD",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 800-tal",
+      "birthPlace": "Thurgau / Rätien",
+      "deathYear": 894,
+      "deathDate": "efter 893",
+      "deathPlace": "Schwaben / Schweiz",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Greve i Thurgau och Scherragau (nämnd 854–893), far till markgreve Burchard I av Rätien.",
+      "notes": "",
+      "sources": [
+        "Historisches Lexikon des Fürstentums Liechtenstein: Burchardinger",
+        "Deutsche Biographie (pnd121574490)"
+      ],
+      "events": []
+    },
+    {
+      "id": "rudolf-i-burgund",
+      "name": "Kung Rudolf I av Övre Burgund (d. 912)",
+      "shortName": "Rudolf I av Burgund",
+      "initials": "R1",
+      "gender": "M",
+      "birthYear": 859,
+      "birthDate": "omkring 859",
+      "birthPlace": "Burgund",
+      "deathYear": 912,
+      "deathDate": "25 oktober 912",
+      "deathPlace": "Burgund",
+      "fatherId": "konrad-av-burgund",
+      "motherId": "waldrada-av-burgund",
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Kröntes 888 i Saint-Maurice till den förste kungen av Övre Burgund (Welf-ätten / Rudolfingerna), son till hertig Konrad av Burgund och Waldrada, far till kung Rudolf II.",
+      "notes": "",
+      "sources": [
+        "Historisches Lexikon der Schweiz: Rudolf I.",
+        "FMG MedLands: Burgundy Kings"
+      ],
+      "events": []
+    },
+    {
+      "id": "konrad-av-burgund",
+      "name": "Hertig Konrad II av Burgund (greve av Auxerre)",
+      "shortName": "Konrad av Burgund",
+      "initials": "KB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "830-tal",
+      "birthPlace": "Frankerriket",
+      "deathYear": 876,
+      "deathDate": "före 876",
+      "deathPlace": "Burgund",
+      "fatherId": "konrad-den-aldre",
+      "motherId": null,
+      "spouses": [
+        "waldrada-av-burgund"
+      ],
+      "branch": "fm",
+      "summary": "Greve av Auxerre och markgreve/hertig av Transjuranska Burgund (död före 876), son till greve Konrad den äldre (av Welf-ätten), gift med Waldrada och far till kung Rudolf I av Burgund.",
+      "notes": "",
+      "sources": [
+        "Historisches Lexikon der Schweiz: Konrad",
+        "Lexikon des Mittelalters / Manfred Hiebl: Konrad II. von Auxerre"
+      ],
+      "events": []
+    },
+    {
+      "id": "waldrada-av-burgund",
+      "name": "Waldrada (mor till Rudolf I av Burgund)",
+      "shortName": "Waldrada",
+      "initials": "WA",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "800-tal",
+      "birthPlace": "Frankerriket",
+      "deathYear": null,
+      "deathDate": "sent 800-tal",
+      "deathPlace": "Burgund",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "konrad-av-burgund"
+      ],
+      "branch": "fm",
+      "summary": "Gift med hertig Konrad II av Burgund och mor till kung Rudolf I av Övre Burgund.",
+      "notes": "",
+      "sources": [
+        "Historisches Lexikon der Schweiz: Konrad",
+        "FMG MedLands: Burgundy Kings"
+      ],
+      "events": []
+    },
+    {
+      "id": "konrad-den-aldre",
+      "name": "Greve Konrad I den äldre (ca 800–efter 862)",
+      "shortName": "Konrad den äldre",
+      "initials": "KA",
+      "gender": "M",
+      "birthYear": 800,
+      "birthDate": "omkring 800",
+      "birthPlace": "Frankerriket / Alemannien",
+      "deathYear": 862,
+      "deathDate": "efter 862",
+      "deathPlace": "Frankerriket",
+      "fatherId": "welf-i",
+      "motherId": "heilwig-welf",
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Greve av Argengau, Linzgau, Paris och Auxerre — bror till kejsarinnan Judith (Ludvig den frommes gemål) och drottning Hemma (Ludvig den tyskes gemål)! Son till Welf I och Heilwig, far till hertig Konrad av Burgund.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Konrad I. / II.",
+        "FMG MedLands: Welfen"
+      ],
+      "events": []
+    },
+    {
+      "id": "welf-i",
+      "name": "Greve Welf I (stamfar för Welf-ätten · d. ca 825)",
+      "shortName": "Welf I",
+      "initials": "W1",
+      "gender": "M",
+      "birthYear": 775,
+      "birthDate": "sent 700-tal",
+      "birthPlace": "Alemannien / Frankerriket",
+      "deathYear": 825,
+      "deathDate": "omkring 825",
+      "deathPlace": "Frankerriket",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "heilwig-welf"
+      ],
+      "branch": "fm",
+      "summary": "Stamfar (Generation 40!) för en av Europas mest berömda fursteätter — Welf-ätten (som långt senare gav kungar åt bl.a. Hannover och Storbritannien)! Gift med Heilwig och far till bl.a. greve Konrad den äldre samt kejsarinnan Judith.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Ältere Welfen",
+        "FMG MedLands: Swabia / Welf"
+      ],
+      "events": []
+    },
+    {
+      "id": "heilwig-welf",
+      "name": "Heilwig (Welf I:s gemål & abbedissa i Chelles)",
+      "shortName": "Heilwig",
+      "initials": "HW",
+      "gender": "F",
+      "birthYear": 780,
+      "birthDate": "sent 700-tal",
+      "birthPlace": "Sachsen",
+      "deathYear": 833,
+      "deathDate": "833 eller senare",
+      "deathPlace": "Kloster Chelles, Frankrike",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "welf-i"
+      ],
+      "branch": "fm",
+      "summary": "Av sachsisk högadel, gift med greve Welf I och mor till greve Konrad den äldre (samt kejsarinnan Judith och drottning Hemma). Blev som änka abbedissa i det kungliga klostret Chelles utanför Paris.",
+      "notes": "",
+      "sources": [
+        "Lexikon des Mittelalters / Manfred Hiebl: Ältere Welfen",
+        "FMG MedLands: Welf"
+      ],
+      "events": []
+    },
+    {
+      "id": "reer-olofsson-green",
+      "name": "Reer Olofsson Green (Kärreberg, Stala)",
+      "shortName": "Reer Olofsson Green",
+      "initials": "RG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1500-tal",
+      "birthPlace": "Kärreberg, Stala, Orust",
+      "deathYear": 1631,
+      "deathDate": "före 14 oktober 1631",
+      "deathPlace": "Bohuslän",
+      "fatherId": "olof-hermansson-green-da",
+      "motherId": null,
+      "spouses": [
+        "ingeborg-trulsdotter-hjalmvik"
+      ],
+      "branch": "fm",
+      "summary": "Bonde/adelsättling i Kärreberg, Stala på Orust (nämnd 1604–1627, död före 14 okt 1631), son till Olof Hermansson Green, gift med Ingeborg Trulsdotter från Hjälmvik och far till Olof Reersson Green (Börta Greens far!).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (tjsf.se)",
+        "Nordström 1938a"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingeborg-trulsdotter-hjalmvik",
+      "name": "Ingeborg Trulsdotter (från Hjälmvik, Stala)",
+      "shortName": "Ingeborg Trulsdotter",
+      "initials": "IT",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1500-tal",
+      "birthPlace": "Hjälmvik, Stala, Orust",
+      "deathYear": null,
+      "deathDate": "levde 1631",
+      "deathPlace": "Bohuslän",
+      "fatherId": "truls-ammundsson-hjalmvik",
+      "motherId": null,
+      "spouses": [
+        "reer-olofsson-green"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Truls Ammundsson i Hjälmvik (enligt domboken 21 juni 1665), gift med Reer Olofsson Green i Kärreberg och mor till Olof Reersson Green.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (dombok 21 jun 1665)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-hermansson-green-da",
+      "name": "Olof Hermansson Green (Kärreberg, Stala · 1591)",
+      "shortName": "Olof Hermansson Green",
+      "initials": "OG",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Rossö / Stala, Orust",
+      "deathYear": null,
+      "deathDate": "nämnd 1591",
+      "deathPlace": "Bohuslän",
+      "fatherId": "herman-jakobsson-rosso",
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Belagd 1591 i Kärreberg, Stala på Orust då han tvingades försvara sin far Herman Jakobssons adelskap i rätten. Far till Reer Olofsson Green. (Hans hustru är okänd — äldre uppgifter om Berte Pedersdotter Månesköld saknar stöd.)",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Nordström 1938a"
+      ],
+      "events": []
+    },
+    {
+      "id": "truls-ammundsson-hjalmvik",
+      "name": "Truls Ammundsson (Hjälmvik, Stala)",
+      "shortName": "Truls Ammundsson",
+      "initials": "TA",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Hjälmvik, Stala, Orust",
+      "deathYear": null,
+      "deathDate": "1600-tal",
+      "deathPlace": "Orust, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Bosatt i Hjälmvik, Stala på Orust, far till Ingeborg Trulsdotter enligt domboken 21 juni 1665.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (dombok 21 jun 1665)"
+      ],
+      "events": []
+    },
+    {
+      "id": "herman-jakobsson-rosso",
+      "name": "Herman Jakobsson (Rossö, Stala · 1568–1591)",
+      "shortName": "Herman Jakobsson",
+      "initials": "HJ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Bohuslän (Norge)",
+      "deathYear": null,
+      "deathDate": "nämnd 1568–1591",
+      "deathPlace": "Rossö, Stala, Orust",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Adelsman/frälseman på Rossö i Stala på Orust (nämnd 1568–1591) och far till Olof Hermansson Green.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "jon-helgesson-karrslatt",
+      "name": "Jon Helgesson (Kärrslätt, Stenkyrka)",
+      "shortName": "Jon Helgesson",
+      "initials": "JH",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1500-tal",
+      "birthPlace": "Kärrslätt, Tjörn",
+      "deathYear": 1652,
+      "deathDate": "1650–1653",
+      "deathPlace": "Tjörn, Bohuslän",
+      "fatherId": "helge-karrslatt",
+      "motherId": null,
+      "spouses": [
+        "siri-henningsdotter-tronnum"
+      ],
+      "branch": "fm",
+      "summary": "Bosatt i Kärrslätt på Tjörn (nämnd 1621, död 1650–1653), son till Helge i Kärrslätt, gift med Siri Henningsdotter från Tronnum och far till Anna Jonsdotter Björn (Börta Greens mor!).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "siri-henningsdotter-tronnum",
+      "name": "Siri Henningsdotter (från Tronnum, Torsby)",
+      "shortName": "Siri Henningsdotter",
+      "initials": "SH",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1500-tal",
+      "birthPlace": "Tronnum, Torsby, Bohuslän",
+      "deathYear": null,
+      "deathDate": "levde 1653",
+      "deathPlace": "Tjörn, Bohuslän",
+      "fatherId": "henning-olsson-tronnum",
+      "motherId": "kerstin-svensdotter-tronnum",
+      "spouses": [
+        "jon-helgesson-karrslatt"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Henning Olsson och Kerstin Svensdotter i Tronnum, Torsby; gift med Jon Helgesson i Kärrslätt (levde 1653) och mor till Anna Jonsdotter Björn.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "helge-karrslatt",
+      "name": "Helge i Kärrslätt (nämnd 1621)",
+      "shortName": "Helge i Kärrslätt",
+      "initials": "HK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Tjörn, Bohuslän",
+      "deathYear": null,
+      "deathDate": "nämnd 1621",
+      "deathPlace": "Kärrslätt, Tjörn",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Bonde i Kärrslätt på Tjörn (nämnd i ett brev 1621) och far till Jon Helgesson.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "henning-olsson-tronnum",
+      "name": "Henning Olsson (Tronnum, Torsby)",
+      "shortName": "Henning Olsson",
+      "initials": "HO",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Tronnum, Torsby, Bohuslän",
+      "deathYear": null,
+      "deathDate": "levde 1620",
+      "deathPlace": "Torsby, Bohuslän",
+      "fatherId": "olof-henningsson-tronnum",
+      "motherId": null,
+      "spouses": [
+        "kerstin-svensdotter-tronnum"
+      ],
+      "branch": "fm",
+      "summary": "Frälseman/bonde i Tronnum, Torsby i Bohuslän (levde 1620, förde en lindorm i sigillet), son till Olof Henningsson, gift med Kerstin Svensdotter och far till Siri Henningsdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Nordström 1924"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-svensdotter-tronnum",
+      "name": "Kerstin Svensdotter (Tronnum, Torsby)",
+      "shortName": "Kerstin Svensdotter",
+      "initials": "KS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Bohuslän",
+      "deathYear": 1607,
+      "deathDate": "skifte 25 oktober 1607",
+      "deathPlace": "Tronnum, Torsby",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "henning-olsson-tronnum"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Henning Olsson i Tronnum, Torsby (arvskifte efter henne 25 oktober 1607) och mor till Siri Henningsdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-henningsson-tronnum",
+      "name": "Olof Henningsson (skifte 1585)",
+      "shortName": "Olof Henningsson",
+      "initials": "OH",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1500-tal",
+      "birthPlace": "Bohuslän",
+      "deathYear": 1585,
+      "deathDate": "skifte 18 maj 1585",
+      "deathPlace": "Bohuslän",
+      "fatherId": "henning-tronnum",
+      "motherId": "karin-andersdotter-hogen",
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Son till Henning och Karin Andersdotter (från Högen på Hisingen), skifte efter honom 18 maj 1585; far till Henning Olsson i Tronnum.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "henning-tronnum",
+      "name": "Henning (Bohuslän · 1500-tal)",
+      "shortName": "Henning",
+      "initials": "HE",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "tidigt 1500-tal",
+      "birthPlace": "Bohuslän",
+      "deathYear": null,
+      "deathDate": "1500-tal",
+      "deathPlace": "Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "karin-andersdotter-hogen"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Karin Andersdotter (dotter till frälsemannen Anders Svensson i Högen på Hisingen) och far till Olof Henningsson.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "karin-andersdotter-hogen",
+      "name": "Karin Andersdotter (Högen, Hisingen)",
+      "shortName": "Karin Andersdotter",
+      "initials": "KA",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "tidigt 1500-tal",
+      "birthPlace": "Högen, Hisingen",
+      "deathYear": null,
+      "deathDate": "1500-tal",
+      "deathPlace": "Bohuslän",
+      "fatherId": "anders-svensson-hogen",
+      "motherId": null,
+      "spouses": [
+        "henning-tronnum"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Anders Svensson i Högen på Hisingen (nämnd i efterhand i en dom 1662), gift med Henning och mor till Olof Henningsson.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (dom 1662)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-svensson-hogen",
+      "name": "Anders Svensson (Högen på Hisingen · frälsebrev)",
+      "shortName": "Anders Svensson",
+      "initials": "AS",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "omkring 1500",
+      "birthPlace": "Hisingen, Bohuslän",
+      "deathYear": null,
+      "deathDate": "1500-tal",
+      "deathPlace": "Högen, Hisingen",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Levde i Högen på Hisingen under 1500-talet och tilldelades sköld och hjälm (adelskap) av kung Kristian (II eller III)! Far till Karin Andersdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Svensson 2001"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-nielsen-baden",
+      "name": "Anders Nielsen Baden (Skottorp · 1503–1525)",
+      "shortName": "Anders Baden",
+      "initials": "AB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1400-tal",
+      "birthPlace": "Danmark / Halland",
+      "deathYear": null,
+      "deathDate": "nämnd 1503–1525",
+      "deathPlace": "Skottorp, Halland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "bodil-skottorp"
+      ],
+      "branch": "fm",
+      "summary": "Dansk-halländsk adelsman till Skottorp av ätten Baden (Jernskjegg), nämnd 1503–1525, gift med Bodil och far till Bente Andersdatter Baden (Bodil Greens mor!).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "bodil-skottorp",
+      "name": "Bodil (Skottorp, Halland)",
+      "shortName": "Bodil (Skottorp)",
+      "initials": "BS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1400-tal",
+      "birthPlace": "Danmark / Halland",
+      "deathYear": null,
+      "deathDate": "1500-tal",
+      "deathPlace": "Skottorp, Halland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-nielsen-baden"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Anders Nielsen Baden på Skottorp i Halland och mor till Bente Andersdatter Baden. (Källorna ger motstridiga släktnamn, därför anges endast förnamnet Bodil.)",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "rasmus-nilsson-ruuth",
+      "name": "Rasmus Nilsson (Ruuth · häradshövding i Bjärke)",
+      "shortName": "Rasmus Nilsson",
+      "initials": "RN",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "ca 1500",
+      "birthPlace": "Västergötland",
+      "deathYear": 1557,
+      "deathDate": "1557",
+      "deathPlace": "Kärrtorp, Larv, Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingrid-andersdotter-oxe"
+      ],
+      "branch": "fm",
+      "summary": "Häradshövding i Bjärke härad i Västergötland (1529–1557), bodde i Vittene (Lena) och Kärrtorp (Larv). Gift med frälsedottern Ingrid Andersdotter (Oxe) och far till Ingeborg Rasmusdotter (Ruuth).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "J. E. Almquist (1956)"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingrid-andersdotter-oxe",
+      "name": "Ingrid Andersdotter (Oxe · Hov, Tråvad)",
+      "shortName": "Ingrid Andersdotter",
+      "initials": "IO",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "omkring 1500",
+      "birthPlace": "Västergötland",
+      "deathYear": 1576,
+      "deathDate": "1576",
+      "deathPlace": "Västergötland",
+      "fatherId": null,
+      "motherId": "gunhild-brattensby",
+      "spouses": [
+        "rasmus-nilsson-ruuth"
+      ],
+      "branch": "fm",
+      "summary": "Frälsedotter till Hov i Tråvad (Västergötland), nämnd från 1533 och död 1576. Dotter till Gunhild i Bråttensby, gift med häradshövding Rasmus Nilsson och mor till Ingeborg Rasmusdotter (Ruuth).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "J. E. Almquist (1956) & Beerståhl (2000)"
+      ],
+      "events": []
+    },
+    {
+      "id": "gunhild-brattensby",
+      "name": "Gunhild (Bråttensby, Västergötland)",
+      "shortName": "Gunhild (Bråttensby)",
+      "initials": "GB",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1400-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": null,
+      "deathDate": "änka 1533–1535",
+      "deathPlace": "Bråttensby, Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Frälseänka i Bråttensby i Västergötland (nämnd 1533–1535) och mor till Ingrid Andersdotter (Oxe).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "gyrit-bengtsdotter-ryting",
+      "name": "Gyrit Bengtsdotter (Ryting)",
+      "shortName": "Gyrit Ryting",
+      "initials": "GR",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1400-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": null,
+      "deathDate": "1400-tal",
+      "deathPlace": "Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "brun-svensson-forstena"
+      ],
+      "branch": "fm",
+      "summary": "Gift med Brun Svensson av Forstenasläkten och mor till riksrådet/lagmannen Torsten Brunsson (Forstenasläkten). (Hennes egen mor är omtvistad och läggs inte in.)",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
+      ],
+      "events": []
+    },
+    {
+      "id": "ragnhild-svensdotter-halv-lilja",
+      "name": "Ragnhild Svensdotter (halv lilja)",
+      "shortName": "Ragnhild Svensdotter",
+      "initials": "RS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1450-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": null,
+      "deathDate": "sent 1400-tal",
+      "deathPlace": "Västergötland",
+      "fatherId": "sven-johansson-dinglevik",
+      "motherId": "ingeborg-toresdotter-byting",
+      "spouses": [
+        "gudmund-torbjornsson-forstena"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Sven Johansson (halv lilja) till Dinglevik och Ingeborg Toresdotter (Byting), gift med Gudmund Torbjörnsson (Forstenasläkten) och mor till Anna Gudmundsdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
+      ],
+      "events": []
+    },
+    {
+      "id": "sven-johansson-dinglevik",
+      "name": "Sven Johansson (halv lilja · Dinglevik)",
+      "shortName": "Sven Johansson",
+      "initials": "SJ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1420-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": 1484,
+      "deathDate": "före 1484",
+      "deathPlace": "Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingeborg-toresdotter-byting"
+      ],
+      "branch": "fm",
+      "summary": "Frälseman till Dinglevik (förde en halv lilja i vapnet), gift 1449 med Ingeborg Toresdotter (Byting), död före 1484; far till Ragnhild Svensdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingeborg-toresdotter-byting",
+      "name": "Ingeborg Toresdotter (Byting)",
+      "shortName": "Ingeborg Byting",
+      "initials": "IB",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1420-tal",
+      "birthPlace": "Stola, Strö, Västergötland",
+      "deathYear": null,
+      "deathDate": "gift 1449",
+      "deathPlace": "Västergötland",
+      "fatherId": "tore-byting",
+      "motherId": "holmfrid-jonsdotter-stola",
+      "spouses": [
+        "sven-johansson-dinglevik"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till väpnaren Tore Byting på Stola och Holmfrid Jonsdotter, gift 1449 med Sven Johansson till Dinglevik och mor till Ragnhild Svensdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Svenskt biografiskt lexikon (art. 14394: Forstenasläkten)"
+      ],
+      "events": []
+    },
+    {
+      "id": "tore-byting",
+      "name": "Tore Byting (väpnare till Stola · 1416–1448)",
+      "shortName": "Tore Byting",
+      "initials": "TB",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": 1452,
+      "deathDate": "senast 1452",
+      "deathPlace": "Otterstad, Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "holmfrid-jonsdotter-stola"
+      ],
+      "branch": "fm",
+      "summary": "Väpnare till Stola i Strö socken (Kålland, Västergötland), belagd i medeltidsbrev 1416–1448 (SDHK 23828, 25368), död senast 1452 (SDHK 26058) och begravd i Otterstad. SBL bekräftar att Anna Gudmundsdotter (Forstena) härstammade från honom på mödernet!",
+      "notes": "",
+      "sources": [
+        "Svenskt biografiskt lexikon (art. 14394: Forstenasläkten)",
+        "SDHK nr 23828, 25368 & 26058 (via TJSF Månesköld)"
+      ],
+      "events": []
+    },
+    {
+      "id": "holmfrid-jonsdotter-stola",
+      "name": "Holmfrid Jonsdotter (Stola, Strö)",
+      "shortName": "Holmfrid Jonsdotter",
+      "initials": "HJ",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "ca 1400",
+      "birthPlace": "Västergötland",
+      "deathYear": null,
+      "deathDate": "nämnd 1452–1478",
+      "deathPlace": "Stola, Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "tore-byting"
+      ],
+      "branch": "fm",
+      "summary": "Hustru till väpnaren Tore Byting på Stola i Västergötland (nämnd som änka 1452–1478) och mor till Ingeborg Toresdotter (Byting).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "margareta-sixtensdotter",
+      "name": "Margareta Sixtensdotter (en bjälke)",
+      "shortName": "Margareta Sixtensdotter",
+      "initials": "MS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": 1407,
+      "deathDate": "före 1407",
+      "deathPlace": "Västergötland",
+      "fatherId": "sixten-martinsson",
+      "motherId": null,
+      "spouses": [
+        "lindorm-jonsson"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till häradshövdingen Sixten Martinsson (en bjälke), död före 1407 (SDHK 16969), gift med Lindorm Jönsson och mor till Elin Lindormsdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (SDHK 16969)",
+        "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
+      ],
+      "events": []
+    },
+    {
+      "id": "sixten-martinsson",
+      "name": "Sixten Martinsson (en bjälke · häradshövding i Vartofta)",
+      "shortName": "Sixten Martinsson",
+      "initials": "SM",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Västergötland",
+      "deathYear": null,
+      "deathDate": "1300-tal",
+      "deathPlace": "Västergötland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Häradshövding i Vartofta härad i Västergötland (förde en bjälke i vapnet) och far till Margareta Sixtensdotter.",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
+        "Elgenstierna"
+      ],
+      "events": []
+    },
+    {
+      "id": "estrid-arvidsdotter-pik",
+      "name": "Estrid Arvidsdotter (Pik)",
+      "shortName": "Estrid Pik",
+      "initials": "EP",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "sent 1300-tal",
+      "birthPlace": "Halland / Västergötland",
+      "deathYear": null,
+      "deathDate": "1400-tal",
+      "deathPlace": "Sverige",
+      "fatherId": "arvid-pik",
+      "motherId": "ingeborg-bengtsdotter-pik",
+      "spouses": [
+        "klaus-apellegard"
+      ],
+      "branch": "fm",
+      "summary": "Dotter till Arvid Pik och Ingeborg Bengtsdotter (sparre över blad), gift 2:o med Klaus Apellegard och mor till Botild Klausdotter (som gifte in sig i Krumme-kretsen!).",
+      "notes": "",
+      "sources": [
+        "Äldre svenska frälsesläkter I:3, s. 241–244 (släkten Krumme)",
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
+    },
+    {
+      "id": "arvid-pik",
+      "name": "Arvid Pik (nämnd 1362–1385)",
+      "shortName": "Arvid Pik",
+      "initials": "AP",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Halland / Västergötland",
+      "deathYear": null,
+      "deathDate": "nämnd 1362–1385",
+      "deathPlace": "Sverige",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingeborg-bengtsdotter-pik"
+      ],
+      "branch": "fm",
+      "summary": "Frälseman av ätten Pik, belagd i medeltidsbrev 1362–1385 (SDHK 8176 & 12920), gift med Ingeborg Bengtsdotter och far till Estrid Arvidsdotter (Pik).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (SDHK 8176 & 12920)",
+        "Stig Östenson (1973)"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingeborg-bengtsdotter-pik",
+      "name": "Ingeborg Bengtsdotter (sparre över blad)",
+      "shortName": "Ingeborg Bengtsdotter",
+      "initials": "IB",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1300-tal",
+      "birthPlace": "Sverige",
+      "deathYear": null,
+      "deathDate": "nämnd 1390–1394",
+      "deathPlace": "Sverige",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "arvid-pik"
+      ],
+      "branch": "fm",
+      "summary": "Av frälseätten sparre över blad (belagd 1390–1394), gift med Arvid Pik och mor till Estrid Arvidsdotter (Pik).",
+      "notes": "",
+      "sources": [
+        "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
+      ],
+      "events": []
     }
   ],
   "places": [
@@ -16807,7 +19599,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearSpan": "1388 – 1598",
       "description": "Stamgods för de danska högadelsätterna Daa (Claus Daa till Ravnstrup), Ravensberg och Beck. I Førslev Kirke ligger ännu rentemestern Joachim Becks (stamfar för Beck-Friis) och Anne Ravensbergs gravsten.",
       "peopleIds": [
-        "henrik-daa",
+        "christiern-daa",
         "claus-daa",
         "soren-daa",
         "erik-sorensen-daa",
@@ -17334,9 +20126,9 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Anders Thiset · Danmarks Adels Aarbog (1890)",
       "credit": "Anders Thiset · Danmarks Adels Aarbog (1890), Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coatofarms-Daa.jpg",
-      "summary": "Den sönderjyska uradelsätten Daas vapen — en trappstegsformad röd tegelmur mot blått fält och påfågelfjäderprydda horn. Inkom i släktträdet via Else Jörgensdatter Daa (flyktingen till Västergötland) tillbaka till riddaren Henrik Daa 1388.",
+      "summary": "Den sönderjyska uradelsätten Daas vapen — en trappstegsformad röd tegelmur mot blått fält och påfågelfjäderprydda horn. Inkom i släktträdet via Else Jörgensdatter Daa (flyktingen till Västergötland) tillbaka till Christiern Daa (1439) och Claus Daa till Ravnstrup.",
       "peopleIds": [
-        "henrik-daa",
+        "christiern-daa",
         "claus-daa",
         "soren-daa",
         "erik-sorensen-daa",
@@ -17367,7 +20159,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "ÄTTEN DAA (1388–1600-TAL)\n\nHenrik Daa (riddare, nämnd 1388 & 1411) → Claus Daa till Ravnstrup (riksråd) → Søren Daa → Erik Sørensen Daa (d. 1539) → Jørgen Eriksen Daa (hovman & amiral, 1532–1598) → Else Jörgensdatter Daa (gift med Lars Håkansson Dufva).",
+        "sv": "ÄTTEN DAA (1388–1600-TAL)\n\nChristiern Daa (nämnd 1439 & 1443) → Claus Daa till Ravnstrup (riksråd) → Søren Daa → Erik Sørensen Daa (d. 1539) → Jørgen Eriksen Daa (hovman & amiral, 1532–1598) → Else Jörgensdatter Daa (gift med Lars Håkansson Dufva).",
         "notes": "Öppnades i ditt släktträd genom Sture Svengrens genombrott 2003 kring Kerstin Larsdotter Dufva."
       }
     },
@@ -22619,12 +25411,12 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "story-1388",
-      "yearLabel": "1388",
-      "year": 1388,
-      "title": "Riddaren Henrik Daa & dansk uradel",
-      "text": "Samma århundrade nämns riddaren Henrik Daa i Sönderjylland. Hans ättlingar — däribland riksrådet Claus Daa till Ravnstrup och länsherren Karen Nielsdatter Grubbe på Snedinge 1511 — skulle över tvåhundra år senare flätas in i den bohuslänska Tjörn-släkten genom en dramatisk kärleksflykt.",
+      "yearLabel": "1439",
+      "year": 1439,
+      "title": "Ätten Daa & Ravnstrup på Själland",
+      "text": "Den sönderjyska uradelsätten Daa (som inleds med bröderna Henrik och Claus Daa 1388) nådde sin storhetstid genom Christiern Daa (nämnd 1439) och hans son riksrådet Claus Daa till Ravnstrup (d. ca 1496) — dina direkta förfäder vars släktlinje på 1600-talet knöts till Tjörn genom Else Jörgensdatter Daas giftermål med Lars Håkansson Dufva.",
       "peopleIds": [
-        "henrik-daa",
+        "christiern-daa",
         "claus-daa",
         "karen-nielsdatter-grubbe"
       ],
@@ -23026,7 +25818,7 @@ window.FAMILY_DATA_DEFAULT = {
           "footnote": "Nils Krumme (1362) är den tidigaste exakt daterade personen i trädet; svärfadern Sven Bäk d.ä. är känd indirekt via Äldre svenska frälsesläkter."
         },
         {
-          "text": "Deras sonsons son, [[bjorn-nilsson-krumme|Björn Nilsson (Krumme)]], verkade som häradshövding i Östergötland och var fogde i Stockholm 1491–1493. Samtidigt i Danmark satt en annan gren av dina förfäder mitt i rikets maktcentrum: riddaren [[henrik-daa|Henrik Daa]] (nämnd 1388), riksrådet [[claus-daa|Claus Daa till Ravnstrup]], den kvinnliga länsherren [[karen-nielsdatter-grubbe|Karen Nielsdatter Grubbe]] på Snedinge 1511 samt rentemestern [[joachim-beck|Joachim Beck]] och [[anne-ravensberg|Anne Ravensberg]]."
+          "text": "Deras sonsons son, [[bjorn-nilsson-krumme|Björn Nilsson (Krumme)]], verkade som häradshövding i Östergötland och var fogde i Stockholm 1491–1493. Samtidigt i Danmark satt en annan gren av dina förfäder mitt i rikets maktcentrum: [[christiern-daa|Christiern Daa]] (nämnd 1439), riksrådet [[claus-daa|Claus Daa till Ravnstrup]], den kvinnliga länsherren [[karen-nielsdatter-grubbe|Karen Nielsdatter Grubbe]] på Snedinge 1511 samt rentemestern [[joachim-beck|Joachim Beck]] och [[anne-ravensberg|Anne Ravensberg]]."
         }
       ],
       "artifactId": "art-krumme-1362",
@@ -23068,7 +25860,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "På fädernet löper Kievrikets furstehus vidare genom [[vsevolod-i-av-kiev|Vsevolod I]], [[jaroslav-den-vise|Jaroslav den vise]] (vars 1000-talsfresk med familjen ännu finns i Sofiakatedralen i Kiev) och [[vladimir-den-store|Vladimir den store]] (som kristnade Kievriket 988) ända till [[svjatoslav-i-kiev|Svjatoslav I]], [[igor-av-kiev|Igor]] och [[olga-av-kiev|Heliga Olga av Kiev]] (d. 969) — en av 900-talets mest omskrivna regenter i Östeuropa."
         },
         {
-          "text": "Via Valdemar den stores hustru [[sofia-av-minsk|Sofia av Minsk]] och hennes mor [[richeza-av-polen-drottning|drottning Richeza av Polen]] (som också varit drottning av Sverige) öppnar sig tre stora centraleuropeiska dynastier: 1) Polens första kungaätt Piast via [[boleslaw-iii-polen|Bolesław III]], [[wladyslaw-i-herman|Władysław I Herman]], [[kasimir-i-polen|Kasimir I]], [[mieszko-ii-polen|Mieszko II]] och [[boleslaw-i-polen|Bolesław I den tappre]] (Polens förste krönte kung 1025) till [[mieszko-i-polen|Mieszko I]]; 2) Böhmen via [[dobrawa-av-bohmen|Dobrawa]] (Polens kristnande 966), [[boleslav-i-bohmen|Boleslav I]] och [[vratislav-i-bohmen|Vratislav I]] till [[borivoj-i-bohmen|Bořivoj I]] och Tjeckiens skyddshelgon [[heliga-ludmila|Heliga Ludmila]] (d. 921); samt 3) Det tysk-romerska kejsarhuset och Bysans via [[richeza-av-lothringen|Richeza av Lothringen]] → [[matilda-av-tyskland|Matilda]] → [[kejsar-otto-ii|kejsar Otto II]] & [[theophanu-av-bysans|kejsarinnan Theophanu av Bysans]] (bevarat purpurfärgat vigselbrev från Rom 972!) → [[kejsar-otto-i|kejsar Otto I den store]] & [[adelheid-av-burgund|Adelheid av Burgund]] → [[henrik-fagelfangaren|kung Henrik I Fågelfängaren]] & [[heliga-matilda|Heliga Matilda]]."
+          "text": "Via Valdemar den stores hustru [[sofia-av-minsk|Sofia av Minsk]] och hennes mor [[richeza-av-polen-drottning|drottning Richeza av Polen]] (som också varit drottning av Sverige) öppnar sig tre stora centraleuropeiska dynastier: 1) Polens första kungaätt Piast via [[boleslaw-iii-polen|Bolesław III]], [[wladyslaw-i-herman|Władysław I Herman]], [[kasimir-i-polen|Kasimir I]], [[mieszko-ii-polen|Mieszko II]] och [[boleslaw-i-polen|Bolesław I den tappre]] (Polens förste krönte kung 1025) till [[mieszko-i-polen|Mieszko I]]; 2) Böhmen via [[dobrawa-av-bohmen|Dobrawa]] (Polens kristnande 966), [[boleslav-i-bohmen|Boleslav I]] och [[vratislav-i-bohmen|Vratislav I]] till [[borivoj-i-bohmen|Bořivoj I]] och Tjeckiens skyddshelgon [[heliga-ludmila|Heliga Ludmila]] (d. 921); samt 3) Det tysk-romerska kejsarhuset och Bysans via [[richeza-av-lothringen|Richeza av Lothringen]] → [[matilda-av-tyskland|Matilda]] → [[kejsar-otto-ii|kejsar Otto II]] & [[theophanu-av-bysans|kejsarinnan Theophanu av Bysans]] (bevarat purpurfärgat vigselbrev från Rom 972!) → [[kejsar-otto-i|kejsar Otto I den store]] & [[adelheid-av-burgund|Adelheid av Burgund]] → [[henrik-fagelfangaren|kung Henrik I Fågelfängaren]] & [[heliga-matilda|Heliga Matilda]]. Bakom kejsarinnan [[adelheid-av-burgund|Adelheid av Burgund]] och [[henrik-fagelfangaren|Henrik Fågelfängaren]] kliver trädet nu ända ner till tidigt 800-tal med greve [[welf-i|Welf I]] (d. ca 825, stamfar för Welf-ätten), [[liudolf-av-sachsen|Liudolf]] & den över 100-åriga [[oda-av-sachsen|Oda av Sachsen]] — samtidigt som [[kung-stenkil|kung Stenkil av Sverige]], [[andreas-i-av-ungern|kung Andreas I av Ungern]], [[godwin-av-wessex|earl Godwin av Wessex]], [[ulf-jarl|Ulf jarl]] och [[drottning-thyra-danebod|drottning Thyra Danebod]] nu också finns på plats!"
         },
         {
           "text": "Slutligen leder en trolig linje från [[boleslaw-iii-polen|Bolesław III]] via [[judit-av-bohmen|Judit av Böhmen]] → [[vratislav-ii-bohmen|Vratislav II]] → [[judit-av-schweinfurt|Judit av Schweinfurt]] → [[gerberga-av-gleiberg|Gerberga]] → [[heribert-av-kinziggau|greve Heribert i Kinziggau]] → [[nn-av-vermandois|N.N. av Vermandois]] (Flodoards annaler 946) → [[heribert-i-vermandois|Heribert I av Vermandois]] → [[pippin-av-vermandois|Pippin]] → [[bernhard-av-italien|Bernhard av Italien]] → [[pippin-av-italien|Pippin av Italien]] hela vägen upp till [[karl-den-store|Kejsar Karl den store]] (d. 814, gen 40). Eftersom de två mellanleden kring Gerberga och Heribert är omstridda bland historiker märks Gen 34–40 strängt som troliga."
