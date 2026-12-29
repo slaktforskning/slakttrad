@@ -23343,12 +23343,12 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "jacob-ersson-mo",
-      "name": "Soldat Jacob Ersson (Gerebohagen, Mo)",
-      "shortName": "Jacob Ersson",
+      "name": "Soldat Jacob Ersson Friskig (Gerebohagen, Mo)",
+      "shortName": "Jacob Friskig",
       "initials": "JE",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1700-tal",
+      "birthYear": 1748,
+      "birthDate": "7 juli 1748 (alt. 1743)",
       "birthPlace": "Mo församling, Bohuslän",
       "deathYear": null,
       "deathDate": "före 1824",
@@ -23359,10 +23359,11 @@ window.FAMILY_DATA_DEFAULT = {
         "elin-jonsdotter-mo"
       ],
       "branch": "ff",
-      "summary": "Indelt soldat på Gerebohagen i Mo socken (Bullaren, Bohuslän). Gift med Elin Jönsdotter (1748–1827) och far till Anders Jacobsson (f. okt 1792). Avled före 1824 då hustrun bor som änka hos sonen på Hökelund.",
-      "notes": "Belagd i Naverstads/Mo födelsebok C/4 1792 (C0041811_00215): 'Sold. Jacob Ersson och Elin Jönsdotter från Gerebohagen'.",
+      "summary": "Indelt soldat under soldatnamnet Friskig på Gerebohagen i Mo socken (Bullaren, Bohuslän), född 7 juli 1748 (på s. 40 läses årtalet även som 1743). Gift med Elin Jönsdotter (1748–1827) och far till sex barn (1771–1792), däribland Anders Jacobsson (f. okt 1792). Avled före 1824.",
+      "notes": "Belagd i Naverstads/Mo födelsebok C/4 1792 (C0041811_00215): 'Sold. Jacob Ersson och Elin Jönsdotter från Gerebohagen'. Belagd som 'Sold. Jacob Friskig 1748 7/7' (s. 76) / '1743/1748' (s. 40) med hustrun Elin Jonsdotter (26/3 1748) och barnen Olof (1771), Jon (1779), Elias (1782), Kierstin (1785), Lars (1788) och Anders (1792) i Naverstad/Mo A I/3 (1792–1797) s. 40 (C0041793_00034) och s. 76 (C0041793_00052).",
       "sources": [
-        "Riksarkivet: Naverstads/Mo kyrkoarkiv C/4 (1778–1826), år 1792 (bild C0041811_00215)"
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv C/4 (1778–1826), år 1792 (bild C0041811_00215)",
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv A I/3 (1792–1797), s. 40 (C0041793_00034) & s. 76 (C0041793_00052)"
       ],
       "events": []
     },
@@ -23414,15 +23415,16 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "andreas-arvidsson-kronskog",
+      "motherId": "ingeborg-abrahamsdotter-sanne",
       "spouses": [],
       "branch": "ff",
-      "summary": "Född 29 september 1800. Födde som ogift 24-årig piga den 4 mars 1825 dottern Anna Maja (senare Anna Maria Johansdotter) på Åsane under Bergeröd i Sanne socken, med ogifte drängen Eric Algrén från Högsäter uppgiven som far. Gifte sig senare med en Johan/Johannes och bodde som änka på Gertrudseröd Backstuga i Krokstad, där hon 1848 gav sitt skriftliga samtycke till dotterns vigsel.",
-      "notes": "Belagd i Sanne C/4 s. 185 (C0042088_00100: ogifta Anna Lisa Andreasdotter 24 år), Sanne A I/1 s. 9 (C0042076_00195: 'Inh. Piga Lisa Andreasd:r 1800 29/9' på Hagen under Bergeröd), Krokstad A I/17 s. 48 (C0041348_00036: 'Enk. Anna Lisa Andreasd:r 1800 29/9' på Gertrudseröd Backstuga) och Krokstad E/2 nr 14 (00192879_00063).",
+      "summary": "Född 29 september 1800 som dotter till inhyses Andreas Arvidsson (f. 1759) och Ingeborg Abrahamsdotter (f. ca 1767–1768) på Kronskog i Krokstad och senare Bergeröd i Sanne. Födde som ogift 24-årig piga den 4 mars 1825 dottern Anna Maja (Anna Maria Johansdotter) på Åsane under Bergeröd med Eric Algrén från Högsäter uppgiven som far. Gifte sig senare med en Johan/Johannes och bodde som änka på Gertrudseröd Backstuga i Krokstad.",
+      "notes": "Belagd i Sanne C/4 s. 185 (C0042088_00100: ogifta Anna Lisa Andreasdotter 24 år), Sanne A I/1 s. 9 (C0042076_00195: 'Inh. Piga Lisa Andreasd:r 1800 29/9' på Hagen under Bergeröd), Krokstad A I/17 s. 48 (C0041348_00036: 'Enk. Anna Lisa Andreasd:r 1800 29/9' på Gertrudseröd Backstuga) och Krokstad E/2 nr 14 (00192879_00063). Föräldrarna nu 100 % bevisade genom obruten kedja: Krokstad A I/1 s. 43 (Kronskog, C0041332_00063: Andreas Arvidsson 1759 & Ingeborg Abrahamsdotter 1768 med barnen Anna Britta 1792, Anders 1795, Anna Lisa 1800/01) → Sanne A I/1 s. 21 (Bergeröd, C0042076_00183: Enk. Ingeborg Abrahamsdotter 1767 med Anders & Anna Lisa 29/9 1800) → s. 9 (Hagen, C0042076_00195).",
       "sources": [
         "Riksarkivet: Sanne kyrkoarkiv C/4 s. 185 (C0042088_00100) & A I/1 s. 9 (C0042076_00195)",
-        "Riksarkivet: Krokstads kyrkoarkiv A I/17 s. 48 (C0041348_00036) & E/2 nr 14 (00192879_00063)"
+        "Riksarkivet: Krokstads kyrkoarkiv A I/17 s. 48 (C0041348_00036) & E/2 nr 14 (00192879_00063)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Kronskog, C0041332_00063) & Sanne A I/1 s. 21 (Bergeröd, C0042076_00183)"
       ],
       "events": []
     },
@@ -23457,24 +23459,43 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "M",
       "birthYear": 1781,
       "birthDate": "26 januari 1781",
-      "birthPlace": "Krokstad-trakten, Bohuslän",
+      "birthPlace": "Sifvetorp, Krokstads församling, Bohuslän",
       "deathYear": 1846,
       "deathDate": "30 juni 1846",
       "deathPlace": "Allmuntorp, Krokstads församling, Bohuslän",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "per-jonsson-sifvetorp",
+      "motherId": "anna-gretha-sahlholm",
       "spouses": [
         "sara-akerman-allmuntorp"
       ],
       "branch": "ff",
-      "summary": "Arrendator på 1/4 Allmuntorp (Almtorp) i Krokstads socken, född 26 januari 1781. Gift med Sara (Johansdotter) Åkerman (f. 1786) och far till sex barn på Allmuntorp, däribland yngsta dottern Johanna Andersdotter (f. 29 april 1833) och sonen Peter (Pehr) Andersson (f. 1825). Avled den 30 juni 1846 på Allmuntorp.",
-      "notes": "Belagd i Krokstad A I/13 s. 62 (1/4 Allmuntorp, C0041344_00054: '1/4 Arr: Andreas Persson 1781 26/1') och A I/17 s. 2 (1 Allmuntorp, C0041348_00012: död 30 juni 1846). Vid dottern Johannas dop 29 april 1833 (C/5 s. 148) skrev prästen av misstag faderns patronymikon som 'Anders Larsson', men både A I/13, A I/17 och brodern Pehr Anderssons vigselsamtycke 1871 bevisar att fadern var Andreas Persson på Allmuntorp.",
+      "summary": "Arrendator på 1/4 Allmuntorp (Almtorp) i Krokstad, född den 26 januari 1781 (döpt 28 jan) i Sifvetorp som son till rusthållaren Per Jonsson och 'Jungfru' Anna Gretha Sahlholm från Dinglegårdarne. Vigdes den 29 januari 1815 med Sara Sophia Åkerman i Åkersberg under Hogane och blev far till sex barn på Allmuntorp, däribland Johanna Andersdotter (1833–1908). Avled den 30 juni 1846.",
+      "notes": "Belagd i Krokstad A I/13 s. 62 (1/4 Allmuntorp, C0041344_00054: '1/4 Arr: Andreas Persson 1781 26/1') och A I/17 s. 2 (1 Allmuntorp, C0041348_00012: död 30 juni 1846). Vid dottern Johannas dop 29 april 1833 (C/5 s. 148) skrev prästen av misstag faderns patronymikon som 'Anders Larsson', men både A I/13, A I/17 och brodern Pehr Anderssons vigselsamtycke 1871 bevisar att fadern var Andreas Persson på Allmuntorp. Dopnotis 26/28 jan 1781 i Sifvetorp belagd i Krokstad C/4 (C0041364_00056); vigsel 29 jan 1815 i Krokstad C/4 s. 69 (C0041364_00044).",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv A I/13 (1830–1834), s. 62 (1/4 Allmuntorp, bild C0041344_00054)",
         "Riksarkivet: Krokstads kyrkoarkiv A I/17 (1846–1850), s. 2 (1 Allmuntorp, bild C0041348_00012 — död 30/6 1846)",
-        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 1781 (C0041364_00056) & vigsel 29 jan 1815 s. 69 (C0041364_00044)"
       ],
       "events": [
+        {
+          "date": "26 januari 1781",
+          "year": 1781,
+          "type": "Födelse",
+          "title": "Född i Sifvetorp, Krokstad",
+          "placeId": "krokstad",
+          "place": "Sifvetorp, Krokstad, Bohuslän",
+          "description": "Född 26 januari och döpt 28 januari 1781 som son till rusthållaren Per Jonsson och Anna Gretha Sahlholm."
+        },
+        {
+          "date": "29 januari 1815",
+          "year": 1815,
+          "type": "Vigsel",
+          "title": "Vigd med Sara Sophia Åkerman i Krokstad",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes 29 januari 1815: Andreas Pehrsson i Allmuntorp och Sara Sophia Åkerman i Åkersberg under Hogane (C/4 s. 69)."
+        },
         {
           "date": "30 juni 1846",
           "year": 1846,
@@ -23488,27 +23509,196 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "sara-akerman-allmuntorp",
-      "name": "Sara (Johansdotter) Åkerman (Allmuntorp, Krokstad)",
-      "shortName": "Sara Åkerman",
+      "name": "Sara Sophia Åkerman (Allmuntorp, Krokstad)",
+      "shortName": "Sara Sophia Åkerman",
       "initials": "SÅ",
       "gender": "F",
       "birthYear": 1786,
       "birthDate": "13 augusti 1786",
-      "birthPlace": "Bohuslän",
+      "birthPlace": "Hede, Krokstads församling, Bohuslän",
       "deathYear": null,
       "deathDate": "före 1871",
       "deathPlace": "Krokstad, Bohuslän",
       "fatherId": null,
-      "motherId": null,
+      "motherId": "rebecka-sophia-andersdotter-hede",
       "spouses": [
         "andreas-persson-allmuntorp"
       ],
       "branch": "ff",
-      "summary": "Född 13 augusti 1786, gift med arrendatorn Andreas Persson (1781–1846) på 1/4 Allmuntorp i Krokstads socken. I husförhörslängderna bär hon det borgerliga släktnamnet 'Sara S. Åkerman' (och i dottern Johannas födelsebok 1833 'Sara Johansdr, 46 år'). Mor till sex barn, bl.a. Johanna Andersdotter (1833–1908). Avled före dotterns vigsel i september 1871.",
-      "notes": "Belagd som 'H: Sara S. Åkerman 1786 13/8' i både Krokstad A I/13 s. 62 (C0041344_00054) och A I/17 s. 2 (C0041348_00012), samt som 'Mod. Sara Johansdr 46 år' (exakt ålder i april 1833!) i Krokstad C/5 s. 148 (C0041365_00084).",
+      "summary": "Född 13 augusti 1786 (döpt 14 aug) i Hede, Krokstad som dotter till Rebecka Sophia Andersdotter (f. 1752). Uppvuxen på Sandåker och Åkersberg under Hogane i klockaren Jonas Åkermans hushåll. Vigdes den 29 januari 1815 med arrendatorn Andreas Persson (1781–1846) på 1/4 Allmuntorp och blev mor till sex barn, bl.a. Johanna Andersdotter (1833–1908). Avled före september 1871.",
+      "notes": "Belagd som 'H: Sara S. Åkerman 1786 13/8' i både Krokstad A I/13 s. 62 (C0041344_00054) och A I/17 s. 2 (C0041348_00012), samt som 'Mod. Sara Johansdr 46 år' (exakt ålder i april 1833!) i Krokstad C/5 s. 148 (C0041365_00084). Vigsel 29 jan 1815 i Krokstad C/4 s. 69 (C0041364_00044: 'Sara Sophia Åkerman i Åkersberg under Hogane'). Står som dotter i klockaren Jonas Åkermans (f. 1749) och Rebecka Sophia Andersdotters (f. 1752) hushåll i A I/1 s. 43 (Sandåker) och A I/7 s. 31 (Åkersberg), men i födelseboken C/4 s. 155 (C0041364_00088) står en svårläst fadersuppgift ('Crantz' vs Åkerman) som granskas innan far fästs i trädet.",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv A I/13 s. 62 (C0041344_00054) & A I/17 s. 2 (C0041348_00012)",
-        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 69 (vigsel 29 jan 1815, C0041364_00044) & s. 155 (dop 13/14 aug 1786, C0041364_00088)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Sandåker, C0041332_00063) & A I/7 s. 31 (Åkersberg, C0041338_00026)"
+      ],
+      "events": [
+        {
+          "date": "13 augusti 1786",
+          "year": 1786,
+          "type": "Födelse",
+          "title": "Född i Hede, Krokstad",
+          "placeId": "krokstad",
+          "place": "Hede, Krokstad, Bohuslän",
+          "description": "Född 13 augusti och döpt 14 augusti 1786 på Hede som dotter till Rebecka Sophia Andersdotter (fadder bl.a. klockaren Anders Åkerman i Sandåker)."
+        },
+        {
+          "date": "29 januari 1815",
+          "year": 1815,
+          "type": "Vigsel",
+          "title": "Vigd med Andreas Persson i Allmuntorp",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes 29 januari 1815 i Krokstad (C/4 s. 69)."
+        }
+      ]
+    },
+    {
+      "id": "per-jonsson-sifvetorp",
+      "name": "Rusthållare Per Jonsson (Sifvetorp, Krokstad)",
+      "shortName": "Per Jonsson",
+      "initials": "PJ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1700-tal",
+      "birthPlace": "Sifvetorp, Krokstads församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-gretha-sahlholm"
+      ],
+      "branch": "ff",
+      "summary": "Rusthållare på Sifvetorp i Krokstads socken, Bohuslän. Vigdes den 17 april 1774 i Krokstad med 'Jungfru' Anna Gretha Sahlholm från Dinglegårdarne och blev far till bl.a. Andreas Persson (1781–1846) på Allmuntorp.",
+      "notes": "Originalbelagd i Krokstads vigselbok C/3 s. 53 (C0041363_00035: 17 april 1774, 'Per Jonsson från Sifvetorp & Jungfru Anna Gretha Sahlholm från Dinglegårdarne') och sonen Andreas födelsenotis i C/4 (C0041364_00056: 26/28 jan 1781, 'Rusthållaren Per Jonsson & H. Anna Gretha Sahlholm').",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 53 (vigsel 17 apr 1774, bild C0041363_00035)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)"
+      ],
+      "events": [
+        {
+          "date": "17 april 1774",
+          "year": 1774,
+          "type": "Vigsel",
+          "title": "Vigd i Krokstad med Jungfru Anna Gretha Sahlholm",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes 17 april 1774 med Jungfru Anna Gretha Sahlholm från Dinglegårdarne (C/3 s. 53)."
+        }
+      ]
+    },
+    {
+      "id": "anna-gretha-sahlholm",
+      "name": "Jungfru Anna Gretha Sahlholm (Dinglegårdarne & Sifvetorp)",
+      "shortName": "Anna Gretha Sahlholm",
+      "initials": "AS",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1700-tal",
+      "birthPlace": "Dinglegårdarne, Bohuslän",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "per-jonsson-sifvetorp"
+      ],
+      "branch": "ff",
+      "summary": "Ståndspersonsdotter ('Jungfru') från Dinglegårdarne i Bohuslän som den 17 april 1774 vigdes i Krokstad med rusthållaren Per Jonsson i Sifvetorp. Mor till arrendatorn Andreas Persson (1781–1846) på Allmuntorp.",
+      "notes": "Originalbelagd i Krokstads vigselbok C/3 s. 53 (C0041363_00035: 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne') och sonen Andreas födelsenotis i C/4 1781 (C0041364_00056). Titeln 'Jungfru' 1774 markerar ståndspersonsbakgrund (t.ex. präst-, militär- eller borgarsläkt).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 53 (vigsel 17 apr 1774, bild C0041363_00035)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)"
+      ],
+      "events": [
+        {
+          "date": "17 april 1774",
+          "year": 1774,
+          "type": "Vigsel",
+          "title": "Vigd med rusthållaren Per Jonsson i Sifvetorp",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Skriven 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne' i Krokstads vigselbok 1774."
+        }
+      ]
+    },
+    {
+      "id": "andreas-arvidsson-kronskog",
+      "name": "Andreas Arvidsson (Kronskog, Krokstad)",
+      "shortName": "Andreas Arvidsson",
+      "initials": "AA",
+      "gender": "M",
+      "birthYear": 1759,
+      "birthDate": "1759",
+      "birthPlace": "Bohuslän (Krokstad-trakten)",
+      "deathYear": null,
+      "deathDate": "före 1824",
+      "deathPlace": "Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingeborg-abrahamsdotter-sanne"
+      ],
+      "branch": "ff",
+      "summary": "Inhysesman på Kronskog i Krokstad, född 1759. Gift med Ingeborg Abrahamsdotter (f. ca 1767–1768) och far till barnen Anna Britta (f. 1792), Anders (f. 1795) och Anna Lisa Andreasdotter (f. 29 sep 1800).",
+      "notes": "Originalbelagd i Krokstads äldsta husförhörslängd A I/1 (1803–1805) s. 43 (Kronskog, bild C0041332_00063): 'Inhyses Andreas Arvidsson 1759 & H. Ingeborg Abrahamsdotter'.",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 (1803–1805), s. 43 (Kronskog, bild C0041332_00063)"
+      ],
+      "events": []
+    },
+    {
+      "id": "ingeborg-abrahamsdotter-sanne",
+      "name": "Ingeborg Abrahamsdotter (Kronskog & Bergeröd)",
+      "shortName": "Ingeborg Abrahamsdotter",
+      "initials": "IA",
+      "gender": "F",
+      "birthYear": 1767,
+      "birthDate": "ca 1767–1768",
+      "birthPlace": "Bohuslän",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "andreas-arvidsson-kronskog"
+      ],
+      "branch": "ff",
+      "summary": "Född omkring 1767–1768, gift med inhysesmannen Andreas Arvidsson (f. 1759) på Kronskog i Krokstad och mor till bl.a. Anna Lisa Andreasdotter (f. 29 sep 1800). Flyttade som änka till Bergeröd och torpet Hagen i Sanne socken, där hon bodde tillsammans med sonen Anders, dottern Anna Lisa och barnbarnet Anna Maja (f. 1825).",
+      "notes": "Följd i obruten kedja genom tre husförhörslängder: Krokstad A I/1 s. 43 (Kronskog, C0041332_00063, med brodern dr. Anders Abrahamsson f. 1765), Sanne A I/1 s. 21 (Bergeröd, C0042076_00183) och Sanne A I/1 s. 9 (Hagen under Bergeröd, C0042076_00195).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 (1803–1805), s. 43 (Kronskog, bild C0041332_00063)",
+        "Riksarkivet: Sanne kyrkoarkiv A I/1 (1789–1840), s. 21 (C0042076_00183) & s. 9 (C0042076_00195)"
+      ],
+      "events": []
+    },
+    {
+      "id": "rebecka-sophia-andersdotter-hede",
+      "name": "Rebecka Sophia Andersdotter (Åkerman · Hede & Sandåker)",
+      "shortName": "Rebecka Sophia Andersdotter",
+      "initials": "RA",
+      "gender": "F",
+      "birthYear": 1752,
+      "birthDate": "1752",
+      "birthPlace": "Bohuslän (Krokstad-trakten)",
+      "deathYear": null,
+      "deathDate": "före 1815",
+      "deathPlace": "Krokstad, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "ff",
+      "summary": "Född 1752, vigdes den 13 november 1774 i Krokstad (då skriven 'Rebecka Sophia Åkerman från Hede') med skolmästaren och klockaren Jonas Åkerman i Sandåker (f. 1749). Mor till Sara Sophia Åkerman (f. 13 aug 1786 på Hede). Avled före 1815 då Jonas Åkerman står som änkling på Åkersberg under Hogane.",
+      "notes": "100 % bevisad som mor till Sara Sophia (f. 13 aug 1786) i både födelseboken Krokstad C/4 s. 155 (C0041364_00088) och husförhörslängden A I/1 s. 43 (Sandåker, C0041332_00063); vigsel 13 nov 1774 i Krokstad C/3 s. 55 (C0041363_00036). Fadersuppgiften i 1786 års dopbok ('Crantz' vs klockaren Jonas Åkerman) dubbelkollas innan maken fästs som biologisk far.",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 55 (vigsel 13 nov 1774, bild C0041363_00036)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (dop 13/14 aug 1786, bild C0041364_00088)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Sandåker, bild C0041332_00063)"
       ],
       "events": []
     }
@@ -23734,7 +23924,11 @@ window.FAMILY_DATA_DEFAULT = {
         "herder-sandblom",
         "farfar-sandblom",
         "andreas-persson-allmuntorp",
-        "sara-akerman-allmuntorp"
+        "sara-akerman-allmuntorp",
+        "per-jonsson-sifvetorp",
+        "anna-gretha-sahlholm",
+        "andreas-arvidsson-kronskog",
+        "rebecka-sophia-andersdotter-hede"
       ],
       "artifactIds": [
         "art-edvin-dop-1866",
@@ -23762,7 +23956,8 @@ window.FAMILY_DATA_DEFAULT = {
         "nils-pehrsson-sanne",
         "anna-maria-johansdotter-aserod",
         "anna-lisa-andreasdotter-sanne",
-        "eric-algren-hogsater"
+        "eric-algren-hogsater",
+        "ingeborg-abrahamsdotter-sanne"
       ],
       "artifactIds": [
         "art-sanne-kyrka"
