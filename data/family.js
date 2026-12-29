@@ -11547,7 +11547,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Engelsk prinsessa (dotter till Harald Godwinson)",
       "summary": "Generation 30 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
-      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Mstislav I av Kiev. Källa: Wikipedia. Svagast i Kiev-kedjan: Gythas äktenskap med Vladimir Monomach är främst känt från Saxo (ca 1200) och andra nordiska källor.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Mstislav I av Kiev. Källnotis: St. Pantaleon-klostrets nekrologium i Köln styrker 'Gida regina' i Rus och hennes son Harald (Mstislav I), medan själva identifieringen som kung Harald Godwinsons dotter vilar på Saxo Grammaticus (ca 1200) och de nordiska sagorna (bl.a. Knýtlinga saga).",
       "sources": [
         "Wikipedia (Gytha of Wessex)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
@@ -18321,7 +18321,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Adelsman av frankisk börd, gift med Aeda och far till Oda av Sachsen (enligt Hrotsvits krönika om klostret Gandersheim).",
-      "notes": "",
+      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna.",
       "sources": [
         "Deutsche Biographie (ADB): Liudolf (sfz53551)"
       ],
@@ -18346,7 +18346,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Gift med Billung och mor till Oda av Sachsen (nämnd i Gandersheims grundningskrönika).",
-      "notes": "",
+      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna.",
       "sources": [
         "Deutsche Biographie (ADB): Liudolf (sfz53551)"
       ],

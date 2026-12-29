@@ -68,12 +68,12 @@
             (p) => {
               const badgeHtml = p.isMyth
                 ? `<span class="badge badge-myth">Släktmyt</span>`
+                : p.certainty === "hypothetical"
+                ? `<span class="badge badge-hypothetical">Obevisad</span>`
+                : p.certainty === "secondary"
+                ? `<span class="badge badge-secondary">${p.isProbable ? "Sekundärkälla" : "Avskrift"}</span>`
                 : p.isProbable
-                ? p.certainty === "hypothetical"
-                  ? `<span class="badge badge-hypothetical">Obevisad</span>`
-                  : p.certainty === "secondary"
-                  ? `<span class="badge badge-secondary">Sekundärkälla</span>`
-                  : `<span class="badge badge-probable">Trolig linje</span>`
+                ? `<span class="badge badge-probable">Trolig linje</span>`
                 : "";
               return `<button class="search-result-item" data-sr-person="${p.id}" type="button">
               <div class="search-result-main">

@@ -1,6 +1,6 @@
 // LocalStorage-backed state & genealogy helper store
 (function () {
-  const STORAGE_KEY = "sandblom_slakttrad_v93";
+  const STORAGE_KEY = "sandblom_slakttrad_v94";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));
@@ -250,11 +250,9 @@
           const node = this.getPerson(id);
           if (!node) continue;
           if (node.isMyth) worst = Math.max(worst, 4);
-          else if (node.isProbable) {
-            if (node.certainty === "hypothetical") worst = Math.max(worst, 3);
-            else if (node.certainty === "secondary") worst = Math.max(worst, 2);
-            else worst = Math.max(worst, 1);
-          }
+          else if (node.certainty === "hypothetical") worst = Math.max(worst, 3);
+          else if (node.certainty === "secondary") worst = Math.max(worst, 2);
+          else if (node.isProbable) worst = Math.max(worst, 1);
         }
         return worst * 1000 + path.length;
       };
@@ -297,11 +295,9 @@
       }
       const anc = person.gender === "F" ? "Anmoder" : "Anfader";
       if (person.isMyth) return `Släktmyt · Gen ${gen}`;
-      if (person.isProbable) {
-        if (person.certainty === "hypothetical") return `Obevisat spår · Gen ${gen}`;
-        if (person.certainty === "secondary") return `Sekundärkälla · Gen ${gen}`;
-        return `Trolig ${anc.toLowerCase()} · Gen ${gen}`;
-      }
+      if (person.certainty === "hypothetical") return `Obevisat spår · Gen ${gen}`;
+      if (person.certainty === "secondary") return `${person.isProbable ? "Sekundärkälla" : "Avskrift"} · Gen ${gen}`;
+      if (person.isProbable) return `Trolig ${anc.toLowerCase()} · Gen ${gen}`;
       return `${anc} · Gen ${gen}`;
     },
 

@@ -259,9 +259,9 @@
 
   function getCertaintyLabel(p) {
     if (p.isMyth) return "Obekräftad släktmyt";
-    if (!p.isProbable) return "";
     if (p.certainty === "hypothetical") return "Obevisad / hypotetisk";
-    if (p.certainty === "secondary") return "Sekundärkälla (t.ex. Geni)";
+    if (p.certainty === "secondary") return p.isProbable ? "Sekundärkälla (t.ex. Geni)" : "Sekundärkälla (kyrkboksavskrift)";
+    if (!p.isProbable) return "";
     return "Trolig linje";
   }
 

@@ -118,12 +118,12 @@
         const fade = Math.min(0.28, Math.max(0, (gen - 3) * 0.012));
         const fill = person.isMyth
           ? "#D6C5B3"
+          : person.certainty === "hypothetical"
+          ? this.mixHex("#D5CBC5", "#EAE6E2", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
+          : person.certainty === "secondary"
+          ? this.mixHex("#C5CED4", "#E6EAED", Math.min(0.24, Math.max(0, (gen - 10) * 0.015)))
           : person.isProbable
-          ? person.certainty === "hypothetical"
-            ? this.mixHex("#D5CBC5", "#EAE6E2", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
-            : person.certainty === "secondary"
-            ? this.mixHex("#C5CED4", "#E6EAED", Math.min(0.24, Math.max(0, (gen - 10) * 0.015)))
-            : this.mixHex("#D9C598", "#EFE6D0", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
+          ? this.mixHex("#D9C598", "#EFE6D0", Math.min(0.24, Math.max(0, (gen - 21) * 0.015)))
           : this.mixHex(bInfo.color, "#ECEAE4", fade);
 
         this.cells.push({
@@ -137,12 +137,12 @@
           fill,
           hoverFill: person.isMyth
             ? "#C8B199"
+            : person.certainty === "hypothetical"
+            ? "#C4B6AE"
+            : person.certainty === "secondary"
+            ? "#B2BFC8"
             : person.isProbable
-            ? person.certainty === "hypothetical"
-              ? "#C4B6AE"
-              : person.certainty === "secondary"
-              ? "#B2BFC8"
-              : "#CAB078"
+            ? "#CAB078"
             : bInfo.colorHover
         });
 
@@ -678,12 +678,12 @@
                   const life = Store.formatLifespan(p) || p.birthPlace || "";
                   const badge = p.isMyth
                     ? `<span class="badge badge-myth">Släktmyt</span>`
+                    : p.certainty === "hypothetical"
+                    ? `<span class="badge badge-hypothetical">Obevisad</span>`
+                    : p.certainty === "secondary"
+                    ? `<span class="badge badge-secondary">${p.isProbable ? "Sekundärkälla" : "Avskrift"}</span>`
                     : p.isProbable
-                    ? p.certainty === "hypothetical"
-                      ? `<span class="badge badge-hypothetical">Obevisad</span>`
-                      : p.certainty === "secondary"
-                      ? `<span class="badge badge-secondary">Sekundärkälla</span>`
-                      : `<span class="badge badge-probable">Trolig linje</span>`
+                    ? `<span class="badge badge-probable">Trolig linje</span>`
                     : "";
                   return `<button class="pedigree-card" data-open-person="${p.id}" type="button">
                     <span class="pedigree-dot" style="background:${c.fill}">${p.initials || "?"}</span>
