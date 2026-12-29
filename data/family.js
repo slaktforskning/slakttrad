@@ -5603,13 +5603,13 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": "anders-ersson-galtarby",
-      "motherId": "brita-andersdotter-galtarby",
+      "motherId": "margareta-andersdotter-galtarby",
       "spouses": [
         "johan-gabrielsson-kimito"
       ],
       "branch": "mm",
       "summary": "Bondedotter från Galtarby Norrgård som den 3 mars 1754 gifte sig i Kimito med Johan Gabrielsson från Öfver Ölmås — ett fantastiskt cirkelbevis på att mormors släkt hörde hemma på Galtarby Norrgård redan i mitten av 1700-talet! Bodde ännu på 1790-talet som änka hos sonen Erik i Lill-Finnhova.",
-      "notes": "Kvalitetskontroll i Västanfjärds Rippikirja 1755–1764 (JK631, Kuva 39, Galtarby Nästgård): anger uttryckligen 'Dot. Lisa Andersdr, f. 1731' hos Bonde Anders Ersson (f. 1713) och Brita Andersdotter (f. 1711). Tidigare uppgivet exakt datum '1 mars 1730' återfinns inte i Kemiö Syntyneet (JK609 Kuva 108/112) och har därför rättats till 'ca 1731'.",
+      "notes": "Verifierad i Västanfjärds Rippikirja 1736–1749 (JK631, Kuva 5, Galtarby Nästgård) som dotter till Anders Ersson (f. 1/1 1713) och Margareta Andersdotter (f. 15/12 1711; tidigare felläst som Brita).",
       "sources": [
         "Kemiö Vihityt 1754 (SSHY JK609, Kuva 203)",
         "Dragsfjärd Rippikirja 1791–1801 (Lill-Finnhova, SSHY JK624, Kuva 12 & 116)",
@@ -14018,7 +14018,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hellevad",
           "place": "Øster Brønderslev sogn",
           "description": "'Den 24de Martii [1811] copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy.'",
-          "artifactId": "art-dk-bronderslev-1811"
+          "artifactId": "art-dk-oster-bronderslev-1811-jens-vigsel"
         },
         {
           "date": "1834",
@@ -14371,7 +14371,7 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mf",
       "isProbable": false,
       "certainty": "verified",
-      "summary": "Bonde i Kierup, Tømmerby sogn (f. ca 1754–1756) — nu 100 % kyrkboksbevisad! Den 25 maj 1781 trolovades och 10 november 1781 vigdes han i Tømmerby med Karen Jensdatter från samma by efter 'kongelig allernaadigst Bevilling' (kunglig dispens från kung Christian VII!) eftersom paret var släkt i 3:e led (sysslingar). Dottern Anne Kirstine Madsdatter döptes 26 februari 1786 i Tømmerby.",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonde i Kierup Bye, Tømmerby sogn (f. ca 1754–1756) — 100 % kyrkboksbevisad! Den 25 maj 1781 trolovades och den 21 oktober 1781 vigdes han i Tømmerby med sin kusin Karen Jensdatter från samma by efter 'kongl. allernaadigst Bevilling' (kunglig dispens från Christian VII eftersom makarna var 'Sødskende Børn'). Far till Anne Kirstine Madsdatter (döpt 26 februari 1786 i Tømmerby).",
       "notes": "Uppgraderad från trolig till 100 % kyrkboksbevisad via dottern Anne Kirstines dop 26 feb 1786 (opslag 110/322) samt parets vigsel med kunglig dispens 10 nov 1781 (opslag 38/322).",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 Kierup Bye, Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)",
@@ -14381,14 +14381,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "10 november 1781",
+          "date": "21 oktober 1781",
           "year": 1781,
           "type": "Vigsel",
           "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
           "placeId": "lild",
           "place": "Kierup, Tømmerby sogn",
-          "description": "Trolovade 25 maj och brudvigda 10 november 1781 i Tømmerby med 'kongl. allernaadigst Bevilling' (kunglig dispens för äktenskap mellan släktingar i tredje led).",
-          "artifactId": "art-dk-tommerby-1781"
+          "description": "Trolovad 25 maj, vigd 21 oktober 1781 med kusinen ('Sødskende Børn') Karen Jensdatter efter kunglig dispens.",
+          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
         },
         {
           "date": "1787–1801",
@@ -14410,36 +14410,48 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "KJ",
       "gender": "F",
       "birthYear": 1748,
-      "birthDate": "ca 1748–1749",
-      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "birthDate": "döpt 18 augusti 1748",
+      "birthPlace": "Kierup Bye, Tømmerby sogn, Vester Han herred, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-christensen-kierup",
+      "motherId": "maren-madsdatter-kierup",
       "spouses": [
         "mads-nielsen-kierup"
       ],
       "branch": "mf",
       "isProbable": false,
       "certainty": "verified",
-      "summary": "Hustru i Kierup, Tømmerby sogn (f. ca 1748–1749) — nu 100 % kyrkboksbevisad! Vigdes 10 november 1781 i Tømmerby med Mads Nielsen efter särskild kunglig dispens ('kongl. allernaadigst Bevilling') eftersom makarna var släkt i 3:e led (sysslingar). Mor till Anne Kirstine Madsdatter (döpt 26 februari 1786 i Kierup, Tømmerby).",
-      "notes": "Uppgraderad från trolig till 100 % kyrkboksbevisad via dottern Anne Kirstines dop 26 feb 1786 (opslag 110/322) samt parets vigsel med kunglig dispens 10 nov 1781 (opslag 38/322).",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonddotter född i Kierup Bye, Tømmerby sogn — döpt den 18 augusti 1748 som dotter till Jens Christensen och Maren Madsdatter i Kierup! Trolovades 25 maj och vigdes 21 oktober 1781 i Tømmerby med sin kusin Mads Nielsen från samma by efter 'kongl. allernaadigst Bevilling' (kunglig dispens från Christian VII), med fadern Jens Christensen som förste forlover. Mor till Anne Kirstine Madsdatter (döpt 26 feb 1786 i Kierup).",
+      "notes": "Dubbelbevisad i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117): (1) Dop 18 aug 1748 (opslag 73, enda Karen Jensdatter i Kierup 1747–1749); (2) Trolovning 25 maj / vigsel 21 okt 1781 (opslag 36, kunglig dispens för 'Sødskende Børn' = kusiner, inte sysslingar, och vigseldatum 21 okt i stället för tidigare 10 nov), där fadern Jens Christensen själv undertecknar som forlover.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Tømmerby (https://link-lives.dk/en/#/pa/0-680274/related-people)",
         "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 38/322 (trolovning 25 maj / vigsel 10 nov 1781 med kunglig dispens, bild 91413773)",
-        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 110/322 (dottern Anne Kirstines dop 26 feb 1786, bild 91413845)"
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 110/322 (dottern Anne Kirstines dop 26 feb 1786, bild 91413845)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 73 (dop 18 aug 1748: Jens Christensen og h. Maren Madsd: i Kierup — Karen)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 36 (trolovning 25 maj / vigsel 21 okt 1781 med kunglig dispens, forlover Jens Christensen)"
       ],
       "events": [
         {
-          "date": "10 november 1781",
+          "date": "18 augusti 1748",
+          "year": 1748,
+          "type": "Födelse",
+          "title": "Döpt i Tømmerby kirke (Kierup Bye)",
+          "placeId": "lild",
+          "place": "Kierup Bye, Tømmerby sogn",
+          "description": "Tømmerby Fødte 1748: 'd. 18 Aug. / dito: Jens Christensen og h. Maren Madsd: i Kierup — Karen'.",
+          "artifactId": "art-dk-tommerby-1748-karen-jensd-dop"
+        },
+        {
+          "date": "21 oktober 1781",
           "year": 1781,
           "type": "Vigsel",
           "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
           "placeId": "lild",
           "place": "Kierup, Tømmerby sogn",
-          "description": "Trolovade 25 maj och brudvigda 10 november 1781 i Tømmerby med 'kongl. allernaadigst Bevilling' (kunglig dispens för äktenskap mellan släktingar i tredje led).",
-          "artifactId": "art-dk-tommerby-1781"
+          "description": "Trolovad 25 maj, vigd 21 oktober 1781 med kusinen ('Sødskende Børn') Mads Nielsen efter kunglig dispens; fadern Jens Christensen undertecknade som forlover.",
+          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
         }
       ],
       "photoUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
@@ -14716,45 +14728,46 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AE",
       "gender": "M",
       "birthYear": 1713,
-      "birthDate": "1713",
+      "birthDate": "1 januari 1713",
       "birthPlace": "Galtarby, Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "eric-ericsson-galtarby",
+      "motherId": "kirstin-henriksdotter-galtarby",
       "spouses": [
-        "brita-andersdotter-galtarby"
+        "margareta-andersdotter-galtarby"
       ],
       "branch": "mm",
       "photoUrl": "assets/images/vastanfjard-kyrka.jpg",
       "photoFit": "cover",
-      "summary": "Bonde på Galtarby Nästgård i Västanfjärd (född 1713 enligt Västanfjärd Rippikirja 1755–1764, Kuva 39) — gården i exakt samma by Galtarby där hans ättlingar i familjen Henriksson skulle verka 200 år senare! Gift med Brita Andersdotter (f. 1711) och far till Lisa Andersdotter (vigd 1754 i Kimito med Johan Gabrielsson från Öfver Ölmås).",
-      "notes": "Direkt verifierad i Västanfjärd Rippikirja 1736–1749 (Kuva 5) och 1755–1764 (Kuva 39, Galtarby Nästgård).",
+      "summary": "Generation 9 på mormor Eiras sida! Bonde på Galtarby Nästgård i Västanfjärd (född 1 januari 1713 enligt Västanfjärd Rippikirja 1758–1764, Kuva 106, s. 73) — son till Eric Ericsson (1688–1764) och Kirstin Henriksdotter (1690–1757) på samma gård! Gift med Margareta Andersdotter (f. 15 dec 1711) och far till bl.a. Lisa Andersdotter (vigd 1754 i Kimito med Johan Gabrielsson från Öfver Ölmås).",
+      "notes": "Direkt verifierad i tre raka Västanfjärds husförhörslängder för Galtarby Nästgård: RK 1736–1749 (Kuva 5: hos fadern Eric Ersson & Kirstin Henricsdr), RK 1755–1761 (Kuva 39) och RK 1758–1764 (Kuva 106, s. 73: B. Anders Ericsson 1/1 1713, Hustru Marg. Ericsdr 15/12 1711, Fad. Eric Ericsson 24/2 1688 – 1/1 1764).",
       "sources": [
-        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård)",
-        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 (Galtarby Nästgård)"
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård: B. Eric Ersson 1688, H:u Kirstin Henricsdr, Son Anders Ersson, H:u Margeta Andersdr, D. Lisa Andersdr)",
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 & Kuva 106 (s. 73, Galtarby Nästgård: B. Anders Ericsson 1/1 1713 & Fad. Eric Ericsson 24/2 1688, Obiit 1/1 1764)"
       ],
       "events": [
         {
           "date": "1736–1764",
-          "year": 1755,
+          "year": 1758,
           "type": "Kyrkbok",
-          "title": "Bonde på Galtarby Nästgård (Västanfjärd HFL)",
+          "title": "Bonde på Galtarby Nästgård (med fadern Eric Ericsson f. 1688)",
           "placeId": "vastanfjard",
           "place": "Galtarby Nästgård, Västanfjärd",
-          "description": "Antecknad som bonde (f. 1713) med hustrun Brita Andersdotter (f. 1711) och dottern Lisa Andersdotter."
+          "description": "Västanfjärds husförhörslängd s. 73: B. Anders Ericsson (1/1 1713), hustrun Margareta (15/12 1711) och Fad. Eric Ericsson (24/2 1688, död 1/1 1764).",
+          "artifactId": "art-fi-vastanfjard-1758-galtarby-nastgard"
         }
       ]
     },
     {
-      "id": "brita-andersdotter-galtarby",
-      "name": "Brita Andersdotter (Galtarby Nästgård, Västanfjärd)",
-      "shortName": "Brita Andersdotter",
-      "initials": "BA",
+      "id": "margareta-andersdotter-galtarby",
+      "name": "Margareta (Margeta) Andersdotter (Galtarby Nästgård, Västanfjärd)",
+      "shortName": "Margareta Andersdotter",
+      "initials": "MA",
       "gender": "F",
       "birthYear": 1711,
-      "birthDate": "1711",
+      "birthDate": "15 december 1711",
       "birthPlace": "Kimitoön, Åboland, Finland",
       "deathYear": null,
       "deathDate": "",
@@ -14765,12 +14778,24 @@ window.FAMILY_DATA_DEFAULT = {
         "anders-ersson-galtarby"
       ],
       "branch": "mm",
-      "summary": "Bondhustru på Galtarby Nästgård i Västanfjärd (född 1711 enligt Västanfjärds kommunionbok 1755–1764, Kuva 39). Gift med bonden Anders Ersson (f. 1713) och mor till Lisa Andersdotter.",
-      "notes": "Direkt verifierad i Västanfjärd Rippikirja 1736–1749 (Kuva 5) och 1755–1764 (Kuva 39).",
+      "summary": "Generation 9 på mormor Eiras sida! Bondhustru på Galtarby Nästgård i Västanfjärd (född 15 december 1711 enligt Västanfjärd Rippikirja 1758–1764, Kuva 106). Gift med bonden Anders Ersson (f. 1 jan 1713) och mor till bl.a. Lisa Andersdotter (ca 1732), Carin (1735), Eric (1738), Anders (1740), Isac (1743) och Christina (1752).",
+      "notes": "Kyrkboksrättelse v77: Stod tidigare som 'Brita Andersdotter' efter svårlästa Kuva 39. Både Västanfjärd RK 1736–1749 (Kuva 5: 'H:u Margeta Andersdr') och den klara RK 1758–1764 (Kuva 106, s. 73: 'Hustru Marg. Ericsdr 15/12 1711') visar att förnamnet var Margareta.",
       "sources": [
-        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 (Galtarby Nästgård)"
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård: H:u Margeta Andersdr)",
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 & Kuva 106 (s. 73: Hustru Marg. Ericsdr 15/12 1711)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1736–1764",
+          "year": 1758,
+          "type": "Boende",
+          "title": "Bondhustru på Galtarby Nästgård",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Noterad som hustru till Anders Ericsson (1/1 1713) på Galtarby Nästgård.",
+          "artifactId": "art-fi-vastanfjard-1758-galtarby-nastgard"
+        }
+      ]
     },
     {
       "id": "hans-mattsson-magsholm",
@@ -14938,27 +14963,39 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Peder Madsen",
       "initials": "PM",
       "gender": "M",
-      "birthYear": 1738,
-      "birthDate": "ca 1737–1738",
-      "birthPlace": "Tømmerby-trakten, Vester Han herred, Thisted amt, Danmark",
+      "birthYear": 1740,
+      "birthDate": "döpt 25 september 1740",
+      "birthPlace": "Langvad, Tømmerby sogn, Vester Han herred, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "mads-lauridsen-langvad",
+      "motherId": "maren-jensdatter-langvad",
       "spouses": [
         "elisabeth-madsdatter-langvad"
       ],
       "branch": "mf",
       "photoUrl": "assets/images/dk-tommerby-1791-mads.jpg",
       "photoFit": "cover",
-      "summary": "Generation 8 på morfar Alfreds sida! Bonde i byn Langvad, Tømmerby sogn i Vester Han herred (belagd i både FT 1787 och FT 1801) och gift med Elisabeth Madsdatter. I Tømmerby kyrkbok 13 juni 1791 döptes deras son Mads Pedersen (Langvad/Frandsen), och 9 juni 1786 dottern Malene.",
-      "notes": "Verifierad i Tømmerby og Lild Sogne Enesteministerialbog (1728–1810), opslag 115/322 (dop 13 jun 1791) samt FT 1787 & FT 1801 för Langvad Bye, Tømmerby.",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonde i byn Langvad, Tømmerby sogn i Vester Han herred — döpt den 25 september 1740 i Tømmerby kirke som son till Mads Lauridsen och Maren Jensdatter i Langvad! Gift med Elisabeth Madsdatter och far till bl.a. Mads (döpt 26 jul 1778, död ung), Malene (9 jun 1786) och vår ana Mads Pedersen Langvad/Frandsen (döpt 13 jun 1791). Hans systrar Maren Madsdatter (f. 1745) och Anne Madsdatter (f. 1739) stod faddrar vid barnens dop 1778 och 1791 — och i FT 1801 bodde sonen Mads Pedersen hos fastern Maren som uttryckligen angiven 'Konens brodersøn'!",
+      "notes": "Trippelbevisad i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117): (1) Dop 25 sept 1740 (opslag 65: enda Peder Madsen född i Tømmerby 1737–1740); (2) Äldre sonen Mads dop 26 juli 1778 (opslag 100) med systrarna 'Maren Madsdatter i Langvad' och 'Anne Madsdatter i Kierup' som faddrar; (3) Yngre sonen Mads dop 13 juni 1791 (bild 91413850) och FT 1801 där Mads bor hos Maren Madsdatter som 'Konens brodersøn'.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 115/322 (dop 13 jun 1791, bild 91413850)",
-        "Rigsarkivet FT 1787 & FT 1801: Langvad Bye, Tømmerby sogn, Thisted amt"
+        "Rigsarkivet FT 1787 & FT 1801: Langvad Bye, Tømmerby sogn, Thisted amt",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 65 (dop 25 sept 1740: Mads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 100 (äldre sonen Mads dop 26 jul 1778 med fastrarna Maren & Anne Madsdatter som faddrar)"
       ],
       "events": [
+        {
+          "date": "25 september 1740",
+          "year": 1740,
+          "type": "Födelse",
+          "title": "Döpt i Tømmerby kirke (Langvad)",
+          "placeId": "lild",
+          "place": "Langvad, Tømmerby sogn",
+          "description": "Tømmerby Fødte 1740: 'd. 25 Sept. Mads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder'.",
+          "artifactId": "art-dk-tommerby-1740-peder-madsen-dop"
+        },
         {
           "date": "13 juni 1791",
           "year": 1791,
@@ -14989,7 +15026,7 @@ window.FAMILY_DATA_DEFAULT = {
         "peder-madsen-langvad"
       ],
       "branch": "mf",
-      "summary": "Generation 8 på morfar Alfreds sida! Hustru till Peder Madsen i Langvad, Tømmerby sogn (belagd i FT 1787 och FT 1801) och mor till Mads Pedersen Langvad/Frandsen (döpt 13 juni 1791). Hennes syster Maren Madsdatter i Tømmerby stod fadder vid dopet 1791 — vilket löser gåtan varför sonen Mads 1801 bodde hos Maren som 'Konens brodersøn'!",
+      "summary": "Generation 8 på morfar Alfreds sida! Hustru till Peder Madsen i Langvad, Tømmerby sogn (belagd i FT 1787 och FT 1801) och mor till bl.a. Mads (döpt 26 juli 1778), Malene (9 juni 1786) och vår ana Mads Pedersen Langvad/Frandsen (döpt 13 juni 1791). Makens syster Maren Madsdatter i Langvad/Tømmerby stod fadder 1778 och 1791 och tog hand om sonen Mads 1801 som 'Konens brodersøn'.",
       "notes": "Verifierad i Tømmerby og Lild Sogne Enesteministerialbog (1728–1810), opslag 115/322 (dop 13 jun 1791) och opslag 110/322 (dottern Malene 9 jun 1786).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810, opslag 115/322 (dop 13 jun 1791, bild 91413850)",
@@ -15469,19 +15506,31 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
+      "fatherId": "anders-eriksson-venoxa",
       "motherId": null,
       "spouses": [
         "anders-henricsson-venoxa"
       ],
       "branch": "mm",
-      "summary": "Generation 10 på mormor Eiras sida — född 21 augusti 1706 under stora nordiska kriget! Vigdes annandag pingst 18 maj 1730 i Hitis som 'Pigan Lisa Andersdotter från Lammala' med Anders Henricsson på Vänoxa, och fick sonen Henrich Andersson 2 mars 1732 (i både vigseln 1730 och dopet 1732 skrivs hon Andersdotter, medan hon i sonens senare husförhörslängd 1761–1778 står som 'Modr Lisa Ericsdr, f. 21/8 1706' — möjligtvis dotter till Anders Ersson på Vänoxa, döpt aug 1706).",
-      "notes": "Direkt verifierad i Hitis Rippikirja 1761–1778 (JK721, Kuva 186, Vänoxa Mellangård). Hennes make hette Anders (utifrån sonens patronymikon Andersson).",
+      "summary": "Generation 10 på mormor Eiras sida — född 21 augusti och döpt 26 augusti 1706 (13:e söndagen efter trefaldighet) i Vänoxa, Hitis, som dotter till Anders Eriksson ('Wänöö Anders Erssons Barn Lisa')! Att fadern hette Anders Eriksson förklarar exakt varför prästen senare växlade mellan patronymikonen 'Lisa Andersdotter' (vid vigseln 18 maj 1730 med Anders Henricsson på Vänoxa) och 'Lisa Ericsdotter' (i Hitis husförhörslängd 1761–1778).",
+      "notes": "Originaldopnotis återfunnen i Hitis Syntyneet 1698–1787 (JK723, Kuva 135, Dn. XIII post Trinit. = 26 aug 1706, 5 dagar efter 21/8 1706): 'Wänöö Anders Erssons Barn Lisa'. Kontroll mot Kimito/Västanfjärd Syntyneet 1706 (JK609 Kuva 13) visar att ingen Lisa föddes där i augusti 1706.",
       "sources": [
         "SSHY: Hitis Rippikirja 1761–1778 (JK721), Kuva 186 (Vänoxa Mellangård: Modr Lisa Ericsdr f. 21/8 1706)",
-        "SSHY: Hitis Vihityt 18 maj 1730 (JK723, Kuva 122) & Syntyneet 2 mar 1732 (Kuva 148)"
+        "SSHY: Hitis Vihityt 18 maj 1730 (JK723, Kuva 122) & Syntyneet 2 mar 1732 (Kuva 148)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 135 (Dn. XIII post Trinit. [26 aug] 1706: Wänöö Anders Erssons Barn Lisa)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "26 augusti 1706",
+          "year": 1706,
+          "type": "Födelse",
+          "title": "Döpt i Vänoxa, Hitis (född 21 aug 1706)",
+          "placeId": "hitis",
+          "place": "Vänoxa, Hitis",
+          "description": "Dn: XIII post Trinit. 1706 (26 augusti): 'Wänöö Anders Erssons Barn Lisa. Testes: Matz Matsson & Hust. Ingeborg.'",
+          "artifactId": "art-fi-hitis-1706-lisa-venoxa-dop"
+        }
+      ]
     },
     {
       "id": "matts-larsson-hitis",
@@ -19273,6 +19322,278 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-dk-dronn-1735-johanne-dop"
         }
       ]
+    },
+    {
+      "id": "mads-lauridsen-langvad",
+      "name": "Mads Lauridsen (Langvad, Tømmerby · belagd 1739–1749)",
+      "shortName": "Mads Lauridsen",
+      "initials": "ML",
+      "gender": "M",
+      "birthYear": 1710,
+      "birthDate": "ca 1705–1718",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Langvad, Tømmerby sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maren-jensdatter-langvad"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bonde i byn Langvad, Tømmerby sogn i Vester Han herred, gift med Maren Jensdatter. I Tømmerby kyrkbok 1739–1749 döper paret bl.a. barnen Anne (11 jan 1739), vår ana Peder Madsen (25 sept 1740), Maren (1745) och Anne Catrine (17 aug 1749).",
+      "notes": "Belagd i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117): opslag 64 (11 jan 1739 Anne), opslag 65 (25 sept 1740 Peder) och opslag 74 (17 aug 1749 Anne Catrine).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 64 (11 jan 1739: dottern Anne), opslag 65 (25 sept 1740: sonen Peder) & opslag 74 (17 aug 1749: dottern Anne Catrine)"
+      ],
+      "events": [
+        {
+          "date": "25 september 1740",
+          "year": 1740,
+          "type": "Familj",
+          "title": "Sonen Peder döps i Tømmerby kirke",
+          "placeId": "lild",
+          "place": "Langvad, Tømmerby sogn",
+          "description": "Mads Lauridsen och hustrun Maren Jensdatter i Langvad döper sonen Peder 25 sept 1740.",
+          "artifactId": "art-dk-tommerby-1740-peder-madsen-dop"
+        }
+      ]
+    },
+    {
+      "id": "maren-jensdatter-langvad",
+      "name": "Maren Jensdatter (Langvad, Tømmerby · belagd 1739–1749)",
+      "shortName": "Maren Jensdatter",
+      "initials": "MJ",
+      "gender": "F",
+      "birthYear": 1712,
+      "birthDate": "ca 1705–1720",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Langvad, Tømmerby sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "mads-lauridsen-langvad"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Mads Lauridsen i byn Langvad, Tømmerby sogn, och mor till bl.a. Anne (1739), vår ana Peder Madsen (döpt 25 sept 1740), Maren (1745) och Anne Catrine (1749).",
+      "notes": "Belagd i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117), opslag 64, 65 och 74.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 64, 65 & 74 (1739–1749)"
+      ],
+      "events": [
+        {
+          "date": "25 september 1740",
+          "year": 1740,
+          "type": "Familj",
+          "title": "Sonen Peder döps i Tømmerby kirke",
+          "placeId": "lild",
+          "place": "Langvad, Tømmerby sogn",
+          "description": "Mads Lauridsen och Maren Jensdatter i Langvad döper sonen Peder 25 sept 1740.",
+          "artifactId": "art-dk-tommerby-1740-peder-madsen-dop"
+        }
+      ]
+    },
+    {
+      "id": "jens-christensen-kierup",
+      "name": "Jens Christensen (Kierup Bye, Tømmerby · belagd 1748–1781)",
+      "shortName": "Jens Christensen (Kierup)",
+      "initials": "JC",
+      "gender": "M",
+      "birthYear": 1720,
+      "birthDate": "ca 1715–1725",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kierup Bye, Tømmerby sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maren-madsdatter-kierup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bonde i Kierup Bye, Tømmerby sogn, gift med Maren Madsdatter och far till Karen Jensdatter (döpt 18 augusti 1748 i Kierup). När dottern 1781 fick kunglig dispens för att gifta sig med sin kusin Mads Nielsen i Kierup undertecknade Jens Christensen själv trolovningen som förste forlover!",
+      "notes": "Belagd i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117): opslag 73 (18 aug 1748, dottern Karens dop) och opslag 36 (25 maj / 21 okt 1781, egenhändig underskrift som forlover).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 73 (18 aug 1748: Jens Christensen og h. Maren Madsd: i Kierup — Karen)",
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 36 (25 maj 1781: forlover för dottern Karen Jensdatter)"
+      ],
+      "events": [
+        {
+          "date": "18 augusti 1748",
+          "year": 1748,
+          "type": "Familj",
+          "title": "Dottern Karen döps i Kierup Bye",
+          "placeId": "lild",
+          "place": "Kierup Bye, Tømmerby sogn",
+          "description": "Jens Christensen och hustrun Maren Madsdatter i Kierup döper dottern Karen 18 aug 1748.",
+          "artifactId": "art-dk-tommerby-1748-karen-jensd-dop"
+        },
+        {
+          "date": "25 maj 1781",
+          "year": 1781,
+          "type": "Familj",
+          "title": "Undertecknar som forlover vid dotterns kungliga dispensvigsel",
+          "placeId": "lild",
+          "place": "Tømmerby kirke",
+          "description": "Står som förste forlover när dottern Karen Jensdatter trolovas med kusinen Mads Nielsen.",
+          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
+        }
+      ]
+    },
+    {
+      "id": "maren-madsdatter-kierup",
+      "name": "Maren Madsdatter (Kierup Bye, Tømmerby · belagd 1748)",
+      "shortName": "Maren Madsdatter (Kierup)",
+      "initials": "MM",
+      "gender": "F",
+      "birthYear": 1722,
+      "birthDate": "ca 1715–1728",
+      "birthPlace": "Vester Han herred, Thisted amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kierup Bye, Tømmerby sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-christensen-kierup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Jens Christensen i Kierup Bye, Tømmerby sogn, och mor till Karen Jensdatter (döpt 18 augusti 1748 i Tømmerby).",
+      "notes": "Belagd i Tømmerby Enesteministerialbog 1728–1810 (bsid=166117), opslag 73 (18 aug 1748: 'Jens Christensen og h. Maren Madsd: i Kierup — Karen').",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Tømmerby–Lild Enesteministerialbog 1728–1810 (bsid=166117), opslag 73 (18 aug 1748)"
+      ],
+      "events": [
+        {
+          "date": "18 augusti 1748",
+          "year": 1748,
+          "type": "Familj",
+          "title": "Dottern Karen döps i Kierup Bye",
+          "placeId": "lild",
+          "place": "Kierup Bye, Tømmerby sogn",
+          "description": "Noterad som hustru till Jens Christensen i Kierup vid dottern Karens dop 18 aug 1748.",
+          "artifactId": "art-dk-tommerby-1748-karen-jensd-dop"
+        }
+      ]
+    },
+    {
+      "id": "eric-ericsson-galtarby",
+      "name": "Eric Ericsson (Galtarby Nästgård, Västanfjärd · 1688–1764)",
+      "shortName": "Eric Ericsson",
+      "initials": "EE",
+      "gender": "M",
+      "birthYear": 1688,
+      "birthDate": "24 februari 1688",
+      "birthPlace": "Galtarby / Västanfjärd, Kimitoön, Finland",
+      "deathYear": 1764,
+      "deathDate": "1 januari 1764",
+      "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kirstin-henriksdotter-galtarby"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida! Bonde på Galtarby Nästgård i Västanfjärd under Stora ofreden och frihetstiden — född 24 februari 1688 och död på nyårsdagen 1 januari 1764 (75 år gammal)! Gift med Kirstin Henriksdotter (1690–1757) och far till bl.a. vår ana Anders Ericsson (f. 1 jan 1713), Kirstin (1720), Henrik (1724) och Pehr (1727).",
+      "notes": "Belagd i tre raka husförhörslängder för Galtarby Nästgård: RK 1736–1749 (Kuva 5: B. Eric Ersson 1688), RK 1755–1761 (Kuva 39) och RK 1758–1764 (Kuva 106, s. 73: Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764).",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård: B. Eric Ersson 1688 & H:u Kirstin Henricsdr)",
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 & Kuva 106 (s. 73: Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764)"
+      ],
+      "events": [
+        {
+          "date": "24 februari 1688",
+          "year": 1688,
+          "type": "Födelse",
+          "title": "Född 1688 (Galtarby / Västanfjärd)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Exakt födelsedatum 24/2 1688 angivet i Västanfjärds husförhörslängd 1758–1764 (s. 73).",
+          "artifactId": "art-fi-vastanfjard-1758-galtarby-nastgard"
+        },
+        {
+          "date": "1 januari 1764",
+          "year": 1764,
+          "type": "Död",
+          "title": "Avlider på nyårsdagen på Galtarby Nästgård (75 år)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Noterad i Västanfjärd RK 1758–1764 (Kuva 106, s. 73) som 'Fad. Eric Ericsson — Obiit 1/1 1764'.",
+          "artifactId": "art-fi-vastanfjard-1758-galtarby-nastgard"
+        }
+      ]
+    },
+    {
+      "id": "kirstin-henriksdotter-galtarby",
+      "name": "Kirstin Henriksdotter (Galtarby Nästgård, Västanfjärd · 1690–1757)",
+      "shortName": "Kirstin Henriksdotter",
+      "initials": "KH",
+      "gender": "F",
+      "birthYear": 1690,
+      "birthDate": "1690",
+      "birthPlace": "Kimitoön / Västanfjärd, Finland",
+      "deathYear": 1757,
+      "deathDate": "1757",
+      "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eric-ericsson-galtarby"
+      ],
+      "branch": "mm",
+      "summary": "Generation 10 på mormor Eiras sida! Bondhustru till Eric Ericsson på Galtarby Nästgård i Västanfjärd, född 1690 och död 1757 (67 år). Mor till bl.a. vår ana Anders Ericsson (f. 1 jan 1713) på Galtarby Nästgård.",
+      "notes": "Belagd i Västanfjärd RK 1736–1749 (JK631, Kuva 5: 'H:u Kirstin Henricsdr' hos B. Eric Ersson) och i RK 1755–1761 (Kuva 39, s. 72: födelseår 1690, 'Obiit 1757').",
+      "sources": [
+        "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård: H:u Kirstin Henricsdr)",
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 (s. 72, Galtarby Nästgård: f. 1690, Obiit 1757)"
+      ],
+      "events": [
+        {
+          "date": "1757",
+          "year": 1757,
+          "type": "Död",
+          "title": "Avlider på Galtarby Nästgård (ca 67 år)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Noterad med 'Obiit 1757' i Västanfjärd RK 1755–1761 (Kuva 39)."
+        }
+      ]
+    },
+    {
+      "id": "anders-eriksson-venoxa",
+      "name": "Anders Eriksson (Vänoxa, Hitis · belagd 1706)",
+      "shortName": "Anders Eriksson (Vänoxa)",
+      "initials": "AE",
+      "gender": "M",
+      "birthYear": 1675,
+      "birthDate": "ca 1665–1685",
+      "birthPlace": "Vänoxa / Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Vänoxa, Hitis, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mm",
+      "summary": "Generation 11 på mormor Eiras sida! Skärgårdsbo i Vänoxa (Wänöö) i Hitis under stora nordiska kriget, far till Lisa Andersdotter (född 21 aug, döpt 26 aug 1706 i Hitis). Att han hette Anders Eriksson förklarar varför dottern senare skrevs omväxlande Andersdotter och Ericsdotter i Hitis kyrkböcker.",
+      "notes": "Belagd i Hitis Syntyneet 1698–1787 (JK723, Kuva 135, Dn. XIII post Trinit. = 26 aug 1706): 'Wänöö Anders Erssons Barn Lisa'.",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 135 (26 aug 1706: Wänöö Anders Erssons Barn Lisa)"
+      ],
+      "events": [
+        {
+          "date": "26 augusti 1706",
+          "year": 1706,
+          "type": "Familj",
+          "title": "Dottern Lisa döps i Vänoxa, Hitis",
+          "placeId": "hitis",
+          "place": "Vänoxa, Hitis",
+          "description": "Hitis dopbok 1706: 'Dn: XIII post Trinit. Wänöö Anders Erssons Barn Lisa.'",
+          "artifactId": "art-fi-hitis-1706-lisa-venoxa-dop"
+        }
+      ]
     }
   ],
   "places": [
@@ -19732,7 +20053,7 @@ window.FAMILY_DATA_DEFAULT = {
         "lisa-johansdotter-bjorkboda",
         "elisabet-hansdotter-bolax",
         "anders-ersson-galtarby",
-        "brita-andersdotter-galtarby",
+        "margareta-andersdotter-galtarby",
         "hans-mattsson-magsholm",
         "maria-eriksdotter-magsholm",
         "matts-andersson-illo",
@@ -26261,6 +26582,234 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "HILLERSLEV SOGN COPULEREDE 1814 (fol. 130, nr 2)\n\nBrudgum: Tjenestekarl Søren Christian Jensen Søe i Kjelstrup, 28 Aar gl.\nBrud: Tjenestepige Kirsten Marie Larsdatter i Kjelstrup, 21 Aar gl.\nForlovere: Gaardmand Jeppe Jensen i Kjelstrup, Huusmand Christen Nielsen ibid.\nVigsel: 5 juni 1814 i Hillerslev kirke.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 75975305)."
       }
+    },
+    {
+      "id": "art-dk-tommerby-1740-peder-madsen-dop",
+      "title": "Originalscan · Tømmerby Fødte 1740: Peder Madsen i Langvad (Mads Lauridsen & Maren Jensdatter)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "25 september 1740",
+      "year": 1740,
+      "imageUrl": "assets/images/dk_tommerby_1740_peder_madsen_dop.jpg",
+      "archiveRef": "Tømmerby–Lild Sogn Enesteministerialbog 1728–1810 (bsid=166117), opslag 65 · 25 sept 1740 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=166117",
+      "summary": "Originaldopnotis 25 september 1740 i Tømmerby kirke: 'Mads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder' — bekräftad genom systrarna Maren & Anne som faddrar 1778/1791 och 'Konens brodersøn' i FT 1801.",
+      "peopleIds": [
+        "peder-madsen-langvad",
+        "mads-lauridsen-langvad",
+        "maren-jensdatter-langvad"
+      ],
+      "placeId": "lild",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 25 Sept. 1740: Mads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder",
+          "x": 0.48,
+          "y": 0.35,
+          "zoom": 2.0,
+          "note": "'d. 25 Sept. Mads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY SOGN FØDTE 1740 (bsid=166117, opslag 65)\n\nd. 25 Sept. [1740]\nMads Lauridsen og Maren Jensd: i Langvad 1 Søn: Peder\nFaddere: Laurids Madsen i Tousil, Niels Grau i Tømmerby, Rasmus Møller i Frøstrup, Maren Christensd: ...",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=166117, opslag 65)."
+      }
+    },
+    {
+      "id": "art-dk-tommerby-1748-karen-jensd-dop",
+      "title": "Originalscan · Tømmerby Fødte 1748: Karen Jensdatter i Kierup (Jens Christensen & Maren Madsdatter)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "18 augusti 1748",
+      "year": 1748,
+      "imageUrl": "assets/images/dk_tommerby_1748_karen_jensd_dop.jpg",
+      "archiveRef": "Tømmerby–Lild Sogn Enesteministerialbog 1728–1810 (bsid=166117), opslag 73, fol. 67 · 18 aug 1748 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=166117",
+      "summary": "Originaldopnotis 18 augusti 1748 i Tømmerby: 'Jens Christensen og h. Maren Madsd: i Kierup — Karen' — styrkt av att fadern Jens Christensen själv undertecknar som forlover vid Karens vigsel med kunglig dispens 1781!",
+      "peopleIds": [
+        "karen-jensdatter-kierup",
+        "jens-christensen-kierup",
+        "maren-madsdatter-kierup"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1781-kunglig-dispens"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 18 Aug. 1748: Jens Christensen og h. Maren Madsd: i Kierup — Karen",
+          "x": 0.45,
+          "y": 0.52,
+          "zoom": 2.0,
+          "note": "'dito [18 Aug 1748]: Jens Christensen og h. Maren Madsd: i Kierup — Karen.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY SOGN FØDTE 1748 (bsid=166117, opslag 73, fol. 67)\n\nd. 18 Aug. / dito [1748]\nJens Christensen og h. Maren Madsd: i Kierup — Karen\nFaddere: Søren Jensen i Græsbøl, Anders Christensen i Lund, Niels Mads: i Torbøl, Cidsel Hansd. Lindenfeld i Kierup (bar Barnet), Anne Madsd: i Torbøl.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=166117, opslag 73)."
+      }
+    },
+    {
+      "id": "art-dk-tommerby-1781-kunglig-dispens",
+      "title": "Originalscan · Tømmerby Trolovede 1781: Kunglig dispens för kusinerna Mads Nielsen & Karen Jensdatter",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "25 maj / 21 oktober 1781",
+      "year": 1781,
+      "imageUrl": "assets/images/dk_tommerby_1781_kunglig_dispens.jpg",
+      "archiveRef": "Tømmerby–Lild Sogn Enesteministerialbog 1728–1810 (bsid=166117), opslag 36 · 1781 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=166117",
+      "summary": "Unik trolovnings- och vigselnotis i Tømmerby 1781: Mads Nielsen och Karen Jensdatter i Kierup fick kunglig dispens ('kongl. allernaadigst Bevilling') för att gifta sig trots att de var kusiner ('Sødskende Børn') — med fadern Jens Christensen som forlover!",
+      "peopleIds": [
+        "mads-nielsen-kierup",
+        "karen-jensdatter-kierup",
+        "jens-christensen-kierup"
+      ],
+      "placeId": "lild",
+      "compareWith": [
+        "art-dk-tommerby-1748-karen-jensd-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Mads Nielsen og Karen Jensdatter, begge af Kierup, Sødskende Børn (kunglig dispens)",
+          "x": 0.45,
+          "y": 0.35,
+          "zoom": 2.0,
+          "note": "'som ere Sødskende Børn, have erholdt kongl. allernaadigst Bevilling'."
+        },
+        {
+          "id": "h2",
+          "label": "Forlover Jens Christensen & Brudevielsen den 21 Octbr 1781",
+          "x": 0.55,
+          "y": 0.65,
+          "zoom": 2.0,
+          "note": "Trolovelsen den 25 Maji, Brudevielsen den 21 Octbr 1781; undertecknat av Jens Christensen."
+        }
+      ],
+      "parsedText": {
+        "sv": "TØMMERBY SOGN TROLOVEDE & VIEDE 1781 (bsid=166117, opslag 36)\n\nAt Mads Nielsen og Karen Jensdatter, begge af Kierup, som ere Sødskende Børn [kusiner], have erholdt kongl. allernaadigst Bevilling, at indtræde sammen i Ægteskab, saa intet videre i deres forehavende Ægteskab er hinderligt, derfor love vi underskrevne.\nTrolovelsen den 25 Maji · Brudevielsen den 21 Octbr [1781]\nForlovere: Jens Christensen, Christen ...",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=166117, opslag 36)."
+      }
+    },
+    {
+      "id": "art-dk-oster-bronderslev-1811-jens-vigsel",
+      "title": "Färgscan · Øster Brønderslev Viede 1811: Jens Jacobsen & Zidsel Mariane Hansdatter af Hvilshøj",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "24 mars 1811",
+      "year": 1811,
+      "imageUrl": "assets/images/dk_oster_bronderslev_1811_jens_vigsel.jpg",
+      "archiveRef": "Øster Brønderslev–Hallund FKVD 1778–1824, opslag 200/301, fol. 268 (bild 99990211) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/99990211",
+      "summary": "Högupplöst färgscan av vigseln 24 mars 1811 i Øster Brønderslev kirke: 'Den 24de Martii copulerede: Ungkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy.'",
+      "peopleIds": [
+        "jens-jacobsen-bronderslev",
+        "zidsel-marianne-hansdatter"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Den 24de Martii 1811: Ungkarl Jens Jacobsen & Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy",
+          "x": 0.35,
+          "y": 0.47,
+          "zoom": 2.0,
+          "note": "Fjärde posten under 1811 i Øster Brønderslev sogn."
+        }
+      ],
+      "parsedText": {
+        "sv": "ØSTER BRØNDERSLEV SOGN COPULEREDE 1811 (fol. 268)\n\nDen 24de Martii [1811] copulerede:\nUngkarl Jens Jacobsen og Pigen Zidsel Mariane Hansdatter, begge af Hvilshøy.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 99990211)."
+      }
+    },
+    {
+      "id": "art-fi-vastanfjard-1758-galtarby-nastgard",
+      "title": "Originalscan · Västanfjärd husförhörslängd 1758–1764: Galtarby Nästgård (Eric Ericsson f. 1688 & Anders Ericsson f. 1713)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1758–1764",
+      "year": 1758,
+      "imageUrl": "assets/images/fi_vastanfjard_1758_galtarby_nastgard.jpg",
+      "archiveRef": "Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 106, s. 73 · Galtarby Nästgård · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vastanfjard/rippikirja_1755-1764_jk631/106.htm",
+      "summary": "Knivskarpt originaluppslag för Galtarby Nästgård 1758–1764 som belägger B. Anders Ericsson (1/1 1713), hustrun Margareta (15/12 1711 — rättar tidigare 'Brita') samt fadern 'Fad. Eric Ericsson', född 24/2 1688 och död 1/1 1764!",
+      "peopleIds": [
+        "anders-ersson-galtarby",
+        "margareta-andersdotter-galtarby",
+        "eric-ericsson-galtarby"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "B. Anders Ericsson 1/1 1713 & Hustru Marg. Ericsdr 15/12 1711",
+          "x": 0.14,
+          "y": 0.3,
+          "zoom": 2.0,
+          "note": "Rad 1–2 på Galtarby Nästgård: Anders Ericsson (1/1 1713) & hustrun Margareta (15/12 1711)."
+        },
+        {
+          "id": "h2",
+          "label": "Fad. Eric Ericsson — Natus 24/2 1688, Obiit 1/1 1764",
+          "x": 0.14,
+          "y": 0.72,
+          "zoom": 2.2,
+          "note": "Rad 8: 'Fad. Eric Ericsson', född 24 februari 1688 och död 1 januari 1764."
+        }
+      ],
+      "parsedText": {
+        "sv": "VÄSTANFJÄRD HUSFÖRHÖRSLÄNGD 1758–1764 (JK631, Kuva 106, s. 73) — GALTARBY NÄSTGÅRD\n\nB. Anders Ericsson — Natus 1/1 1713\nHustru Marg. Ericsdr [i RK 1736–49: Margeta Andersdr] — Natus 15/12 1711\nDotter Carin Andersdr — 31/3 1735\nSon Eric Andersson — 4/5 1738\nSon Anders Andersson — 28/10 1740\nSon Isac Andersson — 2/1 1743\nDotter Christ. Andersdr — 20/7 1752\nFad. Eric Ericsson — Natus 24/2 1688 · Obiit 1/1 1764",
+        "notes": "Originalscan från SSHY (Västanfjärd RK 1755–1764, JK631 Kuva 106)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1706-lisa-venoxa-dop",
+      "title": "Originalscan · Hitis dopbok 1706: Lisa Andersdotter i Vänoxa (Wänöö Anders Erssons Barn Lisa)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "26 augusti 1706",
+      "year": 1706,
+      "imageUrl": "assets/images/fi_hitis_1706_lisa_venoxa_dop.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 135 · Dn. XIII p. Trinit. 1706 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/135.htm",
+      "summary": "Över 320 år gammal originaldopnotis 26 augusti 1706 i Hitis: 'Dn: XIII post Trinit. Wänöö Anders Erssons Barn Lisa' — fem dagar efter hennes i husförhörslängden uppgivna födelsedatum 21/8 1706.",
+      "peopleIds": [
+        "lisa-ericsdotter-venoxa",
+        "anders-eriksson-venoxa"
+      ],
+      "placeId": "hitis",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Dn: XIII post Trinit. [26 aug 1706]: Wänöö Anders Erssons Barn Lisa",
+          "x": 0.45,
+          "y": 0.55,
+          "zoom": 2.0,
+          "note": "'Dn: XIII post Trinit. Wänöö Anders Erssons Barn Lisa. Testes: Matz Matsson & Hust. Ingeborg.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS DOPBOK 1706 (JK723, Kuva 135)\n\nDn: XIII post Trinit. [26 augusti 1706]\nWänöö Anders Erssons Barn Lisa.\nTestes: Matz Matsson & Hust. Ingeborg.",
+        "notes": "Originalscan från SSHY (JK723, Kuva 135)."
+      }
     }
   ],
   "stories": [
@@ -27107,7 +27656,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[brita-andersdotter-galtarby|Brita Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719). Under stora ofreden (1719) spåras grenen ännu längre tillbaka till [[anders-andersson-biskopso|Anders Andersson]] & [[lisa-joransdotter-biskopso|Lisa Jöransdotter]] på Biskopsö och [[lars-andersson-kaasnas|Lars Andersson]] & [[anna-isacsdotter-kaasnas|Anna Isacsdotter]] i Kaasnäs — medan Västanfjärds Mågsholm-linje når [[eric-hindersson-magsholm|Eric Hindersson]] (f. 1705) och [[maria-eriksdotter-magsholm-mor|Maria Eriksdotter]] (f. 1702)!"
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[margareta-andersdotter-galtarby|Margareta Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719). Under stora ofreden (1719) spåras grenen ännu längre tillbaka till [[anders-andersson-biskopso|Anders Andersson]] & [[lisa-joransdotter-biskopso|Lisa Jöransdotter]] på Biskopsö och [[lars-andersson-kaasnas|Lars Andersson]] & [[anna-isacsdotter-kaasnas|Anna Isacsdotter]] i Kaasnäs — medan Västanfjärds Mågsholm-linje når [[eric-hindersson-magsholm|Eric Hindersson]] (f. 1705) och [[maria-eriksdotter-magsholm-mor|Maria Eriksdotter]] (f. 1702)!"
         },
         {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
