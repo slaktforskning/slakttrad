@@ -15593,7 +15593,7 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/fi-brygge-1746-hfl.jpg",
       "photoFit": "cover",
       "summary": "Generation 10 på mormor Eiras sida — stammoder till smedssläkten Brygge vid Björkboda järnbruk! I Dragsfjärds husförhörslängd 1746–1768 för 'Biörckboda Hammar' står hon inskriven som 'Mod: Carin Larsdr, f. 1700' tillsammans med sina söner hammarsmedsmästare Swen Petter Johansson Brygge (f. ca 1711–1715) och Johan Brygge (f. 1718). Hon avled som änka på Björkboda Bruk den 29 november 1771, 71 år gammal ('af ålderdom').",
-      "notes": "Hennes makes förnamn var Johan (utifrån sönernas patronymikon Johansson), men han har ännu inte hittats i Dragsfjärds böcker före 1741. Verifierad i Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 166) & Kuolleet 1771 (JK626, Kuva 158). Källkritisk not: Ålderskonflikt mellan Carins uppgivna födelseår (1700 / 71 år vid döden 1771) och sonen Swen Petters födelseår (ca 1711–1715) — sannolikt avrundad/underskattad ålder på Carin (född ~1690–1695) eller möjligen styvmor.",
+      "notes": "Hennes makes förnamn var Johan (utifrån sönernas patronymikon Johansson), men han har ännu inte hittats i Dragsfjärds böcker före 1741. Verifierad i Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 166) & Kuolleet 1771 (JK626, Kuva 158). Källkritisk not: Ålderskonflikt mellan Carins uppgivna födelseår (1700 / 71 år vid döden 1771) och sonen Swen Petters födelseår (ca 1711–1715) — sannolikt avrundad/underskattad ålder på Carin (född ~1690–1695) eller möjligen styvmor. Märkt som trolig på grund av ålderskonflikten (ev. underskattad ålder eller styvmor till Swen Petter Brygge).",
       "sources": [
         "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 166 (Biörckboda Hammar: Mod: Carin Larsdr 1700, d. 29/11 1771)",
         "SSHY: Dragsfjärd Kuolleet 1730–1782 (JK626), Kuva 158 (1 dec 1771: Biörkboda Enkan Carin Larsdr 71 åhr, död d 29 Nov)"
@@ -15609,7 +15609,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "'Dec: 1. Biörkboda Enkan Carin Larsdr 71 åhr, död d 29 Nov: af ålderd.' (matchar exakt födelseåret 1700 i husförhörslängden).",
           "artifactId": "art-fi-brygge-1746-hfl"
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "anders-hindsson-venoxa",
@@ -23188,11 +23190,13 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "ff",
       "summary": "Ogift dräng vid Skjäter i Högsäters socken i Dalsland — uttryckligen uppgiven som barnafader i Sanne födelsebok när ogifta pigan Anna Lisa Andreasdotter födde dottern Anna Maja (Anna Maria Johansdotter) den 4 mars 1825 på Åsane under Bergeröd i Sanne.",
-      "notes": "Originalbelagd i Sanne kyrkoarkiv C/4 (1823–1856) s. 185 (bild C0042088_00100): 'Åsane under Bergeröd, född 4 Mars, döpt 6 Mars 1825: Anna Maja (oäkta); uppgiven far ogifte drängen Eric Algrén vid Skjäter i Högsäters socken'.",
+      "notes": "Originalbelagd i Sanne kyrkoarkiv C/4 (1823–1856) s. 185 (bild C0042088_00100): 'Åsane under Bergeröd, född 4 Mars, döpt 6 Mars 1825: Anna Maja (oäkta); uppgiven far ogifte drängen Eric Algrén vid Skjäter i Högsäters socken'. Märkt som trolig: han står enbart som uppgiven barnafader vid en utomäktenskaplig födelse utan dokumenterat faderskapserkännande eller träff i Högsäters husförhörslängder 1821–1830.",
       "sources": [
         "Riksarkivet: Sanne kyrkoarkiv C/4 (1823–1856), s. 185 (bild C0042088_00100)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "andreas-persson-allmuntorp",
