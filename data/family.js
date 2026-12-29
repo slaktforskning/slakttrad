@@ -564,8 +564,8 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "anna-maria-johansdotter-aserod",
-      "name": "Anna Maria Johansdotter (Åseröd, Krokstad · f. ca 1825)",
-      "shortName": "Anna Maria (ca 1825)",
+      "name": "Anna Maria Johansdotter (Åseröd, Krokstad · 1825–1894)",
+      "shortName": "Anna Maria Johansdotter",
       "initials": "AM",
       "gender": "F",
       "birthYear": 1825,
@@ -943,7 +943,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/sanne-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true
     },
     {
       "id": "catharina-andersdotter-krokstad",
@@ -968,7 +969,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Släktdata: Krokstad (O)-V2 (1817-11-23, SLD-id: 143008_V2_2110) & F2 (SLD-id: 143008_F2_9810, 143008_F2_16570)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true
     },
     {
       "id": "per-hansson-ulkerod",
@@ -2344,7 +2346,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "9 jan 1860",
+          "date": "6 jan 1860",
           "year": 1860,
           "type": "Födelse",
           "title": "Född på Tjörn",
@@ -2900,7 +2902,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "spouses": [],
       "branch": "fm",
-      "summary": "Länsman i Viken på Tjörn under 1600-talet — ett av lokalsamhällets viktigaste förtroende- och kronoämbeten. Far till Mätta Rasmusdotter (gift med kaptenen Knut Pedersson Månesköld på Olsnäs) samt till länsmannen Jakob Rasmusson.",
+      "summary": "Länsman i Viken på Tjörn under 1600-talet — ett av lokalsamhällets viktigaste förtroende- och kronoämbeten. Far till Mätta Rasmusdotter (gift med Knut Jörgensson Månesköld (1662–1721) på Olsnäs) samt till länsmannen Jakob Rasmusson.",
       "notes": "",
       "sources": [
         "Niklas Albin Johanssons släktpärm"
@@ -3017,8 +3019,8 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "olov-hermansson-green",
-      "name": "Olov Reersson / Hermansson Green",
-      "shortName": "Olov Green",
+      "name": "Olov Reersson Green",
+      "shortName": "Olov Reersson Green",
       "initials": "OG",
       "gender": "M",
       "birthYear": null,
@@ -3143,7 +3145,7 @@ window.FAMILY_DATA_DEFAULT = {
         "knut-pedersson-maneskold"
       ],
       "branch": "fm",
-      "summary": "Länge en släktforskningsgåta — i den gamla pärmen felaktigt kallad \"Kjerstin Jörgensdotter Due\". År 2003 gjorde Sture Svengren det mycket troligt via referat av Faurås härads dombok (19 juni 1647) att hon var Kerstin Larsdotter Dufva, vilket öppnade hela den danska högadelslinjen (Daa, Grubbe, Beck, Ravensberg) ner till 1388.",
+      "summary": "Länge en släktforskningsgåta — i den gamla pärmen felaktigt kallad \"Kjerstin Jörgensdotter Due\". År 2003 gjorde Sture Svengren det mycket troligt via referat av Faurås härads dombok (19 juni 1647) att hon var Kerstin Larsdotter Dufva, vilket öppnade hela den danska högadelslinjen (Daa, Grubbe, Beck, Ravensberg) ner till 1400-talet.",
       "notes": "Efter Knut Pederssons död gifte hon om sig med Peder Krabbe, som misskötte förmynderskapet och fick sönerna Peder och Jörgen att fly till släktingar i Norge. Modersfrågan avgjord via Elgenstierna (Dufva i Västergötland nr 183, tab. 3): dottern Christina \"i Östnäs i Norge [?]\" förs till Lars Håkanssons första gifte med Else Daa; andra hustrun Ingeborg Store kan uteslutas då hennes förre man Erik Sting levde 1633 och hon var troligen barnlös (Sting nr 124, tab. 2). Ytterligare stöd: en stamtavla från 1740 anger \"Kirstin Due\" som dotter till Else Daa (dock med felskriven far Jörgen Due), och Kerstins son fick namnet Jörgen efter morfadern Jørgen Daa. Obs: Faurås dombok 1647 är läst i referat, ej original.",
       "sources": [
         "Sture Svengren (2003) via Faurås härads dombok 19 juni 1647",
@@ -3422,7 +3424,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Dansk högadelsdam som dömdes för \"lösaktighet\" (Danske Domme nr 810) och flydde till Sverige för att gifta sig med Lars Håkansson Dufva — undan sin bror Herluf Daa, som dock lyckades lägga beslag på hennes arvegods.",
-      "notes": "För in tre danska högadelsätter i släktträdet: Daa (till 1388), Grubbe (tidigt 1400-tal) och Beck / Ravensberg (1442).",
+      "notes": "För in tre danska högadelsätter i släktträdet: Daa (till Christiern Daa 1439), Grubbe (tidigt 1400-tal) och Beck / Ravensberg (1442).",
       "sources": [
         "Danske Domme nr 810",
         "Svenska adelns ättartavlor (2008)"
@@ -3622,11 +3624,11 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Kirsten Beck",
       "initials": "KB",
       "gender": "F",
-      "birthYear": 1532,
-      "birthDate": "1532",
+      "birthYear": 1537,
+      "birthDate": "ca 22 november 1537",
       "birthPlace": "Danmark",
       "deathYear": 1598,
-      "deathDate": "1598",
+      "deathDate": "30 november 1598 (alt. 1597)",
       "deathPlace": "Danmark",
       "fatherId": "joachim-beck",
       "motherId": "anne-ravensberg",
@@ -3635,7 +3637,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Dotter till den danske rentemestern Joachim Beck och Anne Ravensberg til Beldringe. Gift med amiralen Jørgen Eriksen Daa.",
-      "notes": "",
+      "notes": "Född omkring 22 november 1537 på Førslevgård (tidigare 1532 var en förväxling med maken Jørgen Daa). Avled på Snedinge 30 november 1598 (äldre lokalhistoriska källor anger fastan 1597) och gravsattes tillsammans med maken i Ørslev Kirke.",
       "sources": [
         "Danmarks Adels Aarbog"
       ],
@@ -3658,7 +3660,7 @@ window.FAMILY_DATA_DEFAULT = {
         "kristina-bjornsdotter-krumme"
       ],
       "branch": "fm",
-      "summary": "Väpnare under 1500-talet, gift med Kristina Björnsdotter av den halländsk-småländska frälsesläkten Krumme (dotter till häradshövdingen och Stockholmsfogden Björn Nilsson Krumme). Far till Anne Pedersdotter, som förde Krumme-arvet vidare in i släkten Green på Sundsby.",
+      "summary": "Väpnare under 1500-talet, gift med Kristina Björnsdotter av den halländsk-småländska frälsesläkten Krumme (dotter till häradshövdingen och Stockholmsfogden Björn Nilsson Krumme). Far till Anne Pedersdotter, som gifte sig med Knud Jensen \"Jude\" och förde Krumme-arvet vidare in i Månesköld-linjen i Halland.",
       "notes": "",
       "sources": [
         "Äldre svenska frälsesläkter"
@@ -3732,7 +3734,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Herre till Vollerup och den allra sista medlemmen av den medeltida danska adelsätten Present. Gift med Erik Sørensen Daa och mor till Jørgen Eriksen Daa. Hennes make, far och farfar är direkt belagda i en dansk dom från den 18 augusti 1537.",
-      "notes": "Nyckelperson i det medeltida danska nätverket: via hennes far Torben Nielsen Present går huvudvägen till Valdemar II Sejr (~97 %), och via modern Ellen Pallesdatter Ulfeldt fortsätter linjen till ätterna Ulfeldt, Godov, Basse och Grubbe.",
+      "notes": "Nyckelperson i det medeltida danska nätverket: via hennes far Torben Nielsen Present går huvudvägen till Valdemar II Sejr (vedertagen i adelsforskningen), och via modern Ellen Pallesdatter Ulfeldt fortsätter linjen till ätterna Ulfeldt, Godov, Basse och Grubbe.",
       "sources": [
         "Dansk dom 18 aug 1537",
         "Danmarks Adels Aarbog",
@@ -3957,7 +3959,9 @@ window.FAMILY_DATA_DEFAULT = {
       "deathDate": "före 1511",
       "fatherId": "claus-daa",
       "motherId": "dorte-herlufsdatter-snekken",
-      "spouses": [],
+      "spouses": [
+        "karen-nielsdatter-grubbe"
+      ],
       "branch": "fm",
       "summary": "Dansk adelsman av den sönderjyska uradelsätten Daa, son till riddaren och riksrådet Claus Daa till Ravnstrup. Far till Erik Sørensen Daa (gift med Inger Torbensdatter Present), vars son Jørgen Daa knyter den danska adelsgrenen till Dufva i Västergötland.",
       "notes": "Verifierad i Dansk Biografisk Leksikon (art. Niels Skave: nämner biskopens halvbröder Joachim, Oluf och Severin [Søren] Daa genom modern Dorte Herlufsdatter Snekken, d. 1492, gift 2:o med Claus Daa till Ravnstrup) samt Danmarks Adels Aarbog 1944 (II, s. 6 ff.).",
@@ -4010,7 +4014,7 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-grubbe"
       ],
       "branch": "fm",
-      "summary": "Dansk adelsdam av släkten Bosendal, belagd i danska medeltidskällor år 1448. Gift med Niels Grubbe och mor till medeltida själländska godsägare i ätten Grubbe på Snedinge och Gunderslevholm.",
+      "summary": "Dansk adelsdam av släkten Bosendal, belagd i danska medeltidskällor år 1448. Gift med Niels Grubbe och mor till medeltida själländska godsägare i ätten Grubbe på Snedinge.",
       "notes": "",
       "sources": [
         "Danmarks Adels Aarbog"
@@ -4578,7 +4582,7 @@ window.FAMILY_DATA_DEFAULT = {
         "oluf-pedersen-godov"
       ],
       "branch": "fm",
-      "summary": "Dansk adelsdam av den ursprungligen mecklenburgska uradelsätten Grubendal. Gift med Oluf Pedersen Godov och mor till Regitze Olufsdatter Godov i den danska högadelskedjan bakom ätterna Beck och Daa.",
+      "summary": "Dansk adelsdam av den ursprungligen mecklenburgska uradelsätten Grubendal. Gift med Oluf Pedersen Godov och mor till Regitze Olufsdatter Godov i den danska högadelskedjan bakom ätterna Ulfeldt, Present och Daa.",
       "notes": "",
       "sources": [
         "Danmarks Adels Aarbog"
@@ -4687,7 +4691,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Till Gunderslevholm på Själland. Gift 1:a med Henneke Grubendal och 2:a ca 1403 med riddaren Tyge Steensen Basse. Äldre litteratur (bl.a. Danmarks Adels Aarbog) har föreslagit att hennes mor var en dotter till Peder Ludvigsen von Eberstein, men den kopplingen saknar säkra primärbelägg och har därför avförts ur trädet.",
-      "notes": "Märkt som trolig (ca 60–75 %): Danmarks Adels Aarbog (1886 Basse & 1895 Grubbe) anger Cecilie Jensdatter Grubbe som gift 2:o med Tyge Steensen Basse och mor till bl.a. Sophie och Maren (som ärvde Gunderslevholm), men inget samtida medeltidsbrev kallar henne rakt ut för Sophies mor, och modern dansk adelskritik (Steen Thomsen) har ifrågasatt äktenskapet. Påverkar varken kungalinjen eller din huvudsakliga Grubbe-gren (via Karen Nielsdatter Grubbe). Avfört sidospår: äldre hypotes om N.N. Pedersdatter von Eberstein som hennes mor är helt borttagen ur trädet.",
+      "notes": "Märkt som trolig (osäker adelskoppling): Danmarks Adels Aarbog (1886 Basse & 1895 Grubbe) anger Cecilie Jensdatter Grubbe som gift 2:o med Tyge Steensen Basse och mor till bl.a. Sophie och Maren (som ärvde Gunderslevholm), men inget samtida medeltidsbrev kallar henne rakt ut för Sophies mor, och modern dansk adelskritik (Steen Thomsen) har ifrågasatt äktenskapet. Påverkar varken kungalinjen eller din huvudsakliga Grubbe-gren (via Karen Nielsdatter Grubbe). Avfört sidospår: äldre hypotes om N.N. Pedersdatter von Eberstein som hennes mor är helt borttagen ur trädet.",
       "sources": [
         "Danmarks Adels Aarbog 1895 (Grubbe)",
         "Danmarks Adels Aarbog 1892 (Eberstein)"
@@ -4815,8 +4819,8 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "spouses": [],
       "branch": "fm",
-      "summary": "Sveriges förste kristne kung (regerade ca 995–1022) och den som lät prägla Sveriges allra första mynt i Sigtuna med texten \"OLFA REX\". Son till Erik Segersäll och far till prinsessan Ingegerd Olofsdotter. Anfader (ca 90 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr → Valdemar I → Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise & Ingegerd Olofsdotter!",
-      "notes": "Anfader (ca 90 %, egen bedömning) via huvudvägen genom Valdemar II Sejr och Ingeborg av Kiev. Bygger i de medeltida leden på uppslagsverk (ej lästa i original).",
+      "summary": "Sveriges förste kristne kung (regerade ca 995–1022) och den som lät prägla Sveriges allra första mynt i Sigtuna med texten \"OLFA REX\". Son till Erik Segersäll och far till prinsessan Ingegerd Olofsdotter. Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) 33 generationer bakåt via Valdemar II Sejr → Valdemar I → Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise & Ingegerd Olofsdotter!",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via huvudvägen genom Valdemar II Sejr och Ingeborg av Kiev. Bygger i de medeltida leden på uppslagsverk (ej lästa i original).",
       "sources": [
         "Adam av Bremen",
         "Sigtunas silvermynt (ca 995)",
@@ -4855,7 +4859,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Den förste historiskt belagde svenske kungen (regerade ca 970–995), känd för segern vid Fyrisvallarna. Far till Olof Skötkonung.",
-      "notes": "Generation 34 — anfader (ca 90 %, egen bedömning) via Valdemar II Sejr, Ingeborg av Kiev, Jaroslav den vise & Ingegerd och Olof Skötkonung.",
+      "notes": "Generation 34 — anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr, Ingeborg av Kiev, Jaroslav den vise & Ingegerd och Olof Skötkonung.",
       "sources": [
         "Adam av Bremen",
         "Runstenar & isländska källor"
@@ -4987,8 +4991,8 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "dobrawa-av-bohmen",
       "spouses": [],
       "branch": "fm",
-      "summary": "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — anfader (ca 90–95 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk och drottning Richeza av Polen!",
-      "notes": "Anfader (ca 90–95 %, egen bedömning) via huvudvägen Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II.",
+      "summary": "Polens allra förste krönte kung (krönt påsken 1025)! Son till riksgrundaren Mieszko I. En av 1000-talets mest kända härskare i Centraleuropa — anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk och drottning Richeza av Polen!",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via huvudvägen Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II.",
       "sources": [
         "Piast-dynastins kungalängd",
         "Hans Dobbertin 1957 (sekundärreferens – ej kontrollerad i original)",
@@ -5026,7 +5030,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Den förste historiskt kände härskaren över Polen (hertig ca 960–992) som lät döpa sig år 966 och lade grunden till den polska staten. Far till kung Bolesław I den tappre.",
-      "notes": "Generation 34 — anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I.",
+      "notes": "Generation 34 — anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr → Sofia av Minsk → Richeza av Polen (drottning av Sverige) → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I.",
       "sources": [
         "Piast-dynastins kungalängd"
       ],
@@ -5188,7 +5192,7 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född i Björkboda Nybondas",
           "placeId": "dragsfjard",
           "place": "Björkboda Nybondas, Dragsfjärd",
-          "description": "Född 21 februari och döpt 22 februari; modern Lisa Johansdotter var 44 år gammal."
+          "description": "Född 21 februari och döpt 22 februari; modern Lisa Johansdotter (f. 1779) var 38 år gammal."
         },
         {
           "date": "29 feb 1844",
@@ -5423,7 +5427,7 @@ window.FAMILY_DATA_DEFAULT = {
         "daniel-mattsson-bjorkboda"
       ],
       "branch": "mm",
-      "summary": "Född i Västanfjärd 1774, gift med landbonden Daniel Mattsson i Björkboda Nybondas i Dragsfjärd. Födde dottern Lovisa vid 44 års ålder 1818.",
+      "summary": "Född 11 mars 1779 i Västanfjärd (tidigare felläst som 1774), gift med landbonden Daniel Mattsson i Björkboda Nybondas i Dragsfjärd. Födde dottern Lovisa vid 38 års ålder 1818.",
       "notes": "Rättelse från originalhusförhörslängderna i Dragsfjärd (Björkboda Nybondas): alla tre böcker (1803–1811 JK624 Kuva 37, 1812–1822 JK624 Kuva 18 och 1832–1845 JK625 Kuva 88) ger konsekvent födelseåret 1779 (inte 1774!), födelseort Västanfjärd, inflyttad till Björkboda Nybondas 1807 (nr 23/25) och avliden mellan 1832 och 1845. Hennes dopnotis har ännu inte hittats i Kemiö/Västanfjärd 1779.",
       "sources": [
         "Dragsfjärd Rippikirjat 1803–1822 (Björkboda Nybondas, Kuva 18 & 37)",
@@ -5431,13 +5435,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "11 mar 1774",
-          "year": 1774,
+          "date": "11 mars 1779",
+          "year": 1779,
           "type": "Födelse",
           "title": "Född i Västanfjärd",
           "placeId": "vastanfjard",
           "place": "Västanfjärd, Kimitoön",
-          "description": "Blev senare hustru på Björkboda Nybondas i grannsocknen Dragsfjärd."
+          "description": "Född 11 mars 1779 (även skriven 3/5 1779 i Dragsfjärds husförhörslängder)."
         }
       ]
     },
@@ -5516,7 +5520,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Generation 7 på mormor Eiras sida — nu 100 % spårad till skärgårdsön Vänoxa i Hitis! Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson (f. 3 dec 1769) och Anna Svensdotter. Flyttade 1831 från Hitis till Tynglax Westergård i Dragsfjärd och gifte sig med bondsonen Johan Abrahamsson. (Tidigare angivet datum '1 mars 1809' visade sig vara en prästfelskrivning i Dragsfjärds senare husförhörslängd — inflyttningslängden 1831 och Hitis födelsebok bevisar exakt 12 maj 1809!) Åren 1833–1836 drev maken Johan Abrahamsson och svågern Johan Nästgård en uppmärksammad arvstvist i Kimito häradsrätt för att klandra fadern Anders Hindssons testamente och hävda systrarnas arvsrätt till halva Vänoxa Mellangård — målet slutade med förlikning i vänlighet vid sommartinget 1836.",
-      "notes": "Källnotis: Dragsfjärds rippikirja 1854–1860 anger 1 mars 1809 i Hitis, men någon födelsenotis på exakt detta datum återfanns inte i Hitis dopbok (möjligen född i grannförsamling eller annat datum 1808–1809).",
+      "notes": "Originalbelagd i Hitis födelsebok 1809 (JK723 Kuva 111: född 12 maj, döpt 14 maj 1809 på Vänoxa Mellangård) och Dragsfjärds inflyttningslängd 1831 (JK627 Kuva 59). (Senare rippikirja 1854–1860 skrev felaktigt 1 mars 1809.)",
       "sources": [
         "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)",
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård, f. 12 maj, döpt 14 maj 1809)",
@@ -5525,15 +5529,6 @@ window.FAMILY_DATA_DEFAULT = {
         "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:39 (1835, 1662766.KA s. 1403–1412) & KO a:40 (1836, 1662767.KA s. 743) — kapellan Ekqvists prästbevis (f. 1809, gift med Johan Abrahamsson i Tynglax) & arvstvisten om Vänoxa Mellangård"
       ],
       "events": [
-        {
-          "date": "1 mar 1809",
-          "year": 1809,
-          "type": "Födelse",
-          "title": "Född (uppgivet Hitis)",
-          "placeId": "hitis",
-          "place": "Hitis, Åbolands skärgård",
-          "description": "Enligt Dragsfjärds husförhörslängd född 1 mars 1809 i Hitis."
-        },
         {
           "date": "12 maj 1809",
           "year": 1809,
@@ -5588,16 +5583,6 @@ window.FAMILY_DATA_DEFAULT = {
         "art-hitis-kyrka"
       ],
       "events": [
-        {
-          "date": "19 dec 1804",
-          "year": 1804,
-          "type": "Födelse",
-          "title": "Född i Hitis Nybondas",
-          "placeId": "hitis",
-          "place": "Hitis, Åbolands skärgård",
-          "description": "Son till bonden Henrik Mattsson och Anna (Lisa) Gabrielsdotter; döpt i Hitis kyrka 23 december.",
-          "artifactId": "art-hitis-kyrka"
-        },
         {
           "date": "19 december 1804",
           "year": 1804,
@@ -5753,7 +5738,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bondedotter från Galtarby Norrgård som den 3 mars 1754 gifte sig i Kimito med Johan Gabrielsson från Öfver Ölmås — ett fantastiskt cirkelbevis på att mormors släkt hörde hemma på Galtarby Norrgård redan i mitten av 1700-talet! Bodde ännu på 1790-talet som änka hos sonen Erik i Lill-Finnhova.",
-      "notes": "Verifierad i Västanfjärds Rippikirja 1736–1749 (JK631, Kuva 5, Galtarby Nästgård) som dotter till Anders Ersson (f. 1/1 1713) och Margareta Andersdotter (f. 15/12 1711; tidigare felläst som Brita).",
+      "notes": "Verifierad i Västanfjärds Rippikirja 1736–1749 (JK631, Kuva 5, Galtarby Nästgård) som dotter till Anders Ersson (f. 1/1 1713) och Margareta Andersdotter (f. 15/12 1711; tidigare felläst som Brita). (Västanfjärds RK 1755–1764 anger födelseår 1731, medan senare längd skrivit 1/3 1730; fadern Anders Ersson f. 1/1 1713 var därmed mycket ung, ca 17–18 år.) (Västanfjärds RK 1755–1764 anger födelseår 1731, medan senare längd skrivit 1/3 1730; fadern Anders Ersson f. 1/1 1713 var därmed mycket ung, ca 17–18 år.) (Västanfjärds RK 1755–1764 anger födelseår 1731, medan senare längd skrivit 1/3 1730; fadern Anders Ersson f. 1/1 1713 var därmed mycket ung, ca 17–18 år.)",
       "sources": [
         "Kemiö Vihityt 1754 (SSHY JK609, Kuva 203)",
         "Dragsfjärd Rippikirja 1791–1801 (Lill-Finnhova, SSHY JK624, Kuva 12 & 116)",
@@ -5764,10 +5749,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "1 mar 1730",
-          "year": 1730,
+          "date": "ca 1731 (även uppgivet 1 mar 1730)",
+          "year": 1731,
           "type": "Födelse",
-          "title": "Född 1730 (Galtarby Norrgård / Kimito)",
+          "title": "Född ca 1731 (Galtarby, Västanfjärd)",
           "placeId": "vastanfjard",
           "place": "Galtarby Norrgård, Kimitoön",
           "description": "Bondedotter på Galtarby Norrgård — samma gård där mormor Eira Violas släkt levde på 1890–1940-talet."
@@ -5932,15 +5917,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "23 dec 1743",
-          "year": 1743,
-          "type": "Födelse",
-          "title": "Född i december 1743",
-          "placeId": "dragsfjard",
-          "place": "Björkboda Nybondas, Dragsfjärd",
-          "description": "Gift med Matts Johansson (Frisk) på Björkboda Nybondas."
-        },
-        {
           "date": "23 december 1743",
           "year": 1743,
           "type": "Födelse",
@@ -5978,15 +5954,6 @@ window.FAMILY_DATA_DEFAULT = {
         "SSHY: Nagu (Nauvo) Syntyneet-vihityt 1700–1800 (JK529), Kuva 297, nr 65 (f. 21 okt, döpt 24 okt 1779, Walmo)"
       ],
       "events": [
-        {
-          "date": "21 okt 1779",
-          "year": 1779,
-          "type": "Födelse",
-          "title": "Född på Wallmo Torp i Nagu",
-          "placeId": "nagu",
-          "place": "Wallmo, Nagu, Åboland, Finland",
-          "description": "Son till torparen Abraham Mårtensson och Brita Mattsdotter; kom senare över fjärdarna som måg till Tynglax Westergård."
-        },
         {
           "date": "21 oktober 1779",
           "year": 1779,
@@ -6194,15 +6161,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "6 nov 1774",
-          "year": 1774,
-          "type": "Födelse",
-          "title": "Född i Västanfjärd",
-          "placeId": "vastanfjard",
-          "place": "Västanfjärd, Kimitoön",
-          "description": "Gifte sig till Bolax Wästergård i Hitis skärgård."
-        },
-        {
           "date": "6 oktober 1774",
           "year": 1774,
           "type": "Födelse",
@@ -6319,33 +6277,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "15 apr 1733",
-          "year": 1733,
-          "type": "Födelse",
-          "title": "Född på Nordanå Bergas",
-          "placeId": "dragsfjard",
-          "place": "Nordanå, Dragsfjärd",
-          "description": "Son till bonden Johan Andersson och Kirstin Carlsdotter."
-        },
-        {
-          "date": "22 dec 1753",
-          "year": 1753,
-          "type": "Vigsel",
-          "title": "Vigsel med Lisa Henriksdotter",
-          "placeId": "dragsfjard",
-          "place": "Dragsfjärd",
-          "description": "Blev bondemåg på Tynglax Westergård."
-        },
-        {
-          "date": "25 mar 1757",
-          "year": 1757,
-          "type": "Död",
-          "title": "Avled knappt 24 år gammal",
-          "placeId": "dragsfjard",
-          "place": "Tynglax Westergård, Dragsfjärd",
-          "description": "Efterlämnade hustrun Lisa och lille sonen Johan (2 år)."
-        },
-        {
           "date": "15 april 1733",
           "year": 1733,
           "type": "Födelse",
@@ -6364,6 +6295,15 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärd (Nordanå → Tynglax)",
           "description": "Dragsfjärd vigselbok 1753 (Kuva 98): 'Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.'",
           "artifactId": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel"
+        },
+        {
+          "date": "25 mar 1757",
+          "year": 1757,
+          "type": "Död",
+          "title": "Avled knappt 24 år gammal",
+          "placeId": "dragsfjard",
+          "place": "Tynglax Westergård, Dragsfjärd",
+          "description": "Efterlämnade hustrun Lisa och lille sonen Johan (2 år)."
         }
       ]
     },
@@ -6399,22 +6339,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "10 jan 1734",
+          "date": "10 januari 1734",
           "year": 1734,
-          "type": "Födelse",
-          "title": "Född på Tynglax Westergård",
+          "type": "birth",
+          "title": "Född på Tynglax (döpt 13 jan)",
           "placeId": "dragsfjard",
-          "place": "Tynglax Westergård, Dragsfjärd",
-          "description": "Dotter till bonden Henrik Larsson (1704–1775) och Brita Johansdotter från Dalen."
-        },
-        {
-          "date": "22 dec 1753",
-          "year": 1753,
-          "type": "Vigsel",
-          "title": "Vigsel med Erik Johansson från Nordanå",
-          "placeId": "dragsfjard",
-          "place": "Dragsfjärd",
-          "description": "Fick sonen Johan 1755; blev änka 1757 och gifte om sig 1759."
+          "place": "Tynglax, Dragsfjärd",
+          "description": "Född 10 jan och döpt 13 jan 1734 som 'Bondens Hinrich Larssons och Brita Johansdrs Barn i Tynglax, N. Elisabeth'.",
+          "artifactId": "art-fi-dragsfjard-1734-lisa-tynglax-dop"
         },
         {
           "date": "22 december 1753",
@@ -6425,16 +6357,6 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Tynglax Wästergård, Dragsfjärd",
           "description": "Dragsfjärd vigselbok 1753 (Kuva 98): 'Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.'",
           "artifactId": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel"
-        },
-        {
-          "date": "10 januari 1734",
-          "year": 1734,
-          "type": "birth",
-          "title": "Född på Tynglax (döpt 13 jan)",
-          "placeId": "dragsfjard",
-          "place": "Tynglax, Dragsfjärd",
-          "description": "Född 10 jan och döpt 13 jan 1734 som 'Bondens Hinrich Larssons och Brita Johansdrs Barn i Tynglax, N. Elisabeth'.",
-          "artifactId": "art-fi-dragsfjard-1734-lisa-tynglax-dop"
         }
       ]
     },
@@ -6662,15 +6584,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "4 okt 1731",
-          "year": 1731,
-          "type": "Födelse",
-          "title": "Född 1731 (bonde i Långnäs)",
-          "placeId": "dragsfjard",
-          "place": "Långnäs Östergård, Dragsfjärd",
-          "description": "Bonde på Långnäs Östergård i Dragsfjärd."
-        },
-        {
           "date": "8 april 1789",
           "year": 1789,
           "type": "Död",
@@ -6731,13 +6644,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "25 aug 1731",
+          "date": "25 augusti 1731",
           "year": 1731,
           "type": "Födelse",
-          "title": "Född på Långnäs Östergård",
+          "title": "Född på Långnäs Östergård (25 augusti 1731)",
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
-          "description": "Döpt 28 augusti 1731 som Elisabeta, dotter till Mårten Carlsson och Chirstin Henriksdotter."
+          "description": "Dragsfjärd dopbok 1731 (Kuva 7): 'Bondens Mårten Carlssons och Kirstin Hinricsdrs Barn i Långnäs Östergård, döptes d. 29 Dito K. Lisa.'",
+          "artifactId": "art-fi-dragsfjard-1731-lisa-langnas-dop"
         },
         {
           "date": "9 december 1777",
@@ -6747,16 +6661,6 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
           "description": "Noterad död 9/12 1777 i Dragsfjärds kommunionbok 1763–1768 (s. 38, Långnäs Östergård)."
-        },
-        {
-          "date": "25 augusti 1731",
-          "year": 1731,
-          "type": "Födelse",
-          "title": "Född på Långnäs Östergård (25 augusti 1731)",
-          "placeId": "dragsfjard",
-          "place": "Långnäs Östergård, Dragsfjärd",
-          "description": "Dragsfjärd dopbok 1731 (Kuva 7): 'Bondens Mårten Carlssons och Kirstin Hinricsdrs Barn i Långnäs Östergård, döptes d. 29 Dito K. Lisa.'",
-          "artifactId": "art-fi-dragsfjard-1731-lisa-langnas-dop"
         },
         {
           "date": "25 oktober 1752",
@@ -6815,24 +6719,6 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-kimito-kyrka"
         },
         {
-          "date": "1 nov 1731",
-          "year": 1731,
-          "type": "Vigsel",
-          "title": "Vigsel med Brita Johansdotter från Dalen",
-          "placeId": "dragsfjard",
-          "place": "Dragsfjärd / Kimito",
-          "description": "Gifte sig med rättardottern Brita Johansdotter."
-        },
-        {
-          "date": "18 feb 1775",
-          "year": 1775,
-          "type": "Död",
-          "title": "Avled på Tynglax Wästergård",
-          "placeId": "dragsfjard",
-          "place": "Tynglax Wästergård, Dragsfjärd",
-          "description": "Avled 71 år gammal på släktgården."
-        },
-        {
           "date": "1 november 1731",
           "year": 1731,
           "type": "Vigsel",
@@ -6882,13 +6768,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "28 sep 1712",
+          "date": "28 september 1712",
           "year": 1712,
-          "type": "Födelse",
-          "title": "Född i Dalen, Dragsfjärd",
+          "type": "birth",
+          "title": "Döps i Dalen",
           "placeId": "dragsfjard",
           "place": "Dalen, Dragsfjärd",
-          "description": "Dotter till rättaren Johan Mattsson och Barbro."
+          "description": "Döpt 28 september 1712 som 'Rättaren Johan Mattssons bn: Brita · Modren Barbro' i Dalen.",
+          "artifactId": "art-fi-dragsfjard-1712-brita-dalen-dop"
         },
         {
           "date": "1 november 1731",
@@ -6899,16 +6786,6 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärd (Dalen → Tynglax)",
           "description": "Dragsfjärd vigselbok 1731 (Kuva 92): 'Nov. d. 1: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.'",
           "artifactId": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel"
-        },
-        {
-          "date": "28 september 1712",
-          "year": 1712,
-          "type": "birth",
-          "title": "Döps i Dalen",
-          "placeId": "dragsfjard",
-          "place": "Dalen, Dragsfjärd",
-          "description": "Döpt 28 september 1712 som 'Rättaren Johan Mattssons bn: Brita · Modren Barbro' i Dalen.",
-          "artifactId": "art-fi-dragsfjard-1712-brita-dalen-dop"
         }
       ],
       "artifacts": [
@@ -7456,7 +7333,7 @@ window.FAMILY_DATA_DEFAULT = {
         "ane-jensdatter-kollerup"
       ],
       "branch": "mf",
-      "summary": "Född 25 december 1813 i Kettrup sogn (konfirmerad 1828) som son till fästebonden Lars Christensen och Maren Jeppesdatter. Bonde i Fjerritslev i Kollerup sogn (med gårdsnamnet Kjeldgaard), gift 1843 i Kollerup Kirke med Ane Jensdatter — paret tog över svärföräldrarnas gård i Fjerritslev och fick minst sex barn: Marie Kirstine (1844), Jeppe Larsen (1847), Christen (1849), Lars Christian (1851), Jensine Kirstine (1854) och Anne (1856). Avled 24 oktober 1902 vid nästan 89 års ålder.",
+      "summary": "Född 26 december 1813 i Kettrup sogn (konfirmerad 1828) som son till fästebonden Lars Christensen och Maren Jeppesdatter. Bonde i Fjerritslev i Kollerup sogn (med gårdsnamnet Kjeldgaard), gift 1843 i Kollerup Kirke med Ane Jensdatter — paret tog över svärföräldrarnas gård i Fjerritslev och fick minst sex barn: Marie Kirstine (1844), Jeppe Larsen (1847), Christen (1849), Lars Christian (1851), Jensine Kirstine (1854) och Anne (1856). Avled 24 oktober 1902 vid nästan 89 års ålder.",
       "notes": "Följd genom folkräkningarna FT 1845, 1850, 1860 och 1880 samt dödboken i Tved 1902.",
       "sources": [
         "Kollerup Ægteviede 1843 (Link-Lives pa/13-4095951)",
@@ -7827,15 +7704,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "23 jun 1824",
-          "year": 1824,
-          "type": "Födelse",
-          "title": "Född i Dronninglund på midsommarafton",
-          "placeId": "hellevad",
-          "place": "Dronninglund sogn, Nordjylland",
-          "description": "Dotter till Hans Hansen och Barbara Larsdatter (från ön Læsø)."
-        },
-        {
           "date": "23 juni 1824",
           "year": 1824,
           "type": "Födelse",
@@ -7846,23 +7714,14 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-dk-dronninglund-1824"
         },
         {
-          "date": "27 feb 1850",
-          "year": 1850,
-          "type": "Vigsel",
-          "title": "Vigsel med Lars Espen Andersen",
-          "placeId": "hals",
-          "place": "Hals Kirke, Danmark",
-          "description": "Bosatte sig med familjen i Hals.",
-          "artifactId": "art-hals-kirke"
-        },
-        {
           "date": "27 februari 1850",
           "year": 1850,
           "type": "Vigsel",
           "title": "Vigsel i Hals kyrka med Lars Espen Andersen",
           "placeId": "hals",
           "place": "Hals sogn, Ålborg amt",
-          "description": "Vigd 27 februari 1850 med Lars Espen Andersen; paret bosatte sig i Aalbækhusene i Hals och fick nio barn."
+          "description": "Vigd 27 februari 1850 med Lars Espen Andersen; paret bosatte sig i Aalbækhusene i Hals och fick nio barn.",
+          "artifactId": "art-hals-kirke"
         }
       ],
       "photoUrl": "assets/images/dk-dronninglund-1824-hansine.jpg",
@@ -7913,7 +7772,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "fjerritslev",
           "place": "Kettrup sogn, Vester Han herred",
           "description": "'Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard' vigda 9 aug 1805 i Kettrup kirke.",
-          "artifactId": "art-dk-kettrup-1805-lars-maren-vigsel"
+          "artifactId": "art-dk-kettrup-1805"
         },
         {
           "date": "1834",
@@ -8315,7 +8174,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hellevad",
           "place": "Hørmen, Bolle Skov, Dronninglund",
           "description": "Sju och en halv månad efter Hans död döps dottern Hansine med faddrar från hans egen syskonskara på Langbak och i Hørmen.",
-          "artifactId": "art-dk-dronn-1824-hansine-dop"
+          "artifactId": "art-dk-dronninglund-1824"
         }
       ],
       "deathPlace": "Hørmen, Bolle Skov, Dronninglund sogn, Danmark",
@@ -8362,15 +8221,6 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø sogn, Læsø, Danmark",
           "description": "Döpt 22:a söndagen efter trefaldighet 1778 (bsid=172035, opslag 117).",
           "artifactId": "art-vestero-laeso-kirke"
-        },
-        {
-          "date": "13 jul 1845",
-          "year": 1845,
-          "type": "Död",
-          "title": "Avled i Dronninglund",
-          "placeId": "hellevad",
-          "place": "Dronninglund, Nordjylland",
-          "description": "Begravd den 20 juli 1845 i Dronninglund."
         },
         {
           "date": "13 juli 1845",
@@ -8712,43 +8562,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "23 mar 1727",
-          "year": 1727,
-          "type": "Dop",
-          "title": "Döpt i Vesterø Kirke på Læsø",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Son till Svend Hansen och Gjertrud Pedersdatter (bsid=172035, opslag 232).",
-          "artifactId": "art-vestero-laeso-kirke"
-        },
-        {
           "date": "23 mars 1727",
           "year": 1727,
           "type": "Dop",
           "title": "Döpt i Vesterø på Læsø (Dom. Lætare 1727)",
           "placeId": "laeso",
           "place": "Vesterø sogn, ön Læsø",
-          "description": "'Dom. Lætare 1727 [23 mars]: Sven Hansen og Giertrud Pedersd. Søn Hans' (fadder bl.a. Povel Lauridsen Turen)."
-        },
-        {
-          "date": "3 jan 1751",
-          "year": 1751,
-          "type": "Vigsel",
-          "title": "Vigsel med Anne Peitersdatter på Læsø",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Vigdes söndagen efter nyår (3 januari) 1751 i Vesterø Kirke på Læsø (opslag 267).",
+          "description": "'Dom. Lætare 1727 [23 mars]: Sven Hansen og Giertrud Pedersd. Søn Hans' (fadder bl.a. Povel Lauridsen Turen).",
           "artifactId": "art-vestero-laeso-kirke"
-        },
-        {
-          "date": "3 januari 1751",
-          "year": 1751,
-          "type": "Vigsel",
-          "title": "Vigsel i Vesterø Kirke på Læsø (originalkyrkbok)",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
-          "artifactId": "art-dk-laeso-1751"
         },
         {
           "date": "3 januari 1751",
@@ -8758,7 +8579,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø, Læsø",
           "description": "Vesterø Viede 1751 (fol. 284): 'Søndag effter Nyt Aar [3 jan 1751] Copuleret Hans Svendsen og Anne Peitersd.'",
-          "artifactId": "art-dk-vestero-1751-hans-anne-vigsel"
+          "artifactId": "art-dk-laeso-1751"
         }
       ],
       "photoUrl": "assets/images/vestero-laeso-kirke.jpg",
@@ -8798,32 +8619,12 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "date": "22 september 1726",
           "year": 1726,
-          "type": "Dop",
-          "title": "Döpt i Vesterø på Læsø (Peder Pedersen Gajs dotter)",
-          "placeId": "laeso",
-          "place": "Vesterø sogn, ön Læsø",
-          "description": "'Dom: 14 post Trinit. [22 sep 1726]: Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
-          "artifactId": "art-dk-laeso-1726"
-        },
-        {
-          "date": "3 januari 1751",
-          "year": 1751,
-          "type": "Vigsel",
-          "title": "Vigsel i Vesterø Kirke på Læsø (originalkyrkbok)",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
-          "artifactId": "art-dk-laeso-1751"
-        },
-        {
-          "date": "22 september 1726",
-          "year": 1726,
           "type": "Födelse",
           "title": "Döpt i Vesterø, Læsø (22 sept 1726)",
           "placeId": "laeso",
           "place": "Vesterø, Læsø",
           "description": "Vesterø dopbok 1726 (fol. 248): 'Dom 14 post Trinit: døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
-          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+          "artifactId": "art-dk-laeso-1726"
         },
         {
           "date": "3 januari 1751",
@@ -8833,7 +8634,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø, Læsø",
           "description": "Vesterø Viede 1751 (fol. 284): 'Søndag effter Nyt Aar [3 jan 1751] Copuleret Hans Svendsen og Anne Peitersd.'",
-          "artifactId": "art-dk-vestero-1751-hans-anne-vigsel"
+          "artifactId": "art-dk-laeso-1751"
         }
       ],
       "photoUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
@@ -8976,8 +8777,8 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Bengt Svenske",
       "initials": "BP",
       "gender": "M",
-      "birthYear": 1500,
-      "birthDate": "ca 1500",
+      "birthYear": 1510,
+      "birthDate": "tidigt 1500-tal (ca 1505–1515)",
       "birthPlace": "Rånnum, Västergötland",
       "deathYear": 1590,
       "deathDate": "ca 1589–1597",
@@ -9148,8 +8949,8 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "spouses": [],
       "branch": "fm",
-      "summary": "Stamfar för den uradliga svenska ätten Forstenasläkten (nr 2 på Riddarhuset), belagd år 1440 i Västergötland! Helt källbelagd i Riddarhusets och Elgenstiernas ättartavlor.",
-      "notes": "",
+      "summary": "Stamfar för den uradliga svenska ätten Forstenasläkten (nr 2 på Riddarhuset), belagd år 1440 i Västergötland! Upptagen i Riddarhusets och Elgenstiernas ättartavlor.",
+      "notes": "Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)",
         "Riddarhuset"
@@ -9183,7 +8984,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Danmarks berömde kung (1157–1182), som avslutade inbördeskrigen och inledde \"Valdemarstiden\" — Danmarks medeltida storhetstid tillsammans med ärkebiskop Absalon. Född bara en vecka efter mordet på sin far Knud Lavard! Far till Sofia Valdemarsdotter.",
-      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
+      "notes": "Anfader (vedertagen i adelsforskningen, indirekta länkar) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
       "sources": [
         "Saxo Grammaticus: Gesta Danorum",
         "Dansk Biografisk Leksikon"
@@ -9318,7 +9119,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Vikingakung av Danmark (986–1014), Norge och från julen 1013 även erövrare och kung av hela England! Son till Harald Blåtand och far till både Knut den store och Estrid Svensdotter.",
-      "notes": "Sven Tveskägg var gift med Sigrid Storråda / Świętosława (syster till Polens kung Bolesław I den tappre, som även dyker upp i din polska linje!).",
+      "notes": "Gift med en i samtida källor (bl.a. Thietmar av Merseburg) namnlös syster till Polens kung Bolesław I den tappre (som även dyker upp i din polska linje!). Den senare sagagestalten 'Sigrid Storråda' och namnet 'Świętosława' ses i modern forskning som sena litterära konstruktioner.",
       "sources": [
         "Anglosaxiska krönikan",
         "Adam av Bremen"
@@ -9356,7 +9157,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Vikingakungen som enade Danmark, lät kristna danskarna och reste den berömda stora Jellingstenen ca 965 (\"Danmarks dopattest\"). Tusen år senare fick den trådlösa tekniken Bluetooth både sitt namn och sin logotyp (runorna ᚼ och ᛒ) efter honom!",
-      "notes": "Anfader (ca 97 %, egen bedömning) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
+      "notes": "Anfader (vedertagen i adelsforskningen, indirekta länkar) via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
       "sources": [
         "Stora Jellingstenen (ca 965)",
         "Adam av Bremen",
@@ -9397,7 +9198,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Danmarks äldste historiskt säkrade kung (regerade från Jelling på 930–950-talet) och stamfar till Nordens äldsta kungahus! Reste lilla Jellingstenen över sin hustru drottning Thyra (\"Danmarks bot\") — det äldsta belägget för namnet Danmark inom landets egna gränser.",
-      "notes": "Generation 34 från utgångspersonen — anfader (ca 97 %, egen bedömning) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
+      "notes": "Generation 34 från utgångspersonen — anfader (vedertagen i adelsforskningen, indirekta länkar) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
       "sources": [
         "Lilla & stora Jellingstenen (950–965)",
         "Adam av Bremen"
@@ -9706,16 +9507,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "19 apr 1700",
-          "year": 1700,
-          "type": "Födelse",
-          "title": "Född i Långnäs år 1700",
-          "placeId": "dragsfjard",
-          "place": "Långnäs, Kimito / Dragsfjärd",
-          "description": "Son till Carl Carlsson och Carin Henriksdotter.",
-          "artifactId": "art-kimito-kyrka"
-        },
-        {
           "date": "19 april 1700",
           "year": 1700,
           "type": "Födelse",
@@ -9921,7 +9712,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Dotter till väpnaren Karl Haraldsson Lake och sondotter till Harald Lake till Malma (1389–1412). Gift med häradshövdingen Bengt Björnsson (sparre) och mor till Cecilia Bengtsdotter.",
-      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258).",
+      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258). Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258)",
         "Adelsvapen-Wiki"
@@ -9980,7 +9771,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Väl belagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
-      "notes": "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar.",
+      "notes": "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar. Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)",
         "Adelsvapen-Wiki"
@@ -10097,8 +9888,8 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "fm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 21 (väl belagd i Äldre svenska frälsesläkter!) — stamfar för Abjörnssönernas ätt (senare känd som adliga ätten Bagge av Berga nr 118). Förde en sexuddig stjärna i sitt sigill innan ätten på mödernet övertog vapnet 'sparre över blad'!",
-      "notes": "Står vid sidan av Nils Krumme (1362) och Sven Bäk d.ä. som ett av släktträdets äldsta helt källbelagda svenska medeltidsnamn.",
+      "summary": "Generation 21 (trolig länk i Äldre svenska frälsesläkter) — stamfar för Abjörnssönernas ätt (senare känd som adliga ätten Bagge af Berga nr 118). Förde en sexuddig stjärna i sitt sigill innan ätten på mödernet övertog vapnet 'sparre över blad'!",
+      "notes": "Märkt som trolig tillsammans med sonen Jöns Abjörnsson eftersom forskaren Öberg pekat på en möjlig ihopblandning mellan två personer vid namn Jöns Abjörnsson.",
       "sources": [
         "Äldre svenska frälsesläkter",
         "Riddarhuset (Bagge av Berga nr 118)"
@@ -10976,7 +10767,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Äldsta kända vigseln på Dam-linjen på Læsø (20 februari 1659, Vesterø Sogn).",
           "artifactId": "art-vestero-laeso-kirke"
         }
-      ]
+      ],
+      "certainty": "secondary"
     },
     {
       "id": "kirsten-bjornsdatter-bak",
@@ -11005,7 +10797,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
-      "events": []
+      "events": [],
+      "certainty": "secondary"
     },
     {
       "id": "svend-hansen-drage",
@@ -11041,23 +10834,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [
         {
-          "date": "16 jan 1724",
-          "year": 1724,
-          "type": "Vigsel",
-          "title": "Vigsel med Gjertrud Pedersdatter Buch på Læsø",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Vigdes Dom. 2da Epiphan. (16 jan) 1724 i Vesterø Kirke (bsid=172035, opslag 226).",
-          "artifactId": "art-vestero-laeso-kirke"
-        },
-        {
           "date": "16 januari 1724",
           "year": 1724,
           "type": "Vigsel",
           "title": "Vigsel i Vesterø på Læsø (trolovade 25 juli 1723)",
           "placeId": "laeso",
           "place": "Vesterø sogn, ön Læsø",
-          "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'."
+          "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'.",
+          "artifactId": "art-vestero-laeso-kirke"
         },
         {
           "date": "25 januari 1750",
@@ -11159,7 +10943,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
-      "events": []
+      "events": [],
+      "certainty": "secondary"
     },
     {
       "id": "barbara-markorsdatter",
@@ -11199,15 +10984,6 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Dotter till Markor Joensen och Ingeborg Nielsdatter (faddrar bl.a. Mads Nielsen i Besgrøn)."
         },
         {
-          "date": "18 sep 1753",
-          "year": 1753,
-          "type": "Begravning",
-          "title": "Begravd på Vesterø kyrkogård (86 år)",
-          "placeId": "laeso",
-          "place": "Vesterø Kirke, ön Læsø",
-          "description": "Begravd som änka, i kyrkboken angiven som '86 år och ca 7 månader gammal'."
-        },
-        {
           "date": "18 september 1753",
           "year": 1753,
           "type": "Död",
@@ -11217,7 +10993,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Vesterø Begravne 1753 (fol. 284): 'd. 18 Septembr: Encken Barbara Marqvorsdatter, gammel 86 Aar, 7 Maaneder og nogle dage.'",
           "artifactId": "art-dk-vestero-1753-peder-gaj-dod"
         }
-      ]
+      ],
+      "certainty": "secondary"
     },
     {
       "id": "markor-joensen-laeso",
@@ -11255,7 +11032,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Generation 12 på morfars danska gren — vigda den 7 januari 1666 i Vesterø Kirke på Læsø.",
           "artifactId": "art-vestero-laeso-kirke"
         }
-      ]
+      ],
+      "certainty": "secondary"
     },
     {
       "id": "ingeborg-nielsdatter-laeso",
@@ -11282,7 +11060,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
-      "events": []
+      "events": [],
+      "certainty": "secondary"
     },
     {
       "id": "niels-jensen-present",
@@ -11324,7 +11103,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "else-jensdatter-due",
       "occupation": "Adelsdam (ätten Bille)",
       "summary": "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      "notes": "Diplombelagd (ca 97 % hela vägen till Valdemar Sejr, egen bedömning): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
+      "notes": "Diplombelagd (vedertagen i adelsforskningen; indirekt koppling till sonen Torben): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
       "sources": [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
         "Danmarks Adels Aarbog 1909, s. 368–371",
@@ -11464,15 +11243,15 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "M",
       "birthYear": 1285,
       "birthDate": "ca 1285",
-      "deathYear": 1335,
-      "deathDate": "ca 1335",
+      "deathYear": 1329,
+      "deathDate": "före 2 juni 1329",
       "birthPlaceId": "skarsholm",
       "birthPlace": "Skarsholm, Själland, Danmark",
       "fatherId": "erik-knudsen-skarsholm",
       "motherId": "elisabeth-av-halland",
       "occupation": "Adelsman (Skarsholm)",
       "summary": "Generation 23 — son till Erik Knudsen till Skarsholm och far till riddaren Erik Barnumsen.",
-      "notes": "Diplombelagd! Påven Johannes XXII:s brev 2 juni 1329 (om Knardrups kloster) kallar honom uttryckligen son till \"Erici de Scarwesyoholm ducis Halandie\" (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128.",
+      "notes": "Diplombelagd! Omtalas i livet 1326 och 1328 som 'domicellus' men var död före 2 juni 1329, då påven Johannes XXII:s brev om Knardrups kloster nämner Barnums änka (och Ingvar Hjort) som innehavare av klostret och uttryckligen kallar Barnum son till 'Erici de Scarwesyoholm ducis Halandie' (Erik av Skarresøholm, hertig av Halland). Källa: Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128.",
       "sources": [
         "Påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128)",
         "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
@@ -11542,11 +11321,11 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "sofia-av-minsk",
       "occupation": "Kung av Danmark (1202–1241)",
       "summary": "Generation 26 — Danmarks berömde medeltidskung Valdemar Sejr (\"Segraren\"), son till Valdemar I den store. Via hans son hertig Knud och Skarsholm-ätten knyts ditt träd till det danska kungahuset och Gorm den gamle!",
-      "notes": "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor, bedöms till ca 97 %. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
+      "notes": "Räknas nu som anfader (tillsammans med danska kungalinjen bakåt till Gorm den gamle). Bygger på skriftliga källor — vedertagen i adelsforskningen, men med indirekta länkar. Svagaste punkterna är att Kerstin Dufva på Olsnäs är Lars Dufvas dotter (dombok 1647 & Elgenstierna), och att Inger Bille är Torben Presents mor (brev 27/3 1471 & DAA 1909). Källor: Anton Blaabjerg (Slægtsforskeren 3/2018), DAA & Diplomatarium Danicum. Inte anfäder: Birger jarl och Magnus Ladulås är endast sidogrenssläktingar (Magnus Ladulås mormor Rikissa var syster till Valdemar Sejr, så Magnus var syssling till hertig Erik Knudsen).",
       "sources": [
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6",
         "Danmarks Adels Aarbog (1893, 1909, 1916) & Diplomatarium Danicum (1401, 1407, 1434)",
-        "Påvebrev 2 juni 1329 & brev 27 mars 1471 (helhetsbedömning ~97 %, egen bedömning)"
+        "Påvebrev 2 juni 1329 & brev 27 mars 1471 (vedertagen i adelsforskningen, indirekta länkar)"
       ],
       "events": [
         {
@@ -11602,11 +11381,11 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": null,
       "motherId": "richeza-av-polen-drottning",
       "occupation": "Drottning av Danmark",
-      "summary": "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en väl underbyggd väg (anfader, ca 90–95 %) till Polens kungahus (Mieszko I & Bolesław I)!",
-      "notes": "Anfader (ca 90–95 %, egen bedömning) via Present → Bille → Skarsholm → Valdemar Sejr. Källa: Wikipedia (bör på sikt kontrolleras mot Dansk Biografisk Leksikon).",
+      "summary": "Generation 27 — gift med kung Valdemar I den store och mor till kung Valdemar II Sejr. Hennes far är historiskt omtvistad (Volodar av Minsk?), men hennes mor var Richeza av Polen (drottning av Sverige) — vilket ger en väl underbyggd väg (vedertagen medeltidsgenealogi) till Polens kungahus (Mieszko I & Bolesław I)!",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Present → Bille → Skarsholm → Valdemar Sejr. Källa: Wikipedia (bör på sikt kontrolleras mot Dansk Biografisk Leksikon).",
       "sources": [
         "Wikipedia / Dansk Biografisk Leksikon (drottning Sofia av Minsk)",
-        "Anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr"
       ],
       "photoUrl": "assets/images/valdemar-sofia-1157.jpg",
       "photoFit": "contain"
@@ -11628,10 +11407,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "salomea-av-berg",
       "occupation": "Drottning av Sverige (g.m. Magnus Nilsson & Sverker d.ä.)",
       "summary": "Generation 28 — dotter till Polens hertig Bolesław III och drottning av Sverige! Mor till Sofia av Minsk.",
-      "notes": "Anfader (ca 90–95 %, egen bedömning) via Valdemar II Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I. Källa: Wikipedia / SBL.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Sofia av Minsk. Kopplar direkt till Bolesław III → Bolesław I den tappre → Mieszko I. Källa: Wikipedia / SBL.",
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (drottning Rikissa av Polen)",
-        "Anfader (ca 90–95 %, egen bedömning) via Sofia av Minsk & Valdemar Sejr"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Sofia av Minsk & Valdemar Sejr"
       ]
     },
     {
@@ -11651,10 +11430,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "kristina-ingesdotter",
       "occupation": "Prinsessa av Kievriket",
       "summary": "Generation 28 — dotter till storfurst Mstislav I av Kiev och svenska prinsessan Kristina Ingesdotter. Gift med danske hertigen Knud Lavard och mor till kung Valdemar I den store!",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Present → Skarsholm → Valdemar II Sejr. Förbinder trädet med både kung Inge den äldre av Sverige, kung Harald Godwinson av England (Hastings 1066) och Olof Skötkonung.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Present → Skarsholm → Valdemar II Sejr. Förbinder trädet med både kung Inge den äldre av Sverige, kung Harald Godwinson av England (Hastings 1066) och Olof Skötkonung.",
       "sources": [
         "Wikipedia / Dansk Biografisk Leksikon (Ingeborg av Kiev)",
-        "Anfader (ca 90 %, egen bedömning) via Valdemar I den store & Valdemar II Sejr"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar I den store & Valdemar II Sejr"
       ]
     },
     {
@@ -11674,7 +11453,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "gytha-av-wessex",
       "occupation": "Storfurste av Kievriket (1125–1132)",
       "summary": "Generation 29 — storfurste av Kievriket (i nordiska sagor kallad Harald, uppkallad efter sin morfar kung Harald Godwinson av England!). Gift med svenska kungadottern Kristina Ingesdotter.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia.",
       "sources": [
         "Wikipedia (Mstislav I av Kiev / Harald)",
         "Trolig linje via Ingeborg av Kiev"
@@ -11699,10 +11478,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Svensk prinsessa & storfurstinna av Kiev",
       "summary": "Generation 29 — dotter till Sveriges kung Inge den äldre! Gift med storfurst Mstislav I av Kiev och mor till Ingeborg av Kiev.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia / SBL.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia / SBL.",
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (Kristina Ingesdotter)",
-        "Anfader (ca 90 %, egen bedömning) via Mstislav I & Ingeborg av Kiev"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
       ]
     },
     {
@@ -11722,10 +11501,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Kung av Sverige (Stenkilska ätten)",
       "summary": "Generation 30 — Sveriges kristne kung av Stenkilska ätten, som gjorde slut på blotet i Gamla Uppsala och befäste kristendomen i Sverige. Far till Kristina Ingesdotter.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr → Ingeborg av Kiev → Kristina Ingesdotter. Källa: Wikipedia / SBL.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr → Ingeborg av Kiev → Kristina Ingesdotter. Källa: Wikipedia / SBL.",
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (Kung Inge den äldre)",
-        "Anfader (ca 90 %, egen bedömning) via Kristina Ingesdotter"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Kristina Ingesdotter"
       ]
     },
     {
@@ -11745,10 +11524,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Storfurste av Kievriket (1113–1125)",
       "summary": "Generation 30 — en av Kievrikets mest berömda storfurstar, son till Vsevolod I och sonson till Jaroslav den vise & Ingegerd Olofsdotter. Gift med Gytha av Wessex.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia. Anmärkning: Vladimir Monomachs mor var troligen av den bysantinska släkten Monomachos, men exakt släktskap till kejsar Konstantin IX är okänt.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Ingeborg av Kiev. Källa: Wikipedia. Anmärkning: Vladimir Monomachs mor var troligen av den bysantinska släkten Monomachos, men exakt släktskap till kejsar Konstantin IX är okänt.",
       "sources": [
         "Wikipedia (Vladimir II Monomach av Kiev)",
-        "Anfader (ca 90 %, egen bedömning) via Mstislav I & Ingeborg av Kiev"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
       ]
     },
     {
@@ -11768,10 +11547,10 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Engelsk prinsessa (dotter till Harald Godwinson)",
       "summary": "Generation 30 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr & Mstislav I av Kiev. Källa: Wikipedia. Svagast i Kiev-kedjan: Gythas äktenskap med Vladimir Monomach är främst känt från Saxo (ca 1200) och andra nordiska källor.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Mstislav I av Kiev. Källa: Wikipedia. Svagast i Kiev-kedjan: Gythas äktenskap med Vladimir Monomach är främst känt från Saxo (ca 1200) och andra nordiska källor.",
       "sources": [
         "Wikipedia (Gytha of Wessex)",
-        "Anfader (ca 90 %, egen bedömning) via Mstislav I & Ingeborg av Kiev"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
       ]
     },
     {
@@ -11792,11 +11571,11 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "gytha-thorkelsdotter",
       "occupation": "Kung av England (stupade vid Hastings 1066)",
       "summary": "Generation 31 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia.",
       "sources": [
         "Wikipedia (Harold Godwinson, slaget vid Hastings 1066)",
         "Bayeux-tapeten (Scen 57)",
-        "Anfader (ca 90 %, egen bedömning) via Gytha av Wessex & Mstislav I"
+        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Gytha av Wessex & Mstislav I"
       ]
     },
     {
@@ -11816,7 +11595,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "ingegerd-olofsdotter",
       "occupation": "Storfurste av Kievriket (1078–1093)",
       "summary": "Generation 31 — son till Jaroslav den vise och svenska prinsessan Ingegerd Olofsdotter (dotter till Olof Skötkonung). Far till Vladimir Monomach.",
-      "notes": "Anfader (ca 90 %, egen bedömning) via Valdemar II Sejr och Ingeborg av Kiev — knyter linjen vidare till Jaroslav den vise, Ingegerd Olofsdotter, Olof Skötkonung och Erik Segersäll. Källa: Wikipedia.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr och Ingeborg av Kiev — knyter linjen vidare till Jaroslav den vise, Ingegerd Olofsdotter, Olof Skötkonung och Erik Segersäll. Källa: Wikipedia.",
       "sources": [
         "Wikipedia (Vsevolod I av Kiev)",
         "Trolig linje via Vladimir Monomach & Ingeborg av Kiev"
@@ -12224,8 +12003,8 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": "peder-torbernsen-galen",
       "motherId": "gyde-lagesdatter",
       "occupation": "Riddare till Lyngbygaard",
-      "summary": "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; öppnar den väl underbyggda (~90 %) vägen till Skjalm Hvide.",
-      "notes": "Huvudvägen till Skjalm Hvide (ca 90 %). Bör i likhet med övriga Hvide-led på sikt kontrolleras i original mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
+      "summary": "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; öppnar den väl underbyggda (vedertagen medeltidsgenealogi) vägen till Skjalm Hvide.",
+      "notes": "Huvudvägen till Skjalm Hvide (vedertagen medeltidsgenealogi). Bör i likhet med övriga Hvide-led på sikt kontrolleras i original mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
       "sources": [
         "Danmarks Adels Aarbog (Galen / Hvide)",
         "Corpus Nobiliorum & Claus Bechgaard / Finn Holbek (avskrift ur DAA)"
@@ -12420,7 +12199,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Själlands mäktigaste hövding & Knud Lavards fosterfar",
       "summary": "Generation 29 — stamfar för Danmarks mäktigaste medeltida stormannasläkt (Hvideslægten) och fosterfar till din andre anfader Sankt Knud Lavard! Hans grav flyttades till Sorø Klosterkirke.",
-      "notes": "Anfader (ca 90 %) via Galen → Jon Jonsen Litle → Cecilie Ebbesdatter → Ebbe Sunesen → Sune Ebbesen → Ebbe Skjalmsen. Notera att ärkebiskop Absalon (Köpenhamns grundare) och drottning Benedikta är sidogrenssläktingar via Skjalm Hvide, inte raka anfäder. En andra trolig väg går via Barnum Eriksens hustru → Peder Tygesen → Toke Ebbesen.",
+      "notes": "Anfader (vedertagen medeltidsgenealogi) via Galen → Jon Jonsen Litle → Cecilie Ebbesdatter → Ebbe Sunesen → Sune Ebbesen → Ebbe Skjalmsen. Notera att ärkebiskop Absalon (Köpenhamns grundare) och drottning Benedikta är sidogrenssläktingar via Skjalm Hvide, inte raka anfäder. En andra trolig väg går via Barnum Eriksens hustru → Peder Tygesen → Toke Ebbesen.",
       "sources": [
         "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)",
         "Dansk Wikipedia & Lex.dk (Hvideslægten)",
@@ -12492,11 +12271,13 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Furste av Kievriket (912–945)",
       "summary": "Generation 35 — varjagisk furste av Kievriket (fornnordiska Ingvar), gift med Heliga Olga och far till Svjatoslav I. Stupade 945 under skatteindrivning hos drevljanerna.",
-      "notes": "Källkritik: Enligt Nestorskrönikan son till Rurik, men historiker betraktar kopplingen till Rurik som osäker — därför sätts Rurik inte in som säker anfader.",
+      "notes": "Källkritik: Enligt Nestorskrönikan son till Rurik, men historiker betraktar kopplingen till Rurik som osäker — därför sätts Rurik inte in som säker anfader. Märkt som trolig: Nestorskrönikans kronologi för Igor och Heliga Olga (bl.a. åldersspannet fram till sonen Svjatoslav I) är omdiskuterad i modern forskning.",
       "sources": [
         "Wikipedia (Igor of Kiev / Family of Vladimir the Great)",
         "Nestorskrönikan"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "olga-av-kiev",
@@ -12515,11 +12296,13 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Regent av Kievriket (945–960) & helgon",
       "summary": "Generation 35 — Kievrikets första kristna härskarinna (fornnordiska Helga)! Efter makens död 945 styrde hon riket som regent för sonen Svjatoslav I och döptes i Konstantinopel omkring 957.",
-      "notes": "Vördas som helgon i både ortodoxa och katolska kyrkan; farmor till Vladimir den store.",
+      "notes": "Vördas som helgon i både ortodoxa och katolska kyrkan; farmor till Vladimir den store. Märkt som trolig: Nestorskrönikans kronologi för Igor och Heliga Olga (bl.a. åldersspannet fram till sonen Svjatoslav I) är omdiskuterad i modern forskning.",
       "sources": [
         "Wikipedia (Olga of Kiev / Family of Vladimir the Great)",
         "Nestorskrönikan"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "richeza-av-lothringen",
@@ -12708,7 +12491,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "heliga-matilda",
       "occupation": "Tysk-romersk kejsare (962–973)",
       "summary": "Generation 35 — Tysk-romerska rikets grundare! Kröntes till kejsare i Rom 962 efter sin avgörande seger vid Lechfeld 955. Son till kung Henrik Fågelfängaren och Heliga Matilda; begravd i Magdeburgs domkyrka.",
-      "notes": "En av de mest välbelagda europeiska kejsarna i ditt träd — via Valdemar Sejr → Polen → Richeza av Lothringen → Otto II (ca 90 % hela vägen).",
+      "notes": "En av de mest välbelagda europeiska kejsarna i ditt träd — via Valdemar Sejr → Polen → Richeza av Lothringen → Otto II (vedertagen medeltidsgenealogi).",
       "sources": [
         "Wikipedia (Otto the Great)",
         "Etablerad tysk-romersk kejsarlängd"
@@ -13009,7 +12792,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Greve i Kinziggau & Wetterau (Konradiner)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 34 (mycket trolig) — konradinsk greve i Kinziggau och Gleiberg, gift med Irmintrud (Imiza) och enligt MedLands/Hlawitschka far till Gerberga av Schweinfurt.",
+      "summary": "Generation 34 (trolig (omstridd hypotes)) — konradinsk greve i Kinziggau och Gleiberg, gift med Irmintrud (Imiza) och enligt MedLands/Hlawitschka far till Gerberga av Schweinfurt.",
       "notes": "Omstridd i tysk medeltidsforskning: son till greve Udo i Wetterau (Hlawitschka), barnbarn till Udo (Heinzelmann) eller från en närstående gren (Jackman). Därför märkt som trolig.",
       "sources": [
         "Medieval Lands (FRANCONIA.htm)",
@@ -13034,7 +12817,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Grevinna i Wetterau (karolingisk ättling)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 35 (mycket trolig) — namnlös dotter till greve Heribert I av Vermandois, gift med konradinergreven Udo i Wetterau (dokumenterat i Flodoards annaler för år 946)!",
+      "summary": "Generation 35 (trolig (omstridd hypotes)) — namnlös dotter till greve Heribert I av Vermandois, gift med konradinergreven Udo i Wetterau (dokumenterat i Flodoards annaler för år 946)!",
       "notes": "Flodoards annaler år 946 kallar Udos hustru faster/moster till Vermandois-bröderna; en av de starkaste broarna från Tyskland till Karl den stores ätt.",
       "sources": [
         "Henry Project (herib001.htm, Flodoards annaler 946)",
@@ -13059,7 +12842,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Greve av Vermandois (karolingisk furste)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 36 (mycket trolig) — mäktig västfrankisk greve av Vermandois och stamfar för den karolingiska Heribertin-ätten (ättling på raka manslinjen till Karl den store).",
+      "summary": "Generation 36 (trolig (omstridd hypotes)) — mäktig västfrankisk greve av Vermandois och stamfar för den karolingiska Heribertin-ätten (ättling på raka manslinjen till Karl den store).",
       "notes": "Led 36–40 (Heribert I → Karl den store) är allmänt godtagna i medeltidsforskningen (Henry Project); märks trolig här p.g.a. de omstridda mellanleden vid Gerberga/Heribert i Kinziggau.",
       "sources": [
         "Henry Project (herib001.htm)",
@@ -13084,7 +12867,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Greve i Vermandois (Péronne & Saint-Quentin)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 37 (mycket trolig) — ende son till kung Bernhard av Italien och sonsons son till Karl den store; far till greve Heribert I av Vermandois.",
+      "summary": "Generation 37 (trolig (omstridd hypotes)) — ende son till kung Bernhard av Italien och sonsons son till Karl den store; far till greve Heribert I av Vermandois.",
       "notes": "Allmänt godtagen karolingisk länk (Henry Project).",
       "sources": [
         "Henry Project (herib001.htm)"
@@ -13108,7 +12891,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Kung av Italien (810–818)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 38 (mycket trolig) — kung av Italien och sonson till Karl den store! Efter ett uppror mot sin farbror kejsar Ludvig den fromme bländades han 818 och avled av skadorna.",
+      "summary": "Generation 38 (trolig (omstridd hypotes)) — kung av Italien och sonson till Karl den store! Efter ett uppror mot sin farbror kejsar Ludvig den fromme bländades han 818 och avled av skadorna.",
       "notes": "Allmänt godtagen karolingisk länk (Henry Project).",
       "sources": [
         "Henry Project & etablerad karolingisk kungalängd"
@@ -13132,7 +12915,7 @@ window.FAMILY_DATA_DEFAULT = {
       "occupation": "Kung av Italien (781–810)",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 39 (mycket trolig) — son till kejsar Karl den store och drottning Hildegard, krönt till kung av Italien redan som fyraåring av påven Hadrianus I år 781!",
+      "summary": "Generation 39 (trolig (omstridd hypotes)) — son till kejsar Karl den store och drottning Hildegard, krönt till kung av Italien redan som fyraåring av påven Hadrianus I år 781!",
       "notes": "Allmänt godtagen son till Karl den store.",
       "sources": [
         "Henry Project & etablerad karolingisk kungalängd"
@@ -13263,7 +13046,7 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "August W. Holmström",
       "initials": "AH",
       "gender": "M",
-      "birthYear": null,
+      "birthYear": 1872,
       "birthDate": "1872",
       "birthPlace": "Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
@@ -13291,7 +13074,7 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Julia Augusta",
       "initials": "JH",
       "gender": "F",
-      "birthYear": null,
+      "birthYear": 1872,
       "birthDate": "1872",
       "birthPlace": "Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
@@ -13789,7 +13572,7 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "probable",
       "summary": "Generation 9 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig i trädet tills Väinis dop 1900 är kontrollerat). Rättat födelsedatum: född 30 juli och döpt 2 augusti 1761 på Öfver Ölmos i Dragsfjärd (inte 30 nov) som dotter till bonden Eric Andersson och Anna Mattsdotter. Vigd 17 november 1782 i Dragsfjärd med Eric Henricsson i Stusnäs Västergård och mor till Maria Eriksdotter (f. 1790).",
-      "notes": "Födelsedatum 30/11 1761 direkt läst i Dragsfjärd RK 1786–1790 s. 53 (SSHY bild 215) och RK 1791–1796 s. 65 (bild 68).",
+      "notes": "Originalbelagd som född 30 juli och döpt 2 augusti 1761 på Öfver Ölmås (Dragsfjärd Syntyneet JK626 Kuva 68; sena husförhörslängder på Stusnäs skrev felaktigt 30/11 1761) och vigd 17 nov 1782 (JK626 Kuva 104).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1786–1790 s. 53 (bild 215) & 1791–1796 s. 65 (bild 68)",
         "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (Stusnäs Västergård 1790)",
@@ -13807,16 +13590,6 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Öfver Ölmos, Dragsfjärd",
           "description": "Född 30 juli och döpt 2 augusti 1761 som dotter till bonden Eric Andersson och Anna Mattsdotter.",
           "artifactId": "art-fi-olmos-1761"
-        },
-        {
-          "date": "30 juli 1761",
-          "year": 1761,
-          "type": "birth",
-          "title": "Född på Öfver Ölmås (döpt 2 aug)",
-          "placeId": "dragsfjard",
-          "place": "Öfver Ölmås, Dragsfjärd",
-          "description": "Född 30 juli och döpt 2 augusti 1761 som dotter till Eric Andersson och Anna Mattsdotter.",
-          "artifactId": "art-fi-dragsfjard-1761-gretha-olmos-dop"
         },
         {
           "date": "17 november 1782",
@@ -13935,7 +13708,7 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 7 februari 1700 — mitt vid utbrottet av Stora nordiska kriget! Bonde på Rosendal Mellangård i Dragsfjärd, gift med Margeta Henricsdotter och far till Maria Eriksdotter (1730–1767). Avled 18 april 1771.",
+      "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 2 juli 1700 — mitt vid utbrottet av Stora nordiska kriget! Bonde på Rosendal Mellangård i Dragsfjärd, gift med Margeta Henricsdotter och far till Maria Eriksdotter (1730–1767). Avled 18 april 1771.",
       "notes": "Arkivrättelse & föräldrabevis (v80): Dragsfjärds kommunionbok 1763–1768 (s. 55, bild 131) anger 'Fadr. Eric Johansson, Natus 7/2 1700, Obiit 4/18 1771' — där bråket '7/2' (månad/dag, samma system som övriga rader på sidan) betyder 2 juli 1700, tidigare felläst som 7 februari. Det bekräftas på dagen av Kimito/Dragsfjärds dopbok 1700 (SSHY JK609 Kuva 5): 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr', och föräldrarna återfinns på exakt samma gård Rosendaal Mellangård i Kimito RK 1699–1716 (JK598 Kuva 53, s. 54).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1753–1759 bild 59 & 1763–1768 s. 55 (bild 131, Rosendal Mellangård)",
@@ -13943,15 +13716,6 @@ window.FAMILY_DATA_DEFAULT = {
         "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 53, s. 54 (Rosendaal Mellangård)"
       ],
       "events": [
-        {
-          "year": 1700,
-          "date": "7 feb 1700",
-          "type": "Födelse",
-          "title": "Född under Stora nordiska krigets utbrott",
-          "placeId": "dragsfjard",
-          "place": "Rosendal Mellangård, Dragsfjärd",
-          "description": "Födelse- och dödsdatum (7/2 1700 – 18/4 1771) bevarade i Dragsfjärds husförhörslängd 1763–1768."
-        },
         {
           "date": "2 juli 1700",
           "year": 1700,
@@ -14012,8 +13776,8 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Generation 10 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 22 januari 1727 på Stusnäs Västergård som son till Eric Hindrichsson och Carin Carlsdotter. Brukade Stusnäs Västergård tills han 1788 överlät gården till sonen Eric Henricsson (f. 1751).",
-      "notes": "Kyrkbokskontrollerad i fyra raka husförhörslängder på SSHY: RK 1753–1759 (bild 67, 'Son Henric Ersson' under fadern Eric Hindrichsson), RK 1763–1768 s. 69 (bild 145, f. 22/1 1727, med modern Carin Carlsdotter), RK 1786–1790 s. 53 (bild 215, 'afträtt wärdskapet till Son Eric 1788') & RK 1791–1796 s. 65 (bild 68, gick ännu till nattvarden 1797).",
+      "summary": "Generation 10 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 24 januari 1727 på Stusnäs Västergård som son till Eric Hindrichsson och Carin Carlsdotter. Brukade Stusnäs Västergård tills han 1788 överlät gården till sonen Eric Henricsson (f. 1751).",
+      "notes": "Kyrkbokskontrollerad i fyra raka husförhörslängder på SSHY: RK 1753–1759 (bild 67, 'Son Henric Ersson' under fadern Eric Hindrichsson), RK 1763–1768 s. 69 (bild 145, f. 24/1 1727 (1/24 1727), med modern Carin Carlsdotter), RK 1786–1790 s. 53 (bild 215, 'afträtt wärdskapet till Son Eric 1788') & RK 1791–1796 s. 65 (bild 68, gick ännu till nattvarden 1797).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1753–1759 bild 67, 1763–1768 bild 145, 1786–1790 bild 215 & 1791–1796 bild 68",
         "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 145, s. 69 (Stusnäs Wästergård: Bond. Henric Ersson, Natus 1/24 1727)"
@@ -14021,7 +13785,7 @@ window.FAMILY_DATA_DEFAULT = {
       "events": [
         {
           "year": 1727,
-          "date": "22 jan 1727",
+          "date": "24 jan 1727",
           "type": "Födelse",
           "title": "Född på Stusnäs Västergård",
           "placeId": "dragsfjard",
@@ -14180,7 +13944,7 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Henrik (Pusula)",
       "initials": "HH",
       "gender": "M",
-      "birthYear": 1805,
+      "birthYear": 1804,
       "birthDate": "2 maj 1804",
       "birthPlace": "Somero, Egentliga Tavastland, Finland",
       "deathYear": null,
@@ -14262,7 +14026,7 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Simon Händell",
       "initials": "SH",
       "gender": "M",
-      "birthYear": 1755,
+      "birthYear": 1757,
       "birthDate": "1757",
       "birthPlace": "Pusula-trakten, Nyland, Finland",
       "deathYear": null,
@@ -14275,7 +14039,7 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "isProbable": true,
       "certainty": "secondary",
-      "summary": "Generation 9 på mormors sida (trolig sekundärkälla via Geni)! Kopplad till Hirvijoki Knapi i Pusula socken, gift med Anna Ericsdotter Knapi och far till Maria Simonsdotter Händell/Pusulin (1785–1840).",
+      "summary": "Generation 9 på mormors sida (trolig sekundärkälla via Geni)! Kopplad till Hirvijoki Knapi i Pusula socken, gift med Anna Nilsdotter och far till Maria Simonsdotter Händell/Pusulin (1785–1840).",
       "notes": "Originalkällebelagd i fem raka husförhörslängder i Pusula (SSHY 1782–1823): inflyttad 1784 till Hirvijoki Knapi som 'Smed. Simon Jacobs:' (f. 1757, RK 1770–1787 bild 246), därefter 'Smed. Simon Händel' gift med 'H. Anna Nilsd:r' (f. 1761). Exakt dödsdatum 8 april 1823 direkt läst i Pusula RK 1817–1823 s. 101–102 (bild 56). Källkritik: Genis ogrundade föräldraspår (Jakob Josephsson Seppä) är ej styrkt i Pusula födelsebok och har inte lagts in.",
       "sources": [
         "SSHY Pusula rippikirja 1770–1787 (bild 246, Hirvijoki Knapi — 'Smed. Simon Jacobs: 1757'): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1770-1787_tk710/246.htm",
@@ -14290,7 +14054,7 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anna Knapi",
       "initials": "AK",
       "gender": "F",
-      "birthYear": 1755,
+      "birthYear": 1761,
       "birthDate": "1761",
       "birthPlace": "Pusula, Nyland, Finland",
       "deathYear": null,
@@ -14331,7 +14095,7 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-christensen-kettrup"
       ],
       "branch": "mf",
-      "summary": "Generation 6 på morfars raka fäderne! Gift med fästebonden Lars Christensen i Kettrup (Vester Han herred, Thisted amt) och mor till Niels Christian Larsen Kjeldgaard (f. 25 dec 1813). Det är troligen efter hennes far Jeppe som sonsonen Jeppe Larsen Nielsen (f. 1847 i Fjerritslev) fick sitt namn!",
+      "summary": "Generation 6 på morfars raka fäderne! Gift med fästebonden Lars Christensen i Kettrup (Vester Han herred, Thisted amt) och mor till Niels Christian Larsen Kjeldgaard (f. 26 dec 1813). Det är troligen efter hennes far Jeppe som sonsonen Jeppe Larsen Nielsen (f. 1847 i Fjerritslev) fick sitt namn!",
       "notes": "Bekräftad både vid sonen Niels Christians konfirmation i Kettrup 1828 och i FT 1834 för Kettrup sogn.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1834 Kettrup sogn (https://link-lives.dk/en/#/pa/2-904958/related-people)",
@@ -14402,7 +14166,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1779,
           "type": "Födelse",
           "title": "Född och döpt i Fjerritslev, Kollerup (16 maj 1779)",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
           "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
@@ -14442,11 +14206,11 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "date": "12 mars 1784",
           "year": 1784,
-          "type": "Vigsel",
-          "title": "Vigsel i Hals kirke med Mads Pedersen Kierkegaard",
+          "type": "marriage",
+          "title": "Vigs i Hals Kirke",
           "placeId": "hals",
-          "place": "Hals sogn, Kær herred",
-          "description": "Trolovade 13 feb och vigda 12 mar 1784 i Hals kirke.",
+          "place": "Hals Bye, Kær herred, Danmark",
+          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
           "artifactId": "art-dk-hals-1784"
         },
         {
@@ -14457,16 +14221,6 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hals",
           "place": "Hals Bye, Ålborg amt",
           "description": "Antecknad i Hals Bye med barnen Peder (13), Niels (5) och Ingeborg Madsdatter (3)."
-        },
-        {
-          "date": "12 mars 1784",
-          "year": 1784,
-          "type": "marriage",
-          "title": "Vigs i Hals Kirke",
-          "placeId": "hals",
-          "place": "Hals Bye, Kær herred, Danmark",
-          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
-          "artifactId": "art-dk-hals-1784-mads-karen-vigsel"
         }
       ],
       "photoUrl": "assets/images/dk-hals-1784-vigsel.jpg",
@@ -14757,16 +14511,7 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Vigsel i Horsens (Striben / Langholt)",
           "placeId": "hals",
           "place": "Horsens sogn, Kær herred",
-          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt."
-        },
-        {
-          "date": "3 augusti 1794",
-          "year": 1794,
-          "type": "marriage",
-          "title": "Vigs med Jens Jensen Blok i Horsens Kirke",
-          "placeId": "hals",
-          "place": "Horsens sogn, Kær herred, Danmark",
-          "description": "Trolovad 19 juni och vigd 3 augusti 1794: 'Jens Jensen Bloch t: i Striben og Maren Jepsdatter t: paa Langholt'.",
+          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt.",
           "artifactId": "art-dk-horsens-1794-jens-marie-vigsel"
         }
       ],
@@ -15025,11 +14770,11 @@ window.FAMILY_DATA_DEFAULT = {
           "date": "21 oktober 1781",
           "year": 1781,
           "type": "Vigsel",
-          "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
+          "title": "Vigsel i Tømmerby med kunglig dispens (kusiner · Sødskende Børn)",
           "placeId": "lild",
           "place": "Kierup, Tømmerby sogn",
           "description": "Trolovad 25 maj, vigd 21 oktober 1781 med kusinen ('Sødskende Børn') Karen Jensdatter efter kunglig dispens.",
-          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
+          "artifactId": "art-dk-tommerby-1781"
         },
         {
           "date": "1787–1801",
@@ -15088,11 +14833,11 @@ window.FAMILY_DATA_DEFAULT = {
           "date": "21 oktober 1781",
           "year": 1781,
           "type": "Vigsel",
-          "title": "Vigsel i Tømmerby med kunglig dispens (släkt i 3:e led)",
+          "title": "Vigsel i Tømmerby med kunglig dispens (kusiner · Sødskende Børn)",
           "placeId": "lild",
           "place": "Kierup, Tømmerby sogn",
           "description": "Trolovad 25 maj, vigd 21 oktober 1781 med kusinen ('Sødskende Børn') Mads Nielsen efter kunglig dispens; fadern Jens Christensen undertecknade som forlover.",
-          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
+          "artifactId": "art-dk-tommerby-1781"
         }
       ],
       "photoUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
@@ -15204,7 +14949,7 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/fi-brygge-1741-vigsel.jpg",
       "photoFit": "cover",
       "summary": "Hammarsmedsmästare vid Björkboda järnbruk på Kimitoön (grundat 1732) — ett högstatusyrke bland 1700-talets brukssmeder! Vigdes 24 juni 1741 i Dragsfjärd som 'Hamarsmeds Mäster Swen Petter Johansson' med Anna (Stina) Olofsdotter Stråhle. I husförhörslängden för 'Biörckboda Hammar' (1746–1768) bodde han med hustrun, sju barn (bl.a. dottern Elisabet/Lisa f. 23 dec 1743), sin bror Johan Brygge (f. 1718) och deras mor Carin Larsdotter (f. 1700, d. 1771). Avled 1767 av bröstvärk och styng.",
-      "notes": "Ärlig källnotis om 1767: Dragsfjärds dödbok (JK626 Kuva 156) uppger att han dog 16 februari (begr. 22 feb) 1767 av bröstvärk och styng, 56 år gammal (→ f. ca 1711), medan husförhörslängden 1746–1768 (JK623 Kuva 166) skriver födelseår 1715 och dödsdatum 19 maj 1767 (med sista nattvard 5 april). Båda originalböckerna är redovisade.",
+      "notes": "Ärlig källnotis om 1767: Dragsfjärds dödbok (JK626 Kuva 156) uppger att han dog 16 februari (begr. 22 feb) 1767 av bröstvärk och styng, 56 år gammal (→ f. ca 1711), medan husförhörslängden 1746–1768 (JK623 Kuva 166) skriver födelseår 1715 och dödsdatum 19 maj 1767 (med sista nattvard 5 april). Båda originalböckerna är redovisade. Källkritisk not: Ålderskonflikt mellan Carins uppgivna födelseår (1700 / 71 år vid döden 1771) och sonen Swen Petters födelseår (ca 1711–1715) — sannolikt avrundad/underskattad ålder på Carin (född ~1690–1695) eller möjligen styvmor.",
       "sources": [
         "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 29 (dop 23/26 dec 1743, Biörkboda Bruk)",
         "SSHY: Kimito Lastenkirja 1700–1760 (JK620–621), Kuva 355 (Biörkboda Bruk: Mäst. Pär Johanss. Brygge)",
@@ -15771,7 +15516,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø, Læsø",
           "description": "Vesterø dopbok 1726 (fol. 248): 'Dom 14 post Trinit: døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
-          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+          "artifactId": "art-dk-laeso-1726"
         },
         {
           "date": "18 juni 1753",
@@ -15822,7 +15567,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø, Læsø",
           "description": "Vesterø dopbok 1726 (fol. 248): 'Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
-          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+          "artifactId": "art-dk-laeso-1726"
         }
       ],
       "artifacts": [
@@ -15848,7 +15593,7 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/fi-brygge-1746-hfl.jpg",
       "photoFit": "cover",
       "summary": "Generation 10 på mormor Eiras sida — stammoder till smedssläkten Brygge vid Björkboda järnbruk! I Dragsfjärds husförhörslängd 1746–1768 för 'Biörckboda Hammar' står hon inskriven som 'Mod: Carin Larsdr, f. 1700' tillsammans med sina söner hammarsmedsmästare Swen Petter Johansson Brygge (f. ca 1711–1715) och Johan Brygge (f. 1718). Hon avled som änka på Björkboda Bruk den 29 november 1771, 71 år gammal ('af ålderdom').",
-      "notes": "Hennes makes förnamn var Johan (utifrån sönernas patronymikon Johansson), men han har ännu inte hittats i Dragsfjärds böcker före 1741. Verifierad i Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 166) & Kuolleet 1771 (JK626, Kuva 158).",
+      "notes": "Hennes makes förnamn var Johan (utifrån sönernas patronymikon Johansson), men han har ännu inte hittats i Dragsfjärds böcker före 1741. Verifierad i Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 166) & Kuolleet 1771 (JK626, Kuva 158). Källkritisk not: Ålderskonflikt mellan Carins uppgivna födelseår (1700 / 71 år vid döden 1771) och sonen Swen Petters födelseår (ca 1711–1715) — sannolikt avrundad/underskattad ålder på Carin (född ~1690–1695) eller möjligen styvmor.",
       "sources": [
         "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 166 (Biörckboda Hammar: Mod: Carin Larsdr 1700, d. 29/11 1771)",
         "SSHY: Dragsfjärd Kuolleet 1730–1782 (JK626), Kuva 158 (1 dec 1771: Biörkboda Enkan Carin Larsdr 71 åhr, död d 29 Nov)"
@@ -16039,11 +15784,11 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "date": "12 mars 1784",
           "year": 1784,
-          "type": "Vigsel",
-          "title": "Vigsel i Hals kirke med Karen Larsdatter",
+          "type": "marriage",
+          "title": "Vigs i Hals Kirke",
           "placeId": "hals",
-          "place": "Hals sogn, Kær herred",
-          "description": "Trolovade 13 feb och vigda 12 mar 1784 i Hals kirke (med brudens far Lars Larsen som förlovare).",
+          "place": "Hals Bye, Kær herred, Danmark",
+          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
           "artifactId": "art-dk-hals-1784"
         },
         {
@@ -16055,16 +15800,6 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals sogn, Kær herred",
           "description": "Ingeborg född 26 okt, hemdöpt 28 okt och kyrkdöpt 25 nov 1798 som dotter till Mads Pedersen Kierkegaard och Karen Larsdatter.",
           "artifactId": "art-dk-hals-1798-ingeborg"
-        },
-        {
-          "date": "12 mars 1784",
-          "year": 1784,
-          "type": "marriage",
-          "title": "Vigs i Hals Kirke",
-          "placeId": "hals",
-          "place": "Hals Bye, Kær herred, Danmark",
-          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
-          "artifactId": "art-dk-hals-1784-mads-karen-vigsel"
         }
       ],
       "artifacts": [
@@ -16155,7 +15890,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1742,
           "type": "Födelse",
           "title": "Född i Fjerritslev (13 maj 1742)",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev — Niels.'",
           "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
@@ -16165,7 +15900,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1779,
           "type": "Familj",
           "title": "Dottern Kirsten föds i Fjerritslev",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
           "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
@@ -16203,7 +15938,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1779,
           "type": "Familj",
           "title": "Dottern Kirsten föds i Fjerritslev",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
           "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
@@ -20262,7 +19997,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "lild",
           "place": "Tømmerby kirke",
           "description": "Står som förste forlover när dottern Karen Jensdatter trolovas med kusinen Mads Nielsen.",
-          "artifactId": "art-dk-tommerby-1781-kunglig-dispens"
+          "artifactId": "art-dk-tommerby-1781"
         }
       ]
     },
@@ -20898,7 +20633,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Kimito/Dragsfjärd dopbok 1700 (JK609 Kuva 5): 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
           "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "anna-pafwelsdotter-rosendal",
@@ -20935,7 +20672,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Dopnotis 2 juli 1700 i Kimito/Dragsfjärd: 'Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
           "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "lars-olufsen-fjerritslev",
@@ -20967,7 +20706,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1742,
           "type": "Familj",
           "title": "Sonen Niels föds i Fjerritslev, Kollerup",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev deres Drengebarn fød Løverdag d. 13 Maji, døbt Bededag d. 16 og kaldt Niels.'",
           "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
@@ -20977,7 +20716,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1738,
           "type": "Familj",
           "title": "Äldre dottern Margrete nöddöps i Fjerritslev",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1738 (fol. 88, nr 12): 'Lars Olufsen og Anne Larsdatter af Ferslev deres Pigebarn hiemmedøbt d. 17 Decemb: og kaldt Margrete, og strax derefter døde.'",
           "artifactId": "art-dk-kollerup-1738-margrete-larsd-dop"
@@ -21013,7 +20752,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1742,
           "type": "Familj",
           "title": "Sonen Niels föds i Fjerritslev, Kollerup",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev — Niels.'",
           "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
@@ -21023,7 +20762,7 @@ window.FAMILY_DATA_DEFAULT = {
           "year": 1738,
           "type": "Familj",
           "title": "Äldre dottern Margrete nöddöps i Fjerritslev",
-          "placeId": "kollerup",
+          "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1738 (fol. 88, nr 12): dottern Margrete (uppkallad 1776 av sonen Niels Lausen i Ane Magrete).",
           "artifactId": "art-dk-kollerup-1738-margrete-larsd-dop"
@@ -21273,7 +21012,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Erich Hindersson och Margeta Mattsdotters son Anders döps i Rosendal (född 8 oktober 1708).",
           "artifactId": "art-fi-dragsfjard-1708-anders-rosendal-dop"
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "margeta-mattsdotter-rosendal-kullas",
@@ -21314,7 +21054,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Margeta Mattsdotter står som mor till sonen Anders i Dragsfjärds dopbok.",
           "artifactId": "art-fi-dragsfjard-1708-anders-rosendal-dop"
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "anders-ersson-rosendal-olmos",
@@ -21381,7 +21122,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Avled 18 maj och begravdes 28 maj 1787 som 'Gl. Bonden Anders Ersson' på Ytter Ölmås.",
           "artifactId": "art-fi-dragsfjard-1787-anders-johan-dod"
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "anna-ersdotter-rosendal-olmos",
@@ -21433,7 +21175,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Avled 30 september 1774 (antecknat 'Obiit 9/30 1774' i kommunionboken s. 50).",
           "artifactId": "art-fi-dragsfjard-1763-ytterolmos-rk"
         }
-      ]
+      ],
+      "isProbable": true
     },
     {
       "id": "hans-johansson-bjorkboda",
@@ -22804,7 +22547,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Bonde på gården Kråk i byn Väsa, Älvdalen. Gift med Anna Mattsdotter (1794–1858) och far till Erik Larsson Kråk (1816–1851).",
-      "notes": "Belagd i A I/23 s. 144 (Väsa 6 Kråk, C0014459_00144), där änkan Anna Mattsdotter upptas som 'Kråk Lars Erssons Moder Enka' i sonen Erik Larssons hushåll.",
+      "notes": "Belagd i Älvdalen A I/23 s. 144 (Väsa 6 Kråk, C0014459_00144), där änkan Anna Mattsdotter (f. 1794) upptas som Lars Erssons änka och mor till hemmansägaren Erik Larsson Kråk (1816–1851).",
       "sources": [
         "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (bild C0014459_00144)"
       ],
@@ -23716,7 +23459,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "ff",
       "summary": "Född omkring 1752–1758 (dödboken anger 52 år 5 mån, A I/1 skriver 1752). Vigdes den 13 november 1774 i Krokstad (då skriven 'Pigan Rebecka Sophia Åkerman från Hede') med skolmästaren och klockaren Jonas Andersson Åkerman i Sandåker (f. 1749). Mor till bl.a. Sara Christina (f. 1782), Sara Sophia Åkerman (f. 13 aug 1786) och Anna Maria (f. 1789) på Hede. Avled på Åkersberg under Hogane den 19 oktober 1810 i 'Obstruction'.",
-      "notes": "Originalbelagd i Krokstad C/3 s. 55 (vigsel 13 nov 1774, C0041363_00036), barnens dopnotiser på Hede i C/4 s. 109 (1782), s. 155 (1786, 'Kloc. Jonas och Rebecka Sophia Andersdotters dotter Sara Sophia') och s. 171 (1789), HFL A I/1 s. 43 (Sandåker) samt dödboken Krokstad C/4 s. 687 (C0041364_00371: 19 okt 1810, Åkersberg under Hogane, 'Klockaren Jonas Åkermans Hustru Rebecka Sophia Andersdoter', Obstruction, 52 år 5 mån).",
+      "notes": "Originalbelagd i Krokstad C/3 s. 55 (vigsel 13 nov 1774, C0041363_00036), barnens dopnotiser på Hede i C/4 s. 109 (1782), s. 155 (1786, 'Kloc. Jonas och Rebecka Sophia Andersdotters dotter Sara Sophia') och s. 171 (1789), HFL A I/1 s. 43 (Sandåker) samt dödboken Krokstad C/4 s. 687 (C0041364_00371: 19 okt 1810, Åkersberg under Hogane, 'Klockaren Jonas Åkermans Hustru Rebecka Sophia Andersdoter', Obstruction, 52 år 5 mån). Forskningsspår: Det återstår att undersöka i Krokstad C/3 varför hon redan kallades 'Åkerman' från Hede vid vigseln 1774 med Jonas Andersson Åkerman (möjligen släktskap/kusingifte eller tjänst hos en Åkerman-släkting). Forskningsspår: Det återstår att undersöka i Krokstad C/3 varför hon redan kallades 'Åkerman' från Hede vid vigseln 1774 med Jonas Andersson Åkerman (möjligen släktskap/kusingifte eller tjänst hos en Åkerman-släkting). Forskningsspår: Det återstår att undersöka i Krokstad C/3 varför hon redan kallades 'Åkerman' från Hede vid vigseln 1774 med Jonas Andersson Åkerman (möjligen släktskap/kusingifte eller tjänst hos en Åkerman-släkting).",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 55 (vigsel 13 nov 1774, bild C0041363_00036)",
         "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (dop 13/14 aug 1786, bild C0041364_00088)",
@@ -24773,8 +24516,8 @@ window.FAMILY_DATA_DEFAULT = {
       "region": "Kær herred, Ålborg amt, Danmark",
       "lat": 56.996,
       "lng": 10.308,
-      "yearSpan": "1743 – 1912",
-      "description": "Vid Limfjordens inlopp i Kattegatt verkade skogvaktaren Espen Pedersen (ca 1758–1826) i Syndre Skovhuus, hans son Anders Espensen, sonsonen Lars Espen Andersen (1827–1912) och Johanne Margrethe Larsen (f. 1868) — samt i grannsocknen Horsens (Kinderup) Søren Jørgensen från ca 1743.",
+      "yearSpan": "1747 – 1912",
+      "description": "Vid Limfjordens inlopp i Kattegatt verkade skogvaktaren Espen Pedersen (ca 1758–1826) i Syndre Skovhuus, hans son Anders Espensen, sonsonen Lars Espen Andersen (1827–1912) och Johanne Margrethe Larsen (f. 1868) — samt i grannsocknen Horsens (Kinderup) Søren Jørgensen döpt 26 feb 1747.",
       "peopleIds": [
         "johanne-margrethe-larsen",
         "lars-espen-andersen",
@@ -24890,7 +24633,7 @@ window.FAMILY_DATA_DEFAULT = {
       "region": "Själland, Danmark",
       "lat": 55.31,
       "lng": 11.815,
-      "yearSpan": "1388 – 1598",
+      "yearSpan": "1439 – 1598",
       "description": "Stamgods för de danska högadelsätterna Daa (Claus Daa till Ravnstrup), Ravensberg och Beck. I Førslev Kirke ligger ännu rentemestern Joachim Becks (stamfar för Beck-Friis) och Anne Ravensbergs gravsten.",
       "peopleIds": [
         "christiern-daa",
@@ -24999,7 +24742,7 @@ window.FAMILY_DATA_DEFAULT = {
       "lat": 55.7565,
       "lng": 9.4195,
       "yearSpan": "ca 955 – 1182",
-      "description": "Danmarks äldsta kungasäte (UNESCO världsarv) där dina anfäder kung Gorm den gamle och hans son Harald Blåtand reste Jellingstenarna — väl underbyggd linje (ca 97 %, egen bedömning) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
+      "description": "Danmarks äldsta kungasäte (UNESCO världsarv) där dina anfäder kung Gorm den gamle och hans son Harald Blåtand reste Jellingstenarna — väl underbyggd linje (vedertagen i adelsforskningen, indirekta länkar) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
       "peopleIds": [
         "gorm-den-gamle",
         "harald-blatand",
@@ -25046,7 +24789,7 @@ window.FAMILY_DATA_DEFAULT = {
       "lat": 50.0647,
       "lng": 19.945,
       "yearSpan": "966 – 1159",
-      "description": "Polens medeltida kungasäte för ätten Piast — från Mieszko I och Polens förste krönte kung Bolesław I den tappre (1025) till Bolesław III och dottern Richeza av Polen, drottning av Sverige (anfäder, ca 90–95 % via Valdemar II Sejr).",
+      "description": "Polens medeltida kungasäte för ätten Piast — från Mieszko I och Polens förste krönte kung Bolesław I den tappre (1025) till Bolesław III och dottern Richeza av Polen, drottning av Sverige (vedertagen medeltidsgenealogi via Valdemar II Sejr).",
       "peopleIds": [
         "boleslaw-i-polen",
         "mieszko-i-polen",
@@ -25058,7 +24801,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactIds": [
         "art-boleslaw-i",
-        "art-wladyslaw-ii",
         "art-mieszko-ii-1027",
         "art-wladyslaw-i-denar",
         "art-boleslaw-iii-bulla"
@@ -25118,7 +24860,7 @@ window.FAMILY_DATA_DEFAULT = {
       "lat": 55.647,
       "lng": 11.354,
       "yearSpan": "1170 – 1432",
-      "description": "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (~97 %) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
+      "description": "Borgen Skarsholm vid Skarridsø och kungagraven i Ringsted — kärnan i den väl underbyggda (vedertagen i adelsforskningen) kungalinjen från kung Valdemar II Sejr och hertig Knud via Erik Knudsen, Barnum Eriksen (påvebrev 1329), Erik Barnumsen och Kirstine Skarsholm (arvskifte 1401) vidare till släkterna Galen, Bille och Present.",
       "peopleIds": [
         "valdemar-ii-sejr",
         "hertig-knud-valdemarsen",
@@ -25169,7 +24911,7 @@ window.FAMILY_DATA_DEFAULT = {
       "lat": 50.911,
       "lng": 0.487,
       "yearSpan": "1066",
-      "description": "Platsen för det världsberömda slaget vid Hastings den 14 oktober 1066, där Englands siste anglosaxiske kung Harald Godwinson stupade mot Vilhelm Erövraren. Hans dotter Gytha av Wessex flydde österut och blev anmoder till Ingeborg av Kiev och Valdemar I den store (anfader, ca 90 %).",
+      "description": "Platsen för det världsberömda slaget vid Hastings den 14 oktober 1066, där Englands siste anglosaxiske kung Harald Godwinson stupade mot Vilhelm Erövraren. Hans dotter Gytha av Wessex flydde österut och blev anmoder till Ingeborg av Kiev och Valdemar I den store (vedertagen medeltidsgenealogi).",
       "peopleIds": [
         "harald-godwinson",
         "gytha-av-wessex"
@@ -25515,8 +25257,8 @@ window.FAMILY_DATA_DEFAULT = {
       "title": "Ätten Daas vapensköld",
       "category": "heraldry",
       "type": "Heraldiskt vapen",
-      "date": "1890 (litografi)",
-      "year": 1388,
+      "date": "1439 – 1598",
+      "year": 1439,
       "imageUrl": "assets/images/daa-vapen.jpg",
       "archiveRef": "Anders Thiset · Danmarks Adels Aarbog (1890)",
       "credit": "Anders Thiset · Danmarks Adels Aarbog (1890), Public domain",
@@ -25554,7 +25296,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "ÄTTEN DAA (1388–1600-TAL)\n\nChristiern Daa (nämnd 1439 & 1443) → Claus Daa till Ravnstrup (riksråd) → Søren Daa → Erik Sørensen Daa (d. 1539) → Jørgen Eriksen Daa (hovman & amiral, 1532–1598) → Else Jörgensdatter Daa (gift med Lars Håkansson Dufva).",
+        "sv": "ÄTTEN DAA (1439–1600-TAL)\n\nChristiern Daa (nämnd 1439 & 1443) → Claus Daa till Ravnstrup (riksråd) → Søren Daa → Erik Sørensen Daa (d. 1539) → Jørgen Eriksen Daa (hovman & amiral, 1532–1598) → Else Jörgensdatter Daa (gift med Lars Håkansson Dufva).",
         "notes": "Öppnades i ditt släktträd genom Sture Svengrens genombrott 2003 kring Kerstin Larsdotter Dufva."
       }
     },
@@ -25712,7 +25454,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Jan Matejko · Poczet królów i książąt polskich",
       "credit": "Jan Matejko (1890), Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boleslaus_I.jpg",
-      "summary": "Polens allra förste krönte kung — Bolesław I Chrobry (967–1025), krönt påsken 1025! Avbildad av Jan Matejko med S:t Mauritius lans. Anfader (ca 90–95 %, egen bedömning) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk, drottning Richeza av Polen och Bolesław III.",
+      "summary": "Polens allra förste krönte kung — Bolesław I Chrobry (967–1025), krönt påsken 1025! Avbildad av Jan Matejko med S:t Mauritius lans. Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) 33 generationer bakåt via Valdemar II Sejr, Sofia av Minsk, drottning Richeza av Polen och Bolesław III.",
       "peopleIds": [
         "boleslaw-i-polen",
         "mieszko-i-polen"
@@ -25738,7 +25480,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "BOLESŁAW I DEN TAPPRE (967–1025) — POLENS FÖRSTE KUNG (ANFADER, CA 90–95 %)\n\nHuvudvägen från Valdemar II Sejr:\nValdemar II Sejr (Gen 26) → Sofia av Minsk (27) → Richeza av Polen, drottning av Sverige (28) → Bolesław III (29) → Władysław I Herman (30) → Kasimir I (31) → Mieszko II (32) → Kung Bolesław I den tappre (Gen 33) → Hertig Mieszko I (Gen 34).",
+        "sv": "BOLESŁAW I DEN TAPPRE (967–1025) — POLENS FÖRSTE KUNG (VEDERTAGEN MEDELTIDSGENEALOGI)\n\nHuvudvägen från Valdemar II Sejr:\nValdemar II Sejr (Gen 26) → Sofia av Minsk (27) → Richeza av Polen, drottning av Sverige (28) → Bolesław III (29) → Władysław I Herman (30) → Kasimir I (31) → Mieszko II (32) → Kung Bolesław I den tappre (Gen 33) → Hertig Mieszko I (Gen 34).",
         "notes": "Till skillnad från den gamla pärmens Birger Jarl-myt bygger detta spår på verklig europeisk adelsforskning."
       }
     },
@@ -25753,7 +25495,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Jelling, Jylland, Danmark · Danmarks dopattest",
       "credit": "Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harold_Bluetooths_and_Gorm_the_Olds_rune_stones_(9157863685)_(cropped).jpg",
-      "summary": "De två världsberömda Jellingstenarna i Danmark: Gorm den gamles lilla runsten över drottning Thyra (första gången namnet Danmark nämns i landet) och sonen Harald Blåtands stora runsten från ca 965. Väl underbyggd linje (anfäder, ca 97 %, egen bedömning) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
+      "summary": "De två världsberömda Jellingstenarna i Danmark: Gorm den gamles lilla runsten över drottning Thyra (första gången namnet Danmark nämns i landet) och sonen Harald Blåtands stora runsten från ca 965. Väl underbyggd linje (vedertagen i adelsforskningen) via Valdemar II Sejr, hertig Knud, Skarsholm, Galen, Bille och Present.",
       "peopleIds": [
         "gorm-den-gamle",
         "harald-blatand",
@@ -25784,7 +25526,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "JELLINGSTENARNA (CA 955–965) — ANFÄDER (CA 97 %, EGEN BEDÖMNING)\n\nHuvudvägen från Valdemar II Sejr (Gen 26) bakåt:\nValdemar II Sejr (Gen 26) → Kung Valdemar I den store (Gen 27) → Knud Lavard (Gen 28) → Erik Ejegod (Gen 29) → Sven Estridsen (Gen 30) → Estrid Svensdotter (Gen 31) → Sven Tveskägg (Gen 32) → Harald Blåtand (Gen 33) → Gorm den gamle (Gen 34).\n\nKällnotis: Huvudvägen går via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr (ca 97 %).",
+        "sv": "JELLINGSTENARNA (CA 955–965) — VEDERTAGEN I ADELSFORSKNINGEN\n\nHuvudvägen från Valdemar II Sejr (Gen 26) bakåt:\nValdemar II Sejr (Gen 26) → Kung Valdemar I den store (Gen 27) → Knud Lavard (Gen 28) → Erik Ejegod (Gen 29) → Sven Estridsen (Gen 30) → Estrid Svensdotter (Gen 31) → Sven Tveskägg (Gen 32) → Harald Blåtand (Gen 33) → Gorm den gamle (Gen 34).\n\nKällnotis: Huvudvägen går via Present → Bille → Galen → Skarsholm → hertig Knud → Valdemar II Sejr.",
         "notes": "Foto av båda Jellingstenarna i sina skyddande glasmontrar, Public domain."
       }
     },
@@ -25841,7 +25583,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Sigtuna myntverk · Sveriges första mynt",
       "credit": "Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olaf_Scotking_of_Sweden_coin_c_1030.jpg",
-      "summary": "Ett äkta vikingatida silvermynt präglat i Sigtuna av Sveriges förste kristne kung Olof Skötkonung (med omskriften OLFA REX ON SIDEI). Via dottern Ingegerd Olofsdotter, Jaroslav den vise och Ingeborg av Kiev länkas han till Valdemar I den store och Valdemar II Sejr (anfader, ca 90 %, egen bedömning).",
+      "summary": "Ett äkta vikingatida silvermynt präglat i Sigtuna av Sveriges förste kristne kung Olof Skötkonung (med omskriften OLFA REX ON SIDEI). Via dottern Ingegerd Olofsdotter, Jaroslav den vise och Ingeborg av Kiev länkas han till Valdemar I den store och Valdemar II Sejr (vedertagen medeltidsgenealogi).",
       "peopleIds": [
         "olof-skotkonung",
         "erik-segersall",
@@ -25871,7 +25613,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "OLOF SKÖTKONUNG — SVERIGES FÖRSTA MYNT (SIGTUNA CA 995)\n\nHuvudvägen via Valdemar II Sejr och Kievriket (anfader, ca 90 %, egen bedömning):\nValdemar II Sejr (Gen 26) ← Valdemar I den store (27) ← Ingeborg av Kiev (28) ← Mstislav I (29) ← Vladimir Monomach (30) ← Vsevolod I (31) ← Jaroslav den vise & Ingegerd Olofsdotter (32) ← Kung Olof Skötkonung (Gen 33) ← Kung Erik Segersäll (Gen 34).",
+        "sv": "OLOF SKÖTKONUNG — SVERIGES FÖRSTA MYNT (SIGTUNA CA 995)\n\nHuvudvägen via Valdemar II Sejr och Kievriket (vedertagen medeltidsgenealogi):\nValdemar II Sejr (Gen 26) ← Valdemar I den store (27) ← Ingeborg av Kiev (28) ← Mstislav I (29) ← Vladimir Monomach (30) ← Vsevolod I (31) ← Jaroslav den vise & Ingegerd Olofsdotter (32) ← Kung Olof Skötkonung (Gen 33) ← Kung Erik Segersäll (Gen 34).",
         "notes": "Äkta vikingatida myntfynd, Public domain."
       }
     },
@@ -27176,7 +26918,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Nationalmuseet, Köpenhamn · Valdemar II Sejrs rigsmønt",
       "credit": "Nationalmuseet Danmark · CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valdemar_II_Sejrs_rigsm%C3%B8nt,_1200-tallet.jpg",
-      "summary": "Äkta 1200-tals silvermynt präglade av kung Valdemar II Sejr av Danmark (\"VALDEMARUS REX DANORUM\"). Valdemar Sejr är nyckelgestalten i den väl underbyggda (~97 %, egen bedömning) kungalinjen via sonen hertig Knud, Skarsholm-ätten, Galen, Bille och Present.",
+      "summary": "Äkta 1200-tals silvermynt präglade av kung Valdemar II Sejr av Danmark (\"VALDEMARUS REX DANORUM\"). Valdemar Sejr är nyckelgestalten i den väl underbyggda (vedertagen i adelsforskningen) kungalinjen via sonen hertig Knud, Skarsholm-ätten, Galen, Bille och Present.",
       "peopleIds": [
         "valdemar-ii-sejr",
         "hertig-knud-valdemarsen",
@@ -27199,7 +26941,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "KUNG VALDEMAR II SEJRS RIGSMØNT (1200-TALET)\n\nKedjan från Tjörn (väl underbyggd, ca 97 %, egen bedömning):\nKerstin Dufva → Else Daa → Jørgen Daa → Inger Present → Torben Present (dom 1537) → Inger Bille (brev 1471) → Erik Bille → Inger Galen → Kirstine Skarsholm (arvskifte 1401) → Erik Barnumsen (brev 1407) → Barnum Eriksen (påvebrev 1329) → hertig Erik Knudsen → hertig Knud → Kung Valdemar II Sejr.",
+        "sv": "KUNG VALDEMAR II SEJRS RIGSMØNT (1200-TALET)\n\nKedjan från Tjörn (vedertagen i adelsforskningen, indirekta länkar):\nKerstin Dufva → Else Daa → Jørgen Daa → Inger Present → Torben Present (dom 1537) → Inger Bille (brev 1471) → Erik Bille → Inger Galen → Kirstine Skarsholm (arvskifte 1401) → Erik Barnumsen (brev 1407) → Barnum Eriksen (påvebrev 1329) → hertig Erik Knudsen → hertig Knud → Kung Valdemar II Sejr.",
         "notes": "Föremål i Nationalmuseet i Köpenhamn."
       }
     },
@@ -27351,7 +27093,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "OTTO II & THEOPHANU AV BYSANS — ELFENBENSRELIEF (982–983)\n\nTill vänster kejsar Otto II (955–983), till höger kejsarinnan Theophanu från Konstantinopel (d. 991), krönta av Kristus.\n\nKedjan (ca 90 %): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I Herman → Kasimir I → Mieszko II & Richeza av Lothringen → Matilda → Kejsar Otto II & Theophanu!",
+        "sv": "OTTO II & THEOPHANU AV BYSANS — ELFENBENSRELIEF (982–983)\n\nTill vänster kejsar Otto II (955–983), till höger kejsarinnan Theophanu från Konstantinopel (d. 991), krönta av Kristus.\n\nKedjan (vedertagen medeltidsgenealogi): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I Herman → Kasimir I → Mieszko II & Richeza av Lothringen → Matilda → Kejsar Otto II & Theophanu!",
         "notes": "Förvaras i Musée de Cluny (Medeltidsmuseet) i Paris."
       }
     },
@@ -27431,7 +27173,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "parsedText": {
         "sv": "VLADIMIR DEN STORES SILVERMYNT (CA 988–1015)\n\nKievrikets första egna mynt. Kedjan bakåt från Valdemar den store: Ingeborg av Kiev → Mstislav I → Vladimir Monomach → Vsevolod I → Jaroslav den vise → Vladimir den store (988) → Svjatoslav I → Igor & Heliga Olga av Kiev!",
-        "notes": "Uppgraderad till väl underbyggd anfader (~90 %) via Valdemar Sejr."
+        "notes": "Uppgraderad till väl underbyggd anfader (vedertagen medeltidsgenealogi) via Valdemar Sejr."
       }
     },
     {
@@ -27470,7 +27212,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "SORØ KLOSTERKIRKE — HVIDESLÆGTENS KÄRNA\n\nKlostret grundades av Skjalm Hvides söner (bl.a. din anfader Ebbe Skjalmsen) och byggdes ut till Danmarks största klosterkyrka.\n\nKedjan (ca 90 %): Inger Galen → Torben Pedersen Galen → Peder Torbernsen → Torbern Jonsen → Jon Jonsen Litle (gældker 1264) → Cecilie Ebbesdatter → Ebbe Sunesen (Lena 1208) → Sune Ebbesen → Ebbe Skjalmsen → Skjalm Hvide.",
+        "sv": "SORØ KLOSTERKIRKE — HVIDESLÆGTENS KÄRNA\n\nKlostret grundades av Skjalm Hvides söner (bl.a. din anfader Ebbe Skjalmsen) och byggdes ut till Danmarks största klosterkyrka.\n\nKedjan (vedertagen medeltidsgenealogi): Inger Galen → Torben Pedersen Galen → Peder Torbernsen → Torbern Jonsen → Jon Jonsen Litle (gældker 1264) → Cecilie Ebbesdatter → Ebbe Sunesen (Lena 1208) → Sune Ebbesen → Ebbe Skjalmsen → Skjalm Hvide.",
         "notes": "Ärkebiskop Absalon vilar bakom högaltaret (sidogrenssläkting, ej anfader)."
       }
     },
@@ -27510,7 +27252,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "HELIGA LUDMILA & BOŘIVOJ I AV BÖHMEN (800–921)\n\nKedjan (ca 90 %): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I → Dobrawa av Böhmen → Boleslav I → Vratislav I → Bořivoj I & Heliga Ludmila.",
+        "sv": "HELIGA LUDMILA & BOŘIVOJ I AV BÖHMEN (800–921)\n\nKedjan (vedertagen medeltidsgenealogi): Valdemar II Sejr → Sofia av Minsk → Richeza av Polen → Bolesław III → Władysław I → Kasimir I → Mieszko II → Bolesław I → Dobrawa av Böhmen → Boleslav I → Vratislav I → Bořivoj I & Heliga Ludmila.",
         "notes": "Vilar i S:t Georgsbasilikan på Pragborgen."
       }
     },
@@ -27564,7 +27306,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Tjörn, Bohuslän · Stenmurar, väderkvarn & bondgårdar",
       "credit": "Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rn,_Bohusl%C3%A4n,_Sweden_(12923436893).jpg",
-      "summary": "Äldre svartvitt arkivfoto av det bohuslänska jordbrukslandskapet på Tjörn — samma stenmurar, hagar och gårdar som präglade bröderna Niklas Albin Johansson i Bö (1880–1942) och Axel Ivar Johansson i Tolleby (1882–1958).",
+      "summary": "Äldre svartvitt arkivfoto av det bohuslänska jordbrukslandskapet på Tjörn — samma stenmurar, hagar och gårdar som präglade bröderna Niklas Albin Johansson i Bö (1880–1942) och Axel Ivar Johansson i Tolleby (1882–1946).",
       "peopleIds": [
         "niklas-albin-johansson",
         "axel-ivar-johansson",
@@ -27771,12 +27513,12 @@ window.FAMILY_DATA_DEFAULT = {
       "category": "places",
       "type": "Platsfoto · Nordjylland",
       "date": "Anor 1800-tal · 1900-tal",
-      "year": 1889,
+      "year": 1899,
       "imageUrl": "assets/images/hellevad-kirke.jpg",
       "archiveRef": "Hellevad sogn, Dronninglund herred, Hjørring amt",
       "credit": "Tomasz Sienicki · Wikimedia Commons (CC BY-SA 3.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hellevad_Kirke_juni_2010_ubt-11.JPG",
-      "summary": "Hellevad medeltida landsortskyrka i Vendsyssel på Nordjylland, med murankare från 1759 på tornet. I byn Allerup i Hellevad socken föddes morfars mor Sine Nielsen (f. Jørgensen 1889) samt hennes far Jakob Jørgensen — en central knutpunkt för nio anor på morfars danska sida.",
+      "summary": "Hellevad medeltida landsortskyrka i Vendsyssel på Nordjylland, med murankare från 1759 på tornet. I byn Allerup i Hellevad socken föddes morfars mor Sine Nielsen (f. Jørgensen 1899) samt hennes far Jakob Jørgensen — en central knutpunkt för nio anor på morfars danska sida.",
       "peopleIds": [
         "sine-nielsen",
         "jakob-jorgensen",
@@ -27795,11 +27537,11 @@ window.FAMILY_DATA_DEFAULT = {
           "x": 0.42,
           "y": 0.48,
           "zoom": 1.9,
-          "note": "Sockenkyrka för Allerup i Hellevad sogn, där Sine Jørgensen (1889–1981) och Jakob Jørgensen (1860–1940) föddes."
+          "note": "Sockenkyrka för Allerup i Hellevad sogn, där Sine Jørgensen (f. 1899) och Jakob Jørgensen (f. 1870) föddes."
         }
       ],
       "parsedText": {
-        "sv": "HELLEVAD SOGN, HJØRRING AMT (NORDJYLLAND)\n\nHemsocken för Allerup, där Sine Nielsen (f. Jørgensen 1889) och hennes far Jakob Jørgensen (1860–1940) hade sina rötter.",
+        "sv": "HELLEVAD SOGN, HJØRRING AMT (NORDJYLLAND)\n\nHemsocken för Allerup, där Sine Nielsen (f. Jørgensen 11 dec 1899) och hennes far Jakob Jørgensen (f. 31 mars 1870) hade sina rötter.",
         "notes": "Foto juni 2010 via Wikimedia Commons (CC BY-SA 3.0)."
       }
     },
@@ -27892,7 +27634,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Nationalmuseet, Köpenhamn · Den Kongelige Mønt- og Medaillesamling (KMM-57736)",
       "credit": "Nationalmuseet · Wikimedia Commons (CC BY-SA 4.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1157_brakteat_til_minde_om_brylluppet_mellem_Valdemar_den_Store_og_Sophie_af_MinskKMM-57736.jpg",
-      "summary": "En unik, äkta samtida silverbrakteat präglad 1157 till minne av kungabröllopet i Viborg mellan kung Valdemar I den store (till vänster med krona och svärd) och drottning Sofia av Minsk (till höger, dotter till drottning Richeza av Polen)! Båda är dina direkta anor i generation 27 (väl underbyggd väg ~97 % via Valdemar Sejr) — och myntet visar två av dina 1100-talsanor avbildade mitt i samtiden.",
+      "summary": "En unik, äkta samtida silverbrakteat präglad 1157 till minne av kungabröllopet i Viborg mellan kung Valdemar I den store (till vänster med krona och svärd) och drottning Sofia av Minsk (till höger, dotter till drottning Richeza av Polen)! Båda är dina direkta anor i generation 27 (vedertagen medeltidslinje via Valdemar Sejr) — och myntet visar två av dina 1100-talsanor avbildade mitt i samtiden.",
       "peopleIds": [
         "valdemar-i-danmark",
         "sofia-av-minsk",
@@ -27968,7 +27710,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Danmarks Adels Aarbog (1890) · Ätten Bille",
       "credit": "Danmarks Adels Aarbog · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coatofarms-Bille.jpg",
-      "summary": "Den urgamla danska stormannasläkten Billes vapensköld (kluven och tre gånger delad i silver och rött, med vildman som sköldhållare). Det är via Inger Eriksdatter Bille (änka på Vollerup 1486, knuten till syskonen Bille genom gåvobrevet i Malmö 27 mars 1471), hennes far Erik Bille och farfar Bent Jonsen Bille som huvudvägen (~97 %) leder vidare till Skarsholm och kung Valdemar II Sejr!",
+      "summary": "Den urgamla danska stormannasläkten Billes vapensköld (kluven och tre gånger delad i silver och rött, med vildman som sköldhållare). Det är via Inger Eriksdatter Bille (änka på Vollerup 1486, knuten till syskonen Bille genom gåvobrevet i Malmö 27 mars 1471), hennes far Erik Bille och farfar Bent Jonsen Bille som huvudvägen (vedertagen i adelsforskningen) leder vidare till Skarsholm och kung Valdemar II Sejr!",
       "peopleIds": [
         "inger-eriksdatter-bille",
         "erik-bentsen-bille",
@@ -27990,7 +27732,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "ÄTTEN BILLE (DANSK URADEL)\n\nHuvudlänken i din ~97 %-väg till Valdemar Sejr:\nTorben Nielsen Present → Inger Eriksdatter Bille (nämnd som änka på Vollerup 1486; brevet i Malmö 1471) → Erik Bille → Bent Jonsen Bille g.m. Inger Torbensdatter Galen.",
+        "sv": "ÄTTEN BILLE (DANSK URADEL)\n\nHuvudlänken i huvudvägen till Valdemar Sejr:\nTorben Nielsen Present → Inger Eriksdatter Bille (nämnd som änka på Vollerup 1486; brevet i Malmö 1471) → Erik Bille → Bent Jonsen Bille g.m. Inger Torbensdatter Galen.",
         "notes": "Färglitografi ur Danmarks Adels Aarbog (Public domain)."
       }
     },
@@ -28006,7 +27748,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Danmarks Adels Aarbog · Hvidesläkten",
       "credit": "Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coatofarms-Hvide.jpg",
-      "summary": "En sjuuddig stjärna i silver på blå sköld — ett av Hvidesläktens heraldiska märken (senare även fört i olika grenar under medeltiden). Via Inger Galens far Torben Pedersen Galen, kungliga rådet Jon Jonsen Litle, Cecilie Ebbesdatter, Ebbe Sunesen (stupad vid Lena 1208), Sune Ebbesen och Ebbe Skjalmsen når din släkt (~90 %) ända upp till Skjalm Hvide (d. ca 1113), Knud Lavards fosterfar.",
+      "summary": "En sjuuddig stjärna i silver på blå sköld — ett av Hvidesläktens heraldiska märken (senare även fört i olika grenar under medeltiden). Via Inger Galens far Torben Pedersen Galen, kungliga rådet Jon Jonsen Litle, Cecilie Ebbesdatter, Ebbe Sunesen (stupad vid Lena 1208), Sune Ebbesen och Ebbe Skjalmsen når din släkt (vedertagen medeltidsgenealogi) ända upp till Skjalm Hvide (d. ca 1113), Knud Lavards fosterfar.",
       "peopleIds": [
         "skjalm-hvide",
         "ebbe-skjalmsen-hvide",
@@ -28030,7 +27772,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "HVIDESLÄKTEN (SKJALM HVIDES ÄTT)\n\nGenom Inger Torbensdatter Galens far Torben Pedersen Galen leder en väl belagd kedja (~90 %) via Jon Jonsen Litle och Ebbe Sunesen (stupad 1208) upp till Skjalm Hvide (d. ca 1113).",
+        "sv": "HVIDESLÄKTEN (SKJALM HVIDES ÄTT)\n\nGenom Inger Torbensdatter Galens far Torben Pedersen Galen leder en väl belagd kedja (vedertagen medeltidsgenealogi) via Jon Jonsen Litle och Ebbe Sunesen (stupad 1208) upp till Skjalm Hvide (d. ca 1113).",
         "notes": "Äldre dansk vapenlitografi, Public domain."
       }
     },
@@ -28068,7 +27810,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "SLAGET VID LENA — 31 JANUARI 1208\n\nI Kungslena i Västergötland möttes Erik Knutssons svenska här och kung Sverker den yngres danska hjälphär under ledning av Ebbe Sunesen Hvide (svärfar till Sverker och din direkta anfar i generation 27). Ebbe Sunesen stupade i slaget.",
+        "sv": "SLAGET VID LENA — 31 JANUARI 1208\n\nI Kungslena i Västergötland möttes Erik Knutssons svenska här och kung Sverker den yngres danska hjälphär under ledning av Ebbe Sunesen Hvide (svärfar till Sverker och din direkta anfar i generation 26). Ebbe Sunesen stupade i slaget.",
         "notes": "Foto av minnesstenen vid Kungslena, Wikimedia Commons (CC BY-SA 3.0)."
       }
     },
@@ -28160,7 +27902,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Stenkyrka kyrkoarkiv (Tjörn), C/7 (1876–1893), nr 105 · Bild A0019453_00100",
       "credit": "Riksarkivet · Landsarkivet i Göteborg (Public domain)",
       "sourceUrl": "https://sok.riksarkivet.se/bildvisning/A0019453_00100",
-      "summary": "Skannat originaluppslag ur Stenkyrka församlings födelse- och dopbok på Tjörn år 1882. På näst sista raden (nr 105) bekräftas Gustav Johanssons far Axel Ivar (född 29 dec 1882, döpt 6 jan 1883) som son till hemmansägaren Johan Nilsson och hustrun Anna Gustava Samuelsdotter i Tolleby (pag. 424) — en av nyckellänkarna i hela den 98 %-bekräftade Tjörnstammen!",
+      "summary": "Skannat originaluppslag ur Stenkyrka församlings födelse- och dopbok på Tjörn år 1882. På näst sista raden (nr 105) bekräftas Gustav Johanssons far Axel Ivar (född 29 dec 1882, döpt 6 jan 1883) som son till hemmansägaren Johan Nilsson och hustrun Anna Gustava Samuelsdotter i Tolleby (pag. 424) — en av nyckellänkarna i den kyrkboksbelagda Tjörnstammen!",
       "peopleIds": [
         "axel-ivar-johansson",
         "johan-nilsson",
@@ -29588,20 +29330,21 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "art-dk-tommerby-1781",
-      "title": "Originalscan · Vigsel med kunglig dispens i Tømmerby (10 nov 1781)",
+      "title": "Originalscan · Vigsel med kunglig dispens i Tømmerby (21 okt 1781)",
       "branch": "mf",
       "category": "documents",
       "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
-      "date": "25 maj & 10 november 1781",
+      "date": "25 maj & 21 oktober 1781",
       "year": 1781,
       "imageUrl": "assets/images/dk-tommerby-1781-dispens.jpg",
       "archiveRef": "Tømmerby og Lild Sogne Enesteministerialbog 1728–1810, opslag 38/322 · Bild 91413773",
       "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
       "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23393567#582917,91413773",
-      "summary": "En unik 1700-talsdetalj ur Tømmerby vigselbok år 1781! I andra stycket skriver prästen att 'Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling, at maae samles i Ægteskab' — dina anor var alltså sysslingar och fick särskild kunglig dispens från Köpenhamn för att få gifta sig den 10 november 1781!",
+      "summary": "Knivskarpt färgscan ur Tømmerby vigselbok 1781 (opslag 36)! I mitten står att 'Mads Nielssen og Karen Jensdatter, begge af Kierup, som ere Sødskende Børn [kusiner], har erholdet Kongl. Allernaadigst Bevilling, at indtræde sammen i Ægteskab' — trolovade 25 maj och vigda 21 oktober 1781.",
       "peopleIds": [
         "mads-nielsen-kierup",
-        "karen-jensdatter-kierup"
+        "karen-jensdatter-kierup",
+        "jens-christensen-kierup"
       ],
       "placeId": "lild",
       "compareWith": [
@@ -29611,15 +29354,15 @@ window.FAMILY_DATA_DEFAULT = {
       "hotspots": [
         {
           "id": "h1",
-          "label": "1781 · Kunglig dispens ('3die Led beslægtede efter kongl. allernaadigst Bevilling')",
+          "label": "25 maj / 21 okt 1781 · Kusinerna Mads Nielsen & Karen Jensdatter (Kierup)",
           "x": 0.45,
           "y": 0.36,
           "zoom": 2.3,
-          "note": "'at Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling... Trolovede den 25 Maji, Brudeviede den 10 Novbr [1781].'"
+          "note": "'som ere Sødskende Børn, har erholdet Kongl. Allernaadigst Bevilling... Trolovelsen den 25 Maji, Brudevielse den 21 Octbr.'"
         }
       ],
       "parsedText": {
-        "sv": "TØMMERBY OG LILD SOGNE VIGSELBOK 1781 (opslag 38/322)\n\n'...at Mads Nielsen og Karen Jens Daatter, begge af Kierup, som ere i 3die Led beslægtede efter kongl. allernaadigst Bevilling, at maae samles i Ægteskab... Trolovede den 25 Maji | Brudeviede den 10 Novbr [1781].'\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (bild 91413773).",
+        "sv": "TØMMERBY KYRKBOK 1781 (OPSLAG 36) — KUNGLIG DISPENS FÖR KUSINER\n\n'At Mads Nielssen og Karen Jensdaatter, begge af Kierup, som ere Sødskende Børn, har erholdet Kongl. Allernaadigst Bevilling, at indtræde sammen i Ægteskab, saa intet videre i deres forehavende Ægteskab er hinderligt, derfor love vi underskrevne.\nTrolovelsen den 25 Maji · Brudevielse den 21 Octbr.'\n\nFadern Jens Christensen i Kierup medundertecknade som forlover.",
         "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
       }
     },
@@ -29765,8 +29508,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "placeId": "hitis",
       "compareWith": [
-        "art-eva-laxell-dop-1839",
-        "art-hitis-skargard"
+        "art-eva-dop-1839",
+        "art-hitis-kyrka"
       ],
       "hotspots": [
         {
@@ -29866,7 +29609,7 @@ window.FAMILY_DATA_DEFAULT = {
       "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
       "date": "13 februari & 12 mars 1784",
       "year": 1784,
-      "imageUrl": "assets/images/dk-hals-1784-vigsel.jpg",
+      "imageUrl": "assets/images/dk_hals_1784_mads_karen_vigsel.jpg",
       "archiveRef": "Hals Sogn (Ålborg Amt) Enesteministerialbog 1768–1814, opslag 92/139, 1784 nr 1 · Bild 97269415",
       "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
       "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24042633#720881,97269415",
@@ -30107,7 +29850,7 @@ window.FAMILY_DATA_DEFAULT = {
       "placeId": "hitis",
       "compareWith": [
         "art-fi-hitis-1753",
-        "art-hitis-skargard"
+        "art-hitis-kyrka"
       ],
       "hotspots": [
         {
@@ -30208,7 +29951,7 @@ window.FAMILY_DATA_DEFAULT = {
       "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
       "date": "9 augusti 1805",
       "year": 1805,
-      "imageUrl": "assets/images/dk-kettrup-1805-vigsel.jpg",
+      "imageUrl": "assets/images/dk_kettrup_1805_lars_maren_vigsel.jpg",
       "archiveRef": "Kettrup Sogn Enesteministerialbog 1805–1814, s. 204, opslag 48/91 · Bild 94776722",
       "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
       "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23756086#630018,94776722",
@@ -30245,7 +29988,7 @@ window.FAMILY_DATA_DEFAULT = {
       "type": "Originalkyrkbok i färg · Rigsarkivet Danmark",
       "date": "23 juni & 8 augusti 1824",
       "year": 1824,
-      "imageUrl": "assets/images/dk-dronninglund-1824-hansine.jpg",
+      "imageUrl": "assets/images/dk_dronn_1824_hansine_dop.jpg",
       "archiveRef": "Dronninglund Sogn Kontraministerialbog 1813–1829, opslag 105/158, nr 28 · Bild 75931860",
       "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
       "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21585644#410868,75931860",
@@ -30902,7 +30645,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "placeId": "hellevad",
       "compareWith": [
-        "art-dk-dronn-1824-hansine-dop"
+        "art-dk-dronninglund-1824"
       ],
       "hotspots": [
         {
@@ -30917,51 +30660,6 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "DRONNINGLUND SOGN FØDTE 1761 (fol. 65, nr 21)\n\nAprilis · Nr 21\n2den Søndag efter Paaske den 5te Aprilis [1761]\nJens Madsen fra Langbak og Hustru Margrethe Hansdatter\nHANS\nFaddere: Christian ... Gregersen i Ørsøe, Lars Madsen ..., Christen Christensen ...",
         "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=161007, opslag 70)."
-      }
-    },
-    {
-      "id": "art-dk-dronn-1824-hansine-dop",
-      "title": "Färgscan · Dronninglund Fødte 1824: Postumt födda Hansine Hansdatter (Hørmen, Bolle Skov)",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
-      "date": "23 juni 1824",
-      "year": 1824,
-      "imageUrl": "assets/images/dk_dronn_1824_hansine_dop.jpg",
-      "archiveRef": "Dronninglund Sogn Kontraministerialbog Fødte Kvinder 1813–1829, opslag 105/158, fol. 53, nr 28 (bild 75931860) · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/75931860",
-      "summary": "Högupplöst färgscan av Hansine Hansdatters dop 23 juni 1824: 'Afdøde Huusfæster Hans Jensen Langbak og efterladte Barbara Larsdt. i Hørmen i Bolle Skov'. Faddrarna Mette Jensdt. i Hørmen, Johanne Margrethe Jensdt. Langbak och Christen Jensen i Langbak knyter familjen direkt till Langbak.",
-      "peopleIds": [
-        "hansine-hansdatter-dronninglund",
-        "hans-hansen-dronninglund",
-        "barbara-larsdatter-laeso"
-      ],
-      "placeId": "hellevad",
-      "compareWith": [
-        "art-dk-dronn-1761-hans-langbak-dop"
-      ],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Afdøde Huusfæster Hans Jensen Langbak & Barbara Larsdt. i Hørmen",
-          "x": 0.45,
-          "y": 0.72,
-          "zoom": 2.2,
-          "note": "Hans avled 2 nov 1823 — 7,5 månader före dottern Hansines födelse 23 juni 1824."
-        },
-        {
-          "id": "h2",
-          "label": "Faddrar från Langbak & Hørmen",
-          "x": 0.65,
-          "y": 0.72,
-          "zoom": 2.2,
-          "note": "Mette Jensdt. i Hørmen i Bolle Skov, Johanne Margrethe Jensdt. Langbak & Christen Jensen i Langbak."
-        }
-      ],
-      "parsedText": {
-        "sv": "DRONNINGLUND FØDTE KVINDEKØN 1824 (fol. 53, nr 28)\n\nFödd: 23de Junii 1824 · Barnets namn: Hansine Hansdt.\nDöpt hemma 23de Junii (publicerad i kyrkan 8de Sønd. efter Trin. = 8 Aug)\nFöräldrar: Afdøde Huusfæster Hans Jensen Langbak og efterladte [Enke] Barbara Larsdt. i Hørmen i Bolle Skov\nFaddrar: Mette Jensdt. i Hørmen i Bolle Skov, Johanne Margrethe Jensdt. Langbak, Jens ... , Christen Jensen i Langbak, ... Jensen i Bolle",
-        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 75931860)."
       }
     },
     {
@@ -31125,7 +30823,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "placeId": "lild",
       "compareWith": [
-        "art-dk-tommerby-1781-kunglig-dispens"
+        "art-dk-tommerby-1781"
       ],
       "hotspots": [
         {
@@ -31140,51 +30838,6 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "TØMMERBY SOGN FØDTE 1748 (bsid=166117, opslag 73, fol. 67)\n\nd. 18 Aug. / dito [1748]\nJens Christensen og h. Maren Madsd: i Kierup — Karen\nFaddere: Søren Jensen i Græsbøl, Anders Christensen i Lund, Niels Mads: i Torbøl, Cidsel Hansd. Lindenfeld i Kierup (bar Barnet), Anne Madsd: i Torbøl.",
         "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=166117, opslag 73)."
-      }
-    },
-    {
-      "id": "art-dk-tommerby-1781-kunglig-dispens",
-      "title": "Originalscan · Tømmerby Trolovede 1781: Kunglig dispens för kusinerna Mads Nielsen & Karen Jensdatter",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok · Rigsarkivet Danmark",
-      "date": "25 maj / 21 oktober 1781",
-      "year": 1781,
-      "imageUrl": "assets/images/dk_tommerby_1781_kunglig_dispens.jpg",
-      "archiveRef": "Tømmerby–Lild Sogn Enesteministerialbog 1728–1810 (bsid=166117), opslag 36 · 1781 · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=166117",
-      "summary": "Unik trolovnings- och vigselnotis i Tømmerby 1781: Mads Nielsen och Karen Jensdatter i Kierup fick kunglig dispens ('kongl. allernaadigst Bevilling') för att gifta sig trots att de var kusiner ('Sødskende Børn') — med fadern Jens Christensen som forlover!",
-      "peopleIds": [
-        "mads-nielsen-kierup",
-        "karen-jensdatter-kierup",
-        "jens-christensen-kierup"
-      ],
-      "placeId": "lild",
-      "compareWith": [
-        "art-dk-tommerby-1748-karen-jensd-dop"
-      ],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Mads Nielsen og Karen Jensdatter, begge af Kierup, Sødskende Børn (kunglig dispens)",
-          "x": 0.45,
-          "y": 0.35,
-          "zoom": 2.0,
-          "note": "'som ere Sødskende Børn, have erholdt kongl. allernaadigst Bevilling'."
-        },
-        {
-          "id": "h2",
-          "label": "Forlover Jens Christensen & Brudevielsen den 21 Octbr 1781",
-          "x": 0.55,
-          "y": 0.65,
-          "zoom": 2.0,
-          "note": "Trolovelsen den 25 Maji, Brudevielsen den 21 Octbr 1781; undertecknat av Jens Christensen."
-        }
-      ],
-      "parsedText": {
-        "sv": "TØMMERBY SOGN TROLOVEDE & VIEDE 1781 (bsid=166117, opslag 36)\n\nAt Mads Nielsen og Karen Jensdatter, begge af Kierup, som ere Sødskende Børn [kusiner], have erholdt kongl. allernaadigst Bevilling, at indtræde sammen i Ægteskab, saa intet videre i deres forehavende Ægteskab er hinderligt, derfor love vi underskrevne.\nTrolovelsen den 25 Maji · Brudevielsen den 21 Octbr [1781]\nForlovere: Jens Christensen, Christen ...",
-        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=166117, opslag 36)."
       }
     },
     {
@@ -31546,40 +31199,6 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "HORSENS SOGN TROLOVEDE & VIEDE 1794 (op 77/111, bild 97151552)\n\nden 19de Junii [Trolovede]: Jens Jensen Bloch t: i Striben og Maren Jepsdatter t: paa Langholt.\nForlovere: Per Erichsen fra Striben, Laurs Pedersen paa Langholt.\nViede: den 3de Aug.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97151552)."
-      }
-    },
-    {
-      "id": "art-dk-kettrup-1805-lars-maren-vigsel",
-      "title": "Färgscan · Kettrup Viede 1805: Lars Christensen Thorup fra Aggersborg & Maren Jeppesdatter i Øster Kjeldgaard",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
-      "date": "9 augusti 1805",
-      "year": 1805,
-      "imageUrl": "assets/images/dk_kettrup_1805_lars_maren_vigsel.jpg",
-      "archiveRef": "Kettrup Sogn FKVD 1805–1814, opslag 48/91, fol. 204 (bild 94776722) · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/94776722",
-      "summary": "Högupplöst färgscan på morfars raka fäderne (Nielsen-linjen): vigseln 9 augusti 1805 i Kettrup kirke mellan 'Ungkarl Lars Christensen Thorup fra Aggersborg' och 'Pigen Maren Jeppesdatter i Øster Kjeldgaard'.",
-      "peopleIds": [
-        "lars-christensen-kettrup",
-        "maren-jeppesdatter-kettrup"
-      ],
-      "placeId": "kollerup",
-      "compareWith": [],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Ungkarl Lars Christensen Thorup fra Aggersborg & Pigen Maren Jeppesdatter i Øster Kjeldgaard, 9 Aug 1805",
-          "x": 0.48,
-          "y": 0.45,
-          "zoom": 2.0,
-          "note": "Hans forlover: Sognefogeden Christen Benzen i Aggersborg/Ullerup; hendes forlover: Gaardmand Rasmus Madsen i Kiettrup."
-        }
-      ],
-      "parsedText": {
-        "sv": "KETTRUP SOGN COPULEREDE 1805 (fol. 204, bild 94776722)\n\nSøndagen d. 7de Julii 1805 meldte sig til Ægteskab:\nUngkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kjeldgaard.\nHans Forlover var Sognefogeden Christen Benzen i Ørlen [?]; Hendes Forlover var Gaardmand Rasmus Madsen i Kiettrup.\nDette Ægteskab blev fuldbyrdet den 9 August 1805 i Kiettrup Kirke.",
-        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 94776722)."
       }
     },
     {
@@ -32012,41 +31631,6 @@ window.FAMILY_DATA_DEFAULT = {
       }
     },
     {
-      "id": "art-dk-vestero-1726-anne-gaj-dop",
-      "title": "Originalscan · Vesterø (Læsø) dopbok 1726: Anne Peitersdatter Gaj (22 sept 1726)",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok · Rigsarkivet Danmark",
-      "date": "22 september 1726",
-      "year": 1726,
-      "imageUrl": "assets/images/dk_vestero_1726_anne_gaj_dop.jpg",
-      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 231, fol. 248 (bild 28883897) · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883897",
-      "summary": "Originalnotis från Vesterø kyrka på ön Læsø 22 september 1726 (Dom. 14 post Trinit.): 'døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne' — med släktingarna Ole Gajs qvinde och Anders Gaj bland faddrarna.",
-      "peopleIds": [
-        "anne-pedersdatter-laeso",
-        "peder-pedersen-gaj",
-        "karen-larsdatter-gaj"
-      ],
-      "placeId": "laeso",
-      "compareWith": [],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Dom 14 post Trinit [22 sep 1726]: Peder Pedersen Gaijs og Karen Larsd. Datter Anne",
-          "x": 0.65,
-          "y": 0.56,
-          "zoom": 1.9,
-          "note": "Faddere: Ole Gajs qvinde, Kirsten Bertelsd., Maren Pedersd., Biørn Laursen og hans Søn Biørn, Anders Gaj."
-        }
-      ],
-      "parsedText": {
-        "sv": "VESTERØ SOGN (LÆSØ) ÆGTE BØRN DØBTE 1726 (fol. 248, bsid=172035 op 231)\n\nDom. 14 post Trinit. [22 september 1726]:\ndøbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.\nFaddere: Ole Gajs qvinde, Kirsten Bertelsd., Maren Pedersd., Biørn Laursen og hans Søn Biørn, Anders Gaj.",
-        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883897)."
-      }
-    },
-    {
       "id": "art-dk-vestero-1750-svend-drage-dod",
       "title": "Originalscan · Vesterø (Læsø) begravningsbok 1750: Svend Hansen Drage (25 jan 1750)",
       "branch": "mf",
@@ -32077,40 +31661,6 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1750 (fol. 280, bsid=172035 op 263)\n\n1750 · Dom: Septuages. [25 januari 1750]: Sven Hansen gl. [tomt].",
         "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883929)."
-      }
-    },
-    {
-      "id": "art-dk-vestero-1751-hans-anne-vigsel",
-      "title": "Originalscan · Vesterø (Læsø) vigselbok 1751: Hans Svendsen Drage & Anne Peitersdatter Gaj",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok · Rigsarkivet Danmark",
-      "date": "3 januari 1751",
-      "year": 1751,
-      "imageUrl": "assets/images/dk_vestero_1751_hans_anne_vigsel.jpg",
-      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 267, fol. 284 (bild 28883933) · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883933",
-      "summary": "Vigseln i Vesterø kyrka på Læsø den 3 januari 1751 ('Søndag effter Nyt Aar Copuleret Hans Svendsen og Anne Peitersd.') — morfars gen. 9-anfäder på Læsø.",
-      "peopleIds": [
-        "hans-svensson-laeso",
-        "anne-pedersdatter-laeso"
-      ],
-      "placeId": "laeso",
-      "compareWith": [],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Søndag effter Nyt Aar [3 jan 1751]: Copuleret Hans Svendsen og Anne Peitersd.",
-          "x": 0.42,
-          "y": 0.64,
-          "zoom": 1.8,
-          "note": "Vigdes i Vesterø kirke på Læsø tre dagar efter nyårsdagen 1751."
-        }
-      ],
-      "parsedText": {
-        "sv": "VESTERØ SOGN (LÆSØ) COPULEREDE 1751 (fol. 284, bsid=172035 op 267)\n\nSøndag effter Nyt Aar [3 januari 1751]:\nCopuleret Hans Svendsen og Anne Peitersd.",
-        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883933)."
       }
     },
     {
@@ -32274,7 +31824,7 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-olufsen-fjerritslev",
         "anne-larsdatter-fjerritslev"
       ],
-      "placeId": "kollerup",
+      "placeId": "fjerritslev",
       "compareWith": [],
       "hotspots": [
         {
@@ -32308,7 +31858,7 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-larsen-fjerritslev",
         "maren-mortensdatter-fjerritslev"
       ],
-      "placeId": "kollerup",
+      "placeId": "fjerritslev",
       "compareWith": [],
       "hotspots": [
         {
@@ -32342,7 +31892,7 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-larsen-fjerritslev",
         "maren-mortensdatter-fjerritslev"
       ],
-      "placeId": "kollerup",
+      "placeId": "fjerritslev",
       "compareWith": [],
       "hotspots": [
         {
@@ -32377,7 +31927,7 @@ window.FAMILY_DATA_DEFAULT = {
         "niels-larsen-fjerritslev",
         "maren-mortensdatter-fjerritslev"
       ],
-      "placeId": "kollerup",
+      "placeId": "fjerritslev",
       "compareWith": [],
       "hotspots": [
         {
@@ -32686,7 +32236,7 @@ window.FAMILY_DATA_DEFAULT = {
         "lars-olufsen-fjerritslev",
         "anne-larsdatter-fjerritslev"
       ],
-      "placeId": "kollerup",
+      "placeId": "fjerritslev",
       "compareWith": [],
       "hotspots": [
         {
@@ -32840,41 +32390,6 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "DRAGSFJÄRD VIHITYT 1756 (JK626 Kuva 98)\n\n1756 Åhrs Wigde · Dec. d. 28:\nÖfwer Ölmås Bondeson Eric Andersson med Pigan Anna Mattsdotter ifrån Norrkulla.",
         "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 98)."
-      }
-    },
-    {
-      "id": "art-fi-dragsfjard-1761-gretha-olmos-dop",
-      "title": "Dragsfjärd Syntyneet 1761 · Margeta (Gretha) Ericsdotters dop på Öfver Ölmås",
-      "branch": "mm",
-      "category": "documents",
-      "type": "Originalkyrkbok · SSHY Finland",
-      "date": "2 augusti 1761",
-      "year": 1761,
-      "imageUrl": "assets/images/fi_dragsfjard_1761_gretha_olmos_dop.jpg",
-      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626), Kuva 68",
-      "credit": "SSHY / Kansallisarkisto (Public domain)",
-      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/68.htm",
-      "summary": "Originaldopnotis för Gretha (Margeta) Ericsdotter, född 30 juli och döpt 2 augusti 1761 på Öfver Ölmås som dotter till bonden Eric Andersson och hustrun Anna Mattsdotter.",
-      "peopleIds": [
-        "gretha-ericsdotter-stusnas",
-        "eric-andersson-olmos",
-        "anna-mattsdotter-olmos"
-      ],
-      "placeId": "dragsfjard",
-      "compareWith": [],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "Aug. d. 2 [1761] · Öfwer Ölmos · Eric Andersson & Anna Mattsdotter · Margeta föd d. 30 Julii",
-          "x": 0.48,
-          "y": 0.48,
-          "zoom": 1.8,
-          "note": "Född 30 juli, döpt 2 augusti 1761."
-        }
-      ],
-      "parsedText": {
-        "sv": "DRAGSFJÄRD SYNTYNEET 1761 (JK626 Kuva 68)\n\nAug. d. 2 · Öfwer Ölmos:\nBonden Eric Andersson och Hustru Anna Mattsdotter · B. Margeta föd d. 30 Julii.\nWittnen: Bonden Gabriel Andersson och H. Lisa Henricsdr, B:d. Gabriel Gabrielsson m.fl., alla ifr. Öfwer Ölmos.",
-        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 68)."
       }
     },
     {
@@ -33269,41 +32784,6 @@ window.FAMILY_DATA_DEFAULT = {
       }
     },
     {
-      "id": "art-dk-hals-1784-mads-karen-vigsel",
-      "title": "Färgscan · Hals Viede 1784: Mads Pedersen & Karen Larsdatter (Forlovere: Lars Lassen & Per Nielsen)",
-      "branch": "mf",
-      "category": "documents",
-      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
-      "date": "12 mars 1784",
-      "year": 1784,
-      "imageUrl": "assets/images/dk_hals_1784_mads_karen_vigsel.jpg",
-      "archiveRef": "Hals Sogn (Kær herred) Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (bild 97269415) · Rigsarkivet AO",
-      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97269415",
-      "summary": "Högupplöst färgscan av trolovning (13 feb) och vigsel (12 mar) 1784 i Hals Kirke mellan Mads Pedersen (Kierkegaard) och Karen Larsdatter af Hals — med Karens far Lars Lassen och Per Nielsen som förlovare.",
-      "peopleIds": [
-        "mads-pedersen-kierkegaard-hals",
-        "karen-larsdatter-hals",
-        "lars-larsen-hals-1715"
-      ],
-      "placeId": "hals",
-      "compareWith": [],
-      "hotspots": [
-        {
-          "id": "h1",
-          "label": "1784 Nr 1 · Mads Pedersen & Karen Larsdatter af Hals · Trolov. 13 Febr / Viede 12 Martii",
-          "x": 0.45,
-          "y": 0.8,
-          "zoom": 1.8,
-          "note": "Förlovarna Lars Lassen (Karens far) och Per Nielsen står tydligt längst ned."
-        }
-      ],
-      "parsedText": {
-        "sv": "HALS SOGN TROLOVEDE OG ÆGTEVIEDE 1784 (op 92/139, nr 1, bild 97269415)\n\nÆrlige og Velagte unge Karl Mads Pedersen samt Ærlige og Gudfrygtige Pige Karen Larsdatter af Hals, ere hver andre ubeslægtede, det love vi underskrevne 2de Mænd: Lars Lassen, Per Nielsen.\nTrolovelses Dag: Torsdagen d. 13de Februarii.\nVielses Dag: den 12 Martii.",
-        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97269415)."
-      }
-    },
-    {
       "id": "art-dk-aggersborg-1772-birte-bentsdatter",
       "title": "Färgscan · Aggersborg Fødte 1772: 'Birte Bentsdaatter, Christen Nielsens hustru i Torup'",
       "branch": "mf",
@@ -33493,7 +32973,6 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "placeId": "dragsfjard",
       "compareWith": [
-        "art-fi-dragsfjard-1844-vigsel",
         "art-fi-ka-1855-isak-fagerstrom"
       ],
       "hotspots": [
@@ -33710,7 +33189,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "ca 883–921",
       "year": 883,
       "certainty": "strong",
-      "certaintyLabel": "Anfäder · ca 90 %",
+      "certaintyLabel": "Krönikebelagd · omstridd kronologi",
       "title": "Bořivoj I & Heliga Ludmila grundar kristna Böhmen",
       "text": "Hertig Bořivoj I — Böhmens förste historiske härskare — och hans hustru Heliga Ludmila (Tjeckiens skyddshelgon) döps av slavaposteln Methodios och grundar Pragborgen. Via deras barnbarnsbarn Dobrawa (Polens kristnande 966) och Valdemar Sejr är de dina anfäder 37 generationer bakåt!",
       "peopleIds": [
@@ -33727,7 +33206,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "962–972",
       "year": 962,
       "certainty": "strong",
-      "certaintyLabel": "Anfäder · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Kejsar Otto den store & Theophanu av Bysans",
       "text": "År 962 kröns Henrik Fågelfängarens son Otto I den store till tysk-romersk kejsare i Rom, och 972 gifter sig hans son kejsar Otto II med den bysantinska prinsessan Theophanu från Konstantinopel. Via dottern Matilda och Polens drottning Richeza av Lothringen knyts ditt träd till både Tysk-romerska riket och Bysans!",
       "peopleIds": [
@@ -33745,9 +33224,9 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "965",
       "year": 965,
       "certainty": "strong",
-      "certaintyLabel": "Anfäder · ca 97 %",
+      "certaintyLabel": "Vedertagen i adelsforskningen",
       "title": "Jellingstenarna: Gorm den gamle & Harald Blåtand",
-      "text": "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (~97 %) hela vägen ner till Kerstin Dufva på Tjörn.",
+      "text": "I Jelling reser Harald Blåtand runstenen över sin far Gorm den gamle (\"Danmarks dopattest\"). Via Sven Tveskägg, Sven Estridsen, Valdemar I den store, Valdemar II Sejr, hertig Knud, Skarsholm-ätten, Galen, Bille och Present löper en skriftligt belagd linje (vedertagen i adelsforskningen) hela vägen ner till Kerstin Dufva på Tjörn.",
       "peopleIds": [
         "gorm-den-gamle",
         "harald-blatand",
@@ -33764,7 +33243,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "988",
       "year": 988,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Vladimir den store kristnar Kievriket",
       "text": "Storfurst Vladimir I den store — son till krigarfursten Svjatoslav I och sonson till Igor och Heliga Olga av Kiev — låter döpa sig och kristna hela Kievriket år 988. Hans son Jaroslav den vise gifter sig med svenska prinsessan Ingegerd Olofsdotter.",
       "peopleIds": [
@@ -33797,9 +33276,9 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "ca 995",
       "year": 995,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Sveriges första mynt i Sigtuna",
-      "text": "Kung Olof Skötkonung låter prägla Sveriges allra första silvermynt i Sigtuna. Hans dotter Ingegerd gifter sig 1019 med Jaroslav den vise i Kievriket — som via Vsevolod I, Vladimir Monomach, Mstislav I och Ingeborg av Kiev ger en väl underbyggd linje (anfader, ca 90 %) upp till kung Valdemar I den store och Valdemar II Sejr.",
+      "text": "Kung Olof Skötkonung låter prägla Sveriges allra första silvermynt i Sigtuna. Hans dotter Ingegerd gifter sig 1019 med Jaroslav den vise i Kievriket — som via Vsevolod I, Vladimir Monomach, Mstislav I och Ingeborg av Kiev ger en väl underbyggd linje (vedertagen medeltidsgenealogi) upp till kung Valdemar I den store och Valdemar II Sejr.",
       "peopleIds": [
         "olof-skotkonung",
         "erik-segersall",
@@ -33813,7 +33292,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1019",
       "year": 1019,
       "certainty": "strong",
-      "certaintyLabel": "Anfäder · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Svenska prinsessan på Kievs tron",
       "text": "Ingegerd Olofsdotter seglar österut och gifter sig med storfursten Jaroslav den vise i Novgorod och Kiev. Hon vördas än idag som S:ta Anna och blev via sonen Vsevolod I, Vladimir Monomach och Mstislav I anmoder till Ingeborg av Kiev och kung Valdemar I den store.",
       "peopleIds": [
@@ -33828,9 +33307,9 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1025",
       "year": 1025,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 90–95 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Polens förste krönte kung",
-      "text": "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper en väl underbyggd linje (anfader, ca 90–95 %) direkt in i Valdemar II Sejrs danska kungahus!",
+      "text": "Påsken 1025 kröns Bolesław I den tappre till Polens allra förste kung. Via Bolesław III, hans dotter Richeza av Polen (drottning av Sverige) och dottern Sofia av Minsk löper en väl underbyggd linje (vedertagen medeltidsgenealogi) direkt in i Valdemar II Sejrs danska kungahus!",
       "peopleIds": [
         "boleslaw-i-polen",
         "boleslaw-iii-polen",
@@ -33845,7 +33324,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1066",
       "year": 1066,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Slaget vid Hastings: Kung Harald Godwinson",
       "text": "Den 14 oktober 1066 stupar Englands siste anglosaxiske kung Harald Godwinson mot Vilhelm Erövraren vid Hastings — förevigat på Bayeux-tapeten. Hans dotter Gytha av Wessex flyr till Skandinavien, gifter sig med Vladimir Monomach av Kiev och blir via Mstislav I (gift med svenske kung Inge den äldres dotter Kristina) och Ingeborg av Kiev morfars mor till kung Valdemar I den store.",
       "peopleIds": [
@@ -33863,7 +33342,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "ca 1102–1161",
       "year": 1102,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 90 %",
+      "certaintyLabel": "Vedertagen medeltidsgenealogi",
       "title": "Skjalm Hvide & Sorø Klosterkirke",
       "text": "Själlands mäktigaste hövding Skjalm Hvide (fosterfar till Sankt Knud Lavard) blir stamfar för Danmarks största medeltida stormannaätt. Hans söner (bl.a. din anfader Ebbe Skjalmsen) grundar Sorø kloster, och via Sune Ebbesen, Ebbe Sunesen, Cecilie och skånske gældkern Jon Jonsen Litle (d. 1307) löper linjen direkt in i ätten Galen.",
       "peopleIds": [
@@ -33897,9 +33376,9 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1202–1241",
       "year": 1202,
       "certainty": "strong",
-      "certaintyLabel": "Anfader · ca 97 %",
+      "certaintyLabel": "Vedertagen i adelsforskningen",
       "title": "Kung Valdemar II Sejr & Östersjöväldet",
-      "text": "Valdemar II Sejr (\"Segraren\") regerar Danmark och bygger ett Östersjövälde från Holstein till Estland. Hans son hertig Knud Valdemarsen blir stamfar för Skarsholm-ätten — och öppnar den väl underbyggda (~97 %, egen bedömning) kungalinjen hela vägen ner till Tjörn via Present, Bille och Galen.",
+      "text": "Valdemar II Sejr (\"Segraren\") regerar Danmark och bygger ett Östersjövälde från Holstein till Estland. Hans son hertig Knud Valdemarsen blir stamfar för Skarsholm-ätten — och öppnar den väl underbyggda (vedertagen i adelsforskningen) kungalinjen hela vägen ner till Tjörn via Present, Bille och Galen.",
       "peopleIds": [
         "valdemar-ii-sejr",
         "hertig-knud-valdemarsen",
@@ -33927,7 +33406,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1329",
       "year": 1329,
       "title": "Påvebrevet om Barnum på Skarsholm",
-      "text": "Den 2 juni 1329 skriver påven Johannes XXII ett brev om Knardrups kloster som Barnum Eriksen intagit med våld — och namnger där Barnum som son till \"Erici de Scarwesyoholm ducis Halandie\" (hertig Erik Knudsen till Skarsholm). Brevet är ett av nyckelbevisen i kungavägen.",
+      "text": "Den 2 juni 1329 skriver påven Johannes XXII ett brev om Knardrups kloster som den då nyligen avlidne Barnum Eriksens änka (och Ingvar Hjort) tagit i besittning efter Barnums fejd med munkarna — och namnger där uttryckligen Barnum som son till \"Erici de Scarwesyoholm ducis Halandie\" (hertig Erik Knudsen till Skarsholm). Brevet är ett av nyckelbevisen i kungavägen.",
       "peopleIds": [
         "barnum-eriksen-skarsholm",
         "erik-knudsen-skarsholm",
@@ -34285,7 +33764,7 @@ window.FAMILY_DATA_DEFAULT = {
       "yearLabel": "1781",
       "year": 1781,
       "title": "Kunglig dispens i Tømmerby 1781",
-      "text": "I Tømmerby kyrkbok på Nordjylland gömde sig en oväntad 1700-talsdetalj om morfar Alfreds anor i Kierup: när Mads Nielsen och Karen Jensdatter skulle gifta sig den 10 november 1781 antecknade prästen att de var 'i 3die Led beslægtede' (sysslingar) — och därför först behövde skaffa 'kongelig allernaadigst Bevilling', alltså särskild kunglig dispens från Köpenhamn, för att få vigas!",
+      "text": "I Tømmerby kyrkbok på Nordjylland (opslag 36) gömde sig en oväntad 1700-talsdetalj om morfar Alfreds anor i Kierup: när Mads Nielsen och Karen Jensdatter trolovades den 25 maj och vigdes den 21 oktober 1781 antecknade prästen att de var 'Sødskende Børn' (kusiner) — och därför först hade utverkat 'Kongl. Allernaadigst Bevilling', alltså särskild kunglig dispens från Köpenhamn, för att få gifta sig!",
       "peopleIds": [
         "mads-nielsen-kierup",
         "karen-jensdatter-kierup",
@@ -34378,7 +33857,7 @@ window.FAMILY_DATA_DEFAULT = {
         "andreas-persson-allmuntorp",
         "sara-akerman-allmuntorp"
       ],
-      "artifactId": "art-krokstad-1866-edvin",
+      "artifactId": "art-edvin-dop-1866",
       "icon": "book"
     },
     {
@@ -34625,13 +34104,17 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "När man följer adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] öppnar sig både svensk medeltidsadel och det danska kungahuset. På Kerstins fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — leder [[hakan-larsson-dufva|Håkan Larsson Dufva]], [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], [[bengt-pedersson-svenske|Bengt Pedersson Svenske]] (dömd till döden 1567 men levde i 30 år till!) och [[torsten-brunsson-forstena|Torsten Brunsson]] till [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]], [[lindorm-jonsson|Lindorm Jönsson]] (1377–1415), [[jons-abjornsson|Jöns Abjörnsson]] (trolig anförlust med Krummegrenen till [[gisle-i-vallersten|Gisle i Vällersten]] år 1310) samt [[harald-lake-malma|Harald Lake till Malma]] år 1389."
         },
         {
-          "text": "På Kerstins möderne går den väl underbyggda huvudvägen (~97 %, egen bedömning) till det danska kungahuset via [[else-jorgensdatter-daa|Else Daa]], [[jorgen-eriksen-daa|Jørgen Daa]] (gift med [[kirsten-joachimsdatter-beck|Kirsten Beck]]), [[inger-torbensdatter-present|Inger Present]] och hennes far [[torben-nielsen-present|Torben Nielsen Present]] (domen 18 aug 1537). Genom gåvobrevet i Malmö den 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152) knyts Torbens far [[niels-jensen-present|Niels Jensen Present]] direkt till syskonen Bille — via hustrun [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bille]] → [[inger-torbensdatter-galen|Inger Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Skarsholm]] (arvskiftet 1401) → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (brev 1407) → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] (påven Johannes XXII:s brev 2 juni 1329!) → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]!"
+          "text": "På Kerstins möderne går den väl underbyggda huvudvägen (vedertagen i adelsforskningen) till det danska kungahuset via [[else-jorgensdatter-daa|Else Daa]], [[jorgen-eriksen-daa|Jørgen Daa]] (gift med [[kirsten-joachimsdatter-beck|Kirsten Beck]]), [[inger-torbensdatter-present|Inger Present]] och hennes far [[torben-nielsen-present|Torben Nielsen Present]] (domen 18 aug 1537). Genom gåvobrevet i Malmö den 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152) knyts Torbens far [[niels-jensen-present|Niels Jensen Present]] direkt till syskonen Bille — via hustrun [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bille]] → [[inger-torbensdatter-galen|Inger Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Skarsholm]] (arvskiftet 1401) → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (brev 1407) → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] (påven Johannes XXII:s brev 2 juni 1329!) → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]!"
         },
         {
           "text": "Bakom Valdemar II Sejr löper den historiskt välkända danska kungalängden rakt in i vikingatiden: [[valdemar-i-danmark|Valdemar I den store]] (som tillsammans med [[sofia-av-minsk|Sofia av Minsk]] och sonen vilar i S:t Bendts Kirke i Ringsted), hans helgonförklarade far [[knud-lavard|Knud Lavard]] (mördad i Haraldsted skog 1131), [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[estrid-svensdotter|Estrid Svensdotter]], [[sven-tveskagg|Sven Tveskägg]] (som ca 995 slog Nordens äldsta kungamynt med inskriften ZVEN REX AD DENER), [[harald-blatand|Harald Blåtand]] och [[gorm-den-gamle|Gorm den gamle]] (d. ca 958) vid Jellingstenarna."
         },
         {
-          "text": "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra stor dansk medeltidslinje (~90 %): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (som stupade den 31 januari 1208 i slaget vid Lena i Västergötland!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon tillhörde en sidogren)."
+          "text": "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra stor dansk medeltidslinje (vedertagen medeltidsgenealogi): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (som stupade den 31 januari 1208 i slaget vid Lena i Västergötland!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon tillhörde en sidogren)."
+        },
+        {
+          "text": "Källkritisk överblick — fyra smala flaskhalsar: Alla de europeiska kunga- och kejsarlinjerna, Skjalm Hvide och hela den västgötska adelsgruppen (Dufva, Stålhandske, Svenske, Forstena, Lake, Ruuth och Byting) passerar fyra smala medeltida knutpunkter: (1) [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] (där 1647 års dombok lästs i referat via Sture Svengren 2003 och Elgenstierna — avgör både Västergötlandsadeln och hela den danska adels- och kungakedjan); (2) [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] som mor till [[torben-nielsen-present|Torben Nielsen Present]] (starkt stödd av 1471 års Malmöbrev, 1486 års släktskapsuppgift och Karen Ruds gravsten 1622, men inget bevarat brev nämner uttryckligen att just hon var Torbens mor — avgör Valdemar Sejr och Skjalm Hvide); (3) [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (indirekt slutledning via namn, vapen och godset Skarsholm); samt (4) [[torbern-jonsen-galen|Torbern Jonsen]] → [[peder-torbernsen-galen|Peder Torbernsen]] → [[torben-pedersen-galen|Torben Pedersen Galen]] (indirekta gods- och patronymikonlänkar som ännu ej kontrollerats mot Kræmmers DAA 2009–2011 — avgör Skjalm Hvide).",
+          "footnote": "Samtliga fyra länkar räknas som vedertagna i nordisk adels- och medeltidsgenealogi, men eftersom de vilar på indirekta medeltida indicier redovisas de öppet här i stället för med påhittade procentsiffror."
         }
       ],
       "eyebrow": "Kapitel 2 · 950–1550"
@@ -34644,7 +34127,7 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactCaption": "Samtida bysantinsk elfenbensrelief (982–983, Musée de Cluny): Kristus kröner dina förfäder kejsar Otto II och kejsarinnan Theophanu av Bysans.",
       "paragraphs": [
         {
-          "text": "Genom två kungabröllop på 1100-talet breder släktträdet bakom [[valdemar-i-danmark|Valdemar I den store]] och [[valdemar-ii-sejr|Valdemar II Sejr]] ut sig över hela Europa (bedömt till ca 90–95 % i litteratur och uppslagsverk). Via Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] och hennes far [[mstislav-i-av-kiev|Mstislav I av Kiev]] går tre berömda grenar åt skilda väderstreck: till Sveriges medeltidskungar [[inge-den-aldre|Inge den äldre]], [[olof-skotkonung|Olof Skötkonung]] (Sigtunamynten ca 995) och [[erik-segersall|Erik Segersäll]] via [[kristina-ingesdotter|Kristina Ingesdotter]] och [[ingegerd-olofsdotter|Ingegerd Olofsdotter]]; samt till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]], som stupade vid slaget vid Hastings den 14 oktober 1066 och vars dotter [[gytha-av-wessex|Gytha av Wessex]] flydde till Norden och (enligt Saxo och nordiska källor) giftes bort med storfursten [[vladimir-monomach|Vladimir Monomach]]!"
+          "text": "Genom två kungabröllop på 1100-talet breder släktträdet bakom [[valdemar-i-danmark|Valdemar I den store]] och [[valdemar-ii-sejr|Valdemar II Sejr]] ut sig över hela Europa (vedertagen medeltidsgenealogi med indirekta och krönikebaserade led). Via Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] och hennes far [[mstislav-i-av-kiev|Mstislav I av Kiev]] går tre berömda grenar åt skilda väderstreck: till Sveriges medeltidskungar [[inge-den-aldre|Inge den äldre]], [[olof-skotkonung|Olof Skötkonung]] (Sigtunamynten ca 995) och [[erik-segersall|Erik Segersäll]] via [[kristina-ingesdotter|Kristina Ingesdotter]] och [[ingegerd-olofsdotter|Ingegerd Olofsdotter]]; samt till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]], som stupade vid slaget vid Hastings den 14 oktober 1066 och vars dotter [[gytha-av-wessex|Gytha av Wessex]] flydde till Norden och (enligt Saxo och nordiska källor) giftes bort med storfursten [[vladimir-monomach|Vladimir Monomach]]!"
         },
         {
           "text": "På fädernet löper Kievrikets furstehus vidare genom [[vsevolod-i-av-kiev|Vsevolod I]], [[jaroslav-den-vise|Jaroslav den vise]] (vars 1000-talsfresk med familjen ännu finns i Sofiakatedralen i Kiev) och [[vladimir-den-store|Vladimir den store]] (som kristnade Kievriket 988) ända till [[svjatoslav-i-kiev|Svjatoslav I]], [[igor-av-kiev|Igor]] och [[olga-av-kiev|Heliga Olga av Kiev]] (d. 969) — en av 900-talets mest omskrivna regenter i Östeuropa."
@@ -34809,7 +34292,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Den 3 mars 1754 slöt dessutom historien en anmärkningsvärd cirkel i Kimito medeltida stenkyrka: [[johan-gabrielsson-kimito|Johan Gabrielsson]] från Öfver Ölmås vigdes med bonddottern [[lisa-andersdotter-kimito|Lisa Andersdotter]] från Galtarby Norrgård — exakt den gård i Västanfjärd som deras ättlingar i familjen Henriksson skulle bruka 150 år senare! På Stusnäs i Dragsfjärd gifte sig den 51-årige sjömannen och änklingen [[henrik-eriksson-stusnas|Henrik Eriksson]] (1792–1860) på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern [[lovisa-danielsdotter|Lovisa Danielsdotter]] från Björkboda Nybondas — och blev far till [[samuel-henriksson|Samuel Henriksson]] när han var hela 61 år gammal! Samuel och [[andrietta-maria-johansdotter|Andrietta Maria Johansdotter]] (f. 1858 i Tynglax) slog sig ner på Galtarby Norrgård i Västanfjärd. Världen låg öppen men hård: deras son Henrik Julius (f. 1888) emigrerade ända till British Columbia i Kanada och avled på vapenstilleståndsdagen den 11 november 1918 i spanska sjukan."
         },
         {
-          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[margareta-andersdotter-galtarby|Margareta Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1743 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1742) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719). Under stora ofreden (1719) spåras grenen ännu längre tillbaka till [[anders-andersson-biskopso|Anders Andersson]] & [[lisa-joransdotter-biskopso|Lisa Jöransdotter]] på Biskopsö och [[lars-andersson-kaasnas|Lars Andersson]] & [[anna-isacsdotter-kaasnas|Anna Isacsdotter]] i Kaasnäs — medan Västanfjärds Mågsholm-linje når [[eric-hindersson-magsholm|Eric Hindersson]] (f. 1705) och [[maria-eriksdotter-magsholm-mor|Maria Eriksdotter]] (f. 1702)!"
+          "text": "Direkt läsning i SSHY:s skannade 1700-talskyrkböcker för Dragsfjärd, Kimito och Västanfjärd har dessutom öppnat en oväntad brukshistoria på mormors sida: den 23 december 1743 föddes på det unga järnbruket i Björkboda [[lisa-johansdotter-nybondas|Elisabet (Lisa) Pettersdotter Brygge]] — dotter till hammarsmedsmästaren [[petter-johansson-brygge|Swen Petter Johansson Brygge]] (vars mor [[carin-larsdotter-brygge|Carin Larsdotter]], f. 1700, också bodde på bruket!) och [[stina-olofsdotter-brygge|Anna (Stina) Olofsdotter Stråhle]] (vigda midsommardagen 24 juni 1741) (med brukets byggmästare och smedsgesäller som faddrar!), som 1768 gifte in sig med bonden [[matts-johansson-frisk|Matts Johansson Frisk]] på Björkboda Nybondas. Samtidigt bekräftas föräldrarna på både Galtarby Nästgård ([[anders-ersson-galtarby|Anders Ersson]] f. 1713 & [[margareta-andersdotter-galtarby|Margareta Andersdotter]] f. 1711), Mågsholm (torparen [[hans-mattsson-magsholm|Hans Mattsson]] f. 1736 & [[maria-eriksdotter-magsholm|Maria Eriksdotter]] f. 1740) och Öfver Ölmos ([[eric-andersson-olmos|Eric Andersson]] & [[anna-mattsdotter-olmos|Anna Mattsdotter]])! Ännu mer oväntat möts två av mormors skärgårdslinjer på exakt samma ö och gård: [[anna-andersdotter-hitis|Anna Andersdotter]] (f. 12 maj 1809, dotter till [[anders-hindsson-venoxa|Anders Hindsson]] & [[anna-svensdotter-venoxa|Anna Svensdotter]]) föddes på Vänoxa Mellangård i Hitis — samma gård där [[eva-laxell|Eva Laxell]] skulle födas trettio år senare! Även Fagerström-linjen på Hitis Nybondas går nu tillbaka till 1719 genom [[matts-larsson-hitis|Matts Larsson]] (f. 1729) och [[maria-andersdotter-hitis|Maria Andersdotter]] (f. 1719). Under stora ofreden (1719) spåras grenen ännu längre tillbaka till [[anders-andersson-biskopso|Anders Andersson]] & [[lisa-joransdotter-biskopso|Lisa Jöransdotter]] på Biskopsö och [[lars-andersson-kaasnas|Lars Andersson]] & [[anna-isacsdotter-kaasnas|Anna Isacsdotter]] i Kaasnäs — medan Västanfjärds Mågsholm-linje når [[eric-hindersson-magsholm|Eric Hindersson]] (f. 1705) och [[maria-eriksdotter-magsholm-mor|Maria Eriksdotter]] (f. 1702)!"
         },
         {
           "text": "De nyaste djupdykningarna i Dragsfjärds allra äldsta dopbok (från 1705) och Kimito sockens kommunionbok 1699–1716 har dessutom lagt till flera färgstarka yrkes- och bondesläkter på mormors sida: i Kärra satt klockaren [[hindrich-eriksson-karra|Hindrich Eriksson]] (far till [[henric-henricsson-dalsby|Henric Henricsson]], f. 14 okt 1709), i Dalen verkade rättaren [[johan-mattsson-dalen|Johan Mattsson]] (vars dotter [[brita-johansdotter-dalen|Brita Johansdotter]] döptes 28 sep 1712 och gifte sig till Tynglax), och på Björkboda knöts [[caisa-andersdotter-dalsby|Caisa Andersdotter]] (döpt 8 nov 1710) i obruten kedja till föräldrarna [[anders-hansson-bjorkboda|Anders Hansson]] & [[anna-hindersdotter-ytterkulla|Anna Hindersdotter]] (vigda 10 okt 1709) och båda far- och morföräldraparen från 1650-talet — [[hans-johansson-bjorkboda|Hans Johansson]] & [[marta-erichsdotter-bjorkboda|Märta Erichsdotter]] på Björkboda samt [[henrich-erichsson-ytterkulla|Henrich Erichsson]] & [[karin-hansdotter-ytterkulla|Karin Hansdotter]] på Ytterkulla Yttergård! Även på Väinis gren öppnades en femfaldigt bevisad kedja från [[gretha-ericsdotter-stusnas|Gretha Ericsdotter]] (f. 30 jul 1761) via tre generationer samlade på Ytter Ölmås Rusthåll till [[anders-ersson-rosendal-olmos|Anders Ersson]] (1708–1787) & [[anna-ersdotter-rosendal-olmos|Anna Erichsdotter]] (1704–1774) samt [[erich-hindersson-rosendal-kullas|Erich Hindersson]] & [[margeta-mattsdotter-rosendal-kullas|Margeta Mattsdotter]] i Rosendal.",
@@ -34865,16 +34348,16 @@ window.FAMILY_DATA_DEFAULT = {
           "footnote": "Generation 5–10 (1673–1940) är direkt lästa i Rigsarkivet Arkivalieronline (Vesterø bsid=172035, Ørum bsid=173909/173910 & FT 1940) och Link-Lives. Generation 11–12 på Læsø (ca 1610–1668: Thuren, Dam/Bæk, Buch & Markor Joensen) bygger på det ordagranna arvskiftet i Læsø Landfogedskifteprotokol 18 juni 1725 (Viborg Bispearkiv C2, fol. 53, vendsysselshistorie.dk), publicerad Læsø-släktforskning (slaegtsbibliotek.dk) och kyrkboksavskrifter (swedenmark.dk)."
         },
         {
-          "text": "Parallellt når svärdottern [[giertrud-hansdatter-laeso|Giertrud Margrete Hansdatters]] linje också ända ner till generation 12: via [[hans-svensson-laeso|Hans Svendsen Drage]] (1727–1767), [[svend-hansen-drage|Svend Hansen Drage]] & [[gjertrud-pedersdatter-buch|Gjertrud Pedersdatter Buch]] (1694–1754) samt [[peder-olufsen-buch|Peder Olufsen Buch]] & [[barbara-markorsdatter|Barbara Markorsdatter]] (1668–1753) hela vägen till [[markor-joensen-laeso|Markor Joensen]] och [[ingeborg-nielsdatter-laeso|Ingeborg Nielsdatter]], vigda den 7 januari 1666 i Vesterø Kirke! Via dottern [[barbara-larsdatter-laeso|Barbara Larsdatter]] (döpt 1778) knöts Læsø samman med skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] i Hals vid Limfjorden (ca 1758–1826), husmannen [[soren-jorgensen-kinderup|Søren Jørgensen]] i Kinderup (f. ca 1743) samt nordjylländska bondesläkter i Fjerritslev (Kollerup), Lild vid Jammerbugten och Allerup i Hellevad."
+          "text": "Parallellt når svärdottern [[giertrud-hansdatter-laeso|Giertrud Margrete Hansdatters]] linje också ända ner till generation 12: via [[hans-svensson-laeso|Hans Svendsen Drage]] (1727–1767), [[svend-hansen-drage|Svend Hansen Drage]] & [[gjertrud-pedersdatter-buch|Gjertrud Pedersdatter Buch]] (1694–1754) samt [[peder-olufsen-buch|Peder Olufsen Buch]] & [[barbara-markorsdatter|Barbara Markorsdatter]] (1668–1753) hela vägen till [[markor-joensen-laeso|Markor Joensen]] och [[ingeborg-nielsdatter-laeso|Ingeborg Nielsdatter]], vigda den 7 januari 1666 i Vesterø Kirke! Via dottern [[barbara-larsdatter-laeso|Barbara Larsdatter]] (döpt 1778) knöts Læsø samman med skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] i Hals vid Limfjorden (ca 1758–1826), husmannen [[soren-jorgensen-kinderup|Søren Jørgensen]] i Kinderup (döpt 26 feb 1747) samt nordjylländska bondesläkter i Fjerritslev (Kollerup), Lild vid Jammerbugten och Allerup i Hellevad."
         },
         {
           "text": "Den 1 maj 1923 vigdes i Ørum Kirke [[martin-nielsen|Martin Andersen Nielsen]] (f. 13 juli 1899 i Fjerritslev) och [[sine-nielsen|Sine Jørgensen]] (f. 11 december 1899 i Allerup — 'Sine' var alltså hennes riktiga dopnamn!). På husmansstället Sønderhede (matr. nr 19 c) i Ørum föddes morfar [[alfred-nielsen|Alfred Nielsen]] (1933–2018) den 6 januari 1933 som ett av sju syskon (övriga syskons namn utelämnas av integritetsskäl). Vägarna från Kimitoön och Nordjylland korsades i Sverige, i Surte — där både Alfred och Eira Viola blev svenska medborgare samma dag, den 13 maj 1976."
         },
         {
-          "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på själva juldagen den 25 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
+          "text": "Genom danska Rigsarkivets originalfolkräkningar 1787–1901 har även morfars fastlandsrötter på Nordjylland nu gått ända ner till ca 1730 med skarpa originalscans! På morfars raka fädernelinje i Kettrup (Vester Han Herred) föddes [[niels-christian-larsen|Niels Christian Larsen Kjeldgaard]] på annandag jul den 26 december 1813 som son till fästebonden [[lars-christensen-kettrup|Lars Christensen]] (f. ca 1773) och [[maren-jeppesdatter-kettrup|Maren Jeppesdatter]] (f. ca 1780) — dotter till gårdmannen [[jeppe-iversen-kettrup|Jeppe Iversen]] (f. ca 1730) och [[inger-nielsdatter-kettrup|Inger Nielsdatter]] (döpt 6 nov 1740 i Kettrups originalkyrkbok som dotter till [[niels-jepsen-graver|Niels Jepsen Graver]] & [[maren-poulsdatter-kettrup|Maren Poulsdatter]], vigd 10 nov 1769) på gården Øster Kjeldgaard! Därifrån fick släktgrenen både gårdsnamnet Kjeldgaard och förnamnet på sonen [[jeppe-larsen-nielsen|Jeppe Larsen Nielsen]] (1847). När Niels Christian 1843 gifte sig med [[ane-jensdatter-kollerup|Ane Jensdatter]] i Fjerritslev tog de över hennes föräldrars ([[jens-christensen-kollerup|Jens Christensen]] & [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatter]]) gård — och på originalbladet från FT 1850 syns alla tre generationerna samlade på samma sida! Samtidigt visar Rigsarkivet hur skogvaktaren [[espen-pedersen-hals|Espen Pedersen]] bodde på Syndre Skovhuus i Hals med fem söner (1801), hur svärdottern [[ingeborg-madsdatter-hals|Ingeborg Madsdatter]] (dotter till [[karen-larsdatter-hals|Karen Larsdatter]]) blev ung änka med fem barn före 1834, och hur [[marie-jensdatter-bronderslev|Marie Jensdatter]] (f. exakt 16 juni 1826 i Øster Brønderslev, dotter till [[jens-jacobsen-bronderslev|Jens Jacobsen]] & [[zidsel-marianne-hansdatter|Zidsel Marianne Hansdatter]]) knöt ihop Vendsyssel med [[lars-peter-jorgensen|Lars Peter Jørgensen]] i Allerup!"
         },
         {
-          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som släktingar i tredje led; och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. I Hals vid Limfjorden avslöjade originalkyrkböckerna dessutom [[ingeborg-madsdatter-hals|Ingeborg Madsdatters]] far [[mads-pedersen-kierkegaard-hals|Mads Pedersen Kierkegaard]] och morfar [[lars-larsen-hals-1715|Lars Larsen]] (f. ca 1715), medan Kollerups vigselbok 1802 bevisade [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatters]] föräldrar [[niels-larsen-fjerritslev|Niels Larsen]] och [[maren-mortensdatter-fjerritslev|Maren Mortensdatter]] i Fjerritslev. På morfars raka fädernelinje spårades [[lars-christensen-kettrup|Lars Christensen Thorup]] (f. 1 juli 1773) ända tillbaka till [[christen-nielsen-thorup|Christen Nielsen]] (ca 1706–1786) och [[bergitte-bentsdatter-thorup|Bergitte Bentsdatter]] i Thorup vid vikingaborgen Aggersborg — och i Dronninglund rättades [[hansine-hansdatter|Hansine Hansdatters]] far till [[hans-hansen-dronninglund|Hans Jensen Langbak]] (d. 2 nov 1823, 7,5 månader före dotterns födelse!). Därmed är samtliga nittio danska anor i trädet 100 % kyrkboks- eller folkräkningsbelagda!"
+          "text": "Även västerut i Thy och Vester Han herred — samt på Læsø — har Rigsarkivets 1700-talskyrkböcker nu stängt flera generationer: smeden [[jens-christian-sorensen|Jens Christian Sørensen]] har spårats till sin födelse i Hillerslev den 30 september 1814 som son till [[soren-christian-jensen-soe|Søren Christian Jensen Søe]] och [[kirsten-marie-larsdatter-hillerslev|Kirsten Marie Larsdatter]]; i Tømmerby avslöjades både [[mads-pedersen-frandsen|Mads Pedersen Langvads]] föräldrar ([[peder-madsen-langvad|Peder Madsen]] & [[elisabeth-madsdatter-langvad|Elisabeth Madsdatter]], dop 1791) och att [[mads-nielsen-kierup|Mads Nielsen]] & [[karen-jensdatter-kierup|Karen Jensdatter]] år 1781 gifte sig med särskild kunglig dispens ('kongl. allernaadigst Bevilling') som kusiner ('Sødskende Børn', vigda 21 oktober 1781); och på Læsø bevisades 1726 att [[anne-pedersdatter-laeso|Anne Peitersdatter Gaj]] var dotter till [[peder-pedersen-gaj|Peder Pedersen Gaj]] och [[karen-larsdatter-gaj|Karen Larsdatter]]. I Hals vid Limfjorden avslöjade originalkyrkböckerna dessutom [[ingeborg-madsdatter-hals|Ingeborg Madsdatters]] far [[mads-pedersen-kierkegaard-hals|Mads Pedersen Kierkegaard]] och morfar [[lars-larsen-hals-1715|Lars Larsen]] (f. ca 1715), medan Kollerups vigselbok 1802 bevisade [[kirsten-nielsdatter-kollerup|Kirsten Nielsdatters]] föräldrar [[niels-larsen-fjerritslev|Niels Larsen]] och [[maren-mortensdatter-fjerritslev|Maren Mortensdatter]] i Fjerritslev. På morfars raka fädernelinje spårades [[lars-christensen-kettrup|Lars Christensen Thorup]] (f. 1 juli 1773) ända tillbaka till [[christen-nielsen-thorup|Christen Nielsen]] (ca 1706–1786) och [[bergitte-bentsdatter-thorup|Bergitte Bentsdatter]] i Thorup vid vikingaborgen Aggersborg — och i Dronninglund rättades [[hansine-hansdatter|Hansine Hansdatters]] far till [[hans-hansen-dronninglund|Hans Jensen Langbak]] (d. 2 nov 1823, 7,5 månader före dotterns födelse!). Därmed är praktiskt taget hela den danska grenen direkt belagd i Rigsarkivets originalkyrkböcker och folkräkningar (endast de sex äldsta 1600-talsanorna på Læsø vilar än så länge på tryckta/digitala avskrifter av Vesterøs 1646-kyrkbok)!"
         },
         {
           "text": "I de senaste arkivgenomgångarna i fullfärg framträdde också flera ovanligt levande ögonblicksbilder: på Mickelsmäss den 29 september 1723 i Vesterø Kirke på Læsø stod dina två generation 10-anpar [[svend-hansen-drage|Svend Hansen Drage]] & [[gjertrud-pedersdatter-buch|Gjertrud Buch]] och [[peder-pedersen-gaj|Peder Pedersen Gaj]] & [[karen-larsdatter-gaj|Karen Larsdatter]] direkt efter varandra i dopboken (28 år innan deras yngre barn Hans och Anne gifte sig!). I Fjerritslev i Kollerup spårades familjen i fullfärg ända till 1738 genom [[lars-olufsen-fjerritslev|Lars Olufsen]] & [[anne-larsdatter-fjerritslev|Anne Larsdatter]] (föräldrar till [[niels-larsen-fjerritslev|Niels Lausen]], f. 13 maj 1742), medan Horsens originalkyrkböcker både gav [[jens-jensen-blok|Jens Jensen Bloks]] exakta dop (31 mars 1766, med herrgårdspersonal som faddrar) och bevisade att hans hustru — som tjänade på herrgården Langholt vid vigseln den 3 augusti 1794 — faktiskt hette [[marie-jensdatter-horsens|Maren Jepsdatter]], trots att folkräkningen 1801 råkade skriva henne som 'Marie Jensdatter'!",
@@ -34894,7 +34377,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "En bra släktkrönika skiljer alltid på väl belagda källor och släkttradition. De allra första sidorna i den gamla släktpärmen bygger på Magda Måneskjölds bok Våra vikingaförfäder (1959), som förväxlade den dansk-norska ätten Månesköld med den svenska Bjälboättens Magnus Minnesköld (Birger Jarls far) och hävdade härstamning från både Heliga Birgitta och Harald Hårfager. Den kedjan saknar samtida belägg — men den riktiga, källbelagda historien ner till 1300-talets Småland och Danmark är minst lika dramatisk."
         },
         {
-          "text": "I dag omfattar släktträdet 600 direkta anor och över 210 inskannade arkivhandlingar — och precis lika viktiga som de nya fynden är alla de fel som originalkyrkböckerna har räddat oss från! På mormors finska sida visade det sig t.ex. att 1700-talets präster i Dragsfjärd skrev födelsedatum som bråk med månaden överst (så '4/10 1731' var 10 april, inte 4 oktober, och '7/2 1700' var 2 juli, inte 7 februari), att 'Carl Olofsson' i Långnäs egentligen hette [[carl-olofsson-langnas|Carl Carlsson]], och att [[eva-laxell|Eva Laxell]] föddes utom äktenskapet 1839 så att styvfadern Gustaf Adolf Laxells präst- och länsmanssläkt (Ullner) inte skulle in bland anorna. På morfars danska sida avslöjade originalböckerna i Horsens att [[marie-jensdatter-horsens|Maren Jepsdatter]] felaktigt skrivits 'Marie Jensdatter' i folkräkningen 1801. Samtidigt markeras varje ännu olåst steg öppet i trädet — som Väini Holmströms födelse 1900 i Västanfjärd (där kyrkböckerna efter 1864 inte ligger fritt utlagda ännu) och de två omstridda 900-talsleden på vägen till Karl den store."
+          "text": "I dag omfattar släktträdet 673 personer i den direkta antavlan (totalt 677 personer) och 210 arkivbilder och historiska dokument — och precis lika viktiga som de nya fynden är alla de fel som originalkyrkböckerna har räddat oss från! På mormors finska sida visade det sig t.ex. att 1700-talets präster i Dragsfjärd skrev födelsedatum som bråk med månaden överst (så '4/10 1731' var 10 april, inte 4 oktober, och '7/2 1700' var 2 juli, inte 7 februari), att 'Carl Olofsson' i Långnäs egentligen hette [[carl-olofsson-langnas|Carl Carlsson]], och att [[eva-laxell|Eva Laxell]] föddes utom äktenskapet 1839 så att styvfadern Gustaf Adolf Laxells präst- och länsmanssläkt (Ullner) inte skulle in bland anorna. På morfars danska sida avslöjade originalböckerna i Horsens att [[marie-jensdatter-horsens|Maren Jepsdatter]] felaktigt skrivits 'Marie Jensdatter' i folkräkningen 1801. Samtidigt markeras varje ännu olåst steg öppet i trädet — som Väini Holmströms födelse 1900 i Västanfjärd (där kyrkböckerna efter 1864 inte ligger fritt utlagda ännu) och de två omstridda 900-talsleden på vägen till Karl den store. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror."
         }
       ],
       "showCritiqueCards": true
@@ -34946,7 +34429,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "region": "Sverige · Sandblom (Sanne 1650 & Krokstad) & Hallstahammar",
       "title": "Originalkontroll i Sanne/Krokstad HFL, farfars mors släkt i Hallstahammar",
-      "detail": "Farfars Sandblom-linje når nu ända ner till ca 1650 (Gen 12: Göde Jonsson & Karin Jonsdotter på Stora Lersäter i Sanne → Ingeborg 1701 & Sven Rasmusson i Rännelanda → Rasmus Svensson Fiman 1728–1785 i Österbön) och avslöjade kusinäktenskapet mellan soldaten Edvin Sandblom (1866) och Augusta Carlsdotter (1872) samt rättade Anna Lisas far på Åseröd till Johannes Eriksson (1822–1891). Kvarvarande spår: originalkontroll i Krokstads husförhörslängder för Catharina Andersdotter, Johanna Andersdotter (1833), Anna Maria Johansdotter (ca 1825, Åseröd pag. 266) och Anders Andersson (1833, Mo), samt Elin Andersdotter i Österbön, farfars mors familj i Hallstahammar och Anna-Lisa Nyqvist."
+      "detail": "Farfars Sandblom-linje når nu ända ner till ca 1650–1659 (Gen 12: Göde Jonsson & Karin Jonsdotter på Stora Lersäter i Sanne, samt Gen 11: Aslag Andersson, Ingela Torbiörnsdotter och nästan 100-åriga Sophia Andersdotter på Sandåker i Krokstad). Kvarvarande spår: föräldrar till Catharina Andersdotter (Krokstads Prästgård), Elin Andersdotter i Österbön, Anna Gretha Niclasdotter Dalström/Sahlholm (f. ca 1744), Per Jonsson (f. ca 1732), soldaten Jacob Ersson Friskig i Mo, samt farfars mors familj i Hallstahammar."
     },
     {
       "region": "Finland · SSHY & Geni",
