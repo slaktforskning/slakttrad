@@ -85,6 +85,55 @@
           let critiqueHtml = "";
           if (ch.showCritiqueCards) {
             critiqueHtml = `
+              <h3 style="font-family:var(--font-serif);font-size:22px;font-weight:500;margin:30px 0 10px">Metod &amp; källstandard</h3>
+              <p style="font-size:14px;color:var(--ink-secondary);line-height:1.6;margin:0 0 14px">
+                Varje person och föräldraled i portalen bedöms efter vilket källunderlag som faktiskt kontrollerats. Vi skiljer alltid på <strong>personbelägg</strong> (att personen funnits) och <strong>föräldraled</strong> (att just angiven far eller mor är styrkt).
+              </p>
+              <div class="method-table">
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-strong">Primärkällebelagd</span>
+                    <span class="method-row-sub">1600–1900-tal (standard)</span>
+                  </div>
+                  <div>Styrkt i skannade originalkyrkböcker, husförhörslängder, domböcker, bouppteckningar eller mantalslängder (samt kompletterande folkräkningar och familjeuppgifter i de allra yngsta 1900-talsleden).</div>
+                </div>
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-established">Medeltids- &amp; adelsgenealogi</span>
+                    <span class="method-row-sub">800–1500-tal (etablerad)</span>
+                  </div>
+                  <div>Det enskilda ledet är etablerat i modern adelshistorisk forskning och standardverk (<em>DBL</em>, <em>SBL</em>, <em>NDB</em>, <em>DAA</em>, <em>Diplomatarium Danicum</em>, <em>FMG MedLands</em>). Hela kopplingen ner till utgångspersonen vilar på de tre markerade nyckellänkarna nedan.</div>
+                </div>
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-keylink">Medeltida nyckellänk · indirekt</span>
+                    <span class="method-row-sub">3 smala flaskhalsar</span>
+                  </div>
+                  <div>Strategiska knutpunkter där personen är väl känd men föräldraledet bygger på en samlad genealogisk slutsats utan en enda uttrycklig brevformulering (<em>Kerstin Larsdotter Dufva</em>, <em>Inger Eriksdatter Bille</em> och <em>Erik Barnumsen</em>).</div>
+                </div>
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-secondary">Sekundärkälla · Avskrift</span>
+                    <span class="method-row-sub">Ej originalkontrollerad</span>
+                  </div>
+                  <div>Uppgifterna bygger på tryckta eller digitala kyrkboksavskrifter (t.ex. Læsø 1600-tal) som ännu inte kontrollästs mot originalskanningen.</div>
+                </div>
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-probable">Trolig linje</span>
+                    <span class="method-row-sub">Öppet osäkerhetsled</span>
+                  </div>
+                  <div>Används där en direkt bro saknas eller är omstridd — t.ex. <em>Väini Holmströms</em> sekretessbelagda dop 1900 (där hela grenen hålls gul tills dopet är låst, även om 1700-talsleden i sig är kyrkboksbelagda), <em>Karl den store</em>, <em>Galen/Skjalm Hvide</em>, <em>Hastings 1066</em>, okontrollerade 1300-talsled i Elgenstierna och uppgiven barnafader 1825.</div>
+                </div>
+                <div class="method-row">
+                  <div class="method-row-badge">
+                    <span class="badge badge-myth">Släktmyt · ej källbelagd</span>
+                    <span class="method-row-sub">Dold som standard</span>
+                  </div>
+                  <div>Äldre familje- eller litteraturtradition som saknar källstöd eller motbevisats (t.ex. Birger Jarl-myten).</div>
+                </div>
+              </div>
+
               <h3 style="font-family:var(--font-serif);font-size:22px;font-weight:500;margin:30px 0 12px">${Store.data.sourceCorrections.length} källfel som rättats från originalpärmen</h3>
               <div class="critique-grid">
                 ${Store.data.sourceCorrections

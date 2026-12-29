@@ -749,6 +749,45 @@ body.drawer-open .tree-legend {
   font-weight: 600;
 }
 
+.method-table {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 26px;
+}
+
+.method-row {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(35, 31, 26, 0.09);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.method-row-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+.method-row-sub {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 640px) {
+  .method-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+
 .badge-strong {
   background: rgba(78, 110, 70, 0.13);
   color: #34522D;
