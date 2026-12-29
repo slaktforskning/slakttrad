@@ -3124,7 +3124,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Pantsatte Sunna, Rössmet, Sumpen och Steffansholmen för 166 danska silverdaler. Det tog 130 år att lösa tillbaka gården.",
           "artifactId": "art-pantbrev-1633"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "kerstin-larsdotter-dufva",
@@ -3165,7 +3166,13 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Peder Krabbe handlade med sin svåger \"Anders Due\" (= Anders Larsson Dufva), vilket 356 år senare gjorde Kerstins koppling till ätten Dufva mycket trolig (läst i referat).",
           "artifactId": "art-dombok-1647"
         }
-      ]
+      ],
+      "certainty": "keylink",
+      "relationEvidence": {
+        "linkType": "Indirekt nyckellänk",
+        "personProof": "Känd från 1600-talsuppgifter på Tjörn (gift med Knut Pedersson Månesköld på Olsnäs, omgift med Peder Krabbe).",
+        "linkProof": "Bygger på Faurås härads dombok 19 juni 1647 (refererad av Sture Svengren 2003: Peder Krabbe kallas svåger till Anders Due/Dufva) i kombination med Elgenstierna (Dufva nr 183, tab. 3: dottern Christina 'i Östnäs i Norge' = Olsnäs på Tjörn). Om faderskapet gäller är modern Else Daa kronologiskt praktiskt taget säker, då andra hustrun Ingeborg Stores förre man Erik Sting levde ännu 1633."
+      }
     },
     {
       "id": "peder-knutsson-maneskold",
@@ -3263,7 +3270,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Stenkyrka kyrka, Tjörn",
           "description": "Avled ca 78 år gammal och gravsattes i släktens gravkor i Stenkyrka gamla kyrka."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "bodil-lauritsdotter-green",
@@ -3299,7 +3307,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Sundsby, Mjörn (Tjörn)",
           "description": "Dotter till lagmannen Laurits Olausson och Benta Jernskjegg-Baden."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "lars-hakansson-dufva",
@@ -3361,7 +3370,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Begravdes i familjegraven i medeltidskyrkan i Kinne-Vedum med ättens målade vapensköld (L.H.S.D.).",
           "artifactId": "art-kinne-vedum"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "hakan-larsson-dufva",
@@ -3402,7 +3412,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Erhöll sköldebrev av kung Sigismund med silverduvan på tre röda tegelstenar i blått fält.",
           "artifactId": "art-dufva-vapen"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "else-jorgensdatter-daa",
@@ -3439,7 +3450,13 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Danmark → Västergötland",
           "description": "Lämnade Danmark efter rättegången (Danske Domme nr 810) och gifte sig med Lars Håkansson Dufva i Sverige."
         }
-      ]
+      ],
+      "certainty": "established",
+      "relationEvidence": {
+        "linkType": "Etablerad adelsgenealogi",
+        "personProof": "Redovisad i Danmarks Adels Aarbog och Elgenstierna (Dufva i Västergötland nr 183, tab. 3) som Lars Håkansson Dufvas första hustru och dotter till Jørgen Eriksen Daa.",
+        "linkProof": "Faderskapet Jørgen Daa → Else Daa är etablerat i både dansk och svensk adelsforskning (DAA, Elgenstierna, Anton Blaabjerg 2018); däremot är kopplingen neråt till dottern Kerstin Dufva på Tjörn en indirekt nyckellänk."
+      }
     },
     {
       "id": "knud-jensen-jude",
@@ -3493,7 +3510,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Axtorna, Halland",
           "description": "Knuds son Jörgen till Dalhult stupade i ett av Nordiska sjuårskrigets blodigaste fältslag."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "anne-pedersdotter",
@@ -3518,7 +3536,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Äldre svenska frälsesläkter",
         "Svenska adelns ättartavlor"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "laurits-olausson-green",
@@ -3548,7 +3567,8 @@ window.FAMILY_DATA_DEFAULT = {
         "art-sundsby",
         "art-margareta-huitfeldt"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "benta-jernskjegg-baden",
@@ -3586,7 +3606,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Sundsby / Halland",
           "description": "Redovisar hennes ärvda jordegendomar i södra Halland (Karups socken)."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "jorgen-eriksen-daa",
@@ -3616,7 +3637,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns släktforskare (tjsf.se)",
         "Svenska adelns ättartavlor (2008)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "kirsten-joachimsdatter-beck",
@@ -3641,7 +3663,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "peder-staffensen",
@@ -3665,7 +3688,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "kristina-bjornsdotter-krumme",
@@ -3689,7 +3713,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "erik-sorensen-daa",
@@ -3714,7 +3739,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk dom 18 aug 1537",
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "inger-torbensdatter-present",
@@ -3750,7 +3776,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Själland, Danmark",
           "description": "En bevarad dom från 18 augusti 1537 bekräftar Ingers make Erik Daa, hennes far Torben Present och hennes farfar."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "karen-nielsdatter-grubbe",
@@ -3786,7 +3813,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Snedinge, Själland, Danmark",
           "description": "Verkade som bispelensman på Snedinge — en ovanlig maktposition för en kvinna i 1500-talets Danmark."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "joachim-beck",
@@ -3836,7 +3864,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Førslev Kirke, Själland",
           "description": "Avled på Førslevgaard; hans och hustrun Annes gravsten ligger kvar i kyrkan än idag."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "anne-ravensberg",
@@ -3862,7 +3891,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk Biografisk Leksikon (lex.dk)",
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jacob-ravensberg",
@@ -3887,7 +3917,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk Biografisk Leksikon",
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "dorte-christoffersdatter-basse",
@@ -3911,7 +3942,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bjorn-nilsson-krumme",
@@ -3944,7 +3976,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Stockholm",
           "description": "Tjänstgjorde som fogde i rikets huvudstad Stockholm, utöver sin tjänst som häradshövding i Östergötland."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "soren-daa",
@@ -3971,7 +4004,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1944 (II, s. 6 ff.: Søren Clausen Daa, son till Claus Daa & Dorte Snekken)",
         "Trap 5: Ørslev sogn (Snedinge), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "niels-grubbe",
@@ -3995,7 +4029,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "kirsten-bosendal",
@@ -4029,7 +4064,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Själland, Danmark",
           "description": "Nämnd i danska medeltida urkunder år 1448 som gift med Niels Grubbe."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "lasse-beck",
@@ -4063,7 +4099,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Själland, Danmark",
           "description": "Nämnd i danska medeltidsbrev 1486–1501; far till räntemästaren Joachim Beck."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "margrethe-ravensberg",
@@ -4087,7 +4124,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "nils-svensson-krumme",
@@ -4121,7 +4159,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hjälmaryd, Småland",
           "description": "Belagd i medeltida brev som väpnare i Finnveden i Småland."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "marta-abjornsdotter",
@@ -4145,7 +4184,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "claus-daa",
@@ -4180,7 +4220,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Ravnstrup, Själland, Danmark",
           "description": "Satt i det danska riksrådet och förde ätten Daa till toppen av rikets högadel."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "oluf-grubbe",
@@ -4202,7 +4243,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "peder-mogensen-ravensberg",
@@ -4234,7 +4276,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Førslevgaard, Själland, Danmark",
           "description": "Belagd som ägare av Førslevgaard."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "sven-bak-nilsson",
@@ -4258,7 +4301,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "botild-apellegard",
@@ -4282,7 +4326,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "abjorn-jonsson",
@@ -4307,7 +4352,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Äldre svenska frälsesläkter (Abjörnssönernas ätt)",
         "Riddarhuset (Bagge av Berga nr 118)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "nils-krumme",
@@ -4348,7 +4394,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Nils Krumme uppträder i bevarade medeltidsbrev från 1362 till 1414.",
           "artifactId": "art-krumme-1362"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "gunhild-svensdotter",
@@ -4372,7 +4419,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "klaus-apellegard",
@@ -4394,7 +4442,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-bak-da",
@@ -4429,7 +4478,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Småland",
           "description": "Sven Bäk d.ä. är känd genom dottern Gunhild Svensdotter (g.m. Nils Krumme, belagd från 1362)."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "torben-nielsen-present",
@@ -4455,7 +4505,13 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk dom 18 augusti 1537 (refererad hos Tjörns släktforskare)",
         "Danmarks Adels Aarbog 1909, s. 368–371"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established",
+      "relationEvidence": {
+        "linkType": "Direkt fadersled / indirekt modersled",
+        "personProof": "Direkt domboksbelagd (Herredagsdomen 18 augusti 1537 som far till Inger Torbensdatter Present; ägare till Vollerup).",
+        "linkProof": "Son till Niels Jensen Present på Vollerup enligt DAA 1909 och Vollerups ägarföljd. Att just Inger Eriksdatter Bille (Niels dokumenterade hustru) var hans mor är däremot en indirekt genealogisk slutsats utan direkt namngivning i något bevarat brev."
+      }
     },
     {
       "id": "ellen-pallesdatter-ulfeldt",
@@ -4485,7 +4541,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-ulfeldt-vapen"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "palle-andersen-ulfeldt",
@@ -4514,7 +4571,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-ulfeldt-vapen"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "regitze-olufsdatter-godov",
@@ -4539,7 +4597,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1894 (Godov)",
         "Finn Holbeks databas"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "oluf-pedersen-godov",
@@ -4563,7 +4622,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog 1894 (Godov)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "elsebe-henningsdatter-grubendal",
@@ -4587,7 +4647,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "peder-olufsen-godov",
@@ -4621,7 +4682,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Lystrup & Hverringe, Danmark",
           "description": "Sätesgårdsägare på både Själland (Lystrup) och Fyn (Hverringe)."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "sophie-tygesdatter-basse",
@@ -4645,7 +4707,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog 1886 (Basse)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "tyge-steensen-basse",
@@ -4669,7 +4732,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog 1886 (Basse)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "cecilie-jensdatter-grubbe",
@@ -4767,7 +4831,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Slöt en strategisk allians med kung Olof Skötkonung och gifte sig med hans dotter Ingegerd Olofsdotter.",
           "artifactId": "art-jaroslav-ingegerd-fresk"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "ingegerd-olofsdotter",
@@ -4799,7 +4864,8 @@ window.FAMILY_DATA_DEFAULT = {
         "art-jaroslav-ingegerd-fresk",
         "art-olof-skotkonung-mynt"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "olof-skotkonung",
@@ -4840,7 +4906,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Olof Skötkonung låter engelska myntmästare prägla de första svenska silverpenningarna i Sigtuna.",
           "artifactId": "art-olof-skotkonung-mynt"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "erik-segersall",
@@ -4867,7 +4934,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-olof-skotkonung-mynt"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "boleslaw-iii-polen",
@@ -4891,7 +4959,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [],
       "photoUrl": "assets/images/boleslaw-iii-bulla.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "wladyslaw-i-herman",
@@ -4925,7 +4994,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/wladyslaw-i-denar.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "kasimir-i-polen",
@@ -4947,7 +5017,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Piast-dynastins kungalängd"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "mieszko-ii-polen",
@@ -4971,7 +5042,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [],
       "photoUrl": "assets/images/mieszko-ii-1027.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "boleslaw-i-polen",
@@ -5012,7 +5084,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Bolesław I Chrobry (den tappre) kröns till Polens förste kung kort före sin död i juni 1025.",
           "artifactId": "art-boleslaw-i"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "mieszko-i-polen",
@@ -5037,7 +5110,8 @@ window.FAMILY_DATA_DEFAULT = {
       "artifacts": [
         "art-boleslaw-i"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "myth-jens-maneskjold",
@@ -8662,7 +8736,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Adelsvapen)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "lars-hakansson-kartorp",
@@ -8686,7 +8761,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Dufva i Västergötland nr 183)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingeborg-rasmusdotter-ruuth",
@@ -8710,7 +8786,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Dufva i Västergötland nr 183)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-andersson-stalhandske",
@@ -8745,7 +8822,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Älvsborg / Västergötland",
           "description": "Ryttmästare och slottsloven på Älvsborg och Gullberg; adlad 1565."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "brita-bengtsdotter-svenske",
@@ -8769,7 +8847,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258 & Stålhandske nr 66)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bengt-pedersson-svenske",
@@ -8804,7 +8883,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Västergötland",
           "description": "Knekthövitsman i sjuårskriget; dömdes till döden 1567 men benådades och verkade i Väne härad till slutet av 1580-talet."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "gyrith-torstensdotter-forstena",
@@ -8829,7 +8909,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)",
         "Riddarhuset"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "torsten-brunsson-forstena",
@@ -8864,7 +8945,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Forstena, Västra Tunhem",
           "description": "Slottsloven på Älvsborg och från 1529 lagman i Värmlands lagsaga."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "anna-gudmundsdotter-forstena",
@@ -8888,7 +8970,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "brun-svensson-forstena",
@@ -8910,7 +8993,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "gudmund-torbjornsson-forstena",
@@ -8932,7 +9016,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-brynjulfsson-forstena",
@@ -9003,7 +9088,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/valdemar-sofia-1157.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "knud-lavard",
@@ -9029,7 +9115,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [],
       "photoUrl": "assets/images/knud-lavard-vigersted.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "erik-ejegod",
@@ -9053,7 +9140,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk Biografisk Leksikon",
         "Saxo Grammaticus"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-estridsen",
@@ -9079,7 +9167,8 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "events": [],
       "photoUrl": "assets/images/sven-estridsen-roskilde.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "estrid-svensdotter",
@@ -9102,7 +9191,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Adam av Bremen",
         "Dansk Biografisk Leksikon"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-tveskagg",
@@ -9138,7 +9228,8 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/sven-tveskagg-mynt.png",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "harald-blatand",
@@ -9179,7 +9270,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Lät hugga runstenen över sina föräldrar Gorm och Thyra: 'den Harald som vann sig hela Danmark och Norge och gjorde danerna kristna'.",
           "artifactId": "art-jelling-runesten"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "gorm-den-gamle",
@@ -9219,7 +9311,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Runstenen bär den äldsta inhemska inskriften med namnet 'tanmarkar' (Danmark).",
           "artifactId": "art-jelling-runesten"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "karl-den-store",
@@ -9644,7 +9737,8 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Varberg / Ale härad",
           "description": "Häradshövding i Ale och Flundre härad; stupade i december 1534 i strid vid Varbergs fästning."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "cecilia-bengtsdotter-sparre",
@@ -9669,7 +9763,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258 & Lake nr 53)",
         "Adelsvapen-Wiki"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bengt-bjornsson-sparre",
@@ -9694,7 +9789,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Svenske nr 258 & Lake nr 53)",
         "Adelsvapen-Wiki"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingrid-carlsdotter-lake",
@@ -9854,7 +9950,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Äldre svenska frälsesläkter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jons-abjornsson",
@@ -9954,7 +10051,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Adlad omkring 1543–1546; förde hjorthuvud i sitt vapen.",
           "artifactId": "art-sundsby"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "anna-andersdotter-darre",
@@ -9980,7 +10078,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns släktforskare (tjsf.se)",
         "J.A. Nordström"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "laurits-sundsby-1493",
@@ -10017,7 +10116,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Äldsta belagda generationen i Sundsby-släkten (Green).",
           "artifactId": "art-sundsby"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "anders-olsson-darre",
@@ -10042,7 +10142,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns släktforskare (tjsf.se)",
         "J.A. Nordström"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bodil-nilsdotter-krabbe",
@@ -10067,7 +10168,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns släktforskare (tjsf.se)",
         "J.A. Nordström"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "olof-larsson-tynglax",
@@ -11094,7 +11196,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152)",
         "Danmarks Adels Aarbog 1909, s. 368–371"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "inger-eriksdatter-bille",
@@ -11113,7 +11216,7 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "else-jensdatter-due",
       "occupation": "Adelsdam (ätten Bille)",
       "summary": "Generation 18 — dotter till Erik Bentsen Bille till Solbjerg (och Else Jensdatter Due), gift med riddaren Niels Jensen Present till Vollerup.",
-      "notes": "Diplombelagd (vedertagen i adelsforskningen; indirekt koppling till sonen Torben): I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
+      "notes": "Personen diplombelagd (1471, 1486); mor–son-länken till Torben är en indirekt genealogisk slutsats: I ett brev 27 mars 1471 skänker Niels Jensen till Vollerup gods till Helgeandshuset i Malmö tillsammans med syskonen Jørgen, Jens, Kirstine och Katrine Bille som arvingar efter deras morbror Trued Jensen (Due), dekan i Lund — därmed bekräftas att Niels hustru var en syster Bille. Inger satt som hans änka på Vollerup 1486 (då Peder Bille kallar henne sin farbrors dotter) och levde ännu 1495. Motstridig uppgift prövad och avförd: en stamtavla på nätet (roskildehistorie.dk) och Vollerupgaards historia (1944) anger fru Valborg Lagesdatter Brok som Niels hustru, men Valborg levde 1488 och Niels kan inte ha haft två hustrur samtidigt. Stöd för Inger som Torbens mor: Danmarks Adels Aarbog 1909 anger henne som Niels enda hustru, och namnskicket stämmer (Torben Bille & Torben Galen → Torben Present → dottern Inger). Svaghet: inget känt brev namnger Inger rakt ut som Torbens mor.",
       "sources": [
         "Brev 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152; Kenth Hansen, Medeltida stadsaristokrati 2020, s. 354 nr 83)",
         "Danmarks Adels Aarbog 1909, s. 368–371",
@@ -11122,7 +11225,13 @@ window.FAMILY_DATA_DEFAULT = {
         "Gravsten över Karen Rud (ca 1622) i Landet kirke, Lolland (Bille-vapnet för Anne Nielsdatters mor Inger)"
       ],
       "photoUrl": "assets/images/bille-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "keylink",
+      "relationEvidence": {
+        "linkType": "Indirekt nyckellänk",
+        "personProof": "Diplombelagd som Erik Billes dotter och Niels Jensen Presents hustru/änka på Vollerup genom Malmöbrevet 27 mars 1471 (arvinge efter morbrodern Trued Jensen Due), Peder Billes brev 1486 ('Inger Eriksdatter i Vollerup') samt Bille-vapnet på Karen Ruds gravsten 1622.",
+        "linkProof": "Inget känt originalbrev kallar henne ordagrant mor till Torben Nielsen Present, och en oförklarad 'fru Valborg (Brok)' skrivs till Vollerup 1488. Kopplingen till Torben är därför en väl underbyggd indirekt slutsats (DAA 1909, Mollerup 1889, namnet Torben) — huvudlinjens viktigaste flaskhals mot Valdemar II Sejr."
+      }
     },
     {
       "id": "erik-bentsen-bille",
@@ -11147,7 +11256,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Brev 1486 (Peder Bille om sin farbrors dotter Inger Eriksdatter)"
       ],
       "photoUrl": "assets/images/bille-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "bent-jonsen-bille",
@@ -11172,7 +11282,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Två brev från Åhus 6 april 1434 (Diplomatarium Danicum)"
       ],
       "photoUrl": "assets/images/bille-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "inger-torbensdatter-galen",
@@ -11191,11 +11302,18 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "kirstine-eriksdatter-skarsholm",
       "occupation": "Adelsdam (ätten Galen)",
       "summary": "Generation 20 — dotter till riddaren Torbern Pedersen Galen och Kirstine Eriksdatter Skarsholm, gift med Bent Jonsen Bille.",
-      "notes": "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018).",
+      "notes": "Diplombelagd: I ett brev den 6 oktober 1396 pantsätter mormodern fru Gertrud (Pedersdatter Grubbe) gods i Allindemagle till sin svärson Bent Jonsen Bille för bröllopskostnaderna vid hans giftermål med dotterdottern Inger Torbensdatter Galen (W. Mollerup, Bille-ættens Historie 1889). Befästs även i arvskiftet 1401 (Diplomatarium Danicum 14010105001), där modern Kirstine Eriksdatter skiftar arv med sina två svärsöner.",
       "sources": [
+        "Pantbrev 6 oktober 1396 (fru Gertrud pantsätter gods i Allindemagle till Bent Bille vid giftermålet med dotterdottern Inger; W. Mollerup, Bille-ættens Historie 1889)",
         "Arvskiftet 1401 (Diplomatarium Danicum 14010105001)",
         "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
-      ]
+      ],
+      "certainty": "established",
+      "relationEvidence": {
+        "linkType": "Starkt brevstöd (1396 & 1401)",
+        "personProof": "Känd som gift med Bent Jonsen Bille och mor till Erik Bentsen Bille.",
+        "linkProof": "Styrks av två nära samtida handlingar: mormodern fru Gertruds pantbrev 6 oktober 1396 till svärsonen Bent Bille inför giftermålet med dotterdottern Inger, samt modern Kirstine Eriksdatters arvskifte 1401 med sina två svärsöner (Diplomatarium Danicum 14010105001)."
+      }
     },
     {
       "id": "kirstine-eriksdatter-skarsholm",
@@ -11214,12 +11332,19 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Adelsdam (Skarsholm-ätten)",
       "summary": "Generation 21 — dotter till riddaren Erik Barnumsen på Skarsholm och Gertrud Pedersdatter Grubbe, gift med Torbern Pedersen Galen.",
-      "notes": "Diplombelagd: Diplomatarium Danicum 14010105001 (1401) och 14070728001 (1407, kallar Kirstine dotter till Erik Barnumsen) samt brev från Åhus 6 april 1434.",
+      "notes": "Diplombelagd: Diplomatarium Danicum 14010105001 (1401) och 14070728001 (1407, kallar Kirstine dotter till Erik Barnumsen) samt brev från Åhus 6 april 1434. Styrks även av mormodern/modern fru Gertruds pantbrev 6 oktober 1396 till svärsonen Bent Bille för dotterdottern Inger Galens bröllop (Bille-ættens Historie 1889).",
       "sources": [
+        "Pantbrev 6 oktober 1396 (fru Gertrud till Bent Bille vid Inger Galens bröllop; Bille-ættens Historie 1889)",
         "Arvskiftet 1401 (Diplomatarium Danicum 14010105001)",
         "Brev 1407 (Diplomatarium Danicum 14070728001)",
         "Två brev från Åhus 6 april 1434"
-      ]
+      ],
+      "certainty": "established",
+      "relationEvidence": {
+        "linkType": "Direkt brevbelägg (1407)",
+        "personProof": "Diplombelagd i arvskiftet 1401 (DD 14010105001), brevet 1407 (DD 14070728001) samt två brev från Åhus 6 april 1434.",
+        "linkProof": "Brevet 28 juli 1407 (DD 14070728001) identifierar henne uttryckligen som dotter till Erik Barnumsen; arvskiftet 1401 och 1396 års pantbrev binder ihop henne med Torben Pedersen Galen och dottern Inger Galen."
+      }
     },
     {
       "id": "erik-barnumsen-skarsholm",
@@ -11231,18 +11356,26 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1315,
       "birthDate": "ca 1315",
       "deathYear": 1369,
-      "deathDate": "ca 1369",
+      "deathDate": "före 7 aug 1369",
       "birthPlaceId": "skarsholm",
       "birthPlace": "Skarsholm, Själland, Danmark",
       "fatherId": "barnum-eriksen-skarsholm",
       "motherId": null,
       "occupation": "Riddare på Skarsholm",
       "summary": "Generation 22 — själländsk riddare på borgen Skarsholm vid Skarridsø, gift med Gertrud Pedersdatter Grubbe.",
-      "notes": "Källa: Danmarks Adels Aarbog & Anton Blaabjerg (Slægtsforskeren 3/2018).",
+      "notes": "Personen är väl diplombelagd på 1340–1360-talen: han beseglar Helsingborgsförlikningen 1343 som 'Ericus Barnamson', bär 1354 (precis som fadern Barnum Eriksen 1326/1328) den högättade/furstliga titeln 'domicellus' (junker), kallas väpnare 6 juni 1355, riddare 1359, besvär landefreden i Kalundborg 1360, är hövitsman på Korsør 1364 och avlider före arvskiftet den 7 augusti 1369. Han satt på exakt samma sätesgård Skarsholm som Barnum Eriksen, och sonen Barnum Eriksen d.y. (d. ca 1400, egen artikel i Dansk Biografisk Leksikon) förde samma halländska kungavapen (krönt lejon och hjärtan). Källkritisk not: inget bevarat brev säger bokstavligen 'Erik är son till Barnum Eriksen'; faderskapet är en mycket stark genealogisk slutsats utifrån det i Danmark extremt sällsynta patronymikonet Barnum, titeln domicellus, godset Skarsholm och kungavapnet.",
       "sources": [
-        "Brev 1407 (Diplomatarium Danicum 14070728001)",
+        "Helsingborgsförlikningen 1343 ('Ericus Barnamson'), diplombelägg 1354 ('domicellus'), 6 juni 1355, Kalundborgs landefred 1360 & arvskifte 7 aug 1369 (Danmarks Riges Breve)",
+        "Brev 1407 (Diplomatarium Danicum 14070728001) — dottern Kirstine Eriksdatter",
+        "Dansk Biografisk Leksikon (sonen Barnum Eriksen d.y. & halländska kungavapnet): https://biografiskleksikon.lex.dk/Barnum_Eriksen",
         "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
-      ]
+      ],
+      "certainty": "keylink",
+      "relationEvidence": {
+        "linkType": "Indirekt nyckellänk",
+        "personProof": "Samtida diplombelagd 1343 ('Ericus Barnamson' i Helsingborgsförlikningen), 1354 ('domicellus'), 1355 (väpnare), 1359 (riddare), 1360 (Kalundborgs landefred), 1364 (hövitsman på Korsør) och död före arvskiftet 7 aug 1369.",
+        "linkProof": "Inget känt brev säger ordagrant 'son till Barnum Eriksen (d. före 1329)'. Föräldraledet är en mycket stark genealogisk slutsats utifrån det i Danmark ytterst sällsynta patronymikonet Barnum, titeln domicellus (buren av båda), exakt samma sätesgård Skarsholm samt att sonen Barnum Eriksen d.y. (DBL) förde det halländska kungavapnet med krönt lejon och hjärtan."
+      }
     },
     {
       "id": "barnum-eriksen-skarsholm",
@@ -11265,7 +11398,13 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128)",
         "Danmarks Adels Aarbog & Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
-      ]
+      ],
+      "certainty": "established",
+      "relationEvidence": {
+        "linkType": "Direkt brevbelägg (1329)",
+        "personProof": "Nämnd i livet 1326 och 1328 som 'domicellus' (junker) och död före 2 juni 1329.",
+        "linkProof": "Påven Johannes XXII:s brev den 2 juni 1329 om Knardrups kloster nämner Barnums änka och kallar uttryckligen den avlidne Barnum son till 'Erici de Scarwesyoholm ducis Halandie' (hertig Erik Knudsen av Halland) — ett direkt samtida primärbelägg för länken mot Valdemar II Sejr."
+      }
     },
     {
       "id": "erik-knudsen-skarsholm",
@@ -11288,7 +11427,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Påven Johannes XXII:s brev 2 juni 1329 (Ny Kirkehistoriske Samlinger 4, s. 199–201, nr 128)",
         "Medeltida gravlista (vilar hos sin far hertig Knud)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "hertig-knud-valdemarsen",
@@ -11311,7 +11451,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Medeltida gravlista & dansk rikshistoria (hertig av Estland, Blekinge & Lolland)",
         "Anton Blaabjerg, Slægtsforskeren 3/2018, s. 4–6"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "valdemar-ii-sejr",
@@ -11373,7 +11514,8 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "skarsholm",
           "description": "Utfärdade strax före sin död Jyske Lov (1241) och gravsattes i S:t Bendts kirke i Ringsted."
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "sofia-av-minsk",
@@ -11398,7 +11540,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr"
       ],
       "photoUrl": "assets/images/valdemar-sofia-1157.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "richeza-av-polen-drottning",
@@ -11421,7 +11564,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (drottning Rikissa av Polen)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Sofia av Minsk & Valdemar Sejr"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "ingeborg-av-kiev",
@@ -11444,7 +11588,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia / Dansk Biografisk Leksikon (Ingeborg av Kiev)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar I den store & Valdemar II Sejr"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "mstislav-i-av-kiev",
@@ -11469,7 +11614,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trolig linje via Ingeborg av Kiev"
       ],
       "photoUrl": "assets/images/mstislav-i-miniatyr.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "kristina-ingesdotter",
@@ -11492,7 +11638,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (Kristina Ingesdotter)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "inge-den-aldre",
@@ -11515,7 +11662,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia / Svenskt biografisk leksikon (Kung Inge den äldre)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Kristina Ingesdotter"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "vladimir-monomach",
@@ -11538,7 +11686,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Vladimir II Monomach av Kiev)",
         "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "gytha-av-wessex",
@@ -11615,7 +11764,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trolig linje via Vladimir Monomach & Ingeborg av Kiev"
       ],
       "photoUrl": "assets/images/vsevolod-i-radziwill.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "karl-olausson-roy",
@@ -12022,7 +12172,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog (Galen / Hvide)",
         "Corpus Nobiliorum & Claus Bechgaard / Finn Holbek (avskrift ur DAA)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "peder-torbernsen-galen",
@@ -12259,7 +12410,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Vladimir the Great / Family of Vladimir the Great)",
         "Etablerad medeltida furstegenealogi (Kievriket)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "svjatoslav-i-kiev",
@@ -12282,7 +12434,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Sviatoslav I / Family of Vladimir the Great)",
         "Nestorskrönikan"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "igor-av-kiev",
@@ -12357,7 +12510,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Etablerad europeisk medeltidsgenealogi"
       ],
       "photoUrl": "assets/images/richeza-koln-1300.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "matilda-av-tyskland",
@@ -12379,7 +12533,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Knyter den polska Piast-ätten direkt till den ottonska kejsardynastin och Konstantinopel.",
       "sources": [
         "Wikipedia (Matilda of Germany, Countess Palatine of Lotharingia / Richeza of Lotharingia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "kejsar-otto-ii",
@@ -12415,7 +12570,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Kejserlig vigsel i Rom den 14 april 972 med den bysantinska prinsessan Theophanu — originalpergamentet i guld och purpur är ännu bevarat.",
           "artifactId": "art-otto-theophanu-972"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "theophanu-av-bysans",
@@ -12451,7 +12607,8 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Morgongåvourkunden i guld på purpurpergament utfärdad i Rom den 14 april 972.",
           "artifactId": "art-otto-theophanu-972"
         }
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "konstantin-skleros",
@@ -12526,7 +12683,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Wikipedia (Otto the Great)",
         "Etablerad tysk-romersk kejsarlängd"
       ],
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "adelheid-av-burgund",
@@ -12550,7 +12708,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Wikipedia (Adelaide of Italy & Rudolph II of Burgundy)"
       ],
       "photoUrl": "assets/images/adelheid-meissen.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "henrik-fagelfangaren",
@@ -12574,7 +12733,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Wikipedia (Henry the Fowler)"
       ],
       "photoUrl": "assets/images/henrik-i-sigill.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "certainty": "established"
     },
     {
       "id": "heliga-matilda",
@@ -12597,7 +12757,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Deutsche Biographie (Mathilde, sfz70643)",
         "Wikipedia (Matilda of Ringelheim)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "dobrawa-av-bohmen",
@@ -12620,7 +12781,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Doubravka of Bohemia)",
         "Begatus (Dobrawa of Bohemia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "boleslav-i-bohmen",
@@ -12642,7 +12804,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Son till Vratislav I och sonson till Bořivoj I och Heliga Ludmila.",
       "sources": [
         "Wikipedia (Boleslaus I, Duke of Bohemia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "vratislav-i-bohmen",
@@ -12664,7 +12827,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Etablerad böhmisk furstelängd.",
       "sources": [
         "Wikipedia (Vratislaus I, Duke of Bohemia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "borivoj-i-bohmen",
@@ -12686,7 +12850,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "En av de äldsta väl underbyggda fursteanorna i hela släktträdet (800-talet!).",
       "sources": [
         "Wikipedia (Bořivoj I, Duke of Bohemia & Vratislaus I)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "heliga-ludmila",
@@ -12709,7 +12874,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Vilar i S:t Georgsbasilikan på Pragborgen.",
       "sources": [
         "Wikipedia (Ludmila of Bohemia & Vratislaus I)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "judit-av-bohmen",
@@ -12731,7 +12897,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Väl belagd i polsk och böhmisk medeltidshistoria.",
       "sources": [
         "Wikipedia (Judith of Bohemia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "vratislav-ii-bohmen",
@@ -12755,7 +12922,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Wikipedia (Vratislaus II of Bohemia & Judith of Bohemia)"
       ],
       "photoUrl": "assets/images/vratislav-ii-znojmo.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "certainty": "established"
     },
     {
       "id": "judit-av-schweinfurt",
@@ -12778,7 +12946,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia (Judith of Schweinfurt)",
         "Medieval Lands (Franconia)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "gerberga-av-gleiberg",
@@ -12802,7 +12971,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Medieval Lands (FRANCONIA.htm)",
         "Tyska Wikipedia (Heinrich von Schweinfurt)",
         "Thietmar av Merseburgs krönika"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "heribert-av-kinziggau",
@@ -13045,7 +13215,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns släktforskares antavla (tjsf.se)",
         "Riddarhuset / Forstenasläkten nr 2"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "lindorm-jonsson",
@@ -13068,7 +13239,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns släktforskares antavla (tjsf.se)",
         "Elgenstierna / ÄSF (i referat)"
-      ]
+      ],
+      "certainty": "established"
     },
     {
       "id": "august-wilhelm-holmstrom",
@@ -16709,7 +16881,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog 1909, s. 368–371 (släkten Present)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "karen-nielsdatter-bild",
@@ -16734,7 +16907,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Danmarks Adels Aarbog 1909, s. 368–371 (släkten Present)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "else-jensdatter-due",
@@ -16761,7 +16935,8 @@ window.FAMILY_DATA_DEFAULT = {
         "W. Mollerup, Bille-ættens Historie (1889)",
         "Gravsten i Landet kirke, Lolland (ca 1622)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jens-truidsen-due",
@@ -16785,7 +16960,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1891 (Due)",
         "Gravsten i Mørkøv kirke (gravstenogepitafier.dk/moerkoev.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "anders-eriksen-ulfeldt",
@@ -16809,7 +16985,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Vindinge sogn (Kogsbølle), lex.dk",
         "Elgenstierna / Adelsvapen: Ulfeldt nr 19"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "erik-andersen-ulfeldt",
@@ -16833,7 +17010,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Vindinge sogn (Kogsbølle), lex.dk",
         "Danmarks Adels Aarbog (Ulfeldt)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "anders-jacobsen-ulfeldt",
@@ -16856,7 +17034,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Vindinge sogn (Kogsbølle), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "henning-grubendal",
@@ -16882,7 +17061,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Falkerslev sogn (Skørringe), lex.dk",
         "Danske Herregårde: Skørringe"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "eline-folmersdatter-lunge",
@@ -16908,7 +17088,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 16567)",
         "Trap 5: Falkerslev sogn (Skørringe), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "folmer-jakobsen-lunge",
@@ -16932,7 +17113,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 16567)",
         "Dansk Biografisk Leksikon: Jakob Olufsen Lunge"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jakob-olufsen-lunge",
@@ -16956,7 +17138,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk Biografisk Leksikon: Jakob Olufsen Lunge (lex.dk)",
         "Trap 5: Rye sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "oluf-lunge",
@@ -16979,7 +17162,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dansk Biografisk Leksikon: Jakob Olufsen Lunge (lex.dk)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jon-nielsen-bille",
@@ -17003,7 +17187,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lex.dk: Bille",
         "Danmarks Adels Aarbog (Bille)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "niels-jonsen-bille",
@@ -17026,7 +17211,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Lex.dk: Bille"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "gyde-lagesdatter",
@@ -17104,7 +17290,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1944 (Daa, slaegtsbibliotek.dk/922210.pdf)",
         "Lex.dk: Daa"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "dorte-herlufsdatter-snekken",
@@ -17131,7 +17318,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk",
         "Gravsten i Landet kirke, Lolland (ca 1622)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "herluf-nielsen-snekken",
@@ -17156,7 +17344,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "gyde-jensdatter-krumpen",
@@ -17181,7 +17370,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jens-esbernsen-krumpen",
@@ -17204,7 +17394,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "esbern-pedersen-krumpen",
@@ -17227,7 +17418,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Herlufmagle sogn (Ravnstrup), lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jep-jensen-ravensberg",
@@ -17254,7 +17446,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Kyndby sogn, lex.dk",
         "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ellene-albrektsdatter-krag",
@@ -17280,7 +17473,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Kyndby sogn, lex.dk",
         "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "albrekt-hemmingsen-krag",
@@ -17305,7 +17499,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Kyndby sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "elsebe-jensdatter-present",
@@ -17330,7 +17525,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Kyndby sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "hemming-jensen-krag",
@@ -17353,7 +17549,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Kyndby sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jens-nielsen-krag",
@@ -17376,7 +17573,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Kyndby sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "christoffer-jensen-basse",
@@ -17400,7 +17598,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Gravsten i Ringsted S:t Bendts kirke (ringsted5.htm)",
         "Danmarks Adels Aarbog (Basse)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "helena-guttormsdotter",
@@ -17426,7 +17625,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lex.dk: Knud Valdemarsen",
         "Dansk Biografisk Leksikon"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "guttorm-jarl",
@@ -17449,7 +17649,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Svenskt biografiskt lexikon / Dansk Biografisk Leksikon (Esbern Snare & Knud Valdemarsen)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "hedvig-hertiginna",
@@ -17475,7 +17676,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 34741: Svantepolk Knutsson)",
         "Lex.dk: Knud Valdemarsen"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "elisabeth-av-halland",
@@ -17500,7 +17702,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dansk Biografisk Leksikon (1:a uppl., Bricka: Erik, Hertug i Sønderhalland)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "drottning-bodil",
@@ -17526,7 +17729,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lex.dk: Knud Lavard & Bodil",
         "Dansk Biografisk Leksikon"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "thrugot-fagerskind",
@@ -17578,7 +17782,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dansk Biografisk Leksikon: Ulf – jarl (lex.dk)",
         "Lex.dk: Svend Estridsen"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "drottning-thyra-danebod",
@@ -17604,7 +17809,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lex.dk: Jellingstenene & Thyra Danebod",
         "Stora och lilla Jellingstenen (ca 955–965)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "kung-stenkil",
@@ -17628,7 +17834,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon / Nationalencyklopedin: Stenkil",
         "Adam av Bremen, Gesta Hammaburgensis"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "drottning-estrid-obotrit",
@@ -17654,7 +17861,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 7749: Ingegerd)",
         "Medieval Princesses (SPbU): Ingegerd Olofsdotter"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "godwin-av-wessex",
@@ -17736,7 +17944,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 6754: Rikissa)",
         "Manfred Hiebl / Lexikon des Mittelalters: Salome von Berg"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "henrik-i-av-berg",
@@ -17762,7 +17971,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Salome von Berg",
         "Wikipedia: Henry I, Count of Berg"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "adelheid-av-mochental",
@@ -17788,7 +17998,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Salome von Berg",
         "Wikipedia: Salomea of Berg"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "maria-dobroniega-av-kiev",
@@ -17813,7 +18024,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Wikipedia / Encyclopedia.com: Maria Dobroniega of Kiev"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "emnilda",
@@ -17839,7 +18051,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Mieszko II. / Richeza",
         "Thietmar av Merseburg, Chronicon"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "dobromir",
@@ -17862,7 +18075,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Thietmar av Merseburg, Chronicon (via Manfred Hiebl / Wikipedia: Emnilda)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "adelheid-av-ungern",
@@ -17888,7 +18102,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Vratislav II.",
         "Wikipedia: Judith of Bohemia"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "andreas-i-av-ungern",
@@ -17912,7 +18127,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Vratislav II.",
         "FMG MedLands: Hungary"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "vazul-av-ungern",
@@ -17936,7 +18152,8 @@ window.FAMILY_DATA_DEFAULT = {
         "FMG MedLands: Hungary",
         "Wikipedia: Andrew I of Hungary"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bretislav-i-bohmen",
@@ -17961,7 +18178,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Deutsche Biographie (NDB/ADB): Bretislav I. (gnd12252943X)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "oldrich-av-bohmen",
@@ -17987,7 +18205,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (gnd12252943X)",
         "Lexikon des Mittelalters / Manfred Hiebl: Udalrich"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bozena-av-bohmen",
@@ -18012,7 +18231,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Kosmas av Prag, Chronica Boemorum (via Manfred Hiebl: Bretislav I.)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "boleslav-ii-bohmen",
@@ -18036,7 +18256,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Udalrich",
         "Deutsche Biographie / Wikipedia: Boleslav II."
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "drahomira-av-bohmen",
@@ -18062,7 +18283,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Drahomira von Stodor",
         "Wikipedia: Drahomíra"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "henrik-av-schweinfurt",
@@ -18088,7 +18310,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (gnd12252943X)",
         "Lexikon des Mittelalters / Manfred Hiebl: Heinrich von Schweinfurt"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "berthold-av-schweinfurt",
@@ -18113,7 +18336,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Lexikon des Mittelalters / Manfred Hiebl: Heinrich von Schweinfurt"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "eila-av-walbeck",
@@ -18139,7 +18363,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Eilika von Walbeck",
         "Thietmar av Merseburg, Chronicon"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "lothar-ii-av-walbeck",
@@ -18164,7 +18389,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Lexikon des Mittelalters / Manfred Hiebl: Lothar II. von Walbeck"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "mathilde-av-arneburg",
@@ -18189,7 +18415,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Lexikon des Mittelalters / Manfred Hiebl: Lothar II. von Walbeck"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ezzo-av-lothringen",
@@ -18214,7 +18441,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Deutsche Biographie (NDB): Ezzo / Richeza (sfz30920)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "hermann-pusillus",
@@ -18237,7 +18465,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Deutsche Biographie (NDB): Hermann Pusillus (124283209)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "otto-den-hoge-sachsen",
@@ -18263,7 +18492,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Otto der Erlauchte (pnd138460744)",
         "The Henry Project (FASG): Otto, Duke of Saxony"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "hadwig-sachsen",
@@ -18288,7 +18518,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "The Henry Project (FASG): Otto, Duke of Saxony (fasg.org/projects/henryproject/data/otto0000.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "liudolf-av-sachsen",
@@ -18314,7 +18545,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Liudolf & Otto der Erlauchte (pnd138460744)",
         "The Henry Project (FASG)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "oda-av-sachsen",
@@ -18340,7 +18572,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (ADB/NDB): Liudolf & Oda (sfz53551)",
         "The Henry Project (FASG)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "billung",
@@ -18420,7 +18653,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Mathilde (sfz70643)",
         "The Henry Project (FASG)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "reinhild-av-westfalen",
@@ -18445,7 +18679,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Deutsche Biographie (NDB): Mathilde (sfz70643)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "matilda-av-herford",
@@ -18468,7 +18703,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "The Henry Project (FASG): Mathilde, Abbess of Herford (fasg.org/projects/henryproject/data/mathi004.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "rudolf-ii-burgund",
@@ -18494,7 +18730,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Adelheid (sfz69286)",
         "Historisches Lexikon der Schweiz: Rudolf I./II."
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "berta-av-schwaben",
@@ -18520,7 +18757,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Adelheid (sfz69286)",
         "Historisches Lexikon der Schweiz: Berta von Schwaben"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "burchard-ii-schwaben",
@@ -18546,7 +18784,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Burchard I./II. (pnd121574490)",
         "Historisches Lexikon der Schweiz & Liechtenstein: Burchardinger"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "reginlinde-av-schwaben",
@@ -18571,7 +18810,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Historisches Lexikon der Schweiz: Reginlinde / Berta von Schwaben"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "burchard-i-ratien",
@@ -18595,7 +18835,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Deutsche Biographie (NDB): Burchard (pnd121574490)",
         "Historisches Lexikon des Fürstentums Liechtenstein: Burchardinger"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "adalbert-den-hoge",
@@ -18619,7 +18860,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Historisches Lexikon des Fürstentums Liechtenstein: Burchardinger",
         "Deutsche Biographie (pnd121574490)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "rudolf-i-burgund",
@@ -18643,7 +18885,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Historisches Lexikon der Schweiz: Rudolf I.",
         "FMG MedLands: Burgundy Kings"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "konrad-av-burgund",
@@ -18669,7 +18912,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Historisches Lexikon der Schweiz: Konrad",
         "Lexikon des Mittelalters / Manfred Hiebl: Konrad II. von Auxerre"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "waldrada-av-burgund",
@@ -18695,7 +18939,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Historisches Lexikon der Schweiz: Konrad",
         "FMG MedLands: Burgundy Kings"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "konrad-den-aldre",
@@ -18719,7 +18964,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Konrad I. / II.",
         "FMG MedLands: Welfen"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "welf-i",
@@ -18745,7 +18991,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Ältere Welfen",
         "FMG MedLands: Swabia / Welf"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "heilwig-welf",
@@ -18771,7 +19018,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Lexikon des Mittelalters / Manfred Hiebl: Ältere Welfen",
         "FMG MedLands: Welf"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "reer-olofsson-green",
@@ -19138,7 +19386,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "bodil-skottorp",
@@ -19163,7 +19412,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "rasmus-nilsson-ruuth",
@@ -19189,7 +19439,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "J. E. Almquist (1956)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingrid-andersdotter-oxe",
@@ -19215,7 +19466,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "J. E. Almquist (1956) & Beerståhl (2000)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "gunhild-brattensby",
@@ -19238,7 +19490,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "gyrit-bengtsdotter-ryting",
@@ -19264,7 +19517,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ragnhild-svensdotter-halv-lilja",
@@ -19290,7 +19544,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-johansson-dinglevik",
@@ -19315,7 +19570,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingeborg-toresdotter-byting",
@@ -19341,7 +19597,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "Svenskt biografiskt lexikon (art. 14394: Forstenasläkten)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "tore-byting",
@@ -19367,7 +19624,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Svenskt biografiskt lexikon (art. 14394: Forstenasläkten)",
         "SDHK nr 23828, 25368 & 26058 (via TJSF Månesköld)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "holmfrid-jonsdotter-stola",
@@ -19392,7 +19650,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "margareta-sixtensdotter",
@@ -19418,7 +19677,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (SDHK 16969)",
         "Elgenstierna / Adelsvapen: Forstenasläkten nr 2"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sixten-martinsson",
@@ -19442,7 +19702,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn",
         "Elgenstierna"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "estrid-arvidsdotter-pik",
@@ -19468,7 +19729,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Äldre svenska frälsesläkter I:3, s. 241–244 (släkten Krumme)",
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "arvid-pik",
@@ -19494,7 +19756,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn (SDHK 8176 & 12920)",
         "Stig Östenson (1973)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingeborg-bengtsdotter-pik",
@@ -19519,7 +19782,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Tjörns Släktforskare: Antavla för släkten Månesköld på Tjörn"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "steen-basse",
@@ -19543,7 +19807,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Trap 5: Vejlø sogn (Svenstrupgård) & Våbensted sogn (Peder & Tyge Steensen Basse), lex.dk",
         "Danmarks Adels Aarbog (Basse)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "henneke-bosendal",
@@ -19570,7 +19835,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1890 (Bosendal)",
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "timme-bosendal",
@@ -19594,7 +19860,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Danmarks Adels Aarbog 1890 (Bosendal)",
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "edel-jensdatter-grib",
@@ -19620,7 +19887,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Diplomatarium Danicum 30 okt 1427 (tekstnet.dk/books/dipdan/1427/)",
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "jens-gribsen",
@@ -19644,7 +19912,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Diplomatarium Danicum 30 okt 1427",
         "Trap 5: Rislev sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "grib-gunnersen",
@@ -19667,7 +19936,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Trap 5: Rislev sogn, lex.dk"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "ingemar-grubbe",
@@ -19694,7 +19964,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Roskildehistorie: Grubbe",
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "christine-tygesdatter-due",
@@ -19721,7 +19992,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Roskildehistorie: Grubbe",
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
-      "events": []
+      "events": [],
+      "certainty": "established"
     },
     {
       "id": "sven-svensson-bispo",

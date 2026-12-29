@@ -72,6 +72,10 @@
                 ? `<span class="badge badge-hypothetical">Obevisad</span>`
                 : p.certainty === "secondary"
                 ? `<span class="badge badge-secondary">${p.isProbable ? "Sekundärkälla" : "Avskrift"}</span>`
+                : p.certainty === "keylink"
+                ? `<span class="badge badge-keylink">Nyckellänk</span>`
+                : p.certainty === "established"
+                ? `<span class="badge badge-established">Medeltidsgenealogi</span>`
                 : p.isProbable
                 ? `<span class="badge badge-probable">Trolig linje</span>`
                 : "";

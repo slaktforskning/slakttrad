@@ -67,6 +67,10 @@
             ? '<span class="badge badge-secondary">Sekundärkälla · Geni</span>'
             : '<span class="badge badge-secondary">Sekundärkälla · Avskrift</span>'
         );
+      } else if (p.certainty === "keylink") {
+        badges.push('<span class="badge badge-keylink">Medeltida nyckellänk · indirekt</span>');
+      } else if (p.certainty === "established") {
+        badges.push('<span class="badge badge-established">Medeltids- &amp; adelsgenealogi</span>');
       } else if (p.isProbable) {
         badges.push('<span class="badge badge-probable">Trolig linje</span>');
       }
@@ -155,8 +159,10 @@
               worst = "hypothetical";
               break;
             }
-            if (node.certainty === "secondary" && worst === "verified") worst = "secondary";
-            if (node.certainty === "probable" && worst === "verified") worst = "probable";
+            if (node.certainty === "secondary" && (worst === "verified" || worst === "established" || worst === "keylink")) worst = "secondary";
+            if (node.isProbable && (worst === "verified" || worst === "established" || worst === "keylink")) worst = "probable";
+            if (node.certainty === "keylink" && (worst === "verified" || worst === "established")) worst = "keylink";
+            if (node.certainty === "established" && worst === "verified") worst = "established";
           }
           const tag =
             worst === "hypothetical"
@@ -164,8 +170,12 @@
               : worst === "secondary"
               ? "Sekundärkälla"
               : worst === "probable"
-              ? "Trolig huvudväg"
-              : "Väl underbyggd väg";
+              ? "Trolig linje"
+              : worst === "keylink"
+              ? "Etablerad medeltidsgenealogi · indirekt nyckellänk"
+              : worst === "established"
+              ? "Etablerad medeltids- & adelsgenealogi"
+              : "Primärkällebelagd väg";
           const header =
             paths.length > 1
               ? `<div class="path-variant-label">Väg ${idx + 1} · ${tag} (${path.length - 1} led)</div>`
@@ -242,9 +252,18 @@
             : `<p style="font-size:13px;color:var(--ink-muted)">Inga daterade livshändelser inlagda ännu. Klicka på + för att lägga till.</p>`
         }`;
 
+      const relEvidenceHtml = p.relationEvidence
+        ? `<div class="relation-evidence-card">
+            <div class="relation-evidence-title">Källstatus · Person vs. föräldraled${p.relationEvidence.linkType ? ` (${p.relationEvidence.linkType})` : ""}</div>
+            ${p.relationEvidence.personProof ? `<div class="relation-evidence-row"><strong>Personbelägg:</strong> ${p.relationEvidence.personProof}</div>` : ""}
+            ${p.relationEvidence.linkProof ? `<div class="relation-evidence-row"><strong>Föräldraled:</strong> ${p.relationEvidence.linkProof}</div>` : ""}
+          </div>`
+        : "";
+
       return `
         ${pathHtml}
         <p class="drawer-bio">${p.summary || "Ingen biografi inlagd ännu."}</p>
+        ${relEvidenceHtml}
         ${artifactsHtml}
         ${eventsHtml}
       `;

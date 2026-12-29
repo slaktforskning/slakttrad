@@ -709,6 +709,46 @@ body.drawer-open .tree-legend {
   color: #2E4D66;
 }
 
+.badge-keylink {
+  background: rgba(65, 82, 118, 0.14);
+  color: #2C3F66;
+  border: 1px solid rgba(65, 82, 118, 0.22);
+}
+
+.badge-established {
+  background: rgba(74, 88, 104, 0.10);
+  color: #3D4E60;
+}
+
+.relation-evidence-card {
+  margin: 12px 0 16px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: rgba(65, 82, 118, 0.055);
+  border: 1px solid rgba(65, 82, 118, 0.16);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.relation-evidence-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #2C3F66;
+  margin-bottom: 6px;
+}
+
+.relation-evidence-row {
+  margin-top: 4px;
+}
+
+.relation-evidence-row strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
 .badge-strong {
   background: rgba(78, 110, 70, 0.13);
   color: #34522D;

@@ -261,6 +261,8 @@
     if (p.isMyth) return "Obekräftad släktmyt";
     if (p.certainty === "hypothetical") return "Obevisad / hypotetisk";
     if (p.certainty === "secondary") return p.isProbable ? "Sekundärkälla (t.ex. Geni)" : "Sekundärkälla (kyrkboksavskrift)";
+    if (p.certainty === "keylink") return "Medeltida nyckellänk (indirekt föräldraled)";
+    if (p.certainty === "established") return "Etablerad medeltids- och adelsgenealogi";
     if (!p.isProbable) return "";
     return "Trolig linje";
   }
