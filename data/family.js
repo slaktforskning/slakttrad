@@ -32108,10 +32108,6 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
         },
         {
-          "text": "Finska Riksarkivets digitaliserade häradsrättsdomböcker från Kimito tingslag har dessutom blåst färgstarkt 1800-talsliv i flera av dina skärgårdsanor! År 1833–1836 drev [[johan-abrahamsson-tynglax|Johan Abrahamsson]] på Tynglax Westergård en arvstvist om svärfadern [[anders-hindsson-venoxa|Anders Hindssons]] (d. 1 juli 1831) gård Vänoxa Mellangård — ett mål som samtidigt bekräftade att din Gen 10-anfader [[anders-henricsson-venoxa|Anders Henricsson]] skatteköpte gården redan 8 juli 1746. Tio år senare, i juli 1844, tappade samme Johan Abrahamsson tålamodet när grannen Adam Söderströms oxe tog sig in i hans hage i Tynglax och sköt ihjäl den med två kulor och hagel (vilket slutade med tvångshämtning till tinget och 55 rubel i förlikning 1845!). På Stusnäs vann [[henrik-eriksson-stusnas|Henrik Eriksson]] 1852 ett dråpligt skuldmål om 30 rubel silver när gäldenären påstod sig ha amorterat ett halvår innan lånet ens togs — och 1855 fälldes torparen [[isak-fagerstrom|Isak Fagerström]] i Pörtsnäs (Norra Mågsholm) enligt 1804 års stenhårda lösdrivarlag till 9 rubel 60 kopek silver i böter (eller 8 dagar vid vatten och bröd) för att ha gett mat, husrum och arbete med notdragning åt en försvarslös man från Sagu utan att ange honom till länsmannen.",
-          "footnote": "Originalkällor i Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat): KO a:39 (1835, s. 1403–1412), KO a:40 (1836, s. 743), KO a:48 (1844, s. 1096–1097), KO a:49 (1845, s. 276), KO a:56 (1852, s. 196–197) och KO a:59 (1855, s. 200–201)."
-        },
-        {
           "text": "Grävandet på Väinis morslinje (där kopplingen från Väini via [[julia-augusta-henriksdotter|Julia Augusta]] till [[henrik-johan-pusulin|Henrik Johan Pusulin]] och [[eva-laxell|Eva Stinasdotter / Laxell]] ännu väntar på bekräftelse i Västanfjärds födelsebok 1900) bjöd dessutom på ett klassiskt exempel på varför originalkyrkböcker är oumbärliga. Släktträd på nätet angav sjömannen [[gustaf-adolf-laxell|Gustaf Adolf Laxell]] (1809–1863) som Evas far — vilket skulle ha öppnat en ny gren in i präst- och länsmanssläkten Ullner. Men Hitis födelsebok 1839 visar att Eva föddes utom äktenskapet på ön Vänoxa utan angiven far, att modern [[hedvig-christina-hoglund|Hedda Stina Höglund]] gifte sig med Laxell först två år senare (1841), och att prästen behöll beteckningen 'oäkta/Notha' vid Evas namn i sexton år efter vigseln! I stället kunde Evas biologiska mor Hedda Stina (rättat födelseår 9 september 1812 i Purunpää, Dragsfjärd) följas fyra hela generationer längre bak i Dragsfjärds originalböcker: via [[johan-ersson-rosendal|Johan Ersson]] (f. 1783) och [[maria-eriksdotter-stusnas|Maria Eriksdotter]] (f. 1790) till bondesläkterna på Rosendal Mellangård ([[eric-johansson-rosendal|Eric Johansson]] f. 1700 & [[margeta-henricsdotter-rosendal|Margeta Henricsdotter]] f. 1708) och Stusnäs Västergård ([[eric-hindrichsson-stusnas|Eric Hindrichsson]] d. 1754 & [[carin-carlsdotter-stusnas|Carin Carlsdotter]] f. 10 april 1687)!",
           "footnote": "Originalkällor (SSHY): Hiittinen SVK 1807–1859 bild 53 (Eva f. 17/7 1839, oägta), Västanfjärd SVK 1820–1864 bild 83 (vigsel 15/4 1841) & RK 1837–1857, samt Dragsfjärd SVK 1783–1819 bild 156 (1812), bild 25 (1783) och bild 44 (1790). Hela grenen bakom Väini står som trolig/sekundärkälla tills hennes dop 5 sep 1900 i Västanfjärd kunnat läsas i original."
         }
@@ -32122,9 +32118,35 @@ window.FAMILY_DATA_DEFAULT = {
       "mapCaption": "Resan över havet: från Åbolands skärgård (Kimitoön & Hitis) till Surte."
     },
     {
+      "id": "ch-5a",
+      "branch": "mm",
+      "eyebrow": "Kapitel 10 · Kimito häradsrätt, Finland · 1831–1855",
+      "title": "Inför tinget på Kimitoön: Den skjutna oxen, lösdrivardomen & 1800-talets domböcker",
+      "paragraphs": [
+        {
+          "text": "Kyrkböckerna ger oss namn och årtal — men Finska Riksarkivets digitaliserade häradsrättsdomböcker låter oss höra dina finlandssvenska skärgårdsanors egna röster, gräl och vardagsdramatik! Först ut var arvstvisten om Vänoxa Mellangård i Hitis 1833–1836. När [[anders-hindsson-venoxa|Anders Hindsson]] avled den 1 juli 1831 efterlämnade han ett färgstarkt testamente och sytningskontrakt från 1821 (med 4 tunnor råg, 8 stackar hö, 400 kärvar löv, 6 famnar ved, båtvirke, potatisland på Båthusbacken och förbud mot att hugga mer än 50 famnar ved per år) som gav hela gården till sonen Erik ur andra giftet. Svärsönerna [[johan-abrahamsson-tynglax|Johan Abrahamsson]] i Tynglax (gift med [[anna-andersdotter-hitis|Anna Andersdotter]]) och Johan Nästgård i Galtarby klandrade testamentet i Kimito häradsrätt för sina hustrurs arvsrätt efter modern [[anna-svensdotter-venoxa|Anna Svensdotter]] (d. 1811) — innan familjen till slut förliktes i vänlighet vid sommartinget 1836. Som bonus citerade domboken även Kungl. Svenska Kammarkollegii skattebrev från den 8 juli 1746 som visade att din Gen 10-anfader [[anders-henricsson-venoxa|Anders Henricsson]] skatteköpt gården från kronan!",
+          "footnote": "Kansallisarkisto (Tuomiokirjahaku): Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:39 (1835, 1662766.KA s. 1403–1412, § 23) & KO a:40 (1836, 1662767.KA s. 743). Kapellan Erik Johan Ekqvists prästbevis i målet gav oss Anders Hindssons tidigare saknade exakta dödsdatum (1 juli 1831)."
+        },
+        {
+          "text": "Knappt tio år senare hamnade samme [[johan-abrahamsson-tynglax|Johan Abrahamsson]] på Tynglax Westergård åter inför tinget — denna gång i en rejäl grannfejd. En dag i juli 1844 råkade grannen Adam Söderströms oxe på Tynglax Östergård ta sig in i Johan Westergårds hage. Johan tappade tålamodet och sköt ihjäl grannens oxe på fläcken med 'tvänne kulor och särskilde hagel'! När målet ropades upp vid hösttinget 1844 struntade Johan helt i att dyka upp, så rätten beordrade att kronobetjäningen skulle hämta honom med tvång på hans egen bekostnad. Vid vintertinget 1845 inställdes han mycket riktigt av nämndemannen Johan Isaksson och skallfogden Henrik Holmberg — och grannarna gjorde upp i godo: Johan fick betala 55 rubel bankoassignationer för oxen samt 3 rubel silver i hämtningsersättning till nämndemannen och skallfogden.",
+          "footnote": "Kansallisarkisto: Kimito häradsrätt KO a:48 (1844, 1662776.KA s. 1096–1097, § 30) & KO a:49 (1845, 1662777.KA s. 276, § 25)."
+        },
+        {
+          "text": "Ett par mil därifrån, på Stusnäs i Dragsfjärd, dök din Gen 6-anfader [[henrik-eriksson-stusnas|Henrik Eriksson]] upp i domboken 1852 i ett betydligt mer komiskt mål. Den 13 april 1850 hade sjömannen och arrendatorn Henrik lånat ut 30 rubel silver med 5 % årlig ränta mot skuldsedel till en bonde i Långnäs. När Henrik två år senare krävde tillbaka pengarna i rätten erkände bonden skuldsedeln — men påstod samtidigt att han minsann redan betalat av tio rubel 'hösten 1849', alltså ett helt halvår innan lånet ens togs! Rätten påpekade torrt 'det orimliga uti berörde förebärande' och dömde bonden att genast betala hela skulden jämte ränta och 2 rubel i rättegångskostnader till Henrik.",
+          "footnote": "Kansallisarkisto: Kimito häradsrätt KO a:56 (1852, 1662784.KA s. 196–197, § 22). Skuldsedeln var utställd i Engelsby den 13 april 1850 till 'Arendatorn Henric Ericsson från Stusnäs'."
+        },
+        {
+          "text": "Det fjärde målet visar i stället 1800-talets stenhårda lösdrivarlagar från insidan. I januari 1853 hade din Gen 7-anfader, torparen [[isak-fagerstrom|Isak Henriksson Fagerström]] i Pörtsnäs by (där torpet Norra Mågsholm i Västanfjärd hörde hemma), gett husrum, mat och arbete åt en 'försvarslös' (arbetslös man utan laglig tjänst) vid namn Vass från Sagu socken. Vittnen berättade att Vass hjälpt till med notdragning och att laga gärdesgårdar på torpet, och drängen Gustaf Andersson vittnade under ed att Isak själv burit ut mat till Vass i boningsstugan. Men enligt 1804 års förordning var det strängt förbjudet att hysa försvarslösa utan att ange dem till länsmannen: vid tinget 1855 dömdes Isak Fagerström till 9 rubel 60 kopek silver i böter (+ 1 rubel i vittnesersättning) — eller, om han saknade pengar, 8 dagars fängelse vid vatten och bröd.",
+          "footnote": "Kansallisarkisto: Kimito häradsrätt KO a:59 (1855, 1662787.KA s. 200–201, § 16), med stöd av Kongl. Förordningen den 27 februari 1804."
+        }
+      ],
+      "artifactId": "art-fi-ka-1844-tynglax-oxen",
+      "artifactCaption": "Originalprotokoll från Kimito häradsrätts höstting 1844 (§ 30, KA KO a:48 s. 1096): stämningen mot Johan Abrahamsson Westergård i Tynglax efter att han skjutit ihjäl grannen Adam Söderströms oxe med 'tvänne kulor och särskilde hagel'."
+    },
+    {
       "id": "ch-5b",
       "branch": "mf",
-      "eyebrow": "Kapitel 10 · Læsø & Nordjylland, Danmark · 1615–1976",
+      "eyebrow": "Kapitel 11 · Læsø & Nordjylland, Danmark · 1615–1976",
       "title": "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
       "paragraphs": [
         {
@@ -32154,7 +32176,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "id": "ch-6",
       "branch": "shared",
-      "eyebrow": "Kapitel 11 · Källkritik & forskning",
+      "eyebrow": "Kapitel 12 · Källkritik & forskning",
       "title": "Pärmens misstag, Birger Jarl-myten & olåsta spår",
       "paragraphs": [
         {
