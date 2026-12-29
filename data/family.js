@@ -5991,36 +5991,36 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "ES",
       "gender": "M",
       "birthYear": 1771,
-      "birthDate": "2 januari 1771",
+      "birthDate": "5 november 1771",
       "birthPlace": "Bolax Wästergård, Hitis, Åbolands skärgård, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": "sven-eriksson-bolax",
-      "motherId": "maria-eriksdotter-bolax",
+      "motherId": "stina-johansdotter-bolax",
       "spouses": [
         "elisabet-hansdotter-bolax"
       ],
       "branch": "mm",
-      "summary": "Skärgårdsbonde på Bolax Wästergård ute i Hitis ytterskärgård — född 2 januari och döpt 17 januari 1771 som son till bonden Sven Eriksson och Maria Eriksdotter. Far till Eva Eriksdotter (f. 1809).",
-      "notes": "Födelsenotisen i Hitis 1771 (SSHY JK723, Kuva 185): 'Bolax Wästergård: Bonde Mågen Sven [Eriksson] och Maria Ericsdotters son Erik, född 2 Jan, döpt 17 Jan'.",
+      "summary": "Skärgårdsbonde på Bolax Wästergård/Södergård ute i Hitis ytterskärgård — född 5 november och döpt 10 november 1771 som son till bonden Sven Eriksson och Stina Johansdotter, och helbror till vår andra ana Anna Svensdotter (f. 27 nov 1766)! Far till Eva Eriksdotter (f. 20 okt 1809).",
+      "notes": "Kyrkboksrättelse v76: Originaldopnotisen i Hitis Syntyneet 1698–1787 (JK723, Kuva 186, Novembris d. 10 1771) anger 'Bolax Södergård. Bonde Son Sven Erssons Barn Erik, född d. 5. Mod. Hustru Stina Johansdr.' (inte 2 jan och inte Maria Eriksdotter).",
       "sources": [
-        "Hiittinen Syntyneet 1698–1787 (SSHY JK723, Kuva 185)",
-        "Hiittinen Rippikirjat 1773–1790 (Bolax Wästergård, Kuva 289 & 201)",
-        "Hitis Rippikirja 1815–1825 (JK722, Kuva 22)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 186 (10 nov 1771: Bolax Södergård Bonde Son Sven Erssons Barn Erik, född d. 5, Mod. Hustru Stina Johansdr)",
+        "SSHY: Hitis Rippikirja 1779–1790 (JK721), Kuva 99 & 201 (Bolax Wästergård: Son Eric Svensson 6/11 1771)",
+        "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 22"
       ],
       "artifacts": [
         "art-hitis-kyrka"
       ],
       "events": [
         {
-          "date": "2 jan 1771",
+          "date": "5 november 1771",
           "year": 1771,
           "type": "Födelse",
-          "title": "Född på Bolax Wästergård i Hitis",
+          "title": "Född 5 nov, döpt 10 nov 1771 i Bolax Södergård",
           "placeId": "hitis",
-          "place": "Bolax, Hitis, Åbolands skärgård",
-          "description": "Son till bonden Sven Eriksson (f. 1741) och Maria Eriksdotter (f. 1742).",
-          "artifactId": "art-hitis-kyrka"
+          "place": "Bolax Södergård, Hitis",
+          "description": "Originaldopnotis 10 nov 1771: 'Bolax Södergård. Bonde Son Sven Erssons Barn Erik, född d. 5. Mod. Hustru Stina Johansdr.'",
+          "artifactId": "art-fi-hitis-1771-erik-dop"
         }
       ]
     },
@@ -7918,26 +7918,39 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Hans Jensen Langbak",
       "initials": "HL",
       "gender": "M",
-      "birthYear": 1763,
-      "birthDate": "ca 1763",
-      "birthPlace": "Dronninglund-trakten, Hjørring amt, Danmark",
+      "birthYear": 1761,
+      "birthDate": "döpt 5 april 1761",
+      "birthPlace": "Langbak, Dronninglund sogn, Hjørring amt, Danmark",
       "deathYear": 1823,
       "deathDate": "2 november 1823",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-madsen-langbak",
+      "motherId": "johanne-margrethe-hansdatter-langbak",
       "spouses": [
         "barbara-larsdatter-laeso"
       ],
       "branch": "mf",
-      "summary": "Stor kyrkboksrättelse! Hansine Hansdatters far hette INTE 'Hans Hansen', utan Hans Jensen Langbak (f. ca 1763) — husfästare i huset Hørmen i Bolle Skov, Dronninglund sogn, gift med Læsø-födda Barbara Larsdatter! Han avled den 2 november 1823 (begravd 9 nov, 60 år gammal) — sju och en halv månad INNAN dottern Hansine föddes den 23 juni 1824, varför prästen i både dopboken 1824 och konfirmationsboken 1839 skrev 'Afdøde Huusfæster Hans Jensen Langbak og Hustrue Barbara Larsdt. i Hørmen i Bolle Skov'!",
-      "notes": "",
+      "summary": "Generation 7 på morfar Alfreds sida! Hansine Hansdatters far hette Hans Jensen Langbak — född på gården Langbak i Dronninglund sogn (döpt 5 april 1761) som son till gårdmanden och skovfogeden Jens Madsen och Johanne Margrethe Hansdatter! Som vuxen var han husfästare i huset Hørmen i Bolle Skov, Dronninglund, och gift med Læsø-födda Barbara Larsdatter. Han avled den 2 november 1823 (begravd 9 nov, 60 år) — sju och en halv månad innan dottern Hansine föddes den 23 juni 1824, varför prästen skrev 'Afdøde Huusfæster Hans Jensen Langbak og efterladte Barbara Larsdt. i Hørmen i Bolle Skov'.",
+      "notes": "Trippel-verifierad i Dronninglunds originalkyrkböcker: (1) Dop 5 april 1761 (bsid=161007, op 70, nr 21: 'Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans'); (2) Fadder 5 juli 1795 (bsid=161007, op 250, nr 28) hos systern Mariane Jensdatter i Langbak, där han uttryckligen står som 'Hans Jensen i Hørmen' bredvid syskonen Søren Jensen och Maren Jensdatter i Hørmen; (3) Dottern Hansines dop 23 juni 1824 (bild 75931860, nr 28), där faddrarna är syskonen/släktingarna 'Mette Jensdt. i Hørmen i Bolle Skov', 'Johanne Margrethe Jensdt. Langbak' och 'Christen Jensen i Langbak'.",
       "sources": [
         "Dronninglund Fødte 1824 (Link-Lives pa/12-11572840)",
         "FT 1834 Bolle Skov, Dronninglund (pa/2-117705)",
         "Rigsarkivet Arkivalieronline: Dronninglund Sogn Døde Mænd 1813–1829, opslag 51/86, nr 32 (död 2 nov, begr. 9 nov 1823, 60 år, bild 75931964)",
-        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Fødte Kvinder 1813–1829, opslag 105/158, nr 28 (Hansines dop 23 jun 1824, bild 75931860)"
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn Fødte Kvinder 1813–1829, opslag 105/158, nr 28 (Hansines dop 23 jun 1824, bild 75931860)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 70, fol. 65, nr 21 (dop 5 apr 1761: Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 250, fol. 274, nr 28 (5 jul 1795: fadder 'Hans Jensen i Hørmen' hos systern Mariane Jensdatter i Langbak)",
+        "Rigsarkivet FT 1787 Dronninglund sogn, Langbak (Jens Madsen, Johanne Margrethe Hansdatter & sonen Hans Jensen)"
       ],
       "events": [
+        {
+          "date": "5 april 1761",
+          "year": 1761,
+          "type": "Födelse",
+          "title": "Döpt i Dronninglund (föräldrarna på Langbak)",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "2den Søndag efter Paaske den 5te Aprilis 1761 (nr 21): 'Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans'.",
+          "artifactId": "art-dk-dronn-1761-hans-langbak-dop"
+        },
         {
           "date": "2 november 1823",
           "year": 1823,
@@ -7947,6 +7960,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Bolle Skov, Dronninglund sogn",
           "description": "Nr 32 (1823): Hans Jensen Langbak, Huusfæster af et Huus i Bolle Skov, död 2 nov, begravd 9 nov 1823 (60 år).",
           "artifactId": "art-dk-dronninglund-1823"
+        },
+        {
+          "date": "23 juni 1824",
+          "year": 1824,
+          "type": "Familj",
+          "title": "Postumt född dotter Hansine döps i Bolle Skov",
+          "placeId": "hellevad",
+          "place": "Hørmen, Bolle Skov, Dronninglund",
+          "description": "Sju och en halv månad efter Hans död döps dottern Hansine med faddrar från hans egen syskonskara på Langbak och i Hørmen.",
+          "artifactId": "art-dk-dronn-1824-hansine-dop"
         }
       ],
       "deathPlace": "Hørmen, Bolle Skov, Dronninglund sogn, Danmark",
@@ -9062,42 +9085,54 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "",
       "fatherId": "erik-andersson-bolax",
-      "motherId": "margareta-pavalsdotter-bolax",
+      "motherId": "margareta-svensdotter-bolax",
       "spouses": [
-        "maria-eriksdotter-bolax"
+        "stina-johansdotter-bolax"
       ],
       "branch": "mm",
-      "summary": "Skärgårdsbonde på Bolax Wästergård ute i Hitis ytterskärgård, döpt 22 november 1741 som son till bonden Erik Andersson och Margareta Påvalsdotter. Gift med Maria Eriksdotter och far till Henrik (1766), Margareta (1768) och Erik Svensson (f. 2 jan 1771).",
-      "notes": "",
+      "summary": "Skärgårdsbonde på Bolax Södergård/Wästergård ute i Hitis ytterskärgård — dubbel ana (anförlust) på mormor Eiras sida genom BÅDE dottern Anna Svensdotter (f. 27 nov 1766) och sonen Erik Svensson (f. 5 nov 1771)! Döpt 22 november 1741 i Bolax som son till bonden Erik Andersson och dennes första hustru Margareta Svensdotter. Flyttade 1765 till Tenala ('Abit: 1765 Tenala'), gifte sig med Stina Johansdotter (f. 19 feb 1748) och återvände före 1771 som bonde till Bolax.",
+      "notes": "Kyrkboksrättelse v76: Originaldopnotisen 22 nov 1741 (Kuva 156) visar att modern var Margareta Svensdotter (från Biskopsö, inte Påvalsdotter), och både dopnotisen 10 nov 1771 (Kuva 186) och husförhörslängderna 1779–1802 (Kuva 99, 201, 109) visar att hustrun var Stina Johansdotter (f. 19/2 1748, inte Maria Eriksdotter).",
       "sources": [
-        "Hiittinen Syntyneet 1698–1787 (SSHY JK723, Kuva 156)",
-        "Hiittinen Rippikirjat 1773–1790 (Bolax Wästergård, Kuva 289 & 201)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 156 (22 nov 1741: Bolax Eric Anderssons barn Sven, Mod. Marg. Svensdotter)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 186 (10 nov 1771: sonen Eriks dop med hustrun Stina Johansdotter)",
+        "SSHY: Hitis Rippikirja 1746–1763 (JK721), Kuva 88 & 1761–1778 (JK721), Kuva 96 (s. 183, Abit 1765 Tenala)",
+        "SSHY: Hitis Rippikirja 1779–1790 (JK721), Kuva 99 & 201 (Bolax Wästergård) & 1791–1802 (JK721), Kuva 109 (Bolax Södergård)"
       ],
       "artifacts": [
         "art-hitis-kyrka"
       ],
       "events": [
         {
-          "date": "22 nov 1741",
+          "date": "22 november 1741",
           "year": 1741,
           "type": "Dop",
           "title": "Döpt i Hitis kyrka (Bolax)",
           "placeId": "hitis",
           "place": "Bolax, Hitis, Åbolands skärgård",
-          "description": "Son till Erik Andersson (f. 1704) och Margareta Påvalsdotter.",
-          "artifactId": "art-hitis-kyrka"
+          "description": "Originaldopnotis 22 nov 1741: 'Bolax Eric Anderssons barn Sven. Mod. Marg. Svensdotter.'",
+          "artifactId": "art-fi-hitis-1741-sven-dop"
+        },
+        {
+          "date": "1779–1802",
+          "year": 1779,
+          "type": "Boende",
+          "title": "Bonde på Bolax Wästergård & Södergård med Stina Johansdotter",
+          "placeId": "hitis",
+          "place": "Bolax, Hitis",
+          "description": "Noterad med hustrun Stina Johansdotter (19/2 1748) och barnen Anna (27/11 1766), Margareta (20/9 1768), Erik (5/11 1771), Lena (21/12 1774), Maria (25/10 1777), Jacob (28/7 1782) och Carin (15/2 1785).",
+          "artifactId": "art-fi-hitis-1779-bolax-sven"
         }
       ]
     },
     {
-      "id": "maria-eriksdotter-bolax",
-      "name": "Maria Eriksdotter (Bolax Wästergård)",
-      "shortName": "Maria (Bolax)",
-      "initials": "ME",
+      "id": "stina-johansdotter-bolax",
+      "name": "Stina Johansdotter (Bolax Södergård/Wästergård, Hitis)",
+      "shortName": "Stina Johansdotter",
+      "initials": "SJ",
       "gender": "F",
-      "birthYear": 1742,
-      "birthDate": "19 februari 1742",
-      "birthPlace": "Hitis skärgård, Finland",
+      "birthYear": 1748,
+      "birthDate": "19 februari 1748",
+      "birthPlace": "Åboland / Tenala-trakten, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -9106,13 +9141,35 @@ window.FAMILY_DATA_DEFAULT = {
         "sven-eriksson-bolax"
       ],
       "branch": "mm",
-      "summary": "Bondhustru på Bolax Wästergård i Hitis ytterskärgård, gift med Sven Eriksson och mor till Erik Svensson (f. 2 jan 1771).",
-      "notes": "Källkritik (SSHY Hitis Rippikirja 1761–1790, Kuva 194 & 98–99): födelsedatumet 19/2 1742 på Bolax Västergård tillhörde i originalboken en annan hustru (Lisa Johansdotter, g.m. drängen Eric Ersson), medan en Maria Eriksdotter på Bolax föddes 29 juni 1750 — födelsedatumet för Sven Erikssons hustru bör därför dubbelkollas i Sven Erikssons egen gårdspost.",
+      "summary": "Bondhustru till Sven Eriksson på Bolax Södergård/Wästergård i Hitis — dubbel anmoder (anförlust) på mormor Eiras sida som mor till BÅDE Anna Svensdotter (f. 27 nov 1766) och Erik Svensson (f. 5 nov 1771)! Född 19 februari 1748 (även skriven 9/2 1748 i RK 1791–1802).",
+      "notes": "Kyrkboksrättelse v76: Stod tidigare felaktigt som 'Maria Eriksdotter f. 19/2 1742' efter en svårläst mikrofilm. Både originaldopnotiserna i Hitis Syntyneet 1771 (Kuva 185 & 186: 'Hustru Stina Johansdr') och tre raka husförhörslängder 1779–1802 (Kuva 99, 201 & 109) styrker namnet Stina Johansdotter, född 19/2 1748.",
       "sources": [
-        "Hiittinen Rippikirjat 1773–1790 (Bolax Wästergård, Kuva 289 & 201)",
-        "Hiittinen Syntyneet 1771 (JK723, Kuva 185)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 185 (17 jan 1771 fadder) & Kuva 186 (10 nov 1771: sonen Eriks dop, Mod. Hustru Stina Johansdr)",
+        "SSHY: Hitis Rippikirja 1779–1790 (JK721), Kuva 99 (s. 189) & Kuva 201 (s. 197, Bolax Wästergård: Hustru Stina Johansdr 19/2 1748)",
+        "SSHY: Hitis Rippikirja 1791–1802 (JK721), Kuva 109 (s. 8, Bolax Södergård: Hust. Stina Johansdr 9/2 1748)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "10 november 1771",
+          "year": 1771,
+          "type": "Familj",
+          "title": "Sonen Erik döps i Bolax Södergård",
+          "placeId": "hitis",
+          "place": "Bolax Södergård, Hitis",
+          "description": "Nämnd som 'Mod. Hustru Stina Johansdr' vid sonen Eriks dop (f. 5 nov 1771).",
+          "artifactId": "art-fi-hitis-1771-erik-dop"
+        },
+        {
+          "date": "1779–1802",
+          "year": 1779,
+          "type": "Boende",
+          "title": "Bondhustru på Bolax Wästergård & Södergård",
+          "placeId": "hitis",
+          "place": "Bolax, Hitis",
+          "description": "Noterad med maken Sven Eriksson och döttrarna/sönerna inkl. Anna (27/11 1766) och Erik (5/11 1771).",
+          "artifactId": "art-fi-hitis-1779-bolax-sven"
+        }
+      ]
     },
     {
       "id": "erik-andersson-bolax",
@@ -9123,59 +9180,105 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1704,
       "birthDate": "döpt 17 april 1704",
       "birthPlace": "Bolax, Hitis, Åbolands skärgård, Finland",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1779,
+      "deathDate": "7 augusti 1779",
       "fatherId": "anders-eriksson-bolax",
       "motherId": "anna-bolax",
       "spouses": [
-        "margareta-pavalsdotter-bolax"
+        "margareta-svensdotter-bolax"
       ],
       "branch": "mm",
-      "summary": "Bonde på Bolax Västergård ute i Hitis ytterskärgård — döpt den 17 april 1704 mitt under Stora nordiska kriget som son till Anders Eriksson och Anna! Gift 1:a med Margareta Påvalsdotter (mor till Sven f. 1741) och senare med Maria Eriksdotter (f. 1724).",
-      "notes": "Dopnotisen i Hitis 1704 (SSHY Hiittinen Syntyneet 1698–1787, JK723 Kuva 134): 'd: 17 Aprilis, Bolax Anders Erssons Barn Eric, Mod: Anna'.",
+      "summary": "Bonde på Bolax Västergård/Södergård ute i Hitis ytterskärgård — döpt den 17 april 1704 mitt under Stora nordiska kriget som son till Anders Eriksson och Anna! Vigdes 27 januari 1723 i Hitis med Margareta Svensdotter från Biskopsö (mor till Sven f. 22 nov 1741) och gifte efter hennes död om sig med Maria Ericsdotter (f. 8 maj 1724). Avled 7 augusti 1779 i Bolax, 75 år gammal.",
+      "notes": "Fem originalbelägg i Hitis kyrkböcker: dop 17 april 1704 (JK723 Kuva 134), vigsel 27 jan 1723 (Kuva 122), sonen Svens dop 22 nov 1741 (Kuva 156), RK 1746–1763 (Kuva 88) samt 'Natus 17/4 1704, Obiit 7/8 1779' i RK 1779–1784 (Kuva 98, s. 187).",
       "sources": [
-        "Hiittinen Syntyneet 1698–1787 (SSHY JK723, Kuva 134 & 156)",
-        "Hiittinen Rippikirja 1773–1778 (Bolax Wästergård, Kuva 289)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 134 (17 apr 1704: Bolax Anders Erssons barn Erick, Mod: Anna)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 122 (Dnica IV Epiph. [27 jan] 1723: Bolax Erich Andersson med P. Margeta Svensdotter if. Bispöö)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 156 (22 nov 1741: sonen Svens dop, Mod. Marg. Svensdotter)",
+        "SSHY: Hitis Rippikirja 1746–1763 (JK721), Kuva 88 & 1779–1790 (JK721), Kuva 98 (s. 187: Natus 17/4 1704, Obiit 7/8 1779)"
       ],
       "artifacts": [
         "art-hitis-kyrka"
       ],
       "events": [
         {
-          "date": "17 apr 1704",
+          "date": "17 april 1704",
           "year": 1704,
-          "type": "Dop",
-          "title": "Döpt i Hitis kyrka (Bolax)",
+          "type": "Födelse",
+          "title": "Döpt i Bolax, Hitis",
           "placeId": "hitis",
-          "place": "Bolax, Hitis, Åboland",
-          "description": "Son till bonden Anders Eriksson och Anna på Bolax Västergård.",
-          "artifactId": "art-hitis-kyrka"
+          "place": "Bolax, Hitis",
+          "description": "Originaldopnotis 17 april 1704: 'Bolax Anders Erssons barn Erick. Mod: Anna.'",
+          "artifactId": "art-fi-hitis-1704-eric-dop"
+        },
+        {
+          "date": "27 januari 1723",
+          "year": 1723,
+          "type": "Vigsel",
+          "title": "Vigsel i Hitis med Margareta Svensdotter från Biskopsö",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "Dnica IV. Epiph. 1723 (27 januari): 'Bolax Erich Andersson med P. Margeta Svensdotter if. Bispöö.'",
+          "artifactId": "art-fi-hitis-1723-eric-marg-vigsel"
+        },
+        {
+          "date": "7 augusti 1779",
+          "year": 1779,
+          "type": "Död",
+          "title": "Avlider i Bolax (75 år)",
+          "placeId": "hitis",
+          "place": "Bolax Wästergård, Hitis",
+          "description": "Antecknad i Hitis RK 1779–1784 (s. 187) som 'Natus 17/4 1704, Obiit 7/8 1779'."
         }
-      ]
+      ],
+      "deathPlace": "Bolax Wästergård, Hitis, Finland"
     },
     {
-      "id": "margareta-pavalsdotter-bolax",
-      "name": "Margareta Påvalsdotter (Bolax)",
-      "shortName": "Margareta (Bolax)",
-      "initials": "MP",
+      "id": "margareta-svensdotter-bolax",
+      "name": "Margareta (Margeta) Svensdotter (Biskopsö → Bolax, Hitis)",
+      "shortName": "Margareta Svensdotter",
+      "initials": "MS",
       "gender": "F",
-      "birthYear": null,
-      "birthDate": "tidigt 1700-tal",
-      "birthPlace": "Hitis skärgård, Finland",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
+      "birthYear": 1702,
+      "birthDate": "slutet av 1702 / jan 1703",
+      "birthPlace": "Biskopsö (Bispöö), Hitis, Åbolands skärgård, Finland",
+      "deathYear": 1744,
+      "deathDate": "ca 1742–1745",
+      "fatherId": "sven-svensson-bispo",
       "motherId": null,
       "spouses": [
         "erik-andersson-bolax"
       ],
       "branch": "mm",
-      "summary": "Första hustru till bonden Erik Andersson på Bolax Wästergård och mor till Sven Eriksson (döpt 22 nov 1741 i Hitis).",
-      "notes": "",
+      "summary": "Bonddotter från Biskopsö (Bispöö) i Hitis ytterskärgård, dotter till Sven Svensson i Biskopsö (döpt i slutet av 1702 / början av 1703). Vigdes 27 januari 1723 i Hitis med bondsonen Erik Andersson i Bolax och blev mor till bl.a. vår dubbla ana Sven Eriksson (döpt 22 nov 1741). Avled ca 1742–1745 innan maken gifte om sig med Maria Ericsdotter.",
+      "notes": "Kyrkboksrättelse v76: Stod tidigare felaktigt som 'Margareta Påvalsdotter'. Originaldopnotisen 22 nov 1741 (Kuva 156) skriver tydligt 'Mod. Marg. Svensdotter', vigseln 27 jan 1723 (Kuva 122) anger 'P. Margeta Svensdotter if. Bispöö' och dopboken 1702/1703 (Kuva 134) belägger 'Bispöö: Sven Svenssons barn Margareta'.",
       "sources": [
-        "Hiittinen Syntyneet 1741 (SSHY JK723, Kuva 156)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 134 (1702/1703: Bispöö Sven Svenssons barn Margareta)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 122 (27 jan 1723: vigsel med Bolax Erich Andersson)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 156 (22 nov 1741: sonen Svens dop, Mod. Marg. Svensdotter)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "27 januari 1723",
+          "year": 1723,
+          "type": "Vigsel",
+          "title": "Vigsel i Hitis med Erik Andersson i Bolax",
+          "placeId": "hitis",
+          "place": "Hitis, Åbolands skärgård",
+          "description": "Dnica IV. Epiph. 1723: 'Bolax Erich Andersson med P. Margeta Svensdotter if. Bispöö.'",
+          "artifactId": "art-fi-hitis-1723-eric-marg-vigsel"
+        },
+        {
+          "date": "22 november 1741",
+          "year": 1741,
+          "type": "Familj",
+          "title": "Sonen Sven döps i Bolax",
+          "placeId": "hitis",
+          "place": "Bolax, Hitis",
+          "description": "Nämnd som 'Mod. Marg. Svensdotter' vid sonen Svens dop 22 nov 1741.",
+          "artifactId": "art-fi-hitis-1741-sven-dop"
+        }
+      ],
+      "deathPlace": "Bolax, Hitis, Finland"
     },
     {
       "id": "marten-carlsson-langnas",
@@ -10023,6 +10126,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hitis",
           "place": "Bolax, Hitis, Åboland",
           "description": "Övertog gården efter fadern Erik Mattsson; fick sonen Erik 1704."
+        },
+        {
+          "date": "17 april 1704",
+          "year": 1704,
+          "type": "Familj",
+          "title": "Sonen Erik döps i Bolax",
+          "placeId": "hitis",
+          "place": "Bolax, Hitis",
+          "description": "Hitis dopbok 1704 (Kuva 134): 'd: 17 Aprilis, Bolax Anders Erssons barn Erick. Mod: Anna.'",
+          "artifactId": "art-fi-hitis-1704-eric-dop"
         }
       ]
     },
@@ -10048,7 +10161,18 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Hiittinen Syntyneet 1704 (SSHY JK723, Kuva 134)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "17 april 1704",
+          "year": 1704,
+          "type": "Familj",
+          "title": "Sonen Erik döps i Bolax",
+          "placeId": "hitis",
+          "place": "Bolax, Hitis",
+          "description": "Hitis dopbok 1704 (Kuva 134): 'd: 17 Aprilis, Bolax Anders Erssons barn Erick. Mod: Anna.'",
+          "artifactId": "art-fi-hitis-1704-eric-dop"
+        }
+      ]
     },
     {
       "id": "erik-mattsson-bolax",
@@ -14803,7 +14927,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Vigsel i Hillerslev kirke med Søren Christian Jensen Søe",
           "placeId": "lild",
           "place": "Hillerslev sogn, Thisted amt",
-          "description": "Vigdes 5 juni 1814 i Hillerslev kirke (21 år gammal, tjänestepiga i Kjelstrup)."
+          "description": "Vigdes 5 juni 1814 i Hillerslev kirke (21 år gammal, tjänestepiga i Kjelstrup).",
+          "artifactId": "art-dk-hillerslev-1814-kirsten-vigsel"
         }
       ]
     },
@@ -15044,21 +15169,33 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1811,
       "deathDate": "27 maj 1811",
       "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "sven-eriksson-bolax",
+      "motherId": "stina-johansdotter-bolax",
       "spouses": [
         "anders-hindsson-venoxa"
       ],
       "branch": "mm",
-      "summary": "Generation 8 på mormor Eiras sida! Bonddotter från Bolax Södergård i Hitis (född 27 november 1766 enligt husförhörslängderna), vigdes midsommardagen 24 juni 1795 i Hitis med bondsonen Anders Hindsson på Vänoxa Mellangård och blev mor till bl.a. Anna Andersdotter (f. 12 maj 1809). Avled 27 maj 1811 på Vänoxa Mellangård i 'Hetsig feber', 44 år gammal (begr. 28 maj).",
-      "notes": "Verifierad som mor vid dottern Annas dop 12/14 maj 1809 i Hitis Syntyneet (JK723, Kuva 111) samt indirekt i Hitis Rippikirja 1815–1825 (Kuva 28) där döttrarna står som styvdöttrar ('St. dr') till Anders Hindssons andra hustru.",
+      "summary": "Generation 8 på mormor Eiras sida — och en äkta skärgårds-anförlust! Bonddotter från Bolax Södergård/Wästergård i Hitis (f. 27 november 1766), dotter till Sven Eriksson (f. 22 nov 1741) och Stina Johansdotter (f. 19 feb 1748) och därmed helsyster till vår andra ana Erik Svensson (f. 5 nov 1771)! Vigdes 24 juni 1795 i Hitis med bondsonen Anders Hindsson på Vänoxa Mellangård och blev mor till bl.a. Anna Andersdotter (f. 12 maj 1809). Avled 27 maj 1811 på Vänoxa Mellangård i 'Hetsig feber', 44 år gammal (begr. 28 maj).",
+      "notes": "Verifierad som 'Dotter Anna Svensdotter 27/11 1766' hemma hos föräldrarna Sven Ersson (22/11 1741) och Stina Johansdr (19/2 1748) på Bolax Wästergård i Hitis RK 1779–1784 (Kuva 99, s. 189) och 1785–1790 (Kuva 201, s. 197) — rakt ovanför brodern Erik Svensson (f. 5 nov 1771). Exakt samma datum 27/11 1766 följer henne till Vänoxa Mellangård (RK 1791–1802 Kuva 197).",
       "sources": [
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård)",
         "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård)",
         "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795: från Bolax Södergård)",
-        "SSHY: Hitis Kuolleet 1807–1859 (JK723), Kuva 6 (död 27 maj, begr. 28 maj 1811 i hetsig feber, 44 år 11 mån)"
+        "SSHY: Hitis Kuolleet 1807–1859 (JK723), Kuva 6 (död 27 maj, begr. 28 maj 1811 i hetsig feber, 44 år 11 mån)",
+        "SSHY: Hitis Rippikirja 1779–1790 (JK721), Kuva 99 (s. 189, Bolax Wästergård: Bonde Sven Ersson 22/11 1741, Hustru Stina Johansdr 19/2 1748, Dotter Anna Svensdotter 27/11 1766)",
+        "SSHY: Hitis Rippikirja 1791–1802 (JK721), Kuva 197 (s. 106, Vänoxa Mellangård: Hust. Anna Svensdr 27/11 1766)"
       ],
       "events": [
+        {
+          "date": "27 november 1766",
+          "year": 1766,
+          "type": "Födelse",
+          "title": "Född som dotter till Sven Eriksson & Stina Johansdotter (Bolax)",
+          "placeId": "hitis",
+          "place": "Bolax Wästergård/Södergård, Hitis",
+          "description": "Noterad i Hitis husförhörslängder 1779–1790 som 'Dotter Anna Svensdotter 27/11 1766' hos föräldrarna på Bolax Wästergård — helsyster till Erik Svensson (f. 5 nov 1771).",
+          "artifactId": "art-fi-hitis-1779-bolax-sven"
+        },
         {
           "date": "24 juni 1795",
           "year": 1795,
@@ -18933,6 +19070,209 @@ window.FAMILY_DATA_DEFAULT = {
         "Gravsten i Antvorskov (antvorskov.htm)"
       ],
       "events": []
+    },
+    {
+      "id": "sven-svensson-bispo",
+      "name": "Sven Svensson (Biskopsö, Hitis · belagd 1702–1706)",
+      "shortName": "Sven Svensson",
+      "initials": "SS",
+      "gender": "M",
+      "birthYear": 1670,
+      "birthDate": "ca 1665–1678",
+      "birthPlace": "Biskopsö (Bispöö), Hitis, Åbolands skärgård, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Biskopsö, Hitis, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "mm",
+      "summary": "Generation 11 på mormor Eiras sida! Skärgårdsbonde på Biskopsö (Bispöö) i Hitis, den ende belagde Sven i byn vid sekelskiftet 1700. Far till Margareta Svensdotter (döpt 1702/1703, vigd 27 jan 1723 till Bolax) och dottern Lisa (döpt 22 okt 1706).",
+      "notes": "Belagd i Hitis Syntyneet 1698–1787 (JK723), Kuva 134 ('Bispöö: Sven Svenssons barn Margareta') och Kuva 135 (22 okt 1706: 'Bispöö Sven Svenssons barn Lisa'). Modern namnges inte i dopnotisen 1702/1703.",
+      "sources": [
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 134 (1702/1703: Bispöö Sven Svenssons barn Margareta)",
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 135 (22 okt 1706: Bispöö Sven Svenssons barn Lisa)"
+      ],
+      "events": [
+        {
+          "date": "1702–1703",
+          "year": 1702,
+          "type": "Familj",
+          "title": "Dottern Margareta döps på Biskopsö",
+          "placeId": "hitis",
+          "place": "Biskopsö, Hitis",
+          "description": "Noterad i Hitis dopbok 1702/1703: 'Bispöö: Sven Svenssons barn Margareta'."
+        }
+      ]
+    },
+    {
+      "id": "jens-madsen-langbak",
+      "name": "Jens Madsen (Langbak, Dronninglund · ca 1727–1813)",
+      "shortName": "Jens Madsen (Langbak)",
+      "initials": "JM",
+      "gender": "M",
+      "birthYear": 1727,
+      "birthDate": "ca 1727–1730",
+      "birthPlace": "Dronninglund-trakten, Hjørring amt, Danmark",
+      "deathYear": 1813,
+      "deathDate": "begr. 14 maj 1813",
+      "deathPlace": "Langbak, Dronninglund sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "johanne-margrethe-hansdatter-langbak"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds sida! Gårdmand och skovfoged på gården Langbak i Dronninglund sogn i Vendsyssel, gift med Johanne Margrethe Hansdatter (1735–1789) från Langbak. I folketællingen 1787 bor han på Langbak med hustrun och barnen (bl.a. Hans, Mariane och Søren); i FT 1801 bor han som 74-årig änkling ('Konens Fader') hos dottern Mariane och svärsonen Jens Christensen som övertagit Langbak. Begravdes 14 maj 1813 (Almindelig Bededag) som 'Indsidder Jens Madsen i Langbak', 83 år gammal.",
+      "notes": "Verifierad i originalkyrkböcker vid sonen Hans dop 5 april 1761 (bsid=161007 op 70), hustrun Johanne Margrethes begravning 25 jan 1789 (op 206) samt egen begravning 14 maj 1813 (bsid=161010 op 61, fol. 138, nr 35).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 70, fol. 65, nr 21 (sonen Hans dop 5 apr 1761)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 206, fol. 228, nr 13 (hustruns begr. 25 jan 1789)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKVD 1808–1813 (bsid=161010), opslag 61, fol. 138, nr 35 (begr. 14 maj 1813: Indsidder Jens Madsen i Langbak, 83 år)",
+        "Rigsarkivet FT 1787 & FT 1801 Dronninglund sogn, Langbak"
+      ],
+      "events": [
+        {
+          "date": "5 april 1761",
+          "year": 1761,
+          "type": "Familj",
+          "title": "Sonen Hans döps i Dronninglund",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "Jens Madsen fra Langbak och hustrun Margrethe Hansdatter döper sonen Hans 5 april 1761.",
+          "artifactId": "art-dk-dronn-1761-hans-langbak-dop"
+        },
+        {
+          "date": "14 maj 1813",
+          "year": 1813,
+          "type": "Död",
+          "title": "Begravd i Dronninglund, 83 år gammal",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "Almindelig Bededag 14 maj 1813 (nr 35): 'Indsidder Jens Madsen i Langbak, 83 [Aar]'.",
+          "artifactId": "art-dk-dronn-1813-jens-madsen-dod"
+        }
+      ]
+    },
+    {
+      "id": "johanne-margrethe-hansdatter-langbak",
+      "name": "Johanne Margrethe Hansdatter (Langbak, Dronninglund · 1735–1789)",
+      "shortName": "Johanne Margrethe Hansdatter",
+      "initials": "JH",
+      "gender": "F",
+      "birthYear": 1735,
+      "birthDate": "döpt 24 april 1735",
+      "birthPlace": "Langbak, Dronninglund sogn, Hjørring amt, Danmark",
+      "deathYear": 1789,
+      "deathDate": "begr. 25 januari 1789",
+      "deathPlace": "Langbak, Dronninglund sogn, Danmark",
+      "fatherId": "hans-pedersen-langbak",
+      "motherId": "maren-nielsdatter-langbak",
+      "spouses": [
+        "jens-madsen-langbak"
+      ],
+      "branch": "mf",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonddotter född på gården Langbak i Dronninglund sogn (döpt 24 april 1735, 'Anden Søndag efter Paaske') som dotter till Hans Pedersen och Maren Nielsdatter på Langbak. Gift med Jens Madsen, som övertog Langbak, och mor till bl.a. vår ana Hans Jensen Langbak (döpt 5 april 1761). Begravdes 25 januari 1789 (3:e söndagen efter trettondagen) som 'Jens Madsens Hustru Johanne Magrethe Hansdt. i Langbaken, 54 aar' — exakt matchande dopåret 1735!",
+      "notes": "Hela livsloppet belagt i Dronninglunds originalkyrkböcker: dop 24 april 1735 (bsid=161006, op 89, fol. 84, nr 16), sonen Hans dop 5 april 1761 (bsid=161007, op 70) och begravning 25 jan 1789 (op 206, fol. 228, nr 13, 54 år).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FD 1717–1748 (bsid=161006), opslag 89, fol. 84, nr 16 (dop 24 apr 1735: Hans Pedersen paa Langbak og hans kone Maren Nielsd: barn døbt Johana Magrete)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 70, nr 21 (sonen Hans dop 5 apr 1761)",
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FKD 1749–1796 (bsid=161007), opslag 206, fol. 228, nr 13 (begr. 25 jan 1789: Jens Madsens Hustru Johanne Magrethe Hansdt. i Langbaken, 54 aar)",
+        "Rigsarkivet FT 1787 Dronninglund sogn, Langbak"
+      ],
+      "events": [
+        {
+          "date": "24 april 1735",
+          "year": 1735,
+          "type": "Födelse",
+          "title": "Döpt i Dronninglund (Langbak)",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "Anden Søndag efter Paaske 1735 (nr 16): 'blev Hans Pedersen paa Langbak og hans kone Maren Nielsd: barn døbt Johana Magrete'.",
+          "artifactId": "art-dk-dronn-1735-johanne-dop"
+        },
+        {
+          "date": "25 januari 1789",
+          "year": 1789,
+          "type": "Död",
+          "title": "Begravd i Dronninglund, 54 år gammal",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "3die Søndag efter H. 3. Kong. 1789 (nr 13): 'Jens Madsens Hustru Johanne Magrethe Hansdt. i Langbaken, 54 aar'."
+        }
+      ]
+    },
+    {
+      "id": "hans-pedersen-langbak",
+      "name": "Hans Pedersen (Langbak, Dronninglund · belagd 1735)",
+      "shortName": "Hans Pedersen (Langbak)",
+      "initials": "HP",
+      "gender": "M",
+      "birthYear": 1705,
+      "birthDate": "ca 1695–1710",
+      "birthPlace": "Dronninglund-trakten, Nordjylland, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Langbak, Dronninglund sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "maren-nielsdatter-langbak"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bonde på gården Langbak i Dronninglund sogn, Nordjylland, gift med Maren Nielsdatter. Far till Johanne Margrethe Hansdatter (döpt 24 april 1735 i Dronninglund), vars make Jens Madsen senare övertog Langbak och gav släktnamnet vidare till sonen Hans Jensen Langbak.",
+      "notes": "Belagd i Dronninglund Sogn FD 1717–1748 (bsid=161006, opslag 89, fol. 84, nr 16, 24 april 1735).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FD 1717–1748 (bsid=161006), opslag 89, fol. 84, nr 16 (24 apr 1735: Hans Pedersen paa Langbak og hans kone Maren Nielsd:)"
+      ],
+      "events": [
+        {
+          "date": "24 april 1735",
+          "year": 1735,
+          "type": "Familj",
+          "title": "Dottern Johanne Margrethe döps på Langbak",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "Hans Pedersen och hustrun Maren Nielsdatter på Langbak döper dottern Johana Magrete i Dronninglund kirke.",
+          "artifactId": "art-dk-dronn-1735-johanne-dop"
+        }
+      ]
+    },
+    {
+      "id": "maren-nielsdatter-langbak",
+      "name": "Maren Nielsdatter (Langbak, Dronninglund · belagd 1735)",
+      "shortName": "Maren Nielsdatter (Langbak)",
+      "initials": "MN",
+      "gender": "F",
+      "birthYear": 1705,
+      "birthDate": "ca 1695–1712",
+      "birthPlace": "Dronninglund-trakten, Nordjylland, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Langbak, Dronninglund sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hans-pedersen-langbak"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Hans Pedersen på gården Langbak i Dronninglund sogn, Nordjylland, och mor till Johanne Margrethe Hansdatter (döpt 24 april 1735).",
+      "notes": "Belagd som 'hans kone Maren Nielsd:' vid dottern Johana Magretes dop 24 april 1735 i Dronninglund (bsid=161006, opslag 89, fol. 84, nr 16).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Dronninglund Sogn FD 1717–1748 (bsid=161006), opslag 89, fol. 84, nr 16 (24 apr 1735)"
+      ],
+      "events": [
+        {
+          "date": "24 april 1735",
+          "year": 1735,
+          "type": "Familj",
+          "title": "Dottern Johanne Margrethe döps på Langbak",
+          "placeId": "hellevad",
+          "place": "Langbak, Dronninglund sogn",
+          "description": "Noterad vid dottern Johana Magretes dop 24 april 1735 på Langbak.",
+          "artifactId": "art-dk-dronn-1735-johanne-dop"
+        }
+      ]
     }
   ],
   "places": [
@@ -19533,9 +19873,9 @@ window.FAMILY_DATA_DEFAULT = {
         "elisabet-hansdotter-bolax",
         "anna-andersdotter-hitis",
         "sven-eriksson-bolax",
-        "maria-eriksdotter-bolax",
+        "stina-johansdotter-bolax",
         "erik-andersson-bolax",
-        "margareta-pavalsdotter-bolax",
+        "margareta-svensdotter-bolax",
         "anders-eriksson-bolax",
         "anna-bolax",
         "erik-mattsson-bolax",
@@ -25538,6 +25878,388 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "MANTALSLÄNGD FÖR WESTANFJERD KAPELL ÅR 1900 (T:229, fol. 15, s. 721) — ÖSTANÅ 2, BJÖRKAS SÖDERGÅRD\n\nSjöm. August Holmström, 72 [f. 1872]\nh. Julia, 72 [f. 1872]\nB. 0–1 [0 pojkar, 1 flicka under 16 år våren 1900]\n\nKälla: Kansallisarkisto Astia, T:229, fileId 5994925346.",
         "notes": "Högupplöst originalscan från Finlands Riksarkiv (Kansallisarkisto Astia)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1779-bolax-sven",
+      "title": "Originalscan · Hitis husförhörslängd 1779–1784: Bolax Wästergård (Sven Eriksson, Stina Johansdotter & helsyskonen Anna och Erik)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1779–1784",
+      "year": 1779,
+      "imageUrl": "assets/images/fi_hitis_1779_bolax_sven.jpg",
+      "archiveRef": "Hitis (Hiittinen) Rippikirja 1779–1790 (JK721), Kuva 99, s. 189 · Bolax Wästergård · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/rippikirja_1779-1790_jk721/99.htm",
+      "summary": "Originaluppslag ur Hitis husförhörslängd 1779–1784 (s. 189, Bolax Wästergård) som bevisar skärgårds-anförlusten: Bonde Sven Ersson (22/11 1741) och Hustru Stina Johansdr (19/2 1748) är föräldrar till BÅDE Anna Svensdotter (27/11 1766) och Erik Svensson (nov 1771).",
+      "peopleIds": [
+        "anna-svensdotter-venoxa",
+        "erik-svensson-bolax",
+        "sven-eriksson-bolax",
+        "stina-johansdotter-bolax"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1771-erik-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Bonde Sven Ersson 22/11 1741 & Hustru Stina Johansdr 19/2 1748",
+          "x": 0.14,
+          "y": 0.3,
+          "zoom": 2.2,
+          "note": "Överst på Bolax Wästergård står Sven Ersson (22/11 1741) och hustrun Stina Johansdotter (19/2 1748)."
+        },
+        {
+          "id": "h2",
+          "label": "Dotter Anna (27/11 1766) & Son Eric (nov 1771) — helsyskon!",
+          "x": 0.14,
+          "y": 0.48,
+          "zoom": 2.2,
+          "note": "Rad 3 & 5: Båda våra anor Anna Svensdotter och Erik Svensson i samma hushåll."
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS HUSFÖRHÖRSLÄNGD 1779–1784 (s. 189) — BOLAX WÄSTERGÅRD\n\nBonde Sven Ersson — Natus 22/11 1741\nHustru Stina Johansdr — Natus 19/2 1748\nDotter Anna Svensdotter — Natus 27/11 1766\nDotter Marg. Svensdotter — Natus 20/9 1768\nSon Eric Svensson — Natus 6/11 1771\nDotter Lena Svensdotter — Natus 21/12 1774\nDotter Maria Svensdotter — Natus 25/10 1777",
+        "notes": "Originalscan från SSHY (JK721, Kuva 99)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1771-erik-dop",
+      "title": "Originalscan · Hitis dopbok 1771: Erik Svensson i Bolax Södergård (mor: Stina Johansdotter)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "10 november 1771",
+      "year": 1771,
+      "imageUrl": "assets/images/fi_hitis_1771_erik_dop.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 186 · 10 nov 1771 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/186.htm",
+      "summary": "Originaldopnotis 10 november 1771 i Hitis: 'Bolax Södergård. Bonde Son Sven Erssons Barn Erik, född d. 5. Mod. Hustru Stina Johansdr.' Rättar tidigare felläsning av både datum och moderns namn.",
+      "peopleIds": [
+        "erik-svensson-bolax",
+        "sven-eriksson-bolax",
+        "stina-johansdotter-bolax"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1779-bolax-sven"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Bolax Södergård: Bonde Son Sven Erssons Barn Erik, född d. 5 [Nov 1771], Mod. Stina Johansdr",
+          "x": 0.45,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "'Dito [Novembris d. 10 1771]: Bolax Södergård. Bonde Son Sven Erssons Barn Erik, född d. 5. Mod. Hustru Stina Johansdr.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS DOPBOK 1771 (JK723, Kuva 186)\n\nNovembris d. 10 · Dito\nBolax Södergård. Bonde Son Sven Erssons Barn Erik, född d. 5.\nMod. Hustru Stina Johansdr.\nTest: Nämndm. Bonden Anders Johansson från Hitis med sin hustru Karin Larsdotter, Bonde Mågen Matts Ersson från Bolax, och Bonde Dott. Hustru Maria Ericsdr från Bolax Södergård.",
+        "notes": "Originalscan från SSHY (JK723, Kuva 186)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1741-sven-dop",
+      "title": "Originalscan · Hitis dopbok 1741: Sven Eriksson i Bolax (mor: Margareta Svensdotter)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "22 november 1741",
+      "year": 1741,
+      "imageUrl": "assets/images/fi_hitis_1741_sven_dop.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 156 · 22 nov 1741 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/156.htm",
+      "summary": "Avgörande originaldopnotis 22 november 1741 i Hitis: bevisar att Sven Eriksson i Bolax var son till Erik Andersson och dennes första hustru Margareta Svensdotter (inte Påvalsdotter och inte andra hustrun Maria Ericsdotter).",
+      "peopleIds": [
+        "sven-eriksson-bolax",
+        "erik-andersson-bolax",
+        "margareta-svensdotter-bolax"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1723-eric-marg-vigsel"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Den 22. Nov 1741: Bolax Eric Anderssons barn Sven, Mod. Marg. Svensdotter",
+          "x": 0.48,
+          "y": 0.28,
+          "zoom": 2.0,
+          "note": "'Den 22. ejusdem [Novembris 1741]: Bolax Eric Anderssons barn Sven. Mod. Marg. Svensdotter.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS DOPBOK 1741 (JK723, Kuva 156)\n\nDen 22. ejusdem [Novembris 1741]\nBolax Eric Anderssons barn Sven.\nMod. Marg. Svensdotter.\nTestes: Matz Olofsson med sin hustru, gossen Anders Mattsson, og pigan Agneta Abrahamsdr.",
+        "notes": "Originalscan från SSHY (JK723, Kuva 156)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1723-eric-marg-vigsel",
+      "title": "Originalscan · Hitis vigselbok 1723: Erik Andersson (Bolax) & Margareta Svensdotter (Biskopsö)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "27 januari 1723",
+      "year": 1723,
+      "imageUrl": "assets/images/fi_hitis_1723_eric_marg_vigsel.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 122 · Vihityt 1723 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/122.htm",
+      "summary": "Översta posten i Hitis vigselbok för år 1723 (4:e söndagen efter trettondagen = 27 januari): 'Bolax Erich Andersson med P. Margeta Svensdotter if. Bispöö' — länken som knyter Margareta till Biskopsö och hennes far Sven Svensson.",
+      "peopleIds": [
+        "erik-andersson-bolax",
+        "margareta-svensdotter-bolax",
+        "sven-svensson-bispo"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1704-eric-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Dnica IV. Epiph. 1723: Bolax Erich Andersson & Margeta Svensdotter if. Bispöö",
+          "x": 0.42,
+          "y": 0.48,
+          "zoom": 2.0,
+          "note": "'Förlofwade och wigde 1723 · Dnica IV. Epiph.: Bolax Erich Andersson med P. Margeta Svensdotter if. Bispöö.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS VIGSELBOK 1723 (JK723, Kuva 122)\n\nFörlofwade och wigde 1723\nDnica IV. Epiph. [27 januari 1723]\nBolax Erich Andersson med P. [Pigan] Margeta Svensdotter if. Bispöö.",
+        "notes": "Originalscan från SSHY (JK723, Kuva 122)."
+      }
+    },
+    {
+      "id": "art-fi-hitis-1704-eric-dop",
+      "title": "Originalscan · Hitis dopbok 1704: Erik Andersson i Bolax (föräldrar: Anders Eriksson & Anna)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "17 april 1704",
+      "year": 1704,
+      "imageUrl": "assets/images/fi_hitis_1704_eric_dop.jpg",
+      "archiveRef": "Hitis (Hiittinen) Syntyneet-vihityt 1698–1787 (JK723), Kuva 134 · 17 apr 1704 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hiittinen/syntyneet-vihityt_1698-1787_jk723/134.htm",
+      "summary": "Över 320 år gammal originaldopnotis ur Hitis äldsta dopbok (1704): 'd: 17 Aprilis, Bolax Anders Erssons barn Erick. Mod: Anna' — exakt matchande Erik Anderssons födelsedatum 17/4 1704 i Hitis husförhörslängd 1779!",
+      "peopleIds": [
+        "erik-andersson-bolax",
+        "anders-eriksson-bolax",
+        "anna-bolax"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-hitis-1723-eric-marg-vigsel"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d: 17 Aprilis 1704: Bolax Anders Erssons barn Erick, Mod: Anna",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 2.0,
+          "note": "Andra posten under A:o 1704: 'd: 17 Aprilis, Bolax Anders Erssons barn Erick. Mod: Anna.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HITIS DOPBOK 1704 (JK723, Kuva 134)\n\nA:o 1704\nd: 17 Aprilis, Bolax Anders Erssons barn Erick. Mod: Anna.",
+        "notes": "Originalscan från SSHY (JK723, Kuva 134)."
+      }
+    },
+    {
+      "id": "art-dk-dronn-1761-hans-langbak-dop",
+      "title": "Originalscan · Dronninglund Fødte 1761: Hans Jensen Langbak (Jens Madsen & Margrethe Hansdatter)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "5 april 1761",
+      "year": 1761,
+      "imageUrl": "assets/images/dk_dronn_1761_hans_langbak_dop.jpg",
+      "archiveRef": "Dronninglund Sogn Enesteministerialbog FKD 1749–1796 (bsid=161007), opslag 70, fol. 65, nr 21 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=161007",
+      "summary": "Originaldopnotis i Dronninglund kirke 5 april 1761 (2:a söndagen efter påsk, nr 21): 'Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans'. Länkar Hans Jensen Langbak i Bolle Skov till fädernegården Langbak.",
+      "peopleIds": [
+        "hans-hansen-dronninglund",
+        "jens-madsen-langbak",
+        "johanne-margrethe-hansdatter-langbak"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronn-1824-hansine-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 21 (5 april 1761): Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans",
+          "x": 0.52,
+          "y": 0.68,
+          "zoom": 2.0,
+          "note": "'2den Søndag efter Paaske den 5te Aprilis: Jens Madsen fra Langbak og Hustru Margrethe Hansdatter — Hans.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND SOGN FØDTE 1761 (fol. 65, nr 21)\n\nAprilis · Nr 21\n2den Søndag efter Paaske den 5te Aprilis [1761]\nJens Madsen fra Langbak og Hustru Margrethe Hansdatter\nHANS\nFaddere: Christian ... Gregersen i Ørsøe, Lars Madsen ..., Christen Christensen ...",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=161007, opslag 70)."
+      }
+    },
+    {
+      "id": "art-dk-dronn-1824-hansine-dop",
+      "title": "Färgscan · Dronninglund Fødte 1824: Postumt födda Hansine Hansdatter (Hørmen, Bolle Skov)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "23 juni 1824",
+      "year": 1824,
+      "imageUrl": "assets/images/dk_dronn_1824_hansine_dop.jpg",
+      "archiveRef": "Dronninglund Sogn Kontraministerialbog Fødte Kvinder 1813–1829, opslag 105/158, fol. 53, nr 28 (bild 75931860) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/75931860",
+      "summary": "Högupplöst färgscan av Hansine Hansdatters dop 23 juni 1824: 'Afdøde Huusfæster Hans Jensen Langbak og efterladte Barbara Larsdt. i Hørmen i Bolle Skov'. Faddrarna Mette Jensdt. i Hørmen, Johanne Margrethe Jensdt. Langbak och Christen Jensen i Langbak knyter familjen direkt till Langbak.",
+      "peopleIds": [
+        "hansine-hansdatter-dronninglund",
+        "hans-hansen-dronninglund",
+        "barbara-larsdatter-laeso"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronn-1761-hans-langbak-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Afdøde Huusfæster Hans Jensen Langbak & Barbara Larsdt. i Hørmen",
+          "x": 0.45,
+          "y": 0.72,
+          "zoom": 2.2,
+          "note": "Hans avled 2 nov 1823 — 7,5 månader före dottern Hansines födelse 23 juni 1824."
+        },
+        {
+          "id": "h2",
+          "label": "Faddrar från Langbak & Hørmen",
+          "x": 0.65,
+          "y": 0.72,
+          "zoom": 2.2,
+          "note": "Mette Jensdt. i Hørmen i Bolle Skov, Johanne Margrethe Jensdt. Langbak & Christen Jensen i Langbak."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND FØDTE KVINDEKØN 1824 (fol. 53, nr 28)\n\nFödd: 23de Junii 1824 · Barnets namn: Hansine Hansdt.\nDöpt hemma 23de Junii (publicerad i kyrkan 8de Sønd. efter Trin. = 8 Aug)\nFöräldrar: Afdøde Huusfæster Hans Jensen Langbak og efterladte [Enke] Barbara Larsdt. i Hørmen i Bolle Skov\nFaddrar: Mette Jensdt. i Hørmen i Bolle Skov, Johanne Margrethe Jensdt. Langbak, Jens ... , Christen Jensen i Langbak, ... Jensen i Bolle",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 75931860)."
+      }
+    },
+    {
+      "id": "art-dk-dronn-1813-jens-madsen-dod",
+      "title": "Originalscan · Dronninglund Døde 1813: Indsidder Jens Madsen i Langbak (83 år)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "14 maj 1813",
+      "year": 1813,
+      "imageUrl": "assets/images/dk_dronn_1813_jens_madsen_dod.jpg",
+      "archiveRef": "Dronninglund Sogn Enesteministerialbog FKVD 1808–1813 (bsid=161010), opslag 61, fol. 138, nr 35 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=161010",
+      "summary": "Begravningsnotis på Almindelig Bededag 14 maj 1813 i Dronninglund: nr 35 'Indsidder Jens Madsen i Langbak, 83 [Aar]' — morfar Alfreds mormors farfars far på Langbak.",
+      "peopleIds": [
+        "jens-madsen-langbak"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronn-1761-hans-langbak-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 35 (14 maj 1813): Indsidder Jens Madsen i Langbak, 83 år",
+          "x": 0.45,
+          "y": 0.4,
+          "zoom": 2.0,
+          "note": "'Almindelig Bededag 4de Fredag efter Paaske d. 14de Maj: Nr 35 Indsidder Jens Madsen i Langbak — 83.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND DØDE OG BEGRAVNE 1813 (fol. 138, nr 35)\n\nAlmindelig Bededag 4de Fredag efter Paaske d. 14de Maj [1813]\n35. Indsidder Jens Madsen i Langbak — 83 [Aar].",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=161010, opslag 61)."
+      }
+    },
+    {
+      "id": "art-dk-dronn-1735-johanne-dop",
+      "title": "Originalscan · Dronninglund Fødte 1735: Johanne Margrethe Hansdatter på Langbak",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "24 april 1735",
+      "year": 1735,
+      "imageUrl": "assets/images/dk_dronn_1735_johanne_dop.jpg",
+      "archiveRef": "Dronninglund Sogn Enesteministerialbog FD 1717–1748 (bsid=161006), opslag 89, fol. 84, nr 16 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=161006",
+      "summary": "Originaldopnotis från 24 april 1735 (2:a söndagen efter påsk, nr 16) i Dronninglund: 'blev Hans Pedersen paa Langbak og hans kone Maren Nielsd: barn døbt Johana Magrete' — belägger generation 9 på Langbak i Nordjylland!",
+      "peopleIds": [
+        "johanne-margrethe-hansdatter-langbak",
+        "hans-pedersen-langbak",
+        "maren-nielsdatter-langbak"
+      ],
+      "placeId": "hellevad",
+      "compareWith": [
+        "art-dk-dronn-1761-hans-langbak-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 16 (24 april 1735): Hans Pedersen paa Langbak & Maren Nielsd. — Johana Magrete",
+          "x": 0.52,
+          "y": 0.58,
+          "zoom": 2.0,
+          "note": "'Anden Søndag efter Paaske blev Hans Pedersen paa Langbak og hans kone Maren Nielsd: barn døbt Johana Magrete.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "DRONNINGLUND SOGN FØDTE 1735 (fol. 84, nr 16)\n\nAnden Søndag efter Paaske [24 april 1735] blev Hans Pedersen paa Langbak og hans kone Maren Nielsd: barn døbt Johana Magrete.\nTest: Niels Jensen i Langbak ...",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=161006, opslag 89)."
+      }
+    },
+    {
+      "id": "art-dk-hillerslev-1814-kirsten-vigsel",
+      "title": "Färgscan · Hillerslev Viede 1814: Søren Christian Jensen Søe & Kirsten Marie Larsdatter",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "5 juni 1814",
+      "year": 1814,
+      "imageUrl": "assets/images/dk_hillerslev_1814_kirsten_vigsel.jpg",
+      "archiveRef": "Hillerslev Sogn Kontraministerialbog Viede 1814–1832, opslag 1/23, fol. 130, nr 2 (bild 75975305) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/75975305",
+      "summary": "Högupplöst färgscan av vigseln 5 juni 1814 i Hillerslev kirke i Thy mellan 'Tjenestekarl Søren Christian Jensen Søe i Kjelstrup, 28 Aar gl.' och 'Tjenestepige Kirsten Marie Larsdatter i Kjelstrup, 21 Aar gl.'.",
+      "peopleIds": [
+        "soren-christian-jensen-soe",
+        "kirsten-marie-larsdatter-hillerslev"
+      ],
+      "placeId": "lild",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Søren Christian Jensen Søe (28 år) & Kirsten Marie Larsdatter (21 år), 5 juni 1814",
+          "x": 0.35,
+          "y": 0.72,
+          "zoom": 2.2,
+          "note": "Rad 2 under Copulerede 1814: vigda 5 juni 1814 i Hillerslev kirke med gårdmand Jeppe Jensen och husmand Christen Nielsen i Kjelstrup som forlovere."
+        }
+      ],
+      "parsedText": {
+        "sv": "HILLERSLEV SOGN COPULEREDE 1814 (fol. 130, nr 2)\n\nBrudgum: Tjenestekarl Søren Christian Jensen Søe i Kjelstrup, 28 Aar gl.\nBrud: Tjenestepige Kirsten Marie Larsdatter i Kjelstrup, 21 Aar gl.\nForlovere: Gaardmand Jeppe Jensen i Kjelstrup, Huusmand Christen Nielsen ibid.\nVigsel: 5 juni 1814 i Hillerslev kirke.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 75975305)."
       }
     }
   ],
