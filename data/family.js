@@ -8422,7 +8422,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 232, 265, 267 & 273)",
         "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 238/372 (dop 23 mar 1727, bild 90435128)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 238/372 (dop 23 mar 1727, bild 90435128)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (3 jan 1751: Copuleret Hans Svendsen og Anne Peitersd.)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -8466,6 +8467,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
           "artifactId": "art-dk-laeso-1751"
+        },
+        {
+          "date": "3 januari 1751",
+          "year": 1751,
+          "type": "Vigsel",
+          "title": "Vigd i Vesterø med Anne Peitersdatter Gaj",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Viede 1751 (fol. 284): 'Søndag effter Nyt Aar [3 jan 1751] Copuleret Hans Svendsen og Anne Peitersd.'",
+          "artifactId": "art-dk-vestero-1751-hans-anne-vigsel"
         }
       ],
       "photoUrl": "assets/images/vestero-laeso-kirke.jpg",
@@ -8490,11 +8501,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 9 på ön Læsø — nu 100 % bevisad till släkten Gaj i Vesterø originalkyrkbok! Döpt 22 september 1726 (Dom. 14 p. Trinit.) i Vesterø kyrka som dotter till Peder Pedersen Gaj och Karen Larsdatter. Vigdes 3 januari 1751 i Vesterø med Hans Svendsen (Drage), men dog ung omkring 1753.",
-      "notes": "Skriven 'Anne Peitersdatter' i Vesterø kyrkbok 1750–1753 (bsid=172035); ungefärliga levnadsår (ca 1726–1753) samt tillnamnen Høeg/Gaj enligt FamilySearch & Læsø-släktregister.",
+      "notes": "Helt direktverifierad i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): döpt Dom. 14 post Trinit. = 22 september 1726 (op 231, fol. 248: 'Peder Pedersen Gaijs og Karen Larsd. Datter Anne'), trolovad 1750 (op 265) och vigd Søndag effter Nyt Aar = 3 januari 1751 med Hans Svendsen Drage (op 267, fol. 284: 'Copuleret Hans Svendsen og Anne Peitersd.').",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 266, 267 & 273)",
         "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813, opslag 273/372 (vigsel 3 jan 1751, bild 90435163)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dop)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (3 jan 1751: vigsel med Hans Svendsen)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -8519,6 +8532,26 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Søndag effter Nytaar 1751: 'Copuleret Hans Svensen og Anne Peitersd.'",
           "artifactId": "art-dk-laeso-1751"
+        },
+        {
+          "date": "22 september 1726",
+          "year": 1726,
+          "type": "Födelse",
+          "title": "Döpt i Vesterø, Læsø (22 sept 1726)",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø dopbok 1726 (fol. 248): 'Dom 14 post Trinit: døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
+          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+        },
+        {
+          "date": "3 januari 1751",
+          "year": 1751,
+          "type": "Vigsel",
+          "title": "Vigd i Vesterø med Hans Svendsen Drage",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Viede 1751 (fol. 284): 'Søndag effter Nyt Aar [3 jan 1751] Copuleret Hans Svendsen og Anne Peitersd.'",
+          "artifactId": "art-dk-vestero-1751-hans-anne-vigsel"
         }
       ],
       "photoUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
@@ -10402,7 +10435,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Väl belagd i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dop Dnica Palmarum 1695 = 17 mar 1695 (opslag 126 col 4, fol. 140), trolovning Dom. 3tia Advent 1718 (opslag 39 col 3), vigsel 22 jan 1719, sonen Laurits dop 20 jun 1728 (opslag 235 col 2). Nämns även i Læsø Landfogedskifteprotokol 18 juni 1725 som son till sal. Else Lauridsdatter och Mads Lauridsen v. Dammen.",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 126, 39 & 235)",
-        "Læsø Landfogedskifteprotokol 1725–1733 (skifte 18 jun 1725, vendsysselshistorie.dk)"
+        "Læsø Landfogedskifteprotokol 1725–1733 (skifte 18 jun 1725, vendsysselshistorie.dk)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 283, fol. 300 (begr. 3 maj 1762: Lars Madtsøn Dam, gl. 67 Aar og 4 Uger)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10426,6 +10460,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø Kirke, Læsø",
           "description": "Trolovad Dom. 3tia Advent 1718 (opslag 39 col 3), vigd 22 jan 1719 i Vesterø Kirke."
+        },
+        {
+          "date": "3 maj 1762",
+          "year": 1762,
+          "type": "Död",
+          "title": "Begravd i Vesterø, 67 år och 4 veckor gammal",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1762 (fol. 300): 'd. 3die Maj: Lars Madtsøn Dam, gl: 67 Aar og 4 Uger.'",
+          "artifactId": "art-dk-vestero-1762-lars-dam-dod"
         }
       ]
     },
@@ -10439,7 +10483,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthDate": "ca 1695",
       "birthPlace": "Læsø, Kattegatt, Danmark",
       "deathYear": 1759,
-      "deathDate": "begr. 1759",
+      "deathDate": "begr. 9 maj 1759",
       "deathPlace": "Vesterø sogn, ön Læsø, Danmark",
       "fatherId": null,
       "motherId": null,
@@ -10448,14 +10492,26 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Gift 22 januari 1719 i Vesterø Kirke på Læsø med Laurits Madsen Dam och mor till bl.a. Lars Larsen Dam (döpt 20 juni 1728). Begravd i Vesterø 1759.",
-      "notes": "Trolovning/vigsel direkt verifierad i Vesterø Enesteministerialbog (bsid=172035, opslag 39 & 235); begravningsåret 1759 enligt avskrift/FamilySearch-index.",
+      "notes": "Trolovning/vigsel (1718/1719) och sonen Lars dop 20 juni 1728 (op 235) direkt verifierade i Vesterø Enesteministerialbog (bsid=172035). Begravning nu direkt verifierad i originalscan (op 276, fol. 293, nr 8): 'd. 9de Maji [1759]: Karen Jespersdatter, Lars Madsøns Hustru, gl: 78 Aar, 10 Maaneder, 2 Uger og nogle dage' (observera att prästen skrivit '78 Aar', vilket sannolikt är en felskrivning för 68 år eftersom sonen Lars föddes 1728; ingen Karen Jespersdatter hittas i Vesterøs dopbok juni 1680 eller juni 1690, så hon kan komma från grannsocknen Byrum eller Hals på Læsø).",
       "sources": [
-        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 39 & 235)"
+        "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 39 & 235)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 276, fol. 293 (begr. 9 maj 1759: Karen Jespersdatter, Lars Madsøns Hustru)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "9 maj 1759",
+          "year": 1759,
+          "type": "Död",
+          "title": "Begravd i Vesterø, Læsø (9 maj 1759)",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1759 (fol. 293): 'd. 9de Maji: Karen Jespersdatter, Lars Madsøns Hustru, gl: 78 Aar, 10 Maaneder, 2 Uger og nogle dage.'",
+          "artifactId": "art-dk-vestero-1759-karen-jespersd-dod"
+        }
+      ]
     },
     {
       "id": "mads-lauritsen-dam",
@@ -10688,12 +10744,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 10 på morfars danska sida! Trolovades 25 juli 1723 och vigdes 16 januari 1724 (2:a söndagen efter trettondagen) i Vesterø Kirke på Læsø med Gjertrud Pedersdatter Buch; far till bl.a. Ane (1723) och Hans Svendsen Drage (döpt 23 mars 1727). Begravd 25 januari 1750 på Vesterø kyrkogård.",
-      "notes": "Trolovning 1723, vigsel 1724 och sonens dop 1727 direkt lästa i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035: opslag 224 col 1, opslag 226 col 1 & opslag 232 col 2). Begravningsdatum 25 jan 1750 enligt publicerad Læsø-släktbok (slaegtsbibliotek.dk).",
+      "notes": "Helt direktverifierad i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): trolovning Dom. 9 Trinit. 1723 (op 224), vigsel Dom. 2da Epiphan. 1724 (op 226), sonen Hans dop Dom. Laetare = 23 mars 1727 (op 232), samt egen begravning Dom. Septuagesima = 25 januari 1750 (op 263, fol. 280: '1750 · Dom: Septuages. Sven Hansen', åldersraden lämnad tom av prästen).",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
         "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 269/372 (begr. 25 jan 1750, bild 90435159)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 269/372 (begr. 25 jan 1750, bild 90435159)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 263, fol. 280 (begr. 25 jan 1750: Dom. Septuages. Sven Hansen)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10717,6 +10774,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø sogn, ön Læsø",
           "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'."
+        },
+        {
+          "date": "25 januari 1750",
+          "year": 1750,
+          "type": "Död",
+          "title": "Begravd i Vesterø, Læsø (25 jan 1750)",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1750 (fol. 280): 'Dom: Septuages. [25 jan 1750] Sven Hansen.'",
+          "artifactId": "art-dk-vestero-1750-svend-drage-dod"
         }
       ]
     },
@@ -10739,11 +10806,12 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 10 på morfars danska sida! Döpt 25 februari 1694 i Vesterø Kirke på Læsø som dotter till Peder Olufsen Buch och Barbara Markorsdatter. Vigdes 16 januari 1724 i Vesterø Kirke med Svend Hansen Drage och blev mor till Hans Svendsen Drage (döpt 23 mars 1727). Begravd 9 juni 1754 (ca 60 år gammal).",
-      "notes": "Vigsel 1724 och sonens dop 1727 direkt verifierade i Vesterø kyrkbok (bsid=172035, opslag 224, 226 & 232). Dop 25 feb 1694, begravning 9 jun 1754 samt föräldrarna Peder Olufsen Buch & Barbara Markorsdatter från publicerad Læsø-släktforskning baserad på Vesterø kyrkbok (August Nielsens og Marie Jensine Jensens slægt på Læsø, slaegtsbibliotek.dk).",
+      "notes": "Helt direktverifierad i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): vigsel 1724 (op 226), sonen Hans dop 23 mars 1727 (op 232) och egen begravning 9 juni 1754 (op 268, fol. 285: 'Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl: 60 Aar, 2 Maaneder og nogle dage', vilket stämmer på månaden med hennes dop i början av 1694).",
       "sources": [
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
         "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 268, fol. 285 (begr. 9 jun 1754: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl. 60 Aar 2 Maaneder)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10766,6 +10834,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø sogn, ön Læsø",
           "description": "Trolovade Dom. 9 Trinit. 1723 (25 juli) och vigda Dom. 2da Epiphan. 1724 (16 januari): 'Copuleret Sven Hansen og Giertrud Pedersd.'."
+        },
+        {
+          "date": "9 juni 1754",
+          "year": 1754,
+          "type": "Död",
+          "title": "Begravd i Vesterø, 60 år och 2 månader gammal",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1754 (fol. 285): 'd. 9de Junii: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl: 60 Aar, 2 Maaneder og nogle dage.'",
+          "artifactId": "art-dk-vestero-1754-giertrud-buch-dod"
         }
       ]
     },
@@ -10818,7 +10896,8 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 11 på morfar Alfreds danska sida! Döpt den 26 juli 1668 i Vesterø Kirke på Læsø som dotter till Markor Joensen och Ingeborg Nielsdatter (faddrar: Mads Nielsen i Besgrøn, Anders Christophersen m.fl.). Gift med Peder Olufsen Buch och mor till Gjertrud Pedersdatter Buch (1694–1754). Blev hela 85–86 år gammal och begravdes som änka den 18 september 1753 på Vesterø kyrkogård.",
       "notes": "Källa: August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk, utdrag ur Vesterø kyrkbok 1646–1813; originalskanningen ej ännu personligen kontrollerad).",
       "sources": [
-        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)"
+        "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (begr. 18 sep 1753: Encken Barbara Marqvorsdatter, gammel 86 Aar 7 Maaneder og nogle dage)"
       ],
       "artifacts": [
         "art-vestero-laeso-kirke"
@@ -10841,6 +10920,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "laeso",
           "place": "Vesterø Kirke, ön Læsø",
           "description": "Begravd som änka, i kyrkboken angiven som '86 år och ca 7 månader gammal'."
+        },
+        {
+          "date": "18 september 1753",
+          "year": 1753,
+          "type": "Död",
+          "title": "Begravd i Vesterø, 86 år och 7 månader gammal",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1753 (fol. 284): 'd. 18 Septembr: Encken Barbara Marqvorsdatter, gammel 86 Aar, 7 Maaneder og nogle dage.'",
+          "artifactId": "art-dk-vestero-1753-peder-gaj-dod"
         }
       ]
     },
@@ -13505,14 +13594,14 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "EJ",
       "gender": "M",
       "birthYear": 1700,
-      "birthDate": "7 februari 1700",
+      "birthDate": "2 juli 1700",
       "birthPlaceId": "dragsfjard",
       "birthPlace": "Rosendal Mellangård, Dragsfjärd, Finland",
       "deathYear": 1771,
       "deathDate": "18 april 1771",
       "deathPlace": "Rosendal Mellangård, Dragsfjärd",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "johan-olofsson-rosendal",
+      "motherId": "anna-pafwelsdotter-rosendal",
       "spouses": [
         "margeta-henricsdotter-rosendal"
       ],
@@ -13520,9 +13609,11 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "probable",
       "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 7 februari 1700 — mitt vid utbrottet av Stora nordiska kriget! Bonde på Rosendal Mellangård i Dragsfjärd, gift med Margeta Henricsdotter och far till Maria Eriksdotter (1730–1767). Avled 18 april 1771.",
-      "notes": "Kyrkbokskontrollerad på SSHY: Införd som 'Bde Eric Johansson' i RK 1753–1759 (bild 59) och som 'Fadr. Eric Johansson, f. 7/2 1700, d. 18/4 1771' i mågen Isac Henricssons hushåll på Rosendal Mellangård i RK 1763–1768 s. 55 (bild 131).",
+      "notes": "Arkivrättelse & föräldrabevis (v80): Dragsfjärds kommunionbok 1763–1768 (s. 55, bild 131) anger 'Fadr. Eric Johansson, Natus 7/2 1700, Obiit 4/18 1771' — där bråket '7/2' (månad/dag, samma system som övriga rader på sidan) betyder 2 juli 1700, tidigare felläst som 7 februari. Det bekräftas på dagen av Kimito/Dragsfjärds dopbok 1700 (SSHY JK609 Kuva 5): 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr', och föräldrarna återfinns på exakt samma gård Rosendaal Mellangård i Kimito RK 1699–1716 (JK598 Kuva 53, s. 54).",
       "sources": [
-        "SSHY Dragsfjärd rippikirja 1753–1759 bild 59 & 1763–1768 s. 55 (bild 131, Rosendal Mellangård)"
+        "SSHY Dragsfjärd rippikirja 1753–1759 bild 59 & 1763–1768 s. 55 (bild 131, Rosendal Mellangård)",
+        "SSHY: Kimito/Dragsfjärd Syntyneet 1695–1753 (JK609), Kuva 5 (2 juli 1700: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 53, s. 54 (Rosendaal Mellangård)"
       ],
       "events": [
         {
@@ -13533,6 +13624,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Rosendal Mellangård, Dragsfjärd",
           "description": "Födelse- och dödsdatum (7/2 1700 – 18/4 1771) bevarade i Dragsfjärds husförhörslängd 1763–1768."
+        },
+        {
+          "date": "2 juli 1700",
+          "year": 1700,
+          "type": "Födelse",
+          "title": "Född på Rosendal Mellangård (2 juli 1700)",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Mellangård, Dragsfjärd",
+          "description": "Kimito/Dragsfjärd dopbok 1700: 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
+          "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
         }
       ]
     },
@@ -15166,16 +15267,16 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "peder-pedersen-gaj",
-      "name": "Peder Pedersen Gaj (Vesterø, Læsø)",
+      "name": "Peder Pedersen Gaj (Vesterø, Læsø · ca 1686–1753)",
       "shortName": "Peder Pedersen Gaj",
       "initials": "PG",
       "gender": "M",
-      "birthYear": 1695,
-      "birthDate": "ca 1690–1702",
+      "birthYear": 1686,
+      "birthDate": "ca juni 1686",
       "birthPlace": "Vesterø sogn, ön Læsø, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1753,
+      "deathDate": "begr. 18 juni 1753",
+      "deathPlace": "Vesterø sogn, ön Læsø, Danmark",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -15185,9 +15286,11 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/dk-laeso-1726-anne-gaj.jpg",
       "photoFit": "cover",
       "summary": "Generation 10 på ön Læsø i Kattegatt! Tillhörde den gamla Læsø-släkten Gaj i Vesterø sogn (med släktingarna Ole Gaj och Anders Gaj som faddrar) och var gift med Karen Larsdatter. Den 22 september 1726 (Dom. 14 p. Trinit.) döptes deras dotter Anne Peitersdatter Gaj i Vesterø kyrka!",
-      "notes": "Direkt verifierad i Vesterø Sogn Enesteministerialbog (1646–1813), opslag 237/372 (bild 90435127).",
+      "notes": "Direkt verifierad i Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035): dottern Annes dop Dom. 14 post Trinit. = 22 sept 1726 (op 231, fol. 248: 'Peder Pedersen Gaijs og Karen Larsd. Datter Anne', med bl.a. Ole Gajs qvinde och Anders Gaj som faddrar); trolovad som änkling Dom. 20 Trinit. 1750 med Anne Nielsdatter (op 265, med brodern Ole Pedersen Gaj som forlover); begravd 18 juni 1753 (op 267, fol. 284: 'Peder Pedersen Gai, gl: 67 Aar og nogle dage' → född ca början av juni 1686; Vesterøs dopbok har lucka för jan–aug 1686).",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dottern Annes dop)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (begr. 18 jun 1753: Peder Pedersen Gai, gl. 67 Aar og nogle dage)"
       ],
       "events": [
         {
@@ -15199,6 +15302,26 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vesterø sogn, ön Læsø",
           "description": "'Dom: 14 post Trinit. [22 sep 1726]: Döbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.' Faddrar bl.a. Ole Gajs qvinde och Anders Gaj.",
           "artifactId": "art-dk-laeso-1726"
+        },
+        {
+          "date": "22 september 1726",
+          "year": 1726,
+          "type": "Familj",
+          "title": "Dottern Anne döps i Vesterø, Læsø",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø dopbok 1726 (fol. 248): 'Dom 14 post Trinit: døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
+          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+        },
+        {
+          "date": "18 juni 1753",
+          "year": 1753,
+          "type": "Död",
+          "title": "Begravd i Vesterø, 67 år gammal",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø Begravne 1753 (fol. 284): 'd. 18 Junii: Peder Pedersen Gai, gl: 67 Aar og nogle dage' (född ca juni 1686).",
+          "artifactId": "art-dk-vestero-1753-peder-gaj-dod"
         }
       ]
     },
@@ -15223,9 +15346,21 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 10 på ön Læsø! Gift med Peder Pedersen Gaj i Vesterø sogn och mor till Anne Peitersdatter Gaj (döpt 22 september 1726 i Vesterø, gift 1751 med Hans Svendsen Drage).",
       "notes": "Direkt verifierad i Vesterø Sogn Enesteministerialbog (1646–1813), opslag 237/372 (bild 90435127).",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)",
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dottern Annes dop)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "22 september 1726",
+          "year": 1726,
+          "type": "Familj",
+          "title": "Dottern Anne döps i Vesterø, Læsø",
+          "placeId": "laeso",
+          "place": "Vesterø, Læsø",
+          "description": "Vesterø dopbok 1726 (fol. 248): 'Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
+          "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
+        }
+      ]
     },
     {
       "id": "carin-larsdotter-brygge",
@@ -19746,10 +19881,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Generation 11 på mormor Eiras sida! Skärgårdsbonde på Galtarby Nästgård i Västanfjärd (Kimito socken) under det sena 1600-talet och stora nordiska kriget. Gift med Brita Eriksdotter och far till bl.a. vår ana Eric Ericsson (döpt 24 feb 1688), Anders, Elin och Margeta.",
-      "notes": "Belagd i både Kimito äldsta dopbok 1688 (JK609 Kuva 66, s. 122) och Kimito äldsta husförhörslängd 1699–1716 (JK598 Kuva 96, s. 98, Galtarby Bool).",
+      "notes": "Belagd i både Kimito äldsta dopbok 1688 (JK609 Kuva 66, s. 122) och Kimito äldsta husförhörslängd 1699–1716 (JK598 Kuva 96, s. 98, Galtarby Bool). Vigd 23 november 1687 i Kimito med Brita Eriksdotter från Kuuskulla/Kuskulla ('Galtarby · 23 Novemb: Dito Erich Erichsson Ibidem, och Brijta Erichsdotter i Kuuskulla', SSHY JK609 Kuva 61, s. 112), tre månader före sonen Erics födelse 24 feb 1688.",
       "sources": [
         "SSHY: Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 (24 feb 1688: Galtarby Erich Erichssons barn Erich, Modren Bryta)",
-        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: Erich Erichss. B. & H: Brita Ericsdr)"
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: Erich Erichss. B. & H: Brita Ericsdr)",
+        "SSHY: Kimito (Kemiö) Vihityt 1687 (JK609), Kuva 61, s. 112 (23 nov 1687: Galtarby Erich Erichsson & Brijta Erichsdotter i Kuuskulla)"
       ],
       "events": [
         {
@@ -19771,6 +19907,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Galtarby Nästgård, Västanfjärd",
           "description": "Står som 'Erich Erichss. B.' med hustrun Brita Ericsdotter och sönerna Erich & Anders i Kimito RK 1699–1716 (s. 98).",
           "artifactId": "art-fi-kimito-1699-galtarby-rk"
+        },
+        {
+          "date": "23 november 1687",
+          "year": 1687,
+          "type": "Vigsel",
+          "title": "Vigd i Kimito med Brita Eriksdotter (Kuuskulla)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby / Kimito, Åboland",
+          "description": "Kimito vigselbok 1687 (s. 112): 'Galtarby · 23 Novemb: Dito Erich Erichsson Ibidem, och Brijta Erichsdotter i Kuuskulla.'",
+          "artifactId": "art-fi-kimito-1687-eric-brita-galtarby-vigsel"
         }
       ]
     },
@@ -19782,7 +19928,7 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": 1660,
       "birthDate": "ca 1655–1668",
-      "birthPlace": "Kimitoön, Åboland, Finland",
+      "birthPlace": "Kuuskulla (Kuskulla), Kimito, Åboland, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
@@ -19793,10 +19939,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Generation 11 på mormor Eiras sida! Bondhustru till Eric Eriksson d.ä. på Galtarby Nästgård i Västanfjärd. Nämnd som 'Modren Bryta' vid sonen Erics dop 24 februari 1688 och med fullständigt patronymikon 'H: Brita Ericsdr' i Kimito äldsta husförhörslängd 1699–1716 (s. 98).",
-      "notes": "Belagd i Kimito Syntyneet 1688 (JK609 Kuva 66, s. 122) och Kimito RK 1699–1716 (JK598 Kuva 96, s. 98).",
+      "notes": "Belagd i Kimito Syntyneet 1688 (JK609 Kuva 66, s. 122) och Kimito RK 1699–1716 (JK598 Kuva 96, s. 98). Hemby avslöjad i Kimito vigselbok 1687 (SSHY JK609 Kuva 61, s. 112): '23 Novemb: Erich Erichsson Ibidem [Galtarby], och Brijta Erichsdotter i Kuuskulla'.",
       "sources": [
         "SSHY: Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 (24 feb 1688: Modren Bryta)",
-        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: H: Brita Ericsdr)"
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: H: Brita Ericsdr)",
+        "SSHY: Kimito (Kemiö) Vihityt 1687 (JK609), Kuva 61, s. 112 (23 nov 1687: Brijta Erichsdotter i Kuuskulla)"
       ],
       "events": [
         {
@@ -19818,6 +19965,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Galtarby Nästgård, Västanfjärd",
           "description": "Står som 'H: Brita Ericsdr' i Kimito RK 1699–1716 (s. 98).",
           "artifactId": "art-fi-kimito-1699-galtarby-rk"
+        },
+        {
+          "date": "23 november 1687",
+          "year": 1687,
+          "type": "Vigsel",
+          "title": "Vigd i Kimito med Eric Eriksson d.ä. (Galtarby)",
+          "placeId": "kimito",
+          "place": "Kimito (från Kuuskulla)",
+          "description": "Kimito vigselbok 1687 (s. 112): 'Erich Erichsson Ibidem [Galtarby], och Brijta Erichsdotter i Kuuskulla.'",
+          "artifactId": "art-fi-kimito-1687-eric-brita-galtarby-vigsel"
         }
       ]
     },
@@ -20122,6 +20279,90 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Öfver Ölmås, Dragsfjärd",
           "description": "Upptagen i Kimito kommunionbok 1699–1716 (s. 8) tillsammans med maken Jöran Simonsson (ob. 1702), döttrarna samt mågen Pehr och dottern Lisa Jöransdotter.",
           "artifactId": "art-fi-kimito-1699-olmas-rk"
+        }
+      ]
+    },
+    {
+      "id": "johan-olofsson-rosendal",
+      "name": "Johan Olofsson (Rosendal Mellangård)",
+      "shortName": "Johan Olofsson",
+      "initials": "JO",
+      "gender": "M",
+      "birthYear": 1668,
+      "birthDate": "ca 1660–1675",
+      "birthPlace": "Rosendal, Kimito / Dragsfjärd, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Rosendal Mellangård, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-pafwelsdotter-rosendal"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 12 på mormors sida). Bonde på Rosendal Mellangård i Nordanå bol, Kimito/Dragsfjärd. Far till Eric Johansson (född 2 juli 1700).",
+      "notes": "Dubbelbelagd i två oberoende 1699–1700 års originalkyrkböcker: (1) Kimito/Dragsfjärds dopbok år 1700 (SSHY JK609, Kuva 5): 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr' (motsvarar '7/2 1700' = 7:e månaden, 2:a dagen i senare kommunionbok) och (2) Kimito äldsta kommunionbok 1699–1716 (SSHY JK598, Kuva 53, s. 54, Nordanå Bool, Rosendaal Mellangård): 'Johan Olofsson B.' och 'H. Anna Påfwelsdr'.",
+      "sources": [
+        "SSHY: Kimito/Dragsfjärd Syntyneet 1695–1753 (JK609), Kuva 5 (2 juli 1700: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 53, s. 54 (Nordanå Bool, Rosendaal Mellangård: Johan Olofsson B. & H. Anna Påfwelsdr)"
+      ],
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Bonde på Rosendal Mellangård",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Mellangård, Dragsfjärd",
+          "description": "Upptagen som husbonde ('Johan Olofsson B.') med hustrun Anna Påfwelsdotter på Rosendal Mellangård i Kimito kommunionbok 1699–1716 (s. 54).",
+          "artifactId": "art-fi-kimito-1699-rosendal-rk"
+        },
+        {
+          "date": "2 juli 1700",
+          "year": 1700,
+          "type": "Familj",
+          "title": "Sonen Eric föds på Rosendal",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Mellangård, Dragsfjärd",
+          "description": "Kimito/Dragsfjärd dopbok 1700 (JK609 Kuva 5): 'Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
+          "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
+        }
+      ]
+    },
+    {
+      "id": "anna-pafwelsdotter-rosendal",
+      "name": "Anna Påfwelsdotter (Rosendal Mellangård)",
+      "shortName": "Anna Påfwelsdotter",
+      "initials": "AP",
+      "gender": "F",
+      "birthYear": 1672,
+      "birthDate": "ca 1665–1678",
+      "birthPlace": "Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Rosendal Mellangård, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "johan-olofsson-rosendal"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 12 på mormors sida). Hustru till bonden Johan Olofsson på Rosendal Mellangård i Dragsfjärd och mor till Eric Johansson (f. 2 juli 1700).",
+      "notes": "Dubbelbelagd som 'M: Anna Påfwelsdtr' vid sonen Erics födelse 2 juli 1700 (SSHY Kimito JK609 Kuva 5) och som 'H. Anna Påfwelsdr' vid maken Johan Olofsson på Rosendaal Mellangård i Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 53, s. 54).",
+      "sources": [
+        "SSHY: Kimito/Dragsfjärd Syntyneet 1695–1753 (JK609), Kuva 5 (2 juli 1700: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 53, s. 54 (Rosendaal Mellangård: H. Anna Påfwelsdr)"
+      ],
+      "events": [
+        {
+          "date": "2 juli 1700",
+          "year": 1700,
+          "type": "Familj",
+          "title": "Sonen Eric föds på Rosendal",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Mellangård, Dragsfjärd",
+          "description": "Dopnotis 2 juli 1700 i Kimito/Dragsfjärd: 'Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
+          "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
         }
       ]
     }
@@ -27954,6 +28195,355 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "HORSENS SOGN DØDE 1760 (bsid=719357 op 86)\n\nd. 28de ditto [Dec. 1760] begr: Jørgen Andres[en] i Kinderup gl: 62½ [Aar].",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97149489)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1687-eric-brita-galtarby-vigsel",
+      "title": "Originalscan · Kimito vigselbok 1687: Eric Eriksson i Galtarby & Brita Eriksdotter i Kuuskulla",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "23 november 1687",
+      "year": 1687,
+      "imageUrl": "assets/images/fi_kimito_1687_eric_brita_galtarby_vigsel.jpg",
+      "archiveRef": "Kimito (Kemiö) Vihityt 1679–1701, JK609, Kuva 61, s. 112 (23 nov 1687) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/syntyneet-vihityt-kuolleet_1679-1701_jk609/61.htm",
+      "summary": "1600-talsvigsel i Kimito kyrka: den 23 november 1687 vigs mormors gen. 11-anfäder Eric Eriksson i Galtarby och Brita Eriksdotter från Kuuskulla (Kuskulla) — precis tre månader före sonen Erics födelse 24 februari 1688.",
+      "peopleIds": [
+        "eric-eriksson-galtarby-da",
+        "brita-eriksdotter-galtarby-1688"
+      ],
+      "placeId": "kimito",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "23 Novemb 1687 · Galtarby: Erich Erichsson Ibidem, och Brijta Erichsdotter i Kuuskulla",
+          "x": 0.48,
+          "y": 0.49,
+          "zoom": 2.0,
+          "note": "Avslöjar både parets exakta vigseldatum och Britas hemby Kuuskulla (Kuskulla) i Kimito."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO VIGSELBOK 1687 (s. 112, SSHY JK609 Kuva 61)\n\nGaltarby · 23 Novemb [1687]:\nDito Erich Erichsson Ibidem, och Brijta Erichsdotter i Kuuskulla.",
+        "notes": "Originalscan från SSHY (JK609, Kuva 61)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1699-rosendal-rk",
+      "title": "Originalscan · Kimito kommunionbok 1699–1716: Rosendal Mellangård (Johan Olofsson & Anna Påfwelsdotter)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1699–1716",
+      "year": 1699,
+      "imageUrl": "assets/images/fi_kimito_1699_rosendal_rk.jpg",
+      "archiveRef": "Kimito (Kemiö) Rippikirja 1699–1716, JK598, Kuva 53, s. 54 (Nordanå Bool, Rosendaal Mellangård) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1699-1716_jk598/53.htm",
+      "summary": "Sidan för Rosendal Mellangård i Kimito äldsta kommunionbok (s. 54), med mormors nya gen. 12-anfäder 'Johan Olofsson B.' och 'H. Anna Påfwelsdr' överst på gården.",
+      "peopleIds": [
+        "johan-olofsson-rosendal",
+        "anna-pafwelsdotter-rosendal",
+        "eric-johansson-rosendal"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Rosendaal Mellangård: Johan Olofsson B. & H. Anna Påfwelsdr",
+          "x": 0.14,
+          "y": 0.23,
+          "zoom": 2.2,
+          "note": "Husbondeparet på Rosendal Mellangård (gen. 12) som fick sonen Eric 2 juli 1700."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO KOMMUNIONBOK 1699–1716 · NORDANÅ BOOL · ROSENDAAL MELLANGÅRD (s. 54, Kuva 53)\n\nJohan Olofsson B.\nH. Anna Påfwelsdr",
+        "notes": "Originalscan från SSHY (JK598, Kuva 53)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1700-eric-rosendal-dop",
+      "title": "Originalscan · Kimito/Dragsfjärd dopbok 1700: Eric Johansson på Rosendal (2 juli 1700)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "2 juli 1700",
+      "year": 1700,
+      "imageUrl": "assets/images/fi_kimito_1700_eric_rosendal_dop.jpg",
+      "archiveRef": "Kimito (Kemiö) Syntyneet 1695–1753, JK609, Kuva 5 (Åhr 1700, Jul d. 2) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/syntyneet-vihityt-kuolleet_1695-1753_jk609/5.htm",
+      "summary": "Födelsenotisen 2 juli 1700 ('Jul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr') — som både bevisar Eric Johanssons gen. 12-föräldrar på Rosendal Mellangård och rättar den tidigare fellästa månad/dag-noteringen '7/2 1700' från 7 feb till 2 juli.",
+      "peopleIds": [
+        "eric-johansson-rosendal",
+        "johan-olofsson-rosendal",
+        "anna-pafwelsdotter-rosendal"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Jul d. 2 [1700]: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr",
+          "x": 0.42,
+          "y": 0.46,
+          "zoom": 2.2,
+          "note": "Styrker både födelsedatum 2 juli 1700 och föräldrarna Johan Olofsson & Anna Påfwelsdotter."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO / DRAGSFJÄRD DOPBOK ÅHR 1700 (SSHY JK609, Kuva 5)\n\nJul d. 2: Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.",
+        "notes": "Originalscan från SSHY (JK609, Kuva 5)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1726-anne-gaj-dop",
+      "title": "Originalscan · Vesterø (Læsø) dopbok 1726: Anne Peitersdatter Gaj (22 sept 1726)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "22 september 1726",
+      "year": 1726,
+      "imageUrl": "assets/images/dk_vestero_1726_anne_gaj_dop.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 231, fol. 248 (bild 28883897) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883897",
+      "summary": "Originalnotis från Vesterø kyrka på ön Læsø 22 september 1726 (Dom. 14 post Trinit.): 'døbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne' — med släktingarna Ole Gajs qvinde och Anders Gaj bland faddrarna.",
+      "peopleIds": [
+        "anne-pedersdatter-laeso",
+        "peder-pedersen-gaj",
+        "karen-larsdatter-gaj"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Dom 14 post Trinit [22 sep 1726]: Peder Pedersen Gaijs og Karen Larsd. Datter Anne",
+          "x": 0.65,
+          "y": 0.56,
+          "zoom": 1.9,
+          "note": "Faddere: Ole Gajs qvinde, Kirsten Bertelsd., Maren Pedersd., Biørn Laursen og hans Søn Biørn, Anders Gaj."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) ÆGTE BØRN DØBTE 1726 (fol. 248, bsid=172035 op 231)\n\nDom. 14 post Trinit. [22 september 1726]:\ndøbt Peder Pedersen Gaijs og Karen Larsd. Datter Anne.\nFaddere: Ole Gajs qvinde, Kirsten Bertelsd., Maren Pedersd., Biørn Laursen og hans Søn Biørn, Anders Gaj.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883897)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1750-svend-drage-dod",
+      "title": "Originalscan · Vesterø (Læsø) begravningsbok 1750: Svend Hansen Drage (25 jan 1750)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "25 januari 1750",
+      "year": 1750,
+      "imageUrl": "assets/images/dk_vestero_1750_svend_drage_dod.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 263, fol. 280 (bild 28883929) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883929",
+      "summary": "Originalnotisen för Svend Hansen Drages begravning i Vesterø på Læsø den 25 januari 1750 ('Dom: Septuages. Sven Hansen').",
+      "peopleIds": [
+        "svend-hansen-drage"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1750 · Dom: Septuages. [25 jan]: Sven Hansen",
+          "x": 0.48,
+          "y": 0.42,
+          "zoom": 1.8,
+          "note": "Begravd på Vesterø kyrkogård på Læsø."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1750 (fol. 280, bsid=172035 op 263)\n\n1750 · Dom: Septuages. [25 januari 1750]: Sven Hansen gl. [tomt].",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883929)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1751-hans-anne-vigsel",
+      "title": "Originalscan · Vesterø (Læsø) vigselbok 1751: Hans Svendsen Drage & Anne Peitersdatter Gaj",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "3 januari 1751",
+      "year": 1751,
+      "imageUrl": "assets/images/dk_vestero_1751_hans_anne_vigsel.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 267, fol. 284 (bild 28883933) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883933",
+      "summary": "Vigseln i Vesterø kyrka på Læsø den 3 januari 1751 ('Søndag effter Nyt Aar Copuleret Hans Svendsen og Anne Peitersd.') — morfars gen. 9-anfäder på Læsø.",
+      "peopleIds": [
+        "hans-svensson-laeso",
+        "anne-pedersdatter-laeso"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Søndag effter Nyt Aar [3 jan 1751]: Copuleret Hans Svendsen og Anne Peitersd.",
+          "x": 0.42,
+          "y": 0.64,
+          "zoom": 1.8,
+          "note": "Vigdes i Vesterø kirke på Læsø tre dagar efter nyårsdagen 1751."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) COPULEREDE 1751 (fol. 284, bsid=172035 op 267)\n\nSøndag effter Nyt Aar [3 januari 1751]:\nCopuleret Hans Svendsen og Anne Peitersd.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883933)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1753-peder-gaj-dod",
+      "title": "Originalscan · Vesterø (Læsø) begravningsbok 1753: Peder Pedersen Gaj (67 år) & Barbara Markorsdatter (86 år)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "18 juni & 18 september 1753",
+      "year": 1753,
+      "imageUrl": "assets/images/dk_vestero_1753_peder_gaj_dod.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 267, fol. 284 (bild 28883933) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883933",
+      "summary": "Dubbelfynd direkt efter varandra på fol. 284 i Vesterø på Læsø 1753: (2) Peder Pedersen Gaj, begravd 18 juni 1753, 67 år och några dagar gammal (→ född ca juni 1686), och (3) änkan Barbara Markorsdatter, begravd 18 september 1753, 86 år och 7 månader gammal.",
+      "peopleIds": [
+        "peder-pedersen-gaj",
+        "barbara-markorsdatter"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "2. d. 18 Junii [1753]: Peder Pedersen Gai, gl: 67 Aar og nogle dage",
+          "x": 0.48,
+          "y": 0.34,
+          "zoom": 1.8,
+          "note": "Ger Peder Pedersen Gajs exakta dödsdatum 18 juni 1753 och födelsemånad ca juni 1686."
+        },
+        {
+          "id": "h2",
+          "label": "3. d. 18 Septembr [1753]: Encken Barbara Marqvorsdatter, gammel 86 Aar 7 Maaneder",
+          "x": 0.48,
+          "y": 0.5,
+          "zoom": 1.8,
+          "note": "Mormor till Hans Svendsen Drage (gen. 11) — på raden direkt under Peder Gaj!"
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1753 (fol. 284, bsid=172035 op 267)\n\n2. d. 18 Junii: Peder Pedersen Gai, gl: 67 Aar og nogle dage.\n3. d. 18 Septembr: Encken Barbara Marqvorsdatter, gammel 86 Aar, 7 Maaneder og nogle dage.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883933)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1754-giertrud-buch-dod",
+      "title": "Originalscan · Vesterø (Læsø) begravningsbok 1754: Giertrud Pedersdatter Buch, 60 år (9 juni 1754)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "9 juni 1754",
+      "year": 1754,
+      "imageUrl": "assets/images/dk_vestero_1754_giertrud_buch_dod.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 268, fol. 285 (bild 28883934) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883934",
+      "summary": "Originalnotis för Giertrud Pedersdatter Buchs begravning 9 juni 1754 i Vesterø på Læsø: 'Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl: 60 Aar, 2 Maaneder og nogle dage'.",
+      "peopleIds": [
+        "gjertrud-pedersdatter-buch",
+        "svend-hansen-drage"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "6. d. 9de Junii [1754]: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl: 60 Aar 2 Maaneder",
+          "x": 0.48,
+          "y": 0.44,
+          "zoom": 1.8,
+          "note": "Styrker både äktenskapet med Svend Hansen Drage och åldern 60 år 2 månader."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1754 (fol. 285, bsid=172035 op 268)\n\n6. d. 9de Junii: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl: 60 Aar, 2 Maaneder og nogle dage.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883934)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1759-karen-jespersd-dod",
+      "title": "Originalscan · Vesterø (Læsø) begravningsbok 1759: Karen Jespersdatter, Lars Madsøns hustru (9 maj 1759)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "9 maj 1759",
+      "year": 1759,
+      "imageUrl": "assets/images/dk_vestero_1759_karen_jespersd_dod.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 276, fol. 293 (bild 28883942) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883942",
+      "summary": "Originalnotis för Karen Jespersdatters begravning i Vesterø på Læsø den 9 maj 1759 ('Karen Jespersdatter, Lars Madsøns Hustru') — nu direkt verifierad i originalkyrkbok.",
+      "peopleIds": [
+        "karen-jespersdatter-laeso",
+        "laurits-madsen-dam"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "8. d. 9de Maji [1759]: Karen Jespersdatter, Lars Madsøns Hustru",
+          "x": 0.48,
+          "y": 0.72,
+          "zoom": 1.8,
+          "note": "Ger det exakta begravningsdatumet 9 maj 1759 i Vesterø."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1759 (fol. 293, bsid=172035 op 276)\n\n8. d. 9de Maji: Karen Jespersdatter, Lars Madsøns Hustru, gl: 78 Aar, 10 Maaneder, 2 Uger og nogle dage.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883942)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1762-lars-dam-dod",
+      "title": "Originalscan · Vesterø (Læsø) begravningsbok 1762: Lars Madsen Dam, 67 år (3 maj 1762)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "3 maj 1762",
+      "year": 1762,
+      "imageUrl": "assets/images/dk_vestero_1762_lars_dam_dod.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 283, fol. 300 (bild 28883949) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/28883949",
+      "summary": "Originalnotis för Laurits (Lars) Madsen Dams begravning i Vesterø på Læsø den 3 maj 1762 ('Lars Madtsøn Dam, gl: 67 Aar og 4 Uger') — stämmer exakt med hans dop 17 mars 1695.",
+      "peopleIds": [
+        "laurits-madsen-dam"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1. d. 3die Maj [1762]: Lars Madtsøn Dam, gl: 67 Aar og 4 Uger",
+          "x": 0.48,
+          "y": 0.49,
+          "zoom": 1.8,
+          "note": "Stämmer med hans födelse i mars 1695."
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1762 (fol. 300, bsid=172035 op 283)\n\n1. d. 3die Maj: Lars Madtsøn Dam, gl: 67 Aar og 4 Uger.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883949)."
       }
     }
   ],
