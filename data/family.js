@@ -23519,14 +23519,14 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": null,
       "deathDate": "före 1871",
       "deathPlace": "Krokstad, Bohuslän",
-      "fatherId": null,
+      "fatherId": "jonas-andersson-akerman",
       "motherId": "rebecka-sophia-andersdotter-hede",
       "spouses": [
         "andreas-persson-allmuntorp"
       ],
       "branch": "ff",
-      "summary": "Född 13 augusti 1786 (döpt 14 aug) i Hede, Krokstad som dotter till Rebecka Sophia Andersdotter (f. 1752). Uppvuxen på Sandåker och Åkersberg under Hogane i klockaren Jonas Åkermans hushåll. Vigdes den 29 januari 1815 med arrendatorn Andreas Persson (1781–1846) på 1/4 Allmuntorp och blev mor till sex barn, bl.a. Johanna Andersdotter (1833–1908). Avled före september 1871.",
-      "notes": "Belagd som 'H: Sara S. Åkerman 1786 13/8' i både Krokstad A I/13 s. 62 (C0041344_00054) och A I/17 s. 2 (C0041348_00012), samt som 'Mod. Sara Johansdr 46 år' (exakt ålder i april 1833!) i Krokstad C/5 s. 148 (C0041365_00084). Vigsel 29 jan 1815 i Krokstad C/4 s. 69 (C0041364_00044: 'Sara Sophia Åkerman i Åkersberg under Hogane'). Står som dotter i klockaren Jonas Åkermans (f. 1749) och Rebecka Sophia Andersdotters (f. 1752) hushåll i A I/1 s. 43 (Sandåker) och A I/7 s. 31 (Åkersberg), men i födelseboken C/4 s. 155 (C0041364_00088) står en svårläst fadersuppgift ('Crantz' vs Åkerman) som granskas innan far fästs i trädet.",
+      "summary": "Född 13 augusti 1786 (döpt 14 aug) i Hede, Krokstad som dotter till klockaren och skolmästaren Jonas Andersson Åkerman (f. 1749) och Rebecka Sophia Andersdotter (d. 1810) — med farfadern klockaren Anders Åkerman i Sandåker som första fadder! Uppvuxen på Hede, Sandåker och Åkersberg under Hogane. Vigdes den 29 januari 1815 med arrendatorn Andreas Persson (1781–1846) på 1/4 Allmuntorp och blev mor till sex barn, bl.a. Johanna Andersdotter (1833–1908). Avled före september 1871.",
+      "notes": "Originalkontroll direkt i Krokstad C/4 s. 155 (C0041364_00088, 13–14 aug 1786): 'Kloc. Jonas och Rebecka Sophia Andersdotters dotter från Hede, kallad — Sara Sophia. Testes: Klockaren Anders Åkerman i Sandåker, Drängen Olof Svensson i Gunboröd, Hust. Brita Andersdotter i Sandåker och Pigan Maria Johansdotter på Hede.' Följd hos föräldrarna i A I/1 s. 43 (Sandåker) och A I/7 s. 31 (Åkersberg under Hogane), vigd 29 jan 1815 i C/4 s. 69 (C0041364_00044), och på 1/4 Allmuntorp i A I/8, A I/9, A I/13 och A I/17.",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv A I/13 s. 62 (C0041344_00054) & A I/17 s. 2 (C0041348_00012)",
         "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)",
@@ -23686,19 +23686,138 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1752,
       "birthDate": "1752",
       "birthPlace": "Bohuslän (Krokstad-trakten)",
-      "deathYear": null,
-      "deathDate": "före 1815",
-      "deathPlace": "Krokstad, Bohuslän",
+      "deathYear": 1810,
+      "deathDate": "19 oktober 1810",
+      "deathPlace": "Åkersberg under Hogane, Krokstads församling, Bohuslän",
       "fatherId": null,
       "motherId": null,
-      "spouses": [],
+      "spouses": [
+        "jonas-andersson-akerman"
+      ],
       "branch": "ff",
-      "summary": "Född 1752, vigdes den 13 november 1774 i Krokstad (då skriven 'Rebecka Sophia Åkerman från Hede') med skolmästaren och klockaren Jonas Åkerman i Sandåker (f. 1749). Mor till Sara Sophia Åkerman (f. 13 aug 1786 på Hede). Avled före 1815 då Jonas Åkerman står som änkling på Åkersberg under Hogane.",
-      "notes": "100 % bevisad som mor till Sara Sophia (f. 13 aug 1786) i både födelseboken Krokstad C/4 s. 155 (C0041364_00088) och husförhörslängden A I/1 s. 43 (Sandåker, C0041332_00063); vigsel 13 nov 1774 i Krokstad C/3 s. 55 (C0041363_00036). Fadersuppgiften i 1786 års dopbok ('Crantz' vs klockaren Jonas Åkerman) dubbelkollas innan maken fästs som biologisk far.",
+      "summary": "Född omkring 1752–1758 (dödboken anger 52 år 5 mån, A I/1 skriver 1752). Vigdes den 13 november 1774 i Krokstad (då skriven 'Pigan Rebecka Sophia Åkerman från Hede') med skolmästaren och klockaren Jonas Andersson Åkerman i Sandåker (f. 1749). Mor till bl.a. Sara Christina (f. 1782), Sara Sophia Åkerman (f. 13 aug 1786) och Anna Maria (f. 1789) på Hede. Avled på Åkersberg under Hogane den 19 oktober 1810 i 'Obstruction'.",
+      "notes": "Originalbelagd i Krokstad C/3 s. 55 (vigsel 13 nov 1774, C0041363_00036), barnens dopnotiser på Hede i C/4 s. 109 (1782), s. 155 (1786, 'Kloc. Jonas och Rebecka Sophia Andersdotters dotter Sara Sophia') och s. 171 (1789), HFL A I/1 s. 43 (Sandåker) samt dödboken Krokstad C/4 s. 687 (C0041364_00371: 19 okt 1810, Åkersberg under Hogane, 'Klockaren Jonas Åkermans Hustru Rebecka Sophia Andersdoter', Obstruction, 52 år 5 mån).",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 55 (vigsel 13 nov 1774, bild C0041363_00036)",
         "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (dop 13/14 aug 1786, bild C0041364_00088)",
-        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Sandåker, bild C0041332_00063)"
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Sandåker, bild C0041332_00063)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 687 (död 19 okt 1810, bild C0041364_00371)"
+      ],
+      "events": [
+        {
+          "date": "13 november 1774",
+          "year": 1774,
+          "type": "Vigsel",
+          "title": "Vigd i Krokstad med skolmästaren Jonas Åkerman",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes 13 november 1774 med ungkarlen och skolmästaren Jonas Åkerman i Sandåker (C/3 s. 55)."
+        },
+        {
+          "date": "19 oktober 1810",
+          "year": 1810,
+          "type": "Död",
+          "title": "Avlider på Åkersberg under Hogane",
+          "placeId": "krokstad",
+          "place": "Åkersberg under Hogane, Krokstad, Bohuslän",
+          "description": "Avled 19 oktober 1810 i 'Obstruction', 52 år och 5 månader gammal (Krokstad C/4 s. 687)."
+        }
+      ]
+    },
+    {
+      "id": "jonas-andersson-akerman",
+      "name": "Klockare & Skolmästare Jonas Andersson Åkerman",
+      "shortName": "Jonas Åkerman",
+      "initials": "JÅ",
+      "gender": "M",
+      "birthYear": 1749,
+      "birthDate": "8 januari 1749",
+      "birthPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "efter 1815",
+      "deathPlace": "Krokstad, Bohuslän",
+      "fatherId": "anders-akerman-sandaker",
+      "motherId": "borta-jonsdotter-sandaker",
+      "spouses": [
+        "rebecka-sophia-andersdotter-hede"
+      ],
+      "branch": "ff",
+      "summary": "Skolmästare och sockenklockare i Krokstad, född den 8 januari 1749 på Sandåker som son till klockaren Anders Åkerman och Börta Jonsdotter — han gick alltså direkt i sin fars fotspår som klockare! Vigdes 13 november 1774 med Rebecka Sophia Andersdotter (d. 1810) och bodde med familjen på Hede, Sandåker och Åkersberg under Hogane. Far till bl.a. Sara Sophia Åkerman (f. 13 aug 1786).",
+      "notes": "Obrutet primärkällbelagd genom hela livet i Krokstad: född 8 jan 1749 i Sandåker (C/3 s. 151, C0041363_00084), vigd 13 nov 1774 som 'Ungkarlen Skolmästaren Jonas Åkerman i Sandåker' (C/3 s. 55, C0041363_00036), barnen Sara Christina (1782), Sara Sophia (13 aug 1786, 'Kloc. Jonas', C/4 s. 155) och Anna Maria (6 jan 1789, 'Klockarens Jonas Andersson Åkermans', C/4 s. 171) på Hede, samt i HFL A I/1 s. 43 (Sandåker) och A I/7 s. 31 (Åkersberg under Hogane, 'Klockaren och Enkl.').",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 s. 151 (född 8 jan 1749, bild C0041363_00084) & s. 55 (vigsel 13 nov 1774, bild C0041363_00036)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 109 (1782), s. 155 (1786, C0041364_00088) & s. 171 (1789)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/1 s. 43 (Sandåker, C0041332_00063) & A I/7 s. 31 (Åkersberg, C0041338_00026)"
+      ],
+      "events": [
+        {
+          "date": "8 januari 1749",
+          "year": 1749,
+          "type": "Födelse",
+          "title": "Född på Sandåker i Krokstad",
+          "placeId": "krokstad",
+          "place": "Sandåker, Krokstad, Bohuslän",
+          "description": "Född 8 januari 1749 som son till klockaren Anders Åkerman och Börta Jonsdotter (C/3 s. 151)."
+        },
+        {
+          "date": "13 november 1774",
+          "year": 1774,
+          "type": "Vigsel",
+          "title": "Skolmästaren Jonas Åkerman vigs i Krokstad",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes 13 november 1774 med Rebecka Sophia Andersdotter/Åkerman från Hede (C/3 s. 55)."
+        }
+      ]
+    },
+    {
+      "id": "anders-akerman-sandaker",
+      "name": "Klockare Anders Åkerman (Sandåker, Krokstad)",
+      "shortName": "Anders Åkerman",
+      "initials": "AÅ",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1700-tal",
+      "birthPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "efter 1786",
+      "deathPlace": "Sandåker, Krokstad, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "borta-jonsdotter-sandaker"
+      ],
+      "branch": "ff",
+      "summary": "Sockenklockare på gården Sandåker i Krokstads socken, Bohuslän (släktnamnet Åkerman är troligen taget efter just gårdsnamnet Sandåker!). Gift med Börta Jonsdotter och far till bl.a. klockaren och skolmästaren Jonas Andersson Åkerman (f. 8 jan 1749). Stod som första fadder vid barnbarnet Sara Sophias dop på Hede den 14 augusti 1786.",
+      "notes": "Originalbelagd i Krokstads födelsebok C/3 s. 151 (C0041363_00084: 8 jan 1749 i Sandåker, 'Klockaren Anders Åkerman & Börta Jonsdotter') och som dopvittne 'Klockaren Anders Åkerman i Sandåker' den 14 aug 1786 (C/4 s. 155, C0041364_00088).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 151 (sonen Jonas född 8 jan 1749, bild C0041363_00084)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (fadder 14 aug 1786, bild C0041364_00088)"
+      ],
+      "events": []
+    },
+    {
+      "id": "borta-jonsdotter-sandaker",
+      "name": "Börta Jonsdotter (Sandåker, Krokstad)",
+      "shortName": "Börta Jonsdotter",
+      "initials": "BJ",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1700-tal",
+      "birthPlace": "Bohuslän (Krokstad-trakten)",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-akerman-sandaker"
+      ],
+      "branch": "ff",
+      "summary": "Hustru till klockaren Anders Åkerman på Sandåker i Krokstads socken och mor till klockaren och skolmästaren Jonas Andersson Åkerman (f. 8 jan 1749).",
+      "notes": "Originalbelagd i Krokstads födelsebok C/3 s. 151 (C0041363_00084, 8 jan 1749 i Sandåker).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 151 (bild C0041363_00084)"
       ],
       "events": []
     }
@@ -23928,7 +24047,10 @@ window.FAMILY_DATA_DEFAULT = {
         "per-jonsson-sifvetorp",
         "anna-gretha-sahlholm",
         "andreas-arvidsson-kronskog",
-        "rebecka-sophia-andersdotter-hede"
+        "rebecka-sophia-andersdotter-hede",
+        "jonas-andersson-akerman",
+        "anders-akerman-sandaker",
+        "borta-jonsdotter-sandaker"
       ],
       "artifactIds": [
         "art-edvin-dop-1866",
@@ -34519,6 +34641,10 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "text": "Genom originalgranskning i Riksarkivets husförhörslängder för Krokstad, Sanne och Mo (Bullaren) löstes dessutom tre stora gåtor på farfars bohuslänska sidogrenar. Skogvaktaren [[anders-andersson-mo|Anders Andersson]] (20 jan 1833 – 25 juni 1906) på Östra Fjället kunde följas hem till Hökelund under Svenungseröd i Mo socken — till föräldrarna [[anders-jacobsson-mo|Anders Jacobsson]] (f. 1792) & [[elisabeth-larsdotter-mo|Elisabeth Larsdotter]] (f. 1797) och farföräldrarna [[jacob-ersson-mo|soldaten Jacob Ersson]] och [[elin-jonsdotter-mo|Elin Jönsdotter]] (1748–1827) på Gerebohagen. [[anna-maria-johansdotter-aserod|Anna Maria Johansdotter]] (4 mars 1825 – 4 okt 1894) på Åseröd visade sig vara född på Åsane under Bergeröd i Sanne som dotter till [[anna-lisa-andreasdotter-sanne|Anna Lisa Andreasdotter]] (f. 1800) och drängen [[eric-algren-hogsater|Eric Algrén]] från Högsäter i Dalsland — och för [[johanna-andersdotter-krokstad|Johanna Andersdotter]] (gift med [[carl-nilsson-krokstad|Carl Nilsson]], 1819–1893) avslöjades en prästfelskrivning på bar gärning när hennes rätta födelsedatum 29 april 1833 skrevs fel till '8/3' mellan sida 35 och sida 38 i A I/21, vilket öppnade vägen till arrendatorn [[andreas-persson-allmuntorp|Andreas Persson]] (1781–1846) och [[sara-akerman-allmuntorp|Sara Åkerman]] (f. 1786) på 1/4 Allmuntorp i Krokstad!",
           "footnote": "Riksarkivet: Krokstad A I/13 s. 62, A I/17 s. 2 & 48, A I/21 s. 35 & 38, A I/25 s. 68, A I/26 s. 418, 430 & 439, A II a/1 s. 74, C/5 s. 148, C/8 nr 12 & 37, E/2 nr 14; Sanne C/4 s. 185 & A I/1 s. 9; Mo C/5 s. 507; Naverstad/Mo C/4 1792 & A I/5–A I/7."
+        },
+        {
+          "text": "Spåret på Allmuntorp i Krokstad ledde i nästa steg rakt in i två spännande 1700-talsmiljöer på farfars sida: [[andreas-persson-allmuntorp|Andreas Persson]] (1781–1846) visade sig vara son till [[per-jonsson-sifvetorp|rusthållaren Per Jonsson]] i Sifvetorp och ståndspersonsdottern [[anna-gretha-sahlholm|'Jungfru' Anna Gretha Sahlholm]] från Dinglegårdarne (vigda 17 april 1774) — medan hans hustru [[sara-akerman-allmuntorp|Sara Sophia Åkerman]] (f. 13 aug 1786) kom ur den gamla klockarsläkten Åkerman på Sandåker i Krokstad! Hennes far var skolmästaren och klockaren [[jonas-andersson-akerman|Jonas Andersson Åkerman]] (f. 8 jan 1749, gift med [[rebecka-sophia-andersdotter-hede|Rebecka Sophia Andersdotter]], d. 19 okt 1810) och hennes farfar var klockaren [[anders-akerman-sandaker|Anders Åkerman]] & [[borta-jonsdotter-sandaker|Börta Jonsdotter]] på Sandåker.",
+          "footnote": "Riksarkivet: Krokstad C/3 s. 53 (vigsel 17 apr 1774), s. 55 (vigsel 13 nov 1774) & s. 151 (Jonas f. 8 jan 1749); Krokstad C/4 s. 69 (vigsel 29 jan 1815), s. 155 ('Kloc. Jonas' 13 aug 1786), s. 171 (1789) & s. 687 (Rebecka Sophia d. 19 okt 1810)."
         }
       ]
     },
