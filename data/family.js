@@ -7567,7 +7567,7 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "fjerritslev",
           "place": "Kettrup sogn, Vester Han herred",
           "description": "'Ungkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kieldgaard' vigda 9 aug 1805 i Kettrup kirke.",
-          "artifactId": "art-dk-kettrup-1805"
+          "artifactId": "art-dk-kettrup-1805-lars-maren-vigsel"
         },
         {
           "date": "1834",
@@ -8045,26 +8045,38 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Søren Jørgensen",
       "initials": "SJ",
       "gender": "M",
-      "birthYear": 1743,
-      "birthDate": "ca 1743",
-      "birthPlace": "Horsens sogn, Ålborg amt, Danmark",
+      "birthYear": 1747,
+      "birthDate": "döpt 26 februari 1747",
+      "birthPlace": "Kinderup, Horsens sogn, Kær herred, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jorgen-andersen-kinderup",
+      "motherId": "johanne-pedersdatter-kinderup",
       "spouses": [
         "anne-christensdatter-kinderup"
       ],
       "branch": "mf",
-      "summary": "Bonde i Kinderup i Horsens sogn (Kær herred, Ålborg amt), född ca 1743–1747. Fick den 29 maj 1782 fäste på en gård i Vester Kinderup under Langholt Gods och stod i FT 1787 som 40-årig 'Bonde og gaardmand' med hustrun Anne Christensdatter och tre tjänstefolk. År 1801 hade levnadsvillkoren hårdnat — då stod han i Kinderup som 58-årig 'jordløs huusmand og gaar i dagleje' med hustrun och den 11-årige sonen Jørgen Sørensen.",
-      "notes": "Källkritik: Äldre sökutdrag förväxlade ibland grannhushållets änka Else Jørgensdatter ('Konens moder') med Søren Jørgensens familj — Rigsarkivets originalavskrifter FT 1787 & FT 1801 visar tydligt att Else Jørgensdatter var svärmor till grannen Peder Pedersen (gift med Kirsten Nielsdatter), inte till Søren Jørgensen.",
+      "summary": "Generation 8 på morfar Alfreds sida! Bonde och gårdmand i Vester Kinderup, Horsens sogn (Kær herred, Ålborg amt) — döpt den 26 februari 1747 i Horsens kirke som son till Jørgen Andersen och Johanne Pedersdatter i Kinderup (stämmer exakt med '40 år' i FT 1787!). Trolovades 29 augusti och vigdes 11 november 1781 i Horsens med Anne Christensdatter i Kinderup — med sin äldre bror Peder Jørgensen i Kinderup (döpt 8 april 1736) som förste forlover! Fick 29 maj 1782 fäste på gård i Vester Kinderup under Langholt Gods.",
+      "notes": "Trippelbevisad i Horsens originalkyrkböcker (Rigsarkivet AO): (1) Dop 26 feb 1747 (bsid=719357, op 74, enda Søren Jørgensen i Horsens 1742–1749); (2) Äldre brodern Peder Jørgensen döpt 8 april 1736 i Øster Kinderup (op 62) står som förste forlover vid Sørens vigsel 11 nov 1781 (bild 97151547); (3) FT 1787 Kinderup anger Søren Jørgensen som exakt 40 år (f. 1747).",
       "sources": [
         "Folketælling 1801 Kinderup Bye, Horsens sogn (Link-Lives pa/1-897226, s. 118, fam. 84)",
         "Rigsarkivet / Link-Lives: FT 1787 & FT 1801 Kinderup, Horsens sogn (https://link-lives.dk/en/#/pa/0-795991/related-people)",
         "Langholt Godsarkiv: Fästebrev 29 maj 1782 (Vester Kinderup)",
-        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 72/111 (trolovning 29 aug / vigsel 11 nov 1781, bild 97151547)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 72/111 (trolovning 29 aug / vigsel 11 nov 1781, bild 97151547)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 74 (dop 26 feb 1747: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (äldre brodern Peders dop 8 apr 1736 i Øster Kinderup — forlover 1781)"
       ],
       "events": [
+        {
+          "date": "26 februari 1747",
+          "year": 1747,
+          "type": "Födelse",
+          "title": "Döpt i Horsens kirke (Kinderup)",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Horsens Ægte fødde 1747: 'd. 26 Febr. Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren'.",
+          "artifactId": "art-dk-horsens-1747-soren-kinderup-dop"
+        },
         {
           "date": "11 november 1781",
           "year": 1781,
@@ -8072,7 +8084,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Vigsel i Horsens kirke (Kinderup)",
           "placeId": "hals",
           "place": "Kinderup, Horsens sogn",
-          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup."
+          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup.",
+          "artifactId": "art-dk-horsens-1781-soren-anne-vigsel"
         },
         {
           "date": "1787–1801",
@@ -8128,7 +8141,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Vigsel i Horsens kirke (Kinderup)",
           "placeId": "hals",
           "place": "Kinderup, Horsens sogn",
-          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup."
+          "description": "Trolovade 29 aug och vigda 11 nov 1781 i Horsens: Søren Jørgensen & Anne Christensdatter i Kinderup.",
+          "artifactId": "art-dk-horsens-1781-soren-anne-vigsel"
         }
       ]
     },
@@ -14115,7 +14129,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Vigsel i Horsens (Striben / Langholt)",
           "placeId": "hals",
           "place": "Horsens sogn, Kær herred",
-          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt."
+          "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt.",
+          "artifactId": "art-dk-horsens-1794-jens-marie-vigsel"
         },
         {
           "date": "1801",
@@ -14217,38 +14232,51 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "jens-jensen-horsens-1733",
-      "name": "Jens Jensen (Horsens Bye · ca 1733)",
-      "shortName": "Jens Jensen (1733)",
+      "name": "Jens Jensen Blok (Horsens Bye · 1734–ca 1790)",
+      "shortName": "Jens Jensen Blok d.m.",
       "initials": "JJ",
       "gender": "M",
-      "birthYear": 1733,
-      "birthDate": "ca 1733",
-      "birthPlace": "Horsens sogn, Kær herred, Ålborg amt, Danmark",
+      "birthYear": 1734,
+      "birthDate": "döpt 2 maj 1734",
+      "birthPlace": "Horsens Bye, Horsens sogn, Kær herred, Ålborg amt, Danmark",
       "deathYear": 1800,
       "deathDate": "1787–1801",
       "deathPlace": "Horsens sogn, Ålborg amt, Danmark",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "jens-jensen-blok-da",
+      "motherId": "mette-marie-christensdatter-horsens",
       "spouses": [
         "birthe-andersdatter-horsens-1733"
       ],
       "branch": "mf",
-      "summary": "Generation 8 på morfars danska sida! Husman i Horsens Bye (Kær herred, Ålborg amt), 54 år i FT 1787 (f. ca 1733) och gift i första äktenskapet med Birthe (Birgitte) Andersdatter. Avled mellan 1787 och 1801, då änkan Birthe bodde hos sonen Jens Jensen Blok som 'Mandens moder' (FT 1801).",
-      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
+      "summary": "Generation 9 på morfar Alfreds sida! Husman i Horsens Bye (Kær herred, Ålborg amt) — döpt den 2 maj 1734 i Horsens som son till Jens Jensen Blok d.ä. (ca 1696–1763) och Mette Marie Christensdatter! Trolovades 21 april och vigdes 20 oktober 1765 i Horsens med Birgithe (Birthe) Andersdatter (där paret 18 augusti samma år även stått faddrar ihop!). Stod som 54-årig husman i FT 1787 och avled mellan 1787 och 1801, då änkan Birthe bodde hos sonen Jens Jensen Blok d.y.",
+      "notes": "Trippelbevisad i Horsens originalkyrkbok FVD 1733–1769 (bsid=719357): (1) Dop 2 maj 1734 (opslag 61: 'Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens', enda Blok-familjen i socknen och stämmer med 54 år i FT 1787); (2) Trolovning 21 april / vigsel 20 okt 1765 (opslag 112: 'Jens Jensen Blok og Birgithe Andersd: af Horsens').",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1787 Horsens Bye, s. 71 (https://link-lives.dk/en/#/pa/0-794926/related-people)",
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)",
-        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (dop 2 maj 1734: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 112 (trolovning 21 apr / vigsel 20 okt 1765: Jens Jensen Blok og Birgithe Andersd: af Horsens)"
       ],
       "events": [
         {
-          "date": "1787",
-          "year": 1787,
-          "type": "Folkräkning",
-          "title": "Husman i Horsens Bye (FT 1787)",
+          "date": "2 maj 1734",
+          "year": 1734,
+          "type": "Födelse",
+          "title": "Döpt i Horsens kirke (Jens Blok & Mette Marie)",
           "placeId": "hals",
-          "place": "Horsens Bye, Ålborg amt",
-          "description": "54-årig husman i Horsens Bye, gift med Birgitte Andersdatter (50)."
+          "place": "Horsens Bye, Kær herred",
+          "description": "Horsens Ægte fødde 1734: 'd. 2 May: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens'.",
+          "artifactId": "art-dk-horsens-1734-jens-blok-dop"
+        },
+        {
+          "date": "20 oktober 1765",
+          "year": 1765,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens med Birgithe Andersdatter",
+          "placeId": "hals",
+          "place": "Horsens kirke, Kær herred",
+          "description": "Trolovade 21 april och vigda 20 oktober 1765: 'Jens Jensen Blok og Birgithe Andersd: af Horsens'.",
+          "artifactId": "art-dk-horsens-1765-jens-birgithe-vigsel"
         }
       ]
     },
@@ -14275,9 +14303,20 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)",
         "Rigsarkivet / Link-Lives: FT 1787 Horsens Bye, s. 71 (https://link-lives.dk/en/#/pa/0-794926/related-people)",
-        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)"
+        "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 112 (trolovning 21 apr / vigsel 20 okt 1765: Jens Jensen Blok og Birgithe Andersd: af Horsens)"
       ],
       "events": [
+        {
+          "date": "20 oktober 1765",
+          "year": 1765,
+          "type": "Vigsel",
+          "title": "Vigsel i Horsens med Jens Jensen Blok",
+          "placeId": "hals",
+          "place": "Horsens kirke, Kær herred",
+          "description": "Trolovade 21 april och vigda 20 oktober 1765 i Horsens sogn.",
+          "artifactId": "art-dk-horsens-1765-jens-birgithe-vigsel"
+        },
         {
           "date": "1801",
           "year": 1801,
@@ -19490,17 +19529,19 @@ window.FAMILY_DATA_DEFAULT = {
       "deathYear": 1764,
       "deathDate": "1 januari 1764",
       "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "eric-eriksson-galtarby-da",
+      "motherId": "brita-eriksdotter-galtarby-1688",
       "spouses": [
         "kirstin-henriksdotter-galtarby"
       ],
       "branch": "mm",
-      "summary": "Generation 10 på mormor Eiras sida! Bonde på Galtarby Nästgård i Västanfjärd under Stora ofreden och frihetstiden — född 24 februari 1688 och död på nyårsdagen 1 januari 1764 (75 år gammal)! Gift med Kirstin Henriksdotter (1690–1757) och far till bl.a. vår ana Anders Ericsson (f. 1 jan 1713), Kirstin (1720), Henrik (1724) och Pehr (1727).",
-      "notes": "Belagd i tre raka husförhörslängder för Galtarby Nästgård: RK 1736–1749 (Kuva 5: B. Eric Ersson 1688), RK 1755–1761 (Kuva 39) och RK 1758–1764 (Kuva 106, s. 73: Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764).",
+      "summary": "Generation 10 på mormor Eiras sida! Bonde på Galtarby Nästgård i Västanfjärd under Stora ofreden och frihetstiden — född/döpt 24 februari 1688 i Galtarby som son till bonden Eric Eriksson d.ä. och Brita Eriksdotter, och död på nyårsdagen 1 januari 1764 (75 år gammal)! Gift med Kirstin Henriksdotter (1690–1757) och far till bl.a. vår ana Anders Ericsson (f. 1 jan 1713), Kirstin (1720), Henrik (1724) och Pehr (1727).",
+      "notes": "Dubbelbelagd bakåt till föräldrarna: (1) Kimito dopbok 1688 (SSHY JK609 Kuva 66, s. 122, 24 Februarij): 'Galtarby: Erich Erichssons barn, b:t Erich, Modren Bryta'; (2) Kimito Rippikirja 1699–1716 (JK598 Kuva 96, s. 98, Galtarby Bool): 'Erich Erichss. B., H: Brita Ericsdr, S. Erich Erichsson'; (3) Västanfjärd RK 1758–1764 (JK631 Kuva 106, s. 73): 'Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764'.",
       "sources": [
         "SSHY: Västanfjärd Rippikirja 1736–1749 (JK631), Kuva 5 (Galtarby Nästgård: B. Eric Ersson 1688 & H:u Kirstin Henricsdr)",
-        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 & Kuva 106 (s. 73: Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764)"
+        "SSHY: Västanfjärd Rippikirja 1755–1764 (JK631), Kuva 39 & Kuva 106 (s. 73: Fad. Eric Ericsson, Natus 24/2 1688, Obiit 1/1 1764)",
+        "SSHY: Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 (24 feb 1688: Galtarby Erich Erichssons barn Erich, Modren Bryta)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: Erich Erichss. B., H: Brita Ericsdr, S. Erich Erichsson)"
       ],
       "events": [
         {
@@ -19510,8 +19551,8 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född 1688 (Galtarby / Västanfjärd)",
           "placeId": "vastanfjard",
           "place": "Galtarby Nästgård, Västanfjärd",
-          "description": "Exakt födelsedatum 24/2 1688 angivet i Västanfjärds husförhörslängd 1758–1764 (s. 73).",
-          "artifactId": "art-fi-vastanfjard-1758-galtarby-nastgard"
+          "description": "Döpt 24 februari 1688 i Kimito/Västanfjärd: 'Galtarby: Erich Erichssons barn, b:t Erich, Modren Bryta'.",
+          "artifactId": "art-fi-kimito-1688-eric-galtarby-dop"
         },
         {
           "date": "1 januari 1764",
@@ -19592,6 +19633,255 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vänoxa, Hitis",
           "description": "Hitis dopbok 1706: 'Dn: XIII post Trinit. Wänöö Anders Erssons Barn Lisa.'",
           "artifactId": "art-fi-hitis-1706-lisa-venoxa-dop"
+        }
+      ]
+    },
+    {
+      "id": "eric-eriksson-galtarby-da",
+      "name": "Eric Eriksson d.ä. (Galtarby Nästgård, Västanfjärd · belagd 1688–1710)",
+      "shortName": "Eric Eriksson d.ä.",
+      "initials": "EE",
+      "gender": "M",
+      "birthYear": 1658,
+      "birthDate": "ca 1650–1665",
+      "birthPlace": "Galtarby / Kimitoön, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "brita-eriksdotter-galtarby-1688"
+      ],
+      "branch": "mm",
+      "summary": "Generation 11 på mormor Eiras sida! Skärgårdsbonde på Galtarby Nästgård i Västanfjärd (Kimito socken) under det sena 1600-talet och stora nordiska kriget. Gift med Brita Eriksdotter och far till bl.a. vår ana Eric Ericsson (döpt 24 feb 1688), Anders, Elin och Margeta.",
+      "notes": "Belagd i både Kimito äldsta dopbok 1688 (JK609 Kuva 66, s. 122) och Kimito äldsta husförhörslängd 1699–1716 (JK598 Kuva 96, s. 98, Galtarby Bool).",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 (24 feb 1688: Galtarby Erich Erichssons barn Erich, Modren Bryta)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: Erich Erichss. B. & H: Brita Ericsdr)"
+      ],
+      "events": [
+        {
+          "date": "24 februari 1688",
+          "year": 1688,
+          "type": "Familj",
+          "title": "Sonen Eric döps i Galtarby",
+          "placeId": "vastanfjard",
+          "place": "Galtarby, Västanfjärd",
+          "description": "Kimito dopbok 1688: 'Galtarby · 24 Februarij: Erich Erichssons barn, b:t Erich, Modren Bryta.'",
+          "artifactId": "art-fi-kimito-1688-eric-galtarby-dop"
+        },
+        {
+          "date": "1699–1710",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Bonde på Galtarby Nästgård (Kimito äldsta HFL)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Står som 'Erich Erichss. B.' med hustrun Brita Ericsdotter och sönerna Erich & Anders i Kimito RK 1699–1716 (s. 98).",
+          "artifactId": "art-fi-kimito-1699-galtarby-rk"
+        }
+      ]
+    },
+    {
+      "id": "brita-eriksdotter-galtarby-1688",
+      "name": "Brita Eriksdotter (Galtarby Nästgård, Västanfjärd · belagd 1688–1710)",
+      "shortName": "Brita Eriksdotter",
+      "initials": "BE",
+      "gender": "F",
+      "birthYear": 1660,
+      "birthDate": "ca 1655–1668",
+      "birthPlace": "Kimitoön, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Galtarby Nästgård, Västanfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "eric-eriksson-galtarby-da"
+      ],
+      "branch": "mm",
+      "summary": "Generation 11 på mormor Eiras sida! Bondhustru till Eric Eriksson d.ä. på Galtarby Nästgård i Västanfjärd. Nämnd som 'Modren Bryta' vid sonen Erics dop 24 februari 1688 och med fullständigt patronymikon 'H: Brita Ericsdr' i Kimito äldsta husförhörslängd 1699–1716 (s. 98).",
+      "notes": "Belagd i Kimito Syntyneet 1688 (JK609 Kuva 66, s. 122) och Kimito RK 1699–1716 (JK598 Kuva 96, s. 98).",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 (24 feb 1688: Modren Bryta)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 (Galtarby Bool: H: Brita Ericsdr)"
+      ],
+      "events": [
+        {
+          "date": "24 februari 1688",
+          "year": 1688,
+          "type": "Familj",
+          "title": "Sonen Eric döps i Galtarby",
+          "placeId": "vastanfjard",
+          "place": "Galtarby, Västanfjärd",
+          "description": "Noterad som 'Modren Bryta' vid sonen Erics dop 24 feb 1688.",
+          "artifactId": "art-fi-kimito-1688-eric-galtarby-dop"
+        },
+        {
+          "date": "1699–1710",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Bondhustru på Galtarby Nästgård (Kimito äldsta HFL)",
+          "placeId": "vastanfjard",
+          "place": "Galtarby Nästgård, Västanfjärd",
+          "description": "Står som 'H: Brita Ericsdr' i Kimito RK 1699–1716 (s. 98).",
+          "artifactId": "art-fi-kimito-1699-galtarby-rk"
+        }
+      ]
+    },
+    {
+      "id": "jorgen-andersen-kinderup",
+      "name": "Jørgen Andersen (Kinderup, Horsens · belagd 1736–1747)",
+      "shortName": "Jørgen Andersen",
+      "initials": "JA",
+      "gender": "M",
+      "birthYear": 1708,
+      "birthDate": "ca 1700–1715",
+      "birthPlace": "Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kinderup, Horsens sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "johanne-pedersdatter-kinderup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bonde i byn Kinderup (Øster Kinderup), Horsens sogn i Kær herred, gift med Johanne Pedersdatter. I Horsens kyrkbok 1736–1747 döper paret fyra söner i Kinderup: Peder (8 apr 1736 — senare forlover åt Søren 1781!), Laurs (4 maj 1738), Christen (11 aug 1743) och vår ana Søren Jørgensen (26 feb 1747).",
+      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357): opslag 62 (1736 Peder), opslag 64 (1738 Laurs), opslag 71 (1743 Christen) och opslag 74 (26 feb 1747 Søren).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (8 apr 1736 Peder), opslag 64 (4 maj 1738 Laurs), opslag 71 (11 aug 1743 Christen) & opslag 74 (26 feb 1747 Søren)"
+      ],
+      "events": [
+        {
+          "date": "26 februari 1747",
+          "year": 1747,
+          "type": "Familj",
+          "title": "Sonen Søren döps i Kinderup, Horsens",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Jørgen Andersen och Johanne Pedersdatter i Kinderup döper sonen Søren 26 feb 1747.",
+          "artifactId": "art-dk-horsens-1747-soren-kinderup-dop"
+        }
+      ]
+    },
+    {
+      "id": "johanne-pedersdatter-kinderup",
+      "name": "Johanne Pedersdatter (Kinderup, Horsens · belagd 1736–1747)",
+      "shortName": "Johanne Pedersdatter",
+      "initials": "JP",
+      "gender": "F",
+      "birthYear": 1710,
+      "birthDate": "ca 1705–1718",
+      "birthPlace": "Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kinderup, Horsens sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jorgen-andersen-kinderup"
+      ],
+      "branch": "mf",
+      "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Jørgen Andersen i Kinderup, Horsens sogn, och mor till Peder (1736), Laurs (1738), Christen (1743) och vår ana Søren Jørgensen (döpt 26 februari 1747).",
+      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 och 74.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 & 74 (1736–1747)"
+      ],
+      "events": [
+        {
+          "date": "26 februari 1747",
+          "year": 1747,
+          "type": "Familj",
+          "title": "Sonen Søren döps i Kinderup, Horsens",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Noterad vid sonen Sørens dop 26 feb 1747 i Kinderup.",
+          "artifactId": "art-dk-horsens-1747-soren-kinderup-dop"
+        }
+      ]
+    },
+    {
+      "id": "jens-jensen-blok-da",
+      "name": "Jens Jensen Blok d.ä. (Horsens Bye · ca 1696–1763)",
+      "shortName": "Jens Jensen Blok d.ä.",
+      "initials": "JB",
+      "gender": "M",
+      "birthYear": 1696,
+      "birthDate": "ca 1696",
+      "birthPlace": "Kær herred, Ålborg amt, Danmark",
+      "deathYear": 1763,
+      "deathDate": "begr. 9 oktober 1763",
+      "deathPlace": "Horsens Bye, Horsens sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "mette-marie-christensdatter-horsens"
+      ],
+      "branch": "mf",
+      "summary": "Generation 10 på morfar Alfreds sida! Stamfar för den tre generationer långa Blok-familjen i Horsens Bye (Kær herred, Ålborg amt), född ca 1696 och begravd den 9 oktober 1763 i Horsens, 67 år gammal! Gift med Mette Marie Christensdatter och far till vår ana Jens Jensen Blok (döpt 2 maj 1734), Johanne (1736), Chresten (1738) och Chrester (1743).",
+      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357): opslag 61 (2 maj 1734 sonen Jens), opslag 63 (26 maj 1736 Johanne), opslag 64 (2 mar 1738 Chresten), opslag 70 (7 apr 1743 Chrester) och opslag 88 (begr. 9 okt 1763: 'Jens Blok gl. 67 aar').",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (2 maj 1734: Jens Bloks og Mette Marie Chrestsd: Barn Jens)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 63 (1736), opslag 64 (1738) & opslag 70 (1743)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 88 (begr. 9 okt 1763: Jens Blok gl. 67 aar)"
+      ],
+      "events": [
+        {
+          "date": "2 maj 1734",
+          "year": 1734,
+          "type": "Familj",
+          "title": "Sonen Jens döps i Horsens",
+          "placeId": "hals",
+          "place": "Horsens Bye, Kær herred",
+          "description": "Jens Blok och Mette Marie Christensdatter döper sonen Jens 2 maj 1734.",
+          "artifactId": "art-dk-horsens-1734-jens-blok-dop"
+        },
+        {
+          "date": "9 oktober 1763",
+          "year": 1763,
+          "type": "Död",
+          "title": "Begravd i Horsens, 67 år gammal",
+          "placeId": "hals",
+          "place": "Horsens Bye, Kær herred",
+          "description": "Horsens Døde 1763: 'd. 9de Octobr. begr: Jens Blok gl. 67 aar'."
+        }
+      ]
+    },
+    {
+      "id": "mette-marie-christensdatter-horsens",
+      "name": "Mette Marie Christensdatter (Horsens Bye · belagd 1734–1743)",
+      "shortName": "Mette Marie Christensdatter",
+      "initials": "MC",
+      "gender": "F",
+      "birthYear": 1705,
+      "birthDate": "ca 1700–1714",
+      "birthPlace": "Kær herred, Ålborg amt, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Horsens Bye, Horsens sogn, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jens-jensen-blok-da"
+      ],
+      "branch": "mf",
+      "summary": "Generation 10 på morfar Alfreds sida! Hustru till Jens Jensen Blok d.ä. i Horsens Bye (Kær herred, Ålborg amt) och mor till bl.a. vår ana Jens Jensen Blok (döpt 2 maj 1734), Johanne (1736), Chresten (1738) och Chrester (1743).",
+      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61, 63, 64 och 70.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (2 maj 1734), 63 (1736), 64 (1738) & 70 (1743)"
+      ],
+      "events": [
+        {
+          "date": "2 maj 1734",
+          "year": 1734,
+          "type": "Familj",
+          "title": "Sonen Jens döps i Horsens",
+          "placeId": "hals",
+          "place": "Horsens Bye, Kær herred",
+          "description": "Noterad som 'Mette Marie Chrestsd:' vid sonen Jens dop 2 maj 1734 i Horsens.",
+          "artifactId": "art-dk-horsens-1734-jens-blok-dop"
         }
       ]
     }
@@ -26809,6 +27099,296 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "HITIS DOPBOK 1706 (JK723, Kuva 135)\n\nDn: XIII post Trinit. [26 augusti 1706]\nWänöö Anders Erssons Barn Lisa.\nTestes: Matz Matsson & Hust. Ingeborg.",
         "notes": "Originalscan från SSHY (JK723, Kuva 135)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1688-eric-galtarby-dop",
+      "title": "Originalscan · Kimito dopbok 1688: Eric Ericsson i Galtarby (Eric Eriksson d.ä. & Brita)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok (1600-tal) · SSHY Finland",
+      "date": "24 februari 1688",
+      "year": 1688,
+      "imageUrl": "assets/images/fi_kimito_1688_eric_galtarby_dop.jpg",
+      "archiveRef": "Kimito (Kemiö) Syntyneet 1679–1701 (JK609), Kuva 66, s. 122 · 24 feb 1688 · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/syntyneet-vihityt-kuolleet_1679-1701_jk609/66.htm",
+      "summary": "338 år gammal originaldopnotis ur Kimito äldsta dopbok 24 februari 1688: 'Galtarby · 24 Februarij: Erich Erichssons barn, b:t Erich, Modren Bryta' — exakt datum för Fad. Eric Ericsson (24/2 1688 – 1/1 1764) på Galtarby Nästgård!",
+      "peopleIds": [
+        "eric-ericsson-galtarby",
+        "eric-eriksson-galtarby-da",
+        "brita-eriksdotter-galtarby-1688"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-fi-kimito-1699-galtarby-rk"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Galtarby 24 Februarij 1688: Erich Erichssons barn Erich, Modren Bryta",
+          "x": 0.45,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "'Galtarby · 24 Februarij: Erich Erichssons barn, b:t Erich, Modren Bryta.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO DOPBOK 1688 (JK609, Kuva 66, s. 122)\n\nGaltarby · 24 Februarij [1688]\nErich Erichssons barn, b:t [benämnt] Erich, Modren Bryta.\nFaddrarna: Carl Erichsson i Pörtsnäs, Thomas Thomasson i Galtarby, Qvinfolks Fadder: Merta Andersdotter ibid.",
+        "notes": "Originalscan från SSHY (Kimito Syntyneet 1679–1701, JK609 Kuva 66)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1699-galtarby-rk",
+      "title": "Originalscan · Kimito äldsta husförhörslängd 1699–1710: Galtarby Nästgård (Eric Eriksson d.ä. & Brita Eriksdotter)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok (1600-tal) · SSHY Finland",
+      "date": "1699–1710",
+      "year": 1699,
+      "imageUrl": "assets/images/fi_kimito_1699_galtarby_rk.jpg",
+      "archiveRef": "Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 96, s. 98 · Galtarby Bool · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1699-1716_jk598/96.htm",
+      "summary": "Kimito äldsta husförhörslängd (s. 98, Galtarby Bool): belägger 'Erich Erichss. B.', hustrun 'H: Brita Ericsdr' och sonen 'S. Erich Erichsson' (f. 24/2 1688) på fädernegården Galtarby Nästgård.",
+      "peopleIds": [
+        "eric-eriksson-galtarby-da",
+        "brita-eriksdotter-galtarby-1688",
+        "eric-ericsson-galtarby"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-fi-kimito-1688-eric-galtarby-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Erich Erichss. B., H: Brita Ericsdr, S. Erich Erichsson",
+          "x": 0.16,
+          "y": 0.28,
+          "zoom": 2.0,
+          "note": "Översta tre raderna på Galtarby Nästgård: Bonde Erich Erichsson, hustrun Brita Ericsdotter och sonen Erich Erichsson."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO HUSFÖRHÖRSLÄNGD 1699–1710 (JK598, Kuva 96, s. 98) — GALTARBY BOOL (NÄSTGÅRD)\n\nErich Erichss. B. [Bonde]\nH: Brita Ericsdr\nS. Erich Erichsson [f. 24/2 1688]\nS. Anders Erichsson\nMåg Erich Henrichsson & H: Elin Ersdotter\nD: Margeta Ersdr",
+        "notes": "Originalscan från SSHY (JK598, Kuva 96)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1747-soren-kinderup-dop",
+      "title": "Färgscan · Horsens Fødte 1747: Søren Jørgensen i Kinderup (Jørgen Andersen & Johanne Pedersdatter)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "26 februari 1747",
+      "year": 1747,
+      "imageUrl": "assets/images/dk_horsens_1747_soren_kinderup_dop.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog FVD 1733–1769 (bsid=719357), opslag 74 · 26 feb 1747 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357",
+      "summary": "Högupplöst färgscan av dopet 26 februari 1747 i Horsens: 'Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren' — stämmer exakt med '40 år' i FT 1787!",
+      "peopleIds": [
+        "soren-jorgensen-kinderup",
+        "jorgen-andersen-kinderup",
+        "johanne-pedersdatter-kinderup"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-horsens-1781-soren-anne-vigsel"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 26 Febr. 1747: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren",
+          "x": 0.45,
+          "y": 0.62,
+          "zoom": 2.0,
+          "note": "'d. 26 Febr. Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN ÆGTE FØDDE 1747 (bsid=719357, opslag 74)\n\nd. 26 Febr. [1747]\nJørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren.\nFad: Karen Lang, Anne Svendsen, Peder Svendsen, Anders Laursen og Christen Lang.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, opslag 74)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1781-soren-anne-vigsel",
+      "title": "Färgscan · Horsens Viede 1781: Søren Jørgensen & Anne Christensdatter i Kinderup",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "29 augusti / 11 november 1781",
+      "year": 1781,
+      "imageUrl": "assets/images/dk_horsens_1781_soren_anne_vigsel.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog 1770–1815, opslag 72/111 (bild 97151547) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97151547",
+      "summary": "Högupplöst färgscan av trolovningen 29 augusti och vigseln 11 november 1781 (Dom 22 p. Trin.) mellan Søren Jørgensen och Anne Christensdatter i Kinderup — med bröderna Peder Jørgensen och Henrich Christensen i Kinderup som forlovere!",
+      "peopleIds": [
+        "soren-jorgensen-kinderup",
+        "anne-christensdatter-kinderup"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-horsens-1747-soren-kinderup-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Søren Jørgensen & Anne Christensdaatter i Kinderup (Forlovere: Peder Jørgensen & Henrich Christensen)",
+          "x": 0.48,
+          "y": 0.5,
+          "zoom": 2.0,
+          "note": "Trolovade 29 aug, vigda Dom 22 p. Trin. (11 nov) 1781."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN TROLOVEDE & VIEDE 1781 (bild 97151547)\n\nd. 29 Aug. [Trolovede]: Søren Jørgensen og Anne Christensdaatter i Kinderup\nForlovere: Peder Jørgensen og Henrich Christensen i Kinderup\nViede: Dom 22 p. Trin. [11 november 1781]",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97151547)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1734-jens-blok-dop",
+      "title": "Färgscan · Horsens Fødte 1734: Jens Jensen Blok (Jens Blok & Mette Marie Christensdatter)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "2 maj 1734",
+      "year": 1734,
+      "imageUrl": "assets/images/dk_horsens_1734_jens_blok_dop.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog FVD 1733–1769 (bsid=719357), opslag 61, fol. 84 · 2 maj 1734 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357",
+      "summary": "Högupplöst färgscan av dopet 2 maj 1734 i Horsens: 'Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens' — föräldrarna till Jens Jensen Blok (vigd 1765, 54 år i FT 1787).",
+      "peopleIds": [
+        "jens-jensen-horsens-1733",
+        "jens-jensen-blok-da",
+        "mette-marie-christensdatter-horsens"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-horsens-1765-jens-birgithe-vigsel"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 2 May 1734: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens",
+          "x": 0.48,
+          "y": 0.72,
+          "zoom": 2.0,
+          "note": "'d. 2 May: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN ÆGTE FØDDE 1734 (bsid=719357, opslag 61, fol. 84)\n\nd. 2 May [1734]\nJens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens.\nFaddere: Kiersten Smeds, Maren Boesens, Jens Chrestensen, Thomas Møller, Chresten Nielsen.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, opslag 61)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1765-jens-birgithe-vigsel",
+      "title": "Färgscan · Horsens Viede 1765: Jens Jensen Blok & Birgithe Andersdatter af Horsens",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "21 april / 20 oktober 1765",
+      "year": 1765,
+      "imageUrl": "assets/images/dk_horsens_1765_jens_birgithe_vigsel.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog FVD 1733–1769 (bsid=719357), opslag 112 · 1765 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357",
+      "summary": "Högupplöst färgscan av trolovningen 21 april och vigseln 20 oktober 1765 i Horsens: 'Jens Jensen Blok og Birgithe Andersd: af Horsens' — föräldrarna till Jens Jensen Blok d.y.",
+      "peopleIds": [
+        "jens-jensen-horsens-1733",
+        "birthe-andersdatter-horsens-1733"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-horsens-1734-jens-blok-dop"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1765 d. 21 April: Jens Jensen Blok og Birgithe Andersd: Horsens | d. 20 Oct: Cop.",
+          "x": 0.48,
+          "y": 0.42,
+          "zoom": 2.0,
+          "note": "'1765 d. 21 April Jens Jensen blok og Birgithe Andersd: Horsens | d. 20 Oct: Cop: samme Personer.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN TROLOVEDE & COPULEREDE 1765 (bsid=719357, opslag 112)\n\n1765 d. 21 April [Trolovet]: Jens Jensen Blok og Birgithe Andersd: af Horsens\nd. 20 Oct: Cop: samme Personer.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, opslag 112)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1794-jens-marie-vigsel",
+      "title": "Färgscan · Horsens Viede 1794: Jens Jensen Blok i Striben & Maren Jepsdatter på Langholt",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "19 juni / 3 augusti 1794",
+      "year": 1794,
+      "imageUrl": "assets/images/dk_horsens_1794_jens_marie_vigsel.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog 1770–1815, opslag 77/111 (bild 97151552) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97151552",
+      "summary": "Högupplöst färgscan av trolovningen 19 juni och vigseln 3 augusti 1794 i Horsens: 'Jens Jensen Blok t: i Striben og Maren Jepsdatter t: paa Langholt'.",
+      "peopleIds": [
+        "jens-jensen-blok",
+        "marie-jensdatter-horsens"
+      ],
+      "placeId": "hals",
+      "compareWith": [
+        "art-dk-horsens-1765-jens-birgithe-vigsel"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "den 19de Junii / den 3de Aug. 1794: Jens Jensen Blok t: i Striben & Maren Jepsdatter t: paa Langholt",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 2.0,
+          "note": "Forlovere: Peder Erichsen fra Striben & Laurs Pedersen paa Langholt."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN TROLOVEDE & VIEDE 1794 (bild 97151552)\n\nden 19de Junii [Trolovede]: Jens Jensen Blok t: i Striben og Maren Jepsdatter t: paa Langholt\nForlovere: Peder Erichsen fra Striben, Laurs Pedersen paa Langholt\nViede: den 3de Aug. [1794]",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97151552)."
+      }
+    },
+    {
+      "id": "art-dk-kettrup-1805-lars-maren-vigsel",
+      "title": "Färgscan · Kettrup Viede 1805: Lars Christensen Thorup fra Aggersborg & Maren Jeppesdatter i Øster Kjeldgaard",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "9 augusti 1805",
+      "year": 1805,
+      "imageUrl": "assets/images/dk_kettrup_1805_lars_maren_vigsel.jpg",
+      "archiveRef": "Kettrup Sogn FKVD 1805–1814, opslag 48/91, fol. 204 (bild 94776722) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/94776722",
+      "summary": "Högupplöst färgscan på morfars raka fäderne (Nielsen-linjen): vigseln 9 augusti 1805 i Kettrup kirke mellan 'Ungkarl Lars Christensen Thorup fra Aggersborg' och 'Pigen Maren Jeppesdatter i Øster Kjeldgaard'.",
+      "peopleIds": [
+        "lars-christensen-kettrup",
+        "maren-jeppesdatter-kettrup"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Ungkarl Lars Christensen Thorup fra Aggersborg & Pigen Maren Jeppesdatter i Øster Kjeldgaard, 9 Aug 1805",
+          "x": 0.48,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "Hans forlover: Sognefogeden Christen Benzen i Aggersborg/Ullerup; hendes forlover: Gaardmand Rasmus Madsen i Kiettrup."
+        }
+      ],
+      "parsedText": {
+        "sv": "KETTRUP SOGN COPULEREDE 1805 (fol. 204, bild 94776722)\n\nSøndagen d. 7de Julii 1805 meldte sig til Ægteskab:\nUngkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kjeldgaard.\nHans Forlover var Sognefogeden Christen Benzen i Ørlen [?]; Hendes Forlover var Gaardmand Rasmus Madsen i Kiettrup.\nDette Ægteskab blev fuldbyrdet den 9 August 1805 i Kiettrup Kirke.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 94776722)."
       }
     }
   ],
