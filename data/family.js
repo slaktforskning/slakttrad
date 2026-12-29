@@ -6167,7 +6167,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 8, s. 10)",
         "Dragsfjärd Vihityt 1753 (JK626, Kuva 98, s. 190)",
-        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 54 & 69)"
+        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 54 & 69)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (22 dec 1753: Bondesonen Eric Johansson ifrån Nordanå & Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård)"
       ],
       "artifacts": [
         "art-dragsfjard-kyrka"
@@ -6209,6 +6210,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Nordanå Bergas, Dragsfjärd",
           "description": "Dragsfjärds dopbok 1733 (JK626 Kuva 8): 'Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, döptes d. samma dagen, K. Ericus.'",
           "artifactId": "art-fi-dragsfjard-1733-erik-nordana-dop"
+        },
+        {
+          "date": "22 december 1753",
+          "year": 1753,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Lisa Henricsdotter (Tynglax)",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd (Nordanå → Tynglax)",
+          "description": "Dragsfjärd vigselbok 1753 (Kuva 98): 'Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.'",
+          "artifactId": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel"
         }
       ]
     },
@@ -6234,7 +6245,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 9, s. 12)",
         "Dragsfjärd Vihityt 1753 & 1759 (Kuva 98–99)",
-        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 69 & 149)"
+        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 69 & 149)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (22 dec 1753: vigsel med Eric Johansson ifrån Nordanå)"
       ],
       "artifacts": [
         "art-dragsfjard-kyrka"
@@ -6257,6 +6269,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Dragsfjärd",
           "description": "Fick sonen Johan 1755; blev änka 1757 och gifte om sig 1759."
+        },
+        {
+          "date": "22 december 1753",
+          "year": 1753,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Eric Johansson (Nordanå)",
+          "placeId": "dragsfjard",
+          "place": "Tynglax Wästergård, Dragsfjärd",
+          "description": "Dragsfjärd vigselbok 1753 (Kuva 98): 'Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.'",
+          "artifactId": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel"
         }
       ]
     },
@@ -6463,7 +6485,7 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "M",
       "birthYear": 1731,
       "birthDate": "4 oktober 1731",
-      "birthPlace": "Dragsfjärd, Finland",
+      "birthPlace": "Dahlsby (Dalsby), Dragsfjärd, Finland",
       "deathYear": 1789,
       "deathDate": "begr. 8 april 1789",
       "fatherId": null,
@@ -6473,11 +6495,12 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bonde på Långnäs Östergård i Dragsfjärd, gift med Lisa Mårtensdotter och far till Anna Andersdotter (f. 24 jan 1766).",
-      "notes": "",
+      "notes": "Vigd 25 oktober 1752 i Dragsfjärd (SSHY JK626 Kuva 97): 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs' — avslöjar hans hemby Dahlsby (Dalsby) i Dragsfjärd.",
       "sources": [
         "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, SSHY JK623, Kuva 52 & 114)",
         "Dragsfjärd Syntyneet 1766 (JK626, Kuva 78)",
-        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 184 (begr. 8 apr 1789: Långnäs Östergårds Bonden Anders Henricsson, rötfeber, 58 år)"
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 184 (begr. 8 apr 1789: Långnäs Östergårds Bonden Anders Henricsson, rötfeber, 58 år)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 97 (25 okt 1752: Bondesonen Anders Henricsson i Dahlsby & Lisa Mårtensdotter från Långnäs)"
       ],
       "events": [
         {
@@ -6497,6 +6520,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
           "description": "Östergårds bonden Anders Henricsson begravdes 8 april 1789 i rötfeber, 58 år gammal (matchar födelseåret 1731)."
+        },
+        {
+          "date": "25 oktober 1752",
+          "year": 1752,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Lisa Mårtensdotter (Långnäs)",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd (från Dahlsby)",
+          "description": "Dragsfjärd vigselbok 1752 (Kuva 97): 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs.'",
+          "artifactId": "art-fi-dragsfjard-1752-anders-lisa-vigsel"
         }
       ],
       "deathPlace": "Långnäs Östergård, Dragsfjärd, Finland"
@@ -6524,7 +6557,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 7, 25 aug 1731)",
         "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, JK623, Kuva 52 & 114)",
-        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 114, s. 38 (Långnäs Östergård: H. Lisa Mårtensdtr, Obiit 9/12 1777)"
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 114, s. 38 (Långnäs Östergård: H. Lisa Mårtensdtr, Obiit 9/12 1777)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 7 (25 aug 1731: Mårten Carlsson & Kirstin Hinricsdotter i Långnäs Östergård — Lisa)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 97 (25 okt 1752: vigsel med Anders Henricsson i Dahlsby)"
       ],
       "events": [
         {
@@ -6544,6 +6579,26 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
           "description": "Noterad död 9/12 1777 i Dragsfjärds kommunionbok 1763–1768 (s. 38, Långnäs Östergård)."
+        },
+        {
+          "date": "25 augusti 1731",
+          "year": 1731,
+          "type": "Födelse",
+          "title": "Född på Långnäs Östergård (25 augusti 1731)",
+          "placeId": "dragsfjard",
+          "place": "Långnäs Östergård, Dragsfjärd",
+          "description": "Dragsfjärd dopbok 1731 (Kuva 7): 'Bondens Mårten Carlssons och Kirstin Hinricsdrs Barn i Långnäs Östergård, döptes d. 29 Dito K. Lisa.'",
+          "artifactId": "art-fi-dragsfjard-1731-lisa-langnas-dop"
+        },
+        {
+          "date": "25 oktober 1752",
+          "year": 1752,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Anders Henricsson (Dahlsby)",
+          "placeId": "dragsfjard",
+          "place": "Långnäs Östergård, Dragsfjärd",
+          "description": "Dragsfjärd vigselbok 1752 (Kuva 97): 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs.'",
+          "artifactId": "art-fi-dragsfjard-1752-anders-lisa-vigsel"
         }
       ]
     },
@@ -14008,7 +14063,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "KN",
       "gender": "F",
       "birthYear": 1779,
-      "birthDate": "ca 1779",
+      "birthDate": "16 maj 1779",
       "birthPlace": "Kollerup sogn, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "",
@@ -14020,12 +14075,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 7 på morfar Alfreds sida — nu 100 % kyrkboksbelagd med föräldrar i Fjerritslev! Dotter till bonden Niels Larsen (Lausen, f. ca 1742) och Maren Mortensdatter (f. ca 1742) i Fjerritslev Bye, Kollerup sogn (8 år i FT 1787, 22 år i FT 1801). Trolovades 17 oktober 1802 i Kollerup med Jens Christensen (med sin far Niels Larsen som förlovare!) och fick bl.a. dottern Ane Jensdatter den 20 juli 1813.",
-      "notes": "Åldersuppgiften skiftar något mellan FT 1834 (59 år -> f. ca 1775) och FT 1845 (65 år -> f. ca 1780), vanligt i äldre danska folkräkningar.",
+      "notes": "Nu med exakt födelse- och dopdatum i fullfärgsscan (v81): född och nöddöpt 16 maj 1779 i Fjerritslev, dopet publicerat 24 maj 1779 (Feria 2da Pentec.) i Kollerup kirke (Kollerup 1772–1828, fol. 22, nr 9, bild 91412618: 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev deres Pige Barn fød d. 16 Maj, kaldt Kirsten'; buren av morbroderns hustru Else Jens Mortensens i Bejstrup, faddrar bl.a. Niels Dalsgaard & Christen Olesen i Fjerritslev). Trolovad 17 okt 1802 med Jens Christensen (opslag 125).",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1834 Fjerritslev, Kollerup sogn (https://link-lives.dk/en/#/pa/2-905353/related-people)",
         "Rigsarkivet / Link-Lives: FT 1845 Fjerritslev husstand 36, Kollerup sogn (https://link-lives.dk/en/#/pa/4-1163765/related-people)",
         "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173, nr 6 (17 okt 1802, bild 91412718)",
-        "Rigsarkivet FT 1787 (0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup"
+        "Rigsarkivet FT 1787 (0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn 1772–1828, fol. 22, nr 9 (16/24 maj 1779: dop, bild 91412618)"
       ],
       "events": [
         {
@@ -14046,6 +14102,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "fjerritslev",
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Överlät gården i Fjerritslev till dottern Ane Jensdatter och mågen Niels Christian Larsen, hos vilka hon och maken Jens bodde på undantag 1845."
+        },
+        {
+          "date": "16 maj 1779",
+          "year": 1779,
+          "type": "Födelse",
+          "title": "Född och döpt i Fjerritslev, Kollerup (16 maj 1779)",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
+          "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
         }
       ],
       "photoUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
@@ -15612,13 +15678,13 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "NL",
       "gender": "M",
       "birthYear": 1742,
-      "birthDate": "ca 1741–1742",
+      "birthDate": "13 maj 1742 (döpt 16 maj)",
       "birthPlace": "Kollerup-trakten, Vester Han herred, Thisted amt, Danmark",
       "deathYear": null,
       "deathDate": "efter 1802",
       "deathPlace": "Fjerritslev, Kollerup sogn, Thisted amt, Danmark",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "lars-olufsen-fjerritslev",
+      "motherId": "anne-larsdatter-fjerritslev",
       "spouses": [
         "maren-mortensdatter-fjerritslev"
       ],
@@ -15626,10 +15692,12 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/dk-kollerup-1802-vigsel.jpg",
       "photoFit": "cover",
       "summary": "Generation 8 på morfar Alfreds sida! Bonde i Fjerritslev Bye, Kollerup sogn (skriven 'Niels Lausen' i FT 1787 och 'Niels Larsen' i FT 1801 samt i Kollerups vigselbok 17 oktober 1802, där prästen uttryckligen anger honom som förlovare och 'hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' när dottern Kirsten Nielsdatter gifte sig med Jens Christensen).",
-      "notes": "100 % verifierad genom Kollerup vigselbok 17 okt 1802 (opslag 125/173, bild 91412718) samt FT 1787 (0-677565) och FT 1801 (1-762123) i Fjerritslev Bye.",
+      "notes": "Helt direktbelagd i Kollerup Sogn originalkyrkböcker (färgscans): född lördagen 13 maj och döpt 16 maj 1742 i Fjerritslev som son till Lars Olufsen och Anne Larsdatter (Kollerup FVD 1712–1771, fol. 102 nr 9, bild 91412463 — enda Niels född till en Lars i Fjerritslev 1738–1744, och stämmer exakt med FT 1787/1801). Med hustrun Maren Mortensdatter i Fjerritslev (vars bror Jens Mortensen bodde i Bejstrup) fick han bl.a. Laus (14 feb 1776, bild 91412606), Ane Magrete (26 dec 1776, bild 91412611, uppkallad efter Niels mor Anne & döda syster Margrete) och vår anmoder Kirsten (16 maj 1779, bild 91412618).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173, nr 6 (17 okt 1802: 'hendes Fader Niels Larsen', bild 91412718)",
-        "Rigsarkivet FT 1787 (Link-Lives 0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup sogn"
+        "Rigsarkivet FT 1787 (Link-Lives 0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup sogn",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn FVD 1712–1771, fol. 102, nr 9 (13/16 maj 1742: dop, bild 91412463)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn 1772–1828, fol. 10 (14 feb 1776 Laus, bild 91412606), fol. 15 (26 dec 1776 Ane Magrete, bild 91412611) & fol. 22 (16 maj 1779 Kirsten, bild 91412618)"
       ],
       "events": [
         {
@@ -15641,6 +15709,26 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Prästen i Kollerup antecknade 'hendes Fader Niels Larsen begge af foranførte Fierritzlev Bye' som förlovare för Kirsten Nielsdatter och Jens Christensen.",
           "artifactId": "art-dk-kollerup-1802"
+        },
+        {
+          "date": "13 maj 1742",
+          "year": 1742,
+          "type": "Födelse",
+          "title": "Född i Fjerritslev (13 maj 1742)",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev — Niels.'",
+          "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
+        },
+        {
+          "date": "16 maj 1779",
+          "year": 1779,
+          "type": "Familj",
+          "title": "Dottern Kirsten föds i Fjerritslev",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
+          "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
         }
       ]
     },
@@ -15663,12 +15751,24 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 8 på morfar Alfreds sida! Hustru till bonden Niels Larsen (Lausen) i Fjerritslev Bye, Kollerup sogn (belagd i både FT 1787 och FT 1801) och mor till Kirsten Nielsdatter (f. ca 1779, som 1802 gifte sig med Jens Christensen i Fjerritslev).",
-      "notes": "Verifierad genom FT 1787 (Link-Lives 0-677565) och FT 1801 (1-762123) tillsammans med maken Niels Larsen och dottern Kirsten i Fjerritslev Bye.",
+      "notes": "Direkt belagd med maken Niels Lausen i Fjerritslev vid barnens dop i Kollerup 1772–1828: Laus (14 feb 1776, bild 91412606, med Jens Mortensen som fadder), Ane Magrete (26 dec 1776, bild 91412611) och vår anmoder Kirsten (16 maj 1779, bild 91412618, buren till dopet av 'Jens Mortensens Hustru Else i Beistrup' — vilket visar att Marens bror Jens Mortensen hörde hemma i grannsocknen Bejstrup).",
       "sources": [
         "Rigsarkivet FT 1787 (Link-Lives 0-677565) & FT 1801 (1-762123): Fjerritslev Bye, Kollerup sogn",
-        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173 (1802)"
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn Enesteministerialbog 1772–1828, opslag 125/173 (1802)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn 1772–1828, fol. 10 (1776), fol. 15 (1776) & fol. 22 (16 maj 1779 Kirsten, bild 91412618)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "16 maj 1779",
+          "year": 1779,
+          "type": "Familj",
+          "title": "Dottern Kirsten föds i Fjerritslev",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1779 (fol. 22, nr 9): 'Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — Kirsten.'",
+          "artifactId": "art-dk-kollerup-1779-kirsten-nielsdatter-dop"
+        }
+      ]
     },
     {
       "id": "henrich-andersson-venoxa",
@@ -20363,6 +20463,79 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Rosendal Mellangård, Dragsfjärd",
           "description": "Dopnotis 2 juli 1700 i Kimito/Dragsfjärd: 'Rosendahl Johan Olofss. B. Erich; M: Anna Påfwelsdtr.'",
           "artifactId": "art-fi-kimito-1700-eric-rosendal-dop"
+        }
+      ]
+    },
+    {
+      "id": "lars-olufsen-fjerritslev",
+      "name": "Lars (Laus) Olufsen (Fjerritslev, Kollerup · belagd 1738–1742)",
+      "shortName": "Lars Olufsen",
+      "initials": "LO",
+      "gender": "M",
+      "birthYear": 1708,
+      "birthDate": "ca 1700–1715",
+      "birthPlace": "Fjerritslev / Kollerup sogn, Vester Han herred, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kollerup sogn, Thisted amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anne-larsdatter-fjerritslev"
+      ],
+      "branch": "mf",
+      "summary": "Anfader (gen. 9 på morfars sida). Bonde i Fjerritslev, Kollerup sogn (Vester Han herred). Far till Niels Larsen/Lausen (född 13 maj 1742).",
+      "notes": "Trippelbelagd i Kollerup Sogn originalkyrkböcker (Rigsarkivet AO färgscans): (1) Across hela 7-årsperioden 1738–1744 i Kollerup FVD 1712–1771 (bilder 91412456–91412467) är 'Lars Olufsen og Anne Larsdatter af Ferslev' det ENDA Lars-par i Fjerritslev som får en son Niels (född 13 maj, döpt 16 maj 1742, fol. 102 nr 9, bild 91412463 — stämmer exakt med FT 1787 '46 år' och FT 1801 '60 år'); (2) den 17 dec 1738 fick samma par en äldre dotter Margrete (som dog späd, fol. 88 nr 12, bild 91412456) — och Niels Lausen döpte sin första dotter till 'Ane Magrete' 26 dec 1776 (bild 91412611) efter modern Anne och den döda systern Margrete; (3) Olesen-släkten i Fjerritslev (Christen Olesen & Jens Olesen) och Niels Lausen står ömsesidigt faddrar åt varandras barn 1776–1779, bl.a. Christen Olesen vid dottern Kirstens dop 16 maj 1779 (bild 91412618).",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn FVD 1712–1771, fol. 88, nr 12 (17 dec 1738: Lars Olufsen og Anne Larsdatter af Ferslev — dottern Margrete, bild 91412456)",
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn FVD 1712–1771, fol. 102, nr 9 (13/16 maj 1742: Lars Olufsen og Anne Larsdatter af Ferslev — sonen Niels, bild 91412463)"
+      ],
+      "events": [
+        {
+          "date": "13 maj 1742",
+          "year": 1742,
+          "type": "Familj",
+          "title": "Sonen Niels föds i Fjerritslev, Kollerup",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev deres Drengebarn fød Løverdag d. 13 Maji, døbt Bededag d. 16 og kaldt Niels.'",
+          "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
+        }
+      ]
+    },
+    {
+      "id": "anne-larsdatter-fjerritslev",
+      "name": "Anne Larsdatter (Fjerritslev, Kollerup · belagd 1738–1742)",
+      "shortName": "Anne Larsdatter",
+      "initials": "AL",
+      "gender": "F",
+      "birthYear": 1712,
+      "birthDate": "ca 1705–1718",
+      "birthPlace": "Kollerup-trakten, Vester Han herred, Danmark",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Kollerup sogn, Thisted amt, Danmark",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lars-olufsen-fjerritslev"
+      ],
+      "branch": "mf",
+      "summary": "Anmoder (gen. 9 på morfars sida). Hustru till Lars Olufsen i Fjerritslev, Kollerup sogn, och mor till Niels Larsen/Lausen (född 13 maj 1742).",
+      "notes": "Belagd i Kollerup FVD 1712–1771 vid barnen Margrete (17 dec 1738, fol. 88 nr 12, bild 91412456) och vår anfader Niels (13/16 maj 1742, fol. 102 nr 9, bild 91412463). Uppkallad 1776 när sonen Niels Lausen döpte sin dotter till Ane Magrete.",
+      "sources": [
+        "Rigsarkivet Arkivalieronline: Kollerup Sogn FVD 1712–1771, fol. 102, nr 9 (13/16 maj 1742: Lars Olufsen og Anne Larsdatter af Ferslev — Niels, bild 91412463)"
+      ],
+      "events": [
+        {
+          "date": "13 maj 1742",
+          "year": 1742,
+          "type": "Familj",
+          "title": "Sonen Niels föds i Fjerritslev, Kollerup",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev — Niels.'",
+          "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
         }
       ]
     }
@@ -28544,6 +28717,247 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "VESTERØ SOGN (LÆSØ) BEGRAVNE 1762 (fol. 300, bsid=172035 op 283)\n\n1. d. 3die Maj: Lars Madtsøn Dam, gl: 67 Aar og 4 Uger.",
         "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 28883949)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1742-niels-lausen-dop",
+      "title": "Färgscan · Kollerup Fødte 1742: Niels Lausen i Fjerritslev (13/16 maj 1742)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "13 maj 1742",
+      "year": 1742,
+      "imageUrl": "assets/images/dk_kollerup_1742_niels_lausen_dop.jpg",
+      "archiveRef": "Kollerup Sogn (Vester Han herred) FVD 1712–1771, fol. 102, nr 9 (bild 91412463) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412463",
+      "summary": "Högupplöst färgscan som förlänger morfars Fjerritslev-linje till generation 9: lördagen 13 maj 1742 föds Niels i Fjerritslev (döpt 16 maj) som son till Lars Olufsen och Anne Larsdatter — det enda Lars-par i Fjerritslev med en son Niels 1738–1744.",
+      "peopleIds": [
+        "niels-larsen-fjerritslev",
+        "lars-olufsen-fjerritslev",
+        "anne-larsdatter-fjerritslev"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "9. Lars Olufsen og Anne Larsdatter af Ferslev — Drengebarn fød d. 13 Maji, døbt d. 16, kaldt Niels",
+          "x": 0.5,
+          "y": 0.58,
+          "zoom": 1.9,
+          "note": "Stämmer exakt med Niels Lausens ålder i FT 1787 (46 år) & FT 1801 (60 år) samt fadder- och namnbindningen till Olesen-familjen och dottern Ane Magrete 1776."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN FØDTE 1742 (fol. 102, nr 9, bild 91412463)\n\n9. Lars Olufsen og Anne Larsdatter af Ferslev [Fjerritslev]:\nderes Drengebarn fød Løverdag d. 13 Maji [1742], døbt Bededag d. 16 og kaldt Niels.\nIntrod: Dom. 4 p. Trinit.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412463)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1776-laus-nielsen-dop",
+      "title": "Färgscan · Kollerup Fødte 1776: Laus, son till Niels Lausen & Maren Mortensdatter (14 feb 1776)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "14 februari 1776",
+      "year": 1776,
+      "imageUrl": "assets/images/dk_kollerup_1776_laus_nielsen_dop.jpg",
+      "archiveRef": "Kollerup Sogn 1772–1828, fol. 10, nr 7 (bild 91412606) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412606",
+      "summary": "Högupplöst färgscan av dopet 14 februari 1776 i Fjerritslev för Niels Lausen och Maren Mortensdatters son Laus (uppkallad efter farfadern Lars Olufsen), med morbrodern Jens Mortensen och Niels Dalsgaard bland faddrarna.",
+      "peopleIds": [
+        "niels-larsen-fjerritslev",
+        "maren-mortensdatter-fjerritslev"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "7. Niels Lausen i Fierritslev og Hustru Maren Mortensdatter — fød d. 14 Febr 1776, kaldt Laus",
+          "x": 0.45,
+          "y": 0.35,
+          "zoom": 1.9,
+          "note": "Faddere: Morten Iversen i Aarup, Jens Mortensen i Beistrup/Kettrup, Christen Nielsen i Bromshauge, Niels Dalsgaard i Fierritslev."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN FØDTE 1776 (fol. 10, nr 7, bild 91412606)\n\n7. Niels Lausen i Fierritslev og Hustru Maren Mortensdatter deres Drengebarn fød d. 14 Febr [1776], hiemmedøbt d. 16 ejusdem, kaldt Laus.\nFaddere: Morten Iversen i Aarup, Jens Mortensen, Christen Nielsen i Bromshauge, Niels Dalsgaard i Fierritslev.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412606)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1776-ane-magrete-dop",
+      "title": "Färgscan · Kollerup Fødte 1776: Ane Magrete, dotter till Niels Lausen & Maren Mortensdatter (26 dec 1776)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "26 december 1776",
+      "year": 1776,
+      "imageUrl": "assets/images/dk_kollerup_1776_ane_magrete_dop.jpg",
+      "archiveRef": "Kollerup Sogn 1772–1828, fol. 15, nr 17 (bild 91412611) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412611",
+      "summary": "Högupplöst färgscan av dopet 26 december 1776 i Fjerritslev: Niels Lausen och Maren Mortensdatter döper dottern Ane Magrete — direkt uppkallad efter Niels mor Anne Larsdatter och hans spädbarnsdöda äldre syster Margrete (1738).",
+      "peopleIds": [
+        "niels-larsen-fjerritslev",
+        "maren-mortensdatter-fjerritslev"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "17. Niels Lausen og Hustru Maren Mortensdatter i Fierritslev — fød d. 26 Decembr 1776, kaldt Ane Magrete",
+          "x": 0.48,
+          "y": 0.42,
+          "zoom": 1.9,
+          "note": "Namnbeviset som knyter Niels Lausen till föräldrarna Lars Olufsen & Anne Larsdatter (och systern Margrete f. 1738)."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN FØDTE 1776 (fol. 15, nr 17, bild 91412611)\n\n17. Niels Lausen og Hustru Maren Mortensdatter i Fierritslev deres Pige Barn fød d. 26 Decembr [1776], hiemmedøbt d. 27 ejusdem, kaldt Ane Magrete.\nDaaben publiceret Fest. Circumcis. 1777.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412611)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1779-kirsten-nielsdatter-dop",
+      "title": "Färgscan · Kollerup Fødte 1779: Kirsten Nielsdatter i Fjerritslev (16 maj 1779)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "16 maj 1779",
+      "year": 1779,
+      "imageUrl": "assets/images/dk_kollerup_1779_kirsten_nielsdatter_dop.jpg",
+      "archiveRef": "Kollerup Sogn 1772–1828, fol. 22, nr 9 (bild 91412618) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412618",
+      "summary": "Högupplöst färgscan på morfars gen. 7-anmoder Kirsten Nielsdatter: född och nöddöpt 16 maj 1779 i Fjerritslev till Niels Lausen och Maren Mortensdatter, buren till dopet av morbroderns hustru Else Jens Mortensens i Bejstrup och med Christen Olesen i Fjerritslev som fadder.",
+      "peopleIds": [
+        "kirsten-nielsdatter-kollerup",
+        "niels-larsen-fjerritslev",
+        "maren-mortensdatter-fjerritslev"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "9. Niels Lausen og Hustru Maren Mortensdatter af Fierritslev — fød d. 16 Maj 1779, kaldt Kirsten",
+          "x": 0.48,
+          "y": 0.34,
+          "zoom": 1.9,
+          "note": "Frembaaren af Jens Mortensens Hustru Else i Beistrup. Faddere: Niels Madsen i Mandstrup, Niels Dalsgaard i Fierritslev, Christen Olesen ibidem og Povel Gravens Datter Anne."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN FØDTE 1779 (fol. 22, nr 9, bild 91412618)\n\n9. Niels Lausen og Hustru Maren Mortensdatter af Fierritslev deres Pige Barn fød d. 16 Maj [1779], hiemmedøbt eod. die, kaldt Kirsten.\nDaaben publiceret Feria 2da Pentec. [24 maj 1779].\nFrembaaren af Jens Mortensens Hustru Else i Beistrup.\nFaddere: Niels Madsen i Mandstrup, Niels Dalsgaard i Fierritslev, Christen Olesen ibidem, og Povel Gravens Datter Anne.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412618)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1731-lisa-langnas-dop",
+      "title": "Originalscan · Dragsfjärd dopbok 1731: Lisa Mårtensdotter på Långnäs Östergård (25 aug 1731)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "25 augusti 1731",
+      "year": 1731,
+      "imageUrl": "assets/images/fi_dragsfjard_1731_lisa_langnas_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782, JK626, Kuva 7 (Anno 1731, Aug d. 25, Långnäs) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/7.htm",
+      "summary": "Originalnotisen från 25 augusti 1731 på Långnäs Östergård: bonden Mårten Carlsson och Kirstin Hinricsdotters dotter Lisa (döpt 29 aug 1731; prästen strök först 'Catharina' och skrev 'Lisa' ovanför).",
+      "peopleIds": [
+        "lisa-martensdotter-langnas",
+        "marten-carlsson-langnas",
+        "chirstin-henriksdotter-langnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Aug d. 25 Långnäs: Bondens Mårten Carlssons och Kirstin Hinricsdrs Barn i Långnäs Östergård, K. Lisa",
+          "x": 0.45,
+          "y": 0.68,
+          "zoom": 1.9,
+          "note": "Styrker både föräldrarna och exakt födelsedatum 25 aug 1731."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET ANNO 1731 (SSHY JK626, Kuva 7)\n\nAug. d. 25 · Långnäs:\nFöddes Bondens Mårten Carlssons och Kirstin Hinricsd:rs Barn i Långnäs Östergård, döptes d. 29 Dito K. Lisa [överstruket: Catharina].\nWittnen: Nämndeman Henric Henricsson, Bonden Johan Johansson, med sina Hustrur.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 7)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1752-anders-lisa-vigsel",
+      "title": "Originalscan · Dragsfjärd vigselbok 1752: Anders Henricsson i Dahlsby & Lisa Mårtensdotter i Långnäs",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "25 oktober 1752",
+      "year": 1752,
+      "imageUrl": "assets/images/fi_dragsfjard_1752_anders_lisa_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782, JK626, Kuva 97 (Anno 1752, Oct. d. 25) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/97.htm",
+      "summary": "Vigseln 25 oktober 1752 i Dragsfjärd mellan bondesonen Anders Henricsson i Dahlsby (Dalsby) och pigan Lisa Mårtensdotter från Långnäs — avslöjar Anders hemby före flytten till Långnäs Östergård.",
+      "peopleIds": [
+        "anders-hindersson-langnas",
+        "lisa-martensdotter-langnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Oct. d. 25 [1752]: Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs",
+          "x": 0.45,
+          "y": 0.56,
+          "zoom": 1.9,
+          "note": "Visar att Anders var bondeson från Dahlsby i Dragsfjärd."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT ANNO 1752 (SSHY JK626, Kuva 97)\n\nOct. d. 25:\nBondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 97)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel",
+      "title": "Originalscan · Dragsfjärd vigselbok 1753: Eric Johansson ifrån Nordanå & Lisa Henricsdotter ifrån Tynglax",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "22 december 1753",
+      "year": 1753,
+      "imageUrl": "assets/images/fi_dragsfjard_1753_erik_lisa_tynglax_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782, JK626, Kuva 98 (Anno 1753, Decembris d. 22) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/98.htm",
+      "summary": "Vigseln 22 december 1753 i Dragsfjärd som knyter Nordanå Bergas till Tynglax Wästergård (mormors 1540-linje): bondesonen Eric Johansson ifrån Nordanå och bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.",
+      "peopleIds": [
+        "erik-johansson-tynglax",
+        "lisa-henriksdotter-tynglax"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Decembris d. 22 [1753]: Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård",
+          "x": 0.48,
+          "y": 0.42,
+          "zoom": 1.9,
+          "note": "Själva bryggan in i den gamla Tynglax-släkten (belagd tillbaka till 1540)."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT ANNO 1753 (SSHY JK626, Kuva 98)\n\nDecembris d. 22:\nBondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 98)."
       }
     }
   ],
