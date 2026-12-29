@@ -12660,8 +12660,8 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AH",
       "gender": "M",
       "birthYear": null,
-      "birthDate": "1800-talets slut",
-      "birthPlace": "Åboland, Finland",
+      "birthDate": "1872",
+      "birthPlace": "Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -12673,9 +12673,11 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Enligt Geni (Jari Henriksson) far till Väini Juliana Holmström (f. 5 sep 1900 i Västanfjärd), gift med Julia Augusta Henriksdotter. (Obs: Ej att förväxla med den kände Fabergé-guldsmeden med samma namn i S:t Petersburg!)",
-      "notes": "Trolig sekundärkälla (Geni). Föräldrarna till August Wilhelm Holmström är ännu okända och behöver kontrolleras mot Västanfjärds/Kimitos kyrkböcker.",
+      "notes": "Belagd i original i Västanfjärds mantalslängd 1900 (Kansallisarkisto T:229, Östanå nr 2 Björkas Södergård, fol. 15, s. 721): 'Sjöm. August Holmström, 72, h. Julia, 72, B. 0–1' (född 1872, sjöman, med hustrun Julia född 1872 och en dotter född före våren 1900 — Väini föddes 5 sep 1900). År 1888 (T:161 s. 631) och 1890 (T:169 s. 653) tjänade han som ung dräng ('D. August Holmström 72') på Östanå Backas/Björkas (troligen son till torparen Johan Holmström f. 1835 & h. Hedda f. 1844 på Östanå Backas, men ej ännu styrkt i dopbok). Märkt 'Trolig linje' tills Västanfjärds födelsebok 1900 (ej öppet digitaliserad) bekräftar honom som far till Väini.",
       "sources": [
-        "Geni.com (profil 6000000041091640660, ej ännu verifierad i originalkyrkbok)"
+        "Kansallisarkisto Astia, Turun ja Porin läänin henkikirja 1900 (T:229, Västanfjärd Östanå Björkas Södergård, s. 721): https://astia.narc.fi/uusiastia/viewer/?fileId=5994925346&aineistoId=2308136966",
+        "Kansallisarkisto Astia, henkikirja 1888 (T:161 s. 631) & 1890 (T:169 s. 653, Östanå)",
+        "Geni.com (profil 6000000041091640660 — kopplingen till dottern Väini f. 5/9 1900 väntar på Västanfjärds födelsebok 1900)"
       ],
       "events": []
     },
@@ -12686,8 +12688,8 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "JH",
       "gender": "F",
       "birthYear": null,
-      "birthDate": "1860–1870-tal",
-      "birthPlace": "Västanfjärd / Åboland, Finland",
+      "birthDate": "1872",
+      "birthPlace": "Västanfjärd, Kimitoön, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": "henrik-johan-pusulin",
@@ -12699,9 +12701,11 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Enligt Geni mor till Väini Juliana Holmström (1900–1969) och dotter till Henrik Johan Henriksson (Pusulin) och Eva Laxell från Vänoxa i Hitis.",
-      "notes": "Trolig sekundärkälla (Geni); behöver kontrolleras mot Västanfjärds födelsebok 1900 och husförhörslängder (SSHY).",
+      "notes": "Belagd i original i Västanfjärds mantalslängd 1900 (Kansallisarkisto T:229, Östanå nr 2 Björkas Södergård, s. 721): 'Sjöm. August Holmström, 72, h. Julia, 72, B. 0–1'. Födelseåret 1872 passar exakt med att föräldrarna Henrik Johan Pusulin och Eva Laxell flyttade in från Kimito till Brännboda i Västanfjärd den 20 november 1871 och att änkan Eva Henrikssons barnaskara i Finsjö minskade från B. 1–3 (1888) till B. 1–2 (1889) precis när en dotter född 1872 lämnade hemmet. Behåller markeringen 'Trolig linje' tills Västanfjärds födelseböcker 1872 och 1900 (ej öppet digitaliserade på SSHY/Astia) kan kontrolleras.",
       "sources": [
-        "Geni.com (profiler 6000000041091640660 & 6000000032973781022, ej verifierad i originalkyrkbok)"
+        "Kansallisarkisto Astia, Turun ja Porin läänin henkikirja 1900 (T:229, Västanfjärd Östanå Björkas, s. 721): https://astia.narc.fi/uusiastia/viewer/?fileId=5994925346&aineistoId=2308136966",
+        "Kansallisarkisto Astia, Västanfjärd henkikirjat 1888–1890 (Finsjö, Enkan Eva Henriksson 39)",
+        "Geni.com (profiler 6000000041091640660 & 6000000032973781022 — exakta dopnotiser 1872 & 1900 ännu ej öppet digitaliserade)"
       ],
       "events": []
     },
@@ -12712,8 +12716,8 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "HP",
       "gender": "M",
       "birthYear": 1838,
-      "birthDate": "1838",
-      "birthPlace": "Pusula, Nyland, Finland",
+      "birthDate": "31 juli 1838",
+      "birthPlace": "Kaukela Wanha Sippala, Pusula, Nyland, Finland",
       "deathYear": 1887,
       "deathDate": "1887",
       "deathPlace": "Åboland, Finland",
@@ -12726,9 +12730,12 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 6 på mormors sida (trolig sekundärkälla via Geni)! Född 1838 i Pusula-släkten Pusulin, gift med Eva Laxell från Vänoxa i Hitis, död 1887.",
-      "notes": "Enligt Geni son till Henrik Henriksson och Margareta Mariasdotter Pusulin (1808–1857). Ej ännu direkt kontrollerad i SSHY/HisKi.",
+      "notes": "Originalkällebelagd från födelse till äktenskap och flytt till Västanfjärd (Kansallisarkisto & SSHY): Född och döpt 31 juli 1838 i Kaukela Wanha Sippala, Pusula ('Föräldrar: Drengen Henric Henricsson och hans Hustru Greta Pusulin, 30 år', Pusula Syntyneet 1828–1840 s. 200 bild 103). Inflyttade 24 oktober 1869 från Kyrkslätt till Westankärr i Kimito (nr 13, bild 142), vigdes 2 januari 1870 i Kimito med Eva Laxell (Kimito Vigda 1869 nr 66, bild 51; RK 1866–1872 s. 221c bild 237), och flyttade 26 okt / 20 nov 1871 med hustru och sönerna Johan Viktor (f. 27/6 1869) och August Wilhelm (f. 8/7 1871) till Brännboda i Västanfjärd (Västanfjärd Inflyttade 1871 nr 22–25, bild 50). Guldfärgen i trädet beror enbart på att dottern Julias dopnotis ~1872 i Västanfjärd ännu inte är öppet digitaliserad.",
       "sources": [
-        "Geni.com (profil 6000000032973781022, ej verifierad i originalkyrkbok)"
+        "Kansallisarkisto Astia, Pusula Syntyneet 1828–1840 s. 200 (bild 103, 31 jul 1838): https://astia.narc.fi/uusiastia/viewer/?fileId=5916398054&aineistoId=1168752669",
+        "SSHY Kimito inflyttade 1869 nr 13 (bild 142) & vigda 1869 nr 66 / vigd 2/1 1870 (bild 51)",
+        "SSHY Kimito rippikirja 1866–1872 s. 221c (bild 237, Westankärr): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1866-1872_mko21-41/237.htm",
+        "SSHY Kimito utflyttade 1871 nr 34 (bild 166) & Västanfjärd inflyttade 1871 nr 22–25 (bild 50, till Brännboda)"
       ],
       "events": []
     },
@@ -12754,12 +12761,15 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 6 på mormors sida (kopplingen från Väini 1900 via Julia Augusta vilar på Geni, men Evas egen födelse och uppväxt är nu primärkällbelagda i kyrkböckerna!). Född utom äktenskapet 17 juli 1839 på Vänoxa Mellangård i Hitis av ogifta pigan Hedda Stina Höglund (ingen far nämnd). Växte upp i styvfadern Gustaf Adolf Laxells hushåll i Västanfjärd och bar hans efternamn Laxell vid konfirmationen 1855.",
-      "notes": "Kyrkbokskontrollerad på SSHY: Hitis födelsebok 1839 (bild 53) anger 'Vänoxa: Mellangårds Pigan Hedda Stinas oägta barn Eva föddes den 17 och döptes den 21 Juli' — ingen far angiven. Modern gifte sig först 15 april 1841 med sjömannen Gustaf Adolf Laxell (Västanfjärd vigda 1841, bild 83). I fyra raka husförhörslängder i Västanfjärd (1837–1857, ända till 16 år efter vigseln) står Eva kvar som 'oäkta' / 'Notha', medan parets gemensamma dotter Gustafva (f. 1846) står som äkta. Gustaf Adolf Laxell har därför tagits bort som biologisk far (och Ullner-grenen bakom honom har inte lagts in). Kopplingen nedåt till Väini (f. 1900) väntar fortfarande på kontroll i Västanfjärds födelsebok 1900.",
+      "notes": "Originalkällebelagd i obruten kedja 1839–1920 (SSHY & Kansallisarkisto): Född 17 juli 1839 i Vänoxa Mellangård, Hitis, som pigan Hedda Stina Höglunds oäkta dotter (Hitis födelsebok 1839 bild 53 — ingen far angiven; stod kvar som 'Notha' i Västanfjärd RK 1837–1864). Flyttade 7 dec 1869 från Västanfjärd med sonen Johan Viktor (f. 27/6 1869) till Westankärr i Kimito (bild 46 & 143, där prästen skriver 'mannen dr. Pusulin'), vigdes 2 januari 1870 i Kimito med Henrik Johan Henriksson (Pusulin), och flyttade 20 nov 1871 tillbaka till Brännboda i Västanfjärd. Följd som fattig änka ('Enkan Eva Henriksson, f. 1839') i Västanfjärds mantalslängder 1888–1900 (Finsjö, där barnantalet minskar från B. 1–3 år 1888 till B. 1–2 år 1889 exakt när en dotter f. ~1872 lämnar hemmet, följt av dottern Lotta f. 1874 år 1890) samt 1920 (Vesterillo Mellangård). Behåller markeringen 'Trolig linje' enbart tills dottern Julias (f. 1872) och dotterdottern Väinis (f. 1900) dopnotiser kan kontrolleras i Västanfjärds efter-1864-böcker.",
       "sources": [
         "SSHY Hiittinen syntyneet-vihityt-kuolleet 1807–1859, bild 53 (17 juli 1839, Vänoxa)",
         "SSHY Västanfjärd rippikirja 1837–1850 s. 67 (bild 71) & s. 190 (bild 196); 1851–1857 s. 88 (bild 91) & s. 128 (bild 131)",
         "SSHY Västanfjärd rippilapset 1845–1885, bild 19 (konfirmerad 10 juni 1855 som 'Drengdottern Eva Laxell')",
-        "Geni.com (profil 6000000032973678111 — kopplingen till Julia Augusta & Väini ej kyrkbokskontrollerad)"
+        "Geni.com (profil 6000000032973678111 — kopplingen till Julia Augusta & Väini ej kyrkbokskontrollerad)",
+        "SSHY Västanfjärd RK 1858–1864 s. 121, 117, 107, 92 & utflyttade 7 dec 1869 nr 29–30 (bild 46)",
+        "SSHY Kimito inflyttade 14 dec 1869 nr 65 (bild 143), vigda 2 jan 1870 (bild 51) & RK 1866–1872 s. 221c (bild 237)",
+        "Kansallisarkisto Astia, Turun ja Porin läänin henkikirjat (Västanfjärd): 1888 (T:161 s. 619), 1889 (T:165 s. 608), 1890 (T:169 s. 641), 1900 (T:229 s. 700) & 1920 (T:445 s. 700)"
       ],
       "events": [
         {
@@ -13487,13 +13497,13 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "henrik-henriksson-pusula",
-      "name": "Henrik Henriksson (Pusula)",
+      "name": "Henric Henricsson (Somero & Kaukela Wanha Sippala, Pusula)",
       "shortName": "Henrik (Pusula)",
       "initials": "HH",
       "gender": "M",
       "birthYear": 1805,
-      "birthDate": "ca 1805",
-      "birthPlace": "Pusula, Nyland, Finland",
+      "birthDate": "2 maj 1804",
+      "birthPlace": "Somero, Egentliga Tavastland, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -13505,9 +13515,10 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 7 på mormors sida (trolig sekundärkälla via Geni)! Gift med Margareta Mariasdotter Pusulin (1808–1857) och far till bl.a. Henrik Johan Henriksson (1838–1887).",
-      "notes": "Källkritik: På vissa Geni-profiler kallas han 'Henrik Henriksson Storm' och på andra 'Karl Henrik Henriksson' — tillnamnet Storm bör kontrolleras direkt i Pusula kyrkbok innan det antas som säkert.",
+      "notes": "RÄTTAT GENI-FEL genom originalkyrkböcker i Pusula (SSHY & Kansallisarkisto): Geni blandade ihop honom med en 'Henrik Henriksson Storm' / 'Karl Henrik', men i Pusula Rippikirja 1831–1837 s. 383 (Kaukela Wanha Sippala tjenstefolk, SSHY bild 198) står han helt utan tillnamn som 'Rusthålls drg. Henric Henricsson', född 2 maj 1804 i Somero, inflyttad 1837 (nr 26) från Somero med hustrun Margreta Pusulin (f. 2/6 1808 i Pusula) och döttrarna Margreta Ulrica (f. 21/4 1829) och Maria Helena (f. 9/9 1835 i Somero). Även i sonen Henric Johans födelsenotis 31 juli 1838 står han enbart som 'Drengen Henric Henricsson'.",
       "sources": [
-        "Geni.com (profil 6000000032973862919, ej verifierad i originalkyrkbok)"
+        "SSHY Pusula rippikirja 1831–1837 s. 383 (bild 198, Kaukela Wanha Sippala): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1831-1837_tk712/198.htm",
+        "Kansallisarkisto Astia, Pusula Syntyneet 1828–1840 s. 200 (bild 103, 31 jul 1838): https://astia.narc.fi/uusiastia/viewer/?fileId=5916398054&aineistoId=1168752669"
       ],
       "events": []
     },
@@ -13532,9 +13543,11 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 7 på mormors sida (trolig sekundärkälla via Geni)! Född 2 juni 1808 i Pusula som dotter till Maria Simonsdotter Pusulin (f. Händell) och avled 9 februari 1857 på Öysti i Pusula.",
-      "notes": "Sekundärkälla (Geni); behöver verifieras mot Pusula födelse- och dödbok i SSHY/HisKi.",
+      "notes": "Originalkällebelagd i Pusula och Somero (SSHY & Kansallisarkisto): född 2 juni 1808 som 'D. Gretha oägta' till Maria Simonsdotter Händell på Hirvijoki Knapi (Pusula RK 1805–1810 s. 81 bild 45, 1811–1816 s. 517 bild 56, 1817–1823 bild 56 & 49). Det utomäktenskapliga ursprunget förklarar varför hon bar metronymikonet 'Mariasdotter' och senare namnet 'Pusulin' (efter hemsocknen Pusula). Gift med drängen Henric Henricsson (f. 2/5 1804 i Somero); inflyttade 1837 från Somero till Kaukela Wanha Sippala i Pusula (RK 1831–1837 s. 383 bild 198), där sonen Henric Johan föddes 31 juli 1838 (Pusula Syntyneet s. 200 bild 103, modern angiven som 'Greta Pusulin, 30 år').",
       "sources": [
-        "Geni.com (profil 6000000032973862919, ej verifierad i originalkyrkbok)"
+        "SSHY Pusula rippikirja 1811–1816 s. 517 (bild 56 — 'D. Gretha oägta 2/6 1808'): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1811-1816_tk711/56.htm",
+        "SSHY Pusula rippikirja 1831–1837 s. 383 (bild 198, Kaukela Wanha Sippala — 'H:u Margreta Pusulin 2/6 1808 Pusula'): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1831-1837_tk712/198.htm",
+        "Kansallisarkisto Astia, Pusula Syntyneet 1828–1840 s. 200 (bild 103, 31 jul 1838): https://astia.narc.fi/uusiastia/viewer/?fileId=5916398054&aineistoId=1168752669"
       ],
       "events": []
     },
@@ -13545,7 +13558,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "MH",
       "gender": "F",
       "birthYear": 1785,
-      "birthDate": "1785",
+      "birthDate": "17 november 1785",
       "birthPlace": "Hirvijoki Knapi, Pusula, Finland",
       "deathYear": 1840,
       "deathDate": "1840",
@@ -13557,23 +13570,24 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 8 på mormors sida (trolig sekundärkälla via Geni & Pusula rippikirja-referenser)! Född 1785 i Pusula (kopplad till rusthållet/torpet Hirvijoki Knapi i Pusula rippikirja 1788–1804) och död 1840; mor till Margareta Pusulin (1808–1857).",
-      "notes": "Geni hänvisar till Pusula rippikirja 1788–1793 och 1788–1804 (Hirvijoki Knapi, Händell); originalbild ännu ej personligen kontrollerad.",
+      "notes": "Originalkällebelagd i fem raka husförhörslängder i Pusula (SSHY 1782–1823): dotter till smeden Simon Jacobsson Händell (1757–1823) och Anna Nilsdotter (f. 1761) på Hirvijoki Knapi; exakt födelsedatum 17 november 1785 direkt läst i RK 1770–1787 (bild 246), 1817–1823 s. 101–102 (bild 56) och Hannula torphus s. 87–88 (bild 49). Mor till den oäkta dottern 'D. Gretha oägta' (Margreta Pusulin, f. 2/6 1808).",
       "sources": [
-        "Geni.com (profil 6000000032973344619, refererar till Pusula rippikirja 1788–1804)"
+        "SSHY Pusula rippikirja 1770–1787 (bild 246 — 'D:r Maria Simonsd:r 17/11 1785'): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1770-1787_tk710/246.htm",
+        "SSHY Pusula rippikirja 1805–1810 s. 81 (bild 45), 1811–1816 s. 517 (bild 56) & 1817–1823 s. 101–102 (bild 56) & s. 87–88 (bild 49)"
       ],
       "events": []
     },
     {
       "id": "simon-jacobsson-handell",
-      "name": "Simon Jacobsson Händell (Hirvijoki Knapi, Pusula)",
+      "name": "Simon Jacobsson Händell (Smed · Hirvijoki Knapi, Pusula)",
       "shortName": "Simon Händell",
       "initials": "SH",
       "gender": "M",
       "birthYear": 1755,
-      "birthDate": "1750-tal",
-      "birthPlace": "Pusula, Nyland, Finland",
+      "birthDate": "1757",
+      "birthPlace": "Pusula-trakten, Nyland, Finland",
       "deathYear": null,
-      "deathDate": "",
+      "deathDate": "8 april 1823",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -13583,21 +13597,23 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 9 på mormors sida (trolig sekundärkälla via Geni)! Kopplad till Hirvijoki Knapi i Pusula socken, gift med Anna Ericsdotter Knapi och far till Maria Simonsdotter Händell/Pusulin (1785–1840).",
-      "notes": "Källkritik: Ett ännu osäkrare Geni-spår (profil 6000000132435276869) anger hans föräldrar som Jakob Josephsson Seppä och Walborg — det ledet är ännu för osäkert för att läggas in som nod utan kontroll i Pusula födelsebok.",
+      "notes": "Originalkällebelagd i fem raka husförhörslängder i Pusula (SSHY 1782–1823): inflyttad 1784 till Hirvijoki Knapi som 'Smed. Simon Jacobs:' (f. 1757, RK 1770–1787 bild 246), därefter 'Smed. Simon Händel' gift med 'H. Anna Nilsd:r' (f. 1761). Exakt dödsdatum 8 april 1823 direkt läst i Pusula RK 1817–1823 s. 101–102 (bild 56). Källkritik: Genis ogrundade föräldraspår (Jakob Josephsson Seppä) är ej styrkt i Pusula födelsebok och har inte lagts in.",
       "sources": [
-        "Geni.com (profiler 6000000032973344619 & 6000000132435276869, ej verifierade i originalkyrkbok)"
+        "SSHY Pusula rippikirja 1770–1787 (bild 246, Hirvijoki Knapi — 'Smed. Simon Jacobs: 1757'): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1770-1787_tk710/246.htm",
+        "SSHY Pusula rippikirja 1788–1804 s. 538 (bild 59) & 1811–1816 s. 517 (bild 56)",
+        "SSHY Pusula rippikirja 1817–1823 s. 101–102 (bild 56 — död 8/4 1823): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1817-1823_tk711/56.htm"
       ],
       "events": []
     },
     {
       "id": "anna-ericsdotter-knapi",
-      "name": "Anna Ericsdotter Knapi (Hirvijoki, Pusula)",
+      "name": "Anna Nilsdotter (Hirvijoki Knapi, Pusula)",
       "shortName": "Anna Knapi",
       "initials": "AK",
       "gender": "F",
       "birthYear": 1755,
-      "birthDate": "1750-tal",
-      "birthPlace": "Hirvijoki Knapi, Pusula, Finland",
+      "birthDate": "1761",
+      "birthPlace": "Pusula, Nyland, Finland",
       "deathYear": null,
       "deathDate": "",
       "fatherId": null,
@@ -13609,9 +13625,12 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "secondary",
       "summary": "Generation 9 på mormors sida (trolig sekundärkälla via Geni)! Gift med Simon Jacobsson Händell på Hirvijoki Knapi i Pusula och mor till Maria Simonsdotter Pusulin (1785–1840).",
-      "notes": "Sekundärkälla (Geni); behöver verifieras i Pusula kyrkböcker (SSHY/HisKi).",
+      "notes": "RÄTTAT GENI-FEL genom fyra raka originalhusförhörslängder i Pusula (SSHY): Geni kallade henne felaktigt 'Anna Ericsdotter Knapi', men i Pusula Rippikirja 1788–1804 s. 538 (bild 59), 1805–1810 s. 81 (bild 45), 1811–1816 s. 517 (bild 56) och 1817–1823 s. 101–102 (bild 56) står hon entydigt som 'H. Anna Nilsd:r', född 1761 i Pusula, hustru till smeden Simon Jacobsson Händell på Hirvijoki Knapi. Hela Pusula-kedjan är nu originalkällebelagd 1757–1871; guldfärgen beror enbart på att Västanfjärds födelseböcker 1872 och 1900 längst ner i ledet ännu inte är öppet digitaliserade.",
       "sources": [
-        "Geni.com (profil 6000000032973344619, ej verifierad i originalkyrkbok)"
+        "SSHY Pusula rippikirja 1788–1804 s. 538 (bild 59, Hirvijoki Knapi): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1788-1804_tk711/59.htm",
+        "SSHY Pusula rippikirja 1805–1810 s. 81 (bild 45): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1805-1810_tk711/45.htm",
+        "SSHY Pusula rippikirja 1811–1816 s. 517 (bild 56): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1811-1816_tk711/56.htm",
+        "SSHY Pusula rippikirja 1817–1823 s. 101–102 (bild 56): https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1817-1823_tk711/56.htm"
       ],
       "events": []
     },
@@ -14720,13 +14739,14 @@ window.FAMILY_DATA_DEFAULT = {
       "photoUrl": "assets/images/dk-hillerslev-1814-jens.jpg",
       "photoFit": "cover",
       "summary": "Generation 7 på morfar Alfreds sida — nyupptäckt direkt i Hillerslevs originalkyrkbok! Gift 5 juni 1814 i Hillerslev kirke som 28-årig tjänstekarl i Kjelstrup med Kirsten Marie Larsdatter (21 år), blev husman i Hillerslev där sonen Jens Christian Sørensen föddes 30 september 1814, och flyttade senare med familjen till Østerild (1825) och Skinnerup (1833–1840) i Thy.",
-      "notes": "Enligt FT 1850, 1855 och 1860 i Skinnerup var han född i Østerild sogn, Thisted amt (ca 1783–1785). Starkt forskningsspår (ej inlagt som trädgren p.g.a. saknad dopnotis): i Østerild Vesterby (FT 1787, Link-Lives 0-669569) finns en 4-årig Søren Jensen, son till Jens Larsen Frost/Søe (f. ca 1755) & Kirsten Jepsdatter (f. ca 1756), konfirmerad 31 mars 1799 i Østerild ('Søren / Jens Frostes af Vesterbye', opslag 261/282, bild 91685054), där familjen bevisligen använde släktnamnet 'Søe' (1784). Eftersom själva dopnotisen 1780–1787 saknas i Hunstrup-Østerilds bok dokumenteras spåret ärligt här utan att räkna det som 100 % bevisat.",
+      "notes": "Enligt FT 1850, 1855 och 1860 i Skinnerup var han född i Østerild sogn, Thisted amt (ca 1783–1785). Originalkontroll i Hunstrup-Østerild kirkebog 1768–1814 (Rigsarkivet bsid=164705, opslag 42–53 & 257–259): Ingen 'Søren Christian' döptes i Østerild 1782–1786. Däremot fanns TVÅ samtida 'Søren' i Østerild Vesterby (Jens Thomsen Kiers son f. 14 juni 1782, konf. 1797, resp. Jens Larsen Frosts & Kirsten Jepsdatters son, konf. 31 mars 1799 opslag 257 — vars bror Friderich föddes 16 jan 1787 i Vesterby, opslag 53) samt en lokal Søe-familj i Sønderby ('Jens Kristian og Anne Søe', 1781 opslag 42). Föräldrarna läggs därför medvetet INTE in utan skifte eller lägdsrulle som avgör vilken linje som är rätt.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Hillerslev Sogn Viede 1814–1832, opslag 1/23, nr 2 (vigsel 5 jun 1814, bild 75975305)",
         "Rigsarkivet Arkivalieronline: Hillerslev Sogn Fødte Mænd 1814–1832, opslag 6/52, nr 8 (dop 30 sep 1814, bild 75975243)",
         "Rigsarkivet FT 1834 & Link-Lives (ID 3.0-1572241)",
         "Rigsarkivet FT 1850, 1855 & 1860 Skinnerup (födelseort Østerild sogn; Link-Lives 3.0-1028853)",
-        "Hunstrup–Østerild Enesteministerialbog 1768–1814, opslag 261/282 (konfirmation 31 mar 1799, bild 91685054 — troligt spår)"
+        "Hunstrup–Østerild Enesteministerialbog 1768–1814, opslag 261/282 (konfirmation 31 mar 1799, bild 91685054 — troligt spår)",
+        "Rigsarkivet Arkivalieronline, Hunstrup-Østerild Enesteministerialbog 1768–1814 (bsid=164705, opslag 42–53 & 257–259)"
       ],
       "events": [
         {
@@ -25369,6 +25389,155 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "VÄSTANFJÄRD RIPPIKIRJA 1764–1774 (JK631, Kuva 42) — PÖRTSNÄS MÅGSHOLM\n\nTorp. Eric Hindersson | 18/5 1705\nH:u Maria Eriksdotter | 1702\nMågen Hans Mattsson | 27/6 1736\nH:u Maria Eriksdotter | 1/8 1740\n\nKälla: SSHY, Västanfjärd JK631, Kuva 42.",
         "notes": "Autentisk 1760-talshusförhörslängd från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-pusula-1838-henrik-johan",
+      "title": "Originalscan · Födelsenotis för Henrik Johan Pusulin (31 juli 1838)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalfödelsebok · Kansallisarkisto Finland",
+      "date": "31 juli 1838",
+      "year": 1838,
+      "imageUrl": "assets/images/fi_pusula_1838_henrik_johan.jpg",
+      "archiveRef": "Pusula Syntyneet 1828–1840 (I C:3), s. 200, bild 103 · Kansallisarkisto Astia",
+      "credit": "Kansallisarkisto / Riksarkivet Finland (Astia · Public domain)",
+      "sourceUrl": "https://astia.narc.fi/uusiastia/viewer/?fileId=5916398054&aineistoId=1168752669",
+      "summary": "Originalnotis ur Pusulas födelsebok den 31 juli 1838 som bekräftar 'Henric Johan ifr. Kaukela Wanha Sippala', son till 'Drengen Henric Henricsson och hans Hustru Greta Pusulin (30 år)' — och som tillsammans med Pusula RK 1831–1837 avfärdade Genis felaktiga 'Storm'-namn och visade att fadern var född 2 maj 1804 i Somero.",
+      "peopleIds": [
+        "henrik-johan-pusulin",
+        "henrik-henriksson-pusula",
+        "margareta-pusulin"
+      ],
+      "placeId": "pusula",
+      "compareWith": [
+        "art-fi-pusula-1811-handell",
+        "art-fi-kimito-1870-pusulin-laxell"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Henric Johan · 31/7 1838 · Henric Henricsson & Greta Pusulin",
+          "x": 0.55,
+          "y": 0.36,
+          "zoom": 2.1,
+          "note": "'Henric Johan ifr. Kaukela Wanha Sippala | 31. 31. | Föräldrar: Kaukela Wanha Sippala Drengen Henric Henricsson och hans Hustru Greta Pusulin'."
+        }
+      ],
+      "parsedText": {
+        "sv": "PUSULA FÖDELSEBOK 1828–1840 (s. 200, bild 103) — JULI 1838\n\nHenric Johan ifr. Kaukela Wanha Sippala\nFödd 31, döpt 31 juli 1838\nFöräldrar: Kaukela Wanha Sippala Drengen Henric Henricsson och hans Hustru Greta Pusulin (30 år)\n\nKälla: Kansallisarkisto Astia, Pusula Syntyneet 1828–1840, fileId 5916398054.",
+        "notes": "Högupplöst originalscan direkt från Finlands Riksarkiv (Kansallisarkisto Astia)."
+      }
+    },
+    {
+      "id": "art-fi-pusula-1811-handell",
+      "title": "Originalscan · Smeden Simon Händell & Anna Nilsdotter i Pusula (1811–1816)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalhusförhörslängd · SSHY Finland",
+      "date": "1811–1816",
+      "year": 1811,
+      "imageUrl": "assets/images/fi_pusula_1811_handell.jpg",
+      "archiveRef": "Pusula Rippikirja 1811–1816 (TK 711), s. 517 (Hirvijoki Knapi), bild 56 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pusula/rippikirja_1811-1816_tk711/56.htm",
+      "summary": "Tre generationer samlade på samma sida i Hirvijoki Knapi, Pusula: 'Smed. Simon Händel (1757)', hustrun 'H. Anna Nilsd:r (1761)' — som rättade Genis fel 'Anna Ericsdotter Knapi'! — dottern 'Maria Simonsd:r (1785)' och hennes oäkta dotter 'D. Gretha oägta (2/6 1808)' (Margreta Pusulin).",
+      "peopleIds": [
+        "simon-jacobsson-handell",
+        "anna-ericsdotter-knapi",
+        "maria-simonsdotter-pusulin",
+        "margareta-pusulin"
+      ],
+      "placeId": "pusula",
+      "compareWith": [
+        "art-fi-pusula-1838-henrik-johan"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Smed. Simon Händel (1757), H. Anna Nilsdr (1761), Maria (1785) & Gretha oägta (2/6 1808)",
+          "x": 0.42,
+          "y": 0.56,
+          "zoom": 2.2,
+          "note": "Rättar Genis uppgift 'Anna Ericsdotter Knapi' — originalet visar klart 'H. Anna Nilsd:r 1761' och 'D. Gretha oägta 2/6 1808'."
+        }
+      ],
+      "parsedText": {
+        "sv": "PUSULA RIPPIKIRJA 1811–1816 (TK 711, s. 517, bild 56) — HIRVIJOKI KNAPI\n\nSmed. Simon Händel | 1757\nH. Anna Nilsd:r | 1761\nS. Hendric | 4/12 1794\nD. Anna | 15/3 1798\nD. Gretha | 24/11 1800\nMaria Simonsd:r | 1785\nD. Gretha oägta | 2/6 1808\n\nKälla: SSHY, Pusula TK 711, bild 56.",
+        "notes": "Originalhusförhörslängd från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1870-pusulin-laxell",
+      "title": "Originalscan · Henrik Johan Pusulin & Eva Laxell i Kimito (1869–1871)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalhusförhörslängd · SSHY Finland",
+      "date": "1869–1871",
+      "year": 1870,
+      "imageUrl": "assets/images/fi_kimito_1870_pusulin_laxell.jpg",
+      "archiveRef": "Kimito Rippikirja 1866–1872 (Mko 21–41), s. 221c (Westankärr), bild 237 · SSHY",
+      "credit": "Finlands Släkthistoriska Förening (SSHY · Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1866-1872_mko21-41/237.htm",
+      "summary": "Uppslaget för Westankärr i Kimito som binder ihop Pusula-linjen och Hitis/Västanfjärd-linjen: 'Dreng Henrik Johan Henriksson (Pusulin), f. 31/7 1838 i Pusula', och 'H:u Eva Laxell (1839)', vigda 2 januari 1870 i Kimito, med sönerna Johan Viktor (27/6 1869) och August Wilhelm (8/7 1871), utflyttade till Västanfjärd (Brännboda) hösten 1871.",
+      "peopleIds": [
+        "henrik-johan-pusulin",
+        "eva-laxell"
+      ],
+      "placeId": "kimito",
+      "compareWith": [
+        "art-fi-pusula-1838-henrik-johan",
+        "art-fi-vastanfjard-1900-holmstrom"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Henrik Johan Henriksson (Pusulin) & H:u Eva Laxell · Vigda 2/1 1870",
+          "x": 0.28,
+          "y": 0.34,
+          "zoom": 2.3,
+          "note": "Inflyttade till Westankärr 1869 (nr 13 & nr 65), vigda 2/1 1870, utflyttade till Västanfjärd 1871 (nr 34)."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO RIPPIKIRJA 1866–1872 (s. 221c, bild 237) — WESTANKÄRR\n\nDreng Henrik Johan Henriksson (Pusulin) | 1838 31/7 | Pusula | fr. Kyrkslätt 1869:13 | Vigd 2/I 1870\nH:u Eva Laxell | 1839 [17/7 Hitis, skriven 18/12] | fr. Westanfjärd 1869:65\nSon Johan Viktor | 1869 27/6 | Kimito\nSon August Wilhelm | 1871 8/7\nUtflyttade till Westanfjärd 1871: 34 (ankomst Brännboda 20/11 1871).\n\nKälla: SSHY, Kimito Mko 21–41, bild 237.",
+        "notes": "Originalhusförhörslängd från SSHY (Public domain)."
+      }
+    },
+    {
+      "id": "art-fi-vastanfjard-1900-holmstrom",
+      "title": "Originalscan · Mantalslängd 1900: Sjömannen August Holmström & hustru Julia i Östanå",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalmantalslängd · Kansallisarkisto Finland",
+      "date": "1900",
+      "year": 1900,
+      "imageUrl": "assets/images/fi_vastanfjard_1900_holmstrom.jpg",
+      "archiveRef": "Turun ja Porin läänin henkikirja 1900 (T:229), Västanfjärd Östanå Björkas Södergård, fol. 15, s. 721 · Kansallisarkisto Astia",
+      "credit": "Kansallisarkisto / Riksarkivet Finland (Astia · Public domain)",
+      "sourceUrl": "https://astia.narc.fi/uusiastia/viewer/?fileId=5994925346&aineistoId=2308136966",
+      "summary": "Västanfjärds mantalslängd våren 1900 (Östanå nr 2, Björkas Södergård) belägger 'Sjöm. August Holmström, f. 1872, h. Julia, f. 1872, B. 0–1' (en dotter född före våren 1900 — och Väini Juliana föddes 5 september 1900).",
+      "peopleIds": [
+        "august-wilhelm-holmstrom",
+        "julia-augusta-henriksdotter"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-fi-kimito-1870-pusulin-laxell"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Sjöm. August Holmström 72, h. Julia 72, B. 0–1",
+          "x": 0.62,
+          "y": 0.87,
+          "zoom": 2.3,
+          "note": "Näst längst ner under Björkas Södergård i Östanå: 'Sjöm. August Holmström 72, h. Julia 72, B. 0–1'."
+        }
+      ],
+      "parsedText": {
+        "sv": "MANTALSLÄNGD FÖR WESTANFJERD KAPELL ÅR 1900 (T:229, fol. 15, s. 721) — ÖSTANÅ 2, BJÖRKAS SÖDERGÅRD\n\nSjöm. August Holmström, 72 [f. 1872]\nh. Julia, 72 [f. 1872]\nB. 0–1 [0 pojkar, 1 flicka under 16 år våren 1900]\n\nKälla: Kansallisarkisto Astia, T:229, fileId 5994925346.",
+        "notes": "Högupplöst originalscan från Finlands Riksarkiv (Kansallisarkisto Astia)."
       }
     }
   ],
