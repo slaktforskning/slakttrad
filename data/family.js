@@ -6730,7 +6730,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "BD",
       "gender": "F",
       "birthYear": 1712,
-      "birthDate": "28 september 1712",
+      "birthDate": "döpt 28 september 1712",
       "birthPlace": "Dalen, Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
@@ -6746,7 +6746,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Dragsfjärd Syntyneet 1705–1729 (SSHY JK626, Kuva 84)",
         "Dragsfjärd Vihityt 1731 (Kuva 92)",
         "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149)",
-        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: vigsel med Henric Larsson ifrån Tynglax)"
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: vigsel med Henric Larsson ifrån Tynglax)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 84 (28 sep 1712: Dahln, Rättaren Johan Mattssons bn: Brita, Modren Barbro)"
       ],
       "events": [
         {
@@ -6767,7 +6768,20 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärd (Dalen → Tynglax)",
           "description": "Dragsfjärd vigselbok 1731 (Kuva 92): 'Nov. d. 1: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.'",
           "artifactId": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel"
+        },
+        {
+          "date": "28 september 1712",
+          "year": 1712,
+          "type": "birth",
+          "title": "Döps i Dalen",
+          "placeId": "dragsfjard",
+          "place": "Dalen, Dragsfjärd",
+          "description": "Döpt 28 september 1712 som 'Rättaren Johan Mattssons bn: Brita · Modren Barbro' i Dalen.",
+          "artifactId": "art-fi-dragsfjard-1712-brita-dalen-dop"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1712-brita-dalen-dop"
       ]
     },
     {
@@ -6929,10 +6943,12 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "",
       "sources": [
         "Dragsfjärd Syntyneet 1705–1729 (SSHY JK626, Kuva 84)",
-        "Kemiö Rippikirja 1699–1716 (Dalen, JK598, Kuva 23, s. 22)"
+        "Kemiö Rippikirja 1699–1716 (Dalen, JK598, Kuva 23, s. 22)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 84 (28 sep 1712: dottern Britas dop i Dalen)"
       ],
       "artifacts": [
-        "art-kimito-kyrka"
+        "art-kimito-kyrka",
+        "art-fi-dragsfjard-1712-brita-dalen-dop"
       ],
       "events": [
         {
@@ -6966,9 +6982,13 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Hustru till rättaren Johan Mattsson i Dalen, Dragsfjärd och mor till Brita Johansdotter (f. 1712).",
       "notes": "",
       "sources": [
-        "Dragsfjärd Syntyneet 1705–1729 (SSHY JK626, Kuva 84)"
+        "Dragsfjärd Syntyneet 1705–1729 (SSHY JK626, Kuva 84)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 84 (28 sep 1712: dottern Britas dop i Dalen)"
       ],
-      "events": []
+      "events": [],
+      "artifacts": [
+        "art-fi-dragsfjard-1712-brita-dalen-dop"
+      ]
     },
     {
       "id": "erik-olofsson-tynglax",
@@ -10881,10 +10901,12 @@ window.FAMILY_DATA_DEFAULT = {
         "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)",
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 269/372 (begr. 25 jan 1750, bild 90435159)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 263, fol. 280 (begr. 25 jan 1750: Dom. Septuages. Sven Hansen)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 263, fol. 280 (begr. 25 jan 1750: Dom. Septuages. Sven Hansen)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813 (bsid=172035), opslag 225, s. 242 (Mickelsmäss 29 sep 1723)"
       ],
       "artifacts": [
-        "art-vestero-laeso-kirke"
+        "art-vestero-laeso-kirke",
+        "art-dk-vestero-1723-drage-gaj-dop"
       ],
       "events": [
         {
@@ -10942,10 +10964,12 @@ window.FAMILY_DATA_DEFAULT = {
         "Vesterø Enesteministerialbog 1646–1813 (Rigsarkivet bsid=172035, opslag 224, 226 & 232)",
         "August Nielsens og Marie Jensine Jensens slægt på Læsø (slaegtsbibliotek.dk)",
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 230/372 (trolovning 25 jul 1723) & 232/372 (vigsel 16 jan 1724, bild 90435122)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 268, fol. 285 (begr. 9 jun 1754: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl. 60 Aar 2 Maaneder)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 268, fol. 285 (begr. 9 jun 1754: Encken Giertrud Pedersdatter, Sven Hansens efterladte hustru, gl. 60 Aar 2 Maaneder)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813 (bsid=172035), opslag 225, s. 242 (Mickelsmäss 29 sep 1723)"
       ],
       "artifacts": [
-        "art-vestero-laeso-kirke"
+        "art-vestero-laeso-kirke",
+        "art-dk-vestero-1723-drage-gaj-dop"
       ],
       "events": [
         {
@@ -13844,7 +13868,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "HE",
       "gender": "M",
       "birthYear": 1727,
-      "birthDate": "22 januari 1727",
+      "birthDate": "24 januari 1727",
       "birthPlaceId": "dragsfjard",
       "birthPlace": "Stusnäs Västergård, Dragsfjärd, Finland",
       "deathYear": null,
@@ -13860,7 +13884,8 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 10 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 22 januari 1727 på Stusnäs Västergård som son till Eric Hindrichsson och Carin Carlsdotter. Brukade Stusnäs Västergård tills han 1788 överlät gården till sonen Eric Henricsson (f. 1751).",
       "notes": "Kyrkbokskontrollerad i fyra raka husförhörslängder på SSHY: RK 1753–1759 (bild 67, 'Son Henric Ersson' under fadern Eric Hindrichsson), RK 1763–1768 s. 69 (bild 145, f. 22/1 1727, med modern Carin Carlsdotter), RK 1786–1790 s. 53 (bild 215, 'afträtt wärdskapet till Son Eric 1788') & RK 1791–1796 s. 65 (bild 68, gick ännu till nattvarden 1797).",
       "sources": [
-        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67, 1763–1768 bild 145, 1786–1790 bild 215 & 1791–1796 bild 68"
+        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67, 1763–1768 bild 145, 1786–1790 bild 215 & 1791–1796 bild 68",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 145, s. 69 (Stusnäs Wästergård: Bond. Henric Ersson, Natus 1/24 1727)"
       ],
       "events": [
         {
@@ -13872,6 +13897,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Stusnäs Västergård, Dragsfjärd",
           "description": "Son till bonden Eric Hindrichsson och Carin Carlsdotter (f. 1687)."
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1763-stusnas-v-rk"
       ]
     },
     {
@@ -13897,9 +13925,13 @@ window.FAMILY_DATA_DEFAULT = {
       "summary": "Generation 10 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 3 september 1727, gift med bonden Henric Ersson på Stusnäs Västergård och mor till sju barn, däribland Eric Henricsson (f. 1751).",
       "notes": "Kyrkbokskontrollerad i fyra raka husförhörslängder på SSHY (1753–1797): RK 1753–1759 bild 67, 1763–1768 bild 145 (f. 3/9 1727), 1786–1790 bild 215 & 1791–1796 bild 68.",
       "sources": [
-        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67, 1763–1768 bild 145, 1786–1790 bild 215 & 1791–1796 bild 68"
+        "SSHY Dragsfjärd rippikirja 1753–1759 bild 67, 1763–1768 bild 145, 1786–1790 bild 215 & 1791–1796 bild 68",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 145, s. 69 (Stusnäs Wästergård: H. Anna Mattsdr, Natus 9/3 1727)"
       ],
-      "events": []
+      "events": [],
+      "artifacts": [
+        "art-fi-dragsfjard-1763-stusnas-v-rk"
+      ]
     },
     {
       "id": "eric-hindrichsson-stusnas",
@@ -13961,7 +13993,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Stusnäs Västergård, Dragsfjärd, Finland",
       "deathYear": 1765,
       "deathDate": "25 november 1765",
-      "deathPlace": "Stusnäs Västergård, Dragsfjärd",
+      "deathPlace": "Stusnäs Wästergård, Dragsfjärd, Finland",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -13971,10 +14003,11 @@ window.FAMILY_DATA_DEFAULT = {
       "isProbable": true,
       "certainty": "probable",
       "summary": "Generation 11 på mormors sida (kyrkboksbekräftad i Dragsfjärd; märkt trolig tills Väinis dop 1900 är kontrollerat). Född 10 april 1687 — under Karl XI:s regeringstid! Gift med bonden Eric Hindrichsson på Stusnäs Västergård och mor till Henric Ersson (f. 1727). Avled 25 november 1765, 78 år gammal.",
-      "notes": "Kyrkbokskontrollerad på SSHY: Införd som 'H. Cajsa Carlsdr' i RK 1753–1759 (bild 67) och som 'Mod. Carin Carlsdr, f. 10/4 1687, d. 25/11 1765' hos sonen Henric Ersson på Stusnäs Wästergård i RK 1763–1768 s. 69 (bild 145).",
+      "notes": "Kyrkbokskontrollerad på SSHY: Införd som 'H. Cajsa Carlsdr' i RK 1753–1759 (bild 67) och som 'Mod. Carin Carlsdr, f. 10/4 1687, d. 25/11 1765' hos sonen Henric Ersson på Stusnäs Wästergård i RK 1763–1768 s. 69 (bild 145). Exakta födelse- och dödsdatum i Dragsfjärds kommunionbok 1763–1768 (v84, SSHY JK623, Kuva 145, s. 69, Stusnäs Wästergård): 'Mod. Carin Carlsdr · Natus 4/10 1687 · Obiit 11/25 1765' (10 april 1687 – 25 november 1765).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1753–1759 bild 67 & 1763–1768 s. 69 (bild 145, Stusnäs Wästergård)",
-        "SSHY: Kemiö Vihityt 1695–1753 (JK609), Kuva 195 (vigsel 28 dec 1723: Stusnäs Eric Henricsson & Carin Carlsdr)"
+        "SSHY: Kemiö Vihityt 1695–1753 (JK609), Kuva 195 (vigsel 28 dec 1723: Stusnäs Eric Henricsson & Carin Carlsdr)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 145, s. 69 (Stusnäs Wästergård: Mod. Carin Carlsdr, Natus 4/10 1687, Obiit 11/25 1765)"
       ],
       "events": [
         {
@@ -13994,7 +14027,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Stusnäs, Dragsfjärd / Kimito",
           "description": "'Dec. d 28 [1723]: Stusnäs dräng Eric Henricsson med pig. Carin Carlsdr.'"
+        },
+        {
+          "date": "25 november 1765",
+          "year": 1765,
+          "type": "death",
+          "title": "Avlider på Stusnäs Wästergård",
+          "placeId": "dragsfjard",
+          "place": "Stusnäs Wästergård, Dragsfjärd",
+          "description": "Avled 25 november 1765 på Stusnäs Wästergård vid 78 års ålder ('Obiit 11/25 1765').",
+          "artifactId": "art-fi-dragsfjard-1763-stusnas-v-rk"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1763-stusnas-v-rk"
       ]
     },
     {
@@ -14258,7 +14304,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Rigsarkivet / Link-Lives: FT 1801 Hals Bye, Kær herred (https://link-lives.dk/en/#/pa/1-884151/related-people)",
         "Rigsarkivet: FT 1801 Hals bildpost 22820133 (https://cs.rigsarkivet.dk/picture/view-values/9844351?highlight_post_id=22820133)",
         "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (vigsel 12 mar 1784, bild 97269415)",
-        "Rigsarkivet FT 1787: Hals Bye (Link-Lives 0-809290: Mads Pedersen 27, Karen Larsdatter 26, Lars Larsen 72)"
+        "Rigsarkivet FT 1787: Hals Bye (Link-Lives 0-809290: Mads Pedersen 27, Karen Larsdatter 26, Lars Larsen 72)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (trolov. 13 feb, vigsel 12 mar 1784, bild 97269415: Forlovere Lars Lassen & Per Nielsen)"
       ],
       "events": [
         {
@@ -14279,10 +14326,23 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hals",
           "place": "Hals Bye, Ålborg amt",
           "description": "Antecknad i Hals Bye med barnen Peder (13), Niels (5) och Ingeborg Madsdatter (3)."
+        },
+        {
+          "date": "12 mars 1784",
+          "year": 1784,
+          "type": "marriage",
+          "title": "Vigs i Hals Kirke",
+          "placeId": "hals",
+          "place": "Hals Bye, Kær herred, Danmark",
+          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
+          "artifactId": "art-dk-hals-1784-mads-karen-vigsel"
         }
       ],
       "photoUrl": "assets/images/dk-hals-1784-vigsel.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "artifacts": [
+        "art-dk-hals-1784-mads-karen-vigsel"
+      ]
     },
     {
       "id": "jeppe-iversen-kettrup",
@@ -15558,7 +15618,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)",
         "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dottern Annes dop)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (begr. 18 jun 1753: Peder Pedersen Gai, gl. 67 Aar og nogle dage)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 267, fol. 284 (begr. 18 jun 1753: Peder Pedersen Gai, gl. 67 Aar og nogle dage)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813 (bsid=172035), opslag 225, s. 242 (Mickelsmäss 29 sep 1723)"
       ],
       "events": [
         {
@@ -15591,6 +15652,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Vesterø Begravne 1753 (fol. 284): 'd. 18 Junii: Peder Pedersen Gai, gl: 67 Aar og nogle dage' (född ca juni 1686).",
           "artifactId": "art-dk-vestero-1753-peder-gaj-dod"
         }
+      ],
+      "artifacts": [
+        "art-dk-vestero-1723-drage-gaj-dop"
       ]
     },
     {
@@ -15615,7 +15679,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Direkt verifierad i Vesterø Sogn Enesteministerialbog (1646–1813), opslag 237/372 (bild 90435127).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, opslag 237/372 (dop 22 sep 1726, bild 90435127)",
-        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dottern Annes dop)"
+        "Rigsarkivet Arkivalieronline: Vesterø Sogn 1646–1813 (bsid=172035), opslag 231, fol. 248 (22 sep 1726: dottern Annes dop)",
+        "Rigsarkivet Arkivalieronline: Vesterø (Læsø) Enesteministerialbog 1646–1813 (bsid=172035), opslag 225, s. 242 (Mickelsmäss 29 sep 1723)"
       ],
       "events": [
         {
@@ -15628,6 +15693,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Vesterø dopbok 1726 (fol. 248): 'Peder Pedersen Gaijs og Karen Larsd. Datter Anne.'",
           "artifactId": "art-dk-vestero-1726-anne-gaj-dop"
         }
+      ],
+      "artifacts": [
+        "art-dk-vestero-1723-drage-gaj-dop"
       ]
     },
     {
@@ -15811,7 +15879,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (vigsel 12 mar 1784, bild 97269415)",
         "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 44/139, nr 29 (Ingeborgs dop 26 okt 1798, bild 97269367)",
-        "Rigsarkivet FT 1787: Hals Bye, Kær herred, Ålborg amt (Link-Lives 0-809290)"
+        "Rigsarkivet FT 1787: Hals Bye, Kær herred, Ålborg amt (Link-Lives 0-809290)",
+        "Rigsarkivet Arkivalieronline: Hals Sogn Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (trolov. 13 feb, vigsel 12 mar 1784, bild 97269415: Forlovere Lars Lassen & Per Nielsen)"
       ],
       "events": [
         {
@@ -15833,7 +15902,20 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Hals sogn, Kær herred",
           "description": "Ingeborg född 26 okt, hemdöpt 28 okt och kyrkdöpt 25 nov 1798 som dotter till Mads Pedersen Kierkegaard och Karen Larsdatter.",
           "artifactId": "art-dk-hals-1798-ingeborg"
+        },
+        {
+          "date": "12 mars 1784",
+          "year": 1784,
+          "type": "marriage",
+          "title": "Vigs i Hals Kirke",
+          "placeId": "hals",
+          "place": "Hals Bye, Kær herred, Danmark",
+          "description": "Trolovade 13 februari och vigda 12 mars 1784 i Hals Kirke (Forlovere: Lars Lassen och Per Nielsen). Första barnet Ane Margrette döptes 6 maj 1784.",
+          "artifactId": "art-dk-hals-1784-mads-karen-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-dk-hals-1784-mads-karen-vigsel"
       ]
     },
     {
@@ -15871,6 +15953,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Lars Larsen undertecknade som förlovare när dottern Karen Larsdatter vigdes med Mads Pedersen.",
           "artifactId": "art-dk-hals-1784"
         }
+      ],
+      "artifacts": [
+        "art-dk-hals-1784-mads-karen-vigsel"
       ]
     },
     {
@@ -16192,7 +16277,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "100 % kyrkboksbelagd via sonens dop i Aggersborg 1/4 juli 1773 (opslag 57/185, bild 91412054), sonens vigsel 9 aug 1805 i Kettrup ('fra Aggersborg', bild 94776722) och egen begravning 25 juni 1786 (opslag 112/185, bild 91412109).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 57/185, s. 102 (sonen Laurids dop 1/4 jul 1773, bild 91412054)",
-        "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 112/185 (begr. 25 jun 1786, ~80 år, bild 91412109)"
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 112/185 (begr. 25 jun 1786, ~80 år, bild 91412109)",
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn FVD 1743–1804, opslag 55/185, s. 99 (juni 1772, bild 91412052: 'Birte Bentsdaatter, Christen Nielsens hustru i Torup')"
       ],
       "events": [
         {
@@ -16214,6 +16300,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Thorup, Aggersborg sogn",
           "description": "'Dom 2da p. Trinit. [25 jun 1786] blev Christen Nielsen af Thorup begravet gl. ungefær 80 aar.'"
         }
+      ],
+      "artifacts": [
+        "art-dk-aggersborg-1772-birte-bentsdatter"
       ]
     },
     {
@@ -16235,12 +16324,16 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 8 på morfar Alfreds raka fädernelinje! Hustru till den omkring trettio år äldre Christen Nielsen i Thorup, Aggersborg sogn, och mor till Lars Christensen Thorup (f. 1 juli 1773). Efter makens död 1786 levde hon ensam som änka i Thorup By i både FT 1787 (50 år, 'nyder almisse og gaar i dagløn') och FT 1801 (60 år, 'jordløs huskone').",
-      "notes": "Verifierad i Aggersborg FVD 1743–1804 (opslag 57/185, 1 jul 1773) samt Aggersborg FT 1787 och FT 1801 för Thorup By.",
+      "notes": "Verifierad i Aggersborg FVD 1743–1804 (opslag 57/185, 1 jul 1773) samt Aggersborg FT 1787 och FT 1801 för Thorup By. Direkt belagd i Aggersborgs dopbok juni 1772 (v84, opslag 55/185, bild 91412052) som 'Birte Bentsdaatter, Christen Nielsens hustru i Torup' — alltså redan gift i Thorup före sonen Lars födelse 1 juli 1773! Även systern Anne Bentsdatter i Ullerup (där Christen Nielsen i Thorup stod första fadder 23 okt 1771, op 54) och Maren Bentsdatter i Thorup (vigd 27 maj 1760, op 139) belägger en lokal Bent-familj i Thorup.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Aggersborg Sogn Enesteministerialbog 1743–1804, opslag 57/185 (dop 1/4 jul 1773, bild 91412054)",
-        "Rigsarkivet FT 1787 & FT 1801: Thorup By, Aggersborg sogn, Øster Han herred"
+        "Rigsarkivet FT 1787 & FT 1801: Thorup By, Aggersborg sogn, Øster Han herred",
+        "Rigsarkivet Arkivalieronline: Aggersborg Sogn FVD 1743–1804, opslag 55/185, s. 99 (juni 1772, bild 91412052: 'Birte Bentsdaatter, Christen Nielsens hustru i Torup')"
       ],
-      "events": []
+      "events": [],
+      "artifacts": [
+        "art-dk-aggersborg-1772-birte-bentsdatter"
+      ]
     },
     {
       "id": "lars-andersson-kaasnas",
@@ -20792,9 +20885,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Anfader (gen. 12 på mormors sida). Klockare i Dragsfjärds kapellförsamling, bosatt i Kärra. Far till Henric Henricsson (född 14 oktober 1709).",
-      "notes": "Direkt styrkt i Dragsfjärds dopbok 1709 (SSHY JK626, Kuva 81, s. 78): 'Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich [bn.] Mod: Kirstin' — vilket på dagen stämmer med 'Natus 10/14 1709' för bonden Henric Henricsson i Dalsby (RK 1763–1768 s. 8) och ytterligare bekräftas av att tre faddrar från Kärra (bl.a. Margeta Hinricsdotter i Kärra) står faddrar vid sonsonen Anders dop 10 april 1731 i Björkboda (JK626 Kuva 6).",
+      "notes": "Direkt styrkt i Dragsfjärds dopbok 1709 (SSHY JK626, Kuva 81, s. 78): 'Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich [bn.] Mod: Kirstin' — vilket på dagen stämmer med 'Natus 10/14 1709' för bonden Henric Henricsson i Dalsby (RK 1763–1768 s. 8) och ytterligare bekräftas av att tre faddrar från Kärra (bl.a. Margeta Hinricsdotter i Kärra) står faddrar vid sonsonen Anders dop 10 april 1731 i Björkboda (JK626 Kuva 6). I Dragsfjärds vigselbok 8 oktober 1711 (JK626 Kuva 54) gifte 'Klåckaren Hindrich Ersson' i Kärra om sig med pigan Karin Ersdotter i Smedskulla (dotter Margetha döpt 29 jun 1712, Kuva 84) — vilket visar att hans första hustru Kirstin (vår anmoder, mor till Henric 1709) avled mellan okt 1709 och okt 1711.",
       "sources": [
-        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 81, s. 78 (14 okt 1709: Kära · Klockaren Hindrich Erssons Hindrich, Mod: Kirstin)"
+        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 81, s. 78 (14 okt 1709: Kära · Klockaren Hindrich Erssons Hindrich, Mod: Kirstin)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 54 (8 okt 1711: 2:a vigseln) & Kuva 84 (29 jun 1712)"
       ],
       "events": [
         {
@@ -20921,23 +21015,24 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "CA",
       "gender": "F",
       "birthYear": 1710,
-      "birthDate": "1710",
+      "birthDate": "döpt 8 november 1710",
       "birthPlace": "Björkboda, Dragsfjärd, Åboland, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "Dalsby, Dragsfjärd, Finland",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-hansson-bjorkboda",
+      "motherId": "anna-hindersdotter-ytterkulla",
       "spouses": [
         "henric-henricsson-dalsby"
       ],
       "branch": "mm",
-      "summary": "Anmoder (gen. 11 på mormors sida). Från Björkboda i Dragsfjärd, vigd 18 maj 1730 med Henric Henricsson och sedan bondhustru i Dalsby. Mor till Anders Henricsson (född 10 april 1731).",
-      "notes": "Belagd vid vigseln 18 maj 1730 ('Pigan Caisa Andersdtr ifrån Biörkboda', SSHY JK626 Kuva 92), sonen Anders dop 10 april 1731 på Björkboda mellangård (Kuva 6) samt i Dragsfjärds kommunionböcker 1746–1768 i Dalsby (JK623 Kuva 5, 38 & 84, s. 8: 'H. Caisa Andersdr, Natus 1710').",
+      "summary": "Anmoder (gen. 11 på mormors raka farfars gren). Döpt 8 november 1710 i Björkboda, Dragsfjärd, som dotter till Anders Hansson och Anna Hindersdotter (och barnbarn på båda sidor i 1699 års kommunionbok!). Vigd 18 maj 1730 som 'Pigan Caisa Andersdtr ifrån Biörkboda' med klockarsonen Henric Henricsson och sedan bondhustru i Dalsby. Mor till Anders Henricsson (född 10 april 1731 på Björkboda mellangård).",
+      "notes": "Belagd vid vigseln 18 maj 1730 ('Pigan Caisa Andersdtr ifrån Biörkboda', SSHY JK626 Kuva 92), sonen Anders dop 10 april 1731 på Björkboda mellangård (Kuva 6) samt i Dragsfjärds kommunionböcker 1746–1768 i Dalsby (JK623 Kuva 5, 38 & 84, s. 8: 'H. Caisa Andersdr, Natus 1710'). Dopnotis bekräftad (v84, Dragsfjärd JK626 Kuva 81): 'Nov. d. 8 [1710] · Biörkboda · Anders Hanssons Carin bn: · Modren Anna' (Carin = Caisa i 1700-talets Åboland; enda Carin/Caisa född till en Anders i Björkboda år 1710, och svågern Erich Hindersson i Långnäs står bland faddrarna!).",
       "sources": [
         "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (18 maj 1730: Pigan Caisa Andersdtr ifrån Biörkboda)",
         "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 6 (10 april 1731: sonen Anders dop)",
-        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 84, s. 8 (Dalsby: H. Caisa Andersdr, f. 1710)"
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 84, s. 8 (Dalsby: H. Caisa Andersdr, f. 1710)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 81 (8 nov 1710: Biörkboda, Anders Hanssons Carin, Modren Anna)"
       ],
       "events": [
         {
@@ -20959,7 +21054,20 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Björkboda, Dragsfjärd",
           "description": "Dragsfjärd dopbok 1731 (Kuva 6): 'Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas.'",
           "artifactId": "art-fi-dragsfjard-1731-anders-biorkboda-dop"
+        },
+        {
+          "date": "8 november 1710",
+          "year": 1710,
+          "type": "birth",
+          "title": "Döps i Björkboda (Carin/Caisa)",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Döpt 8 november 1710 i Björkboda som dotter till Anders Hansson och Anna Hindersdotter.",
+          "artifactId": "art-fi-dragsfjard-1710-caisa-bjorkboda-dop"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1710-caisa-bjorkboda-dop"
       ]
     },
     {
@@ -21160,6 +21268,237 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Ytter Ölmås, Dragsfjärd",
           "description": "Avled 30 september 1774 (antecknat 'Obiit 9/30 1774' i kommunionboken s. 50).",
           "artifactId": "art-fi-dragsfjard-1763-ytterolmos-rk"
+        }
+      ]
+    },
+    {
+      "id": "hans-johansson-bjorkboda",
+      "name": "Hans Johansson (Björkboda, Dragsfjärd · belagd 1699–1716)",
+      "shortName": "Hans Johansson",
+      "initials": "HJ",
+      "gender": "M",
+      "birthYear": 1655,
+      "birthDate": "ca 1650–1665",
+      "birthPlace": "Björkboda, Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Björkboda, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "marta-erichsdotter-bjorkboda"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 13 på mormors raka farfars gren). Bonde på Björkboda i Dragsfjärd vid sekelskiftet 1700, gift med Märta Erichsdotter och far till Anders Hansson samt döttrarna Karin Hansdotter (gift 1708 till Långnäs) och Chirstin Hansdotter.",
+      "notes": "Sexfaldigt sammanbunden originalkedja i Kimito/Dragsfjärds kyrkböcker (v84): Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 39, s. 40, 'Birckboda') listar 'Hans Johansson B.', hustrun 'H. Märta Erichsdr', sonen 'S. Anders Hansson', bror 'Lars Johansson (Obiit 1703)', döttrarna 'D. Karin Hansdotter' och 'D. Chirstin Hansdotter' samt Anders hustru 'H. Anna Hindersdr' — och exakt systrarna Karin Hansdotter (och hennes man Erich Hindersson i Långnäs, vigda 28 dec 1708) samt pigan Chirstin Hansdotter står som faddrar vid Anders dotter Carins/Caisas dop 8 november 1710!",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 39, s. 40 (Birckboda: Hans Johansson B., H. Märta Erichsdr, S. Anders Hansson)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-bjorkboda-rk"
+      ],
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1700,
+          "type": "other",
+          "title": "Bonde på Björkboda i Kimito kommunionbok",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Upptagen som bonde på Björkboda (s. 40) med hustrun Märta Erichsdotter och barnen Anders, Karin och Chirstin.",
+          "artifactId": "art-fi-kimito-1699-bjorkboda-rk"
+        }
+      ]
+    },
+    {
+      "id": "marta-erichsdotter-bjorkboda",
+      "name": "Märta Erichsdotter (Björkboda, Dragsfjärd · belagd 1699–1716)",
+      "shortName": "Märta Erichsdotter",
+      "initials": "ME",
+      "gender": "F",
+      "birthYear": 1658,
+      "birthDate": "ca 1652–1668",
+      "birthPlace": "Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Björkboda, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hans-johansson-bjorkboda"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 13 på mormors raka farfars gren). Bondhustru på Björkboda i Dragsfjärd, gift med bonden Hans Johansson och mor till Anders Hansson.",
+      "notes": "Belagd tillsammans med maken 'Hans Johansson B.' och sonen 'S. Anders Hansson' i Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 39, s. 40, Birckboda).",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 39, s. 40 (Birckboda: H. Märta Erichsdr)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-bjorkboda-rk"
+      ],
+      "events": []
+    },
+    {
+      "id": "henrich-erichsson-ytterkulla",
+      "name": "Henrich Erichsson (Ytterkulla Yttergård · belagd 1699–1716)",
+      "shortName": "Henrich Erichsson",
+      "initials": "HE",
+      "gender": "M",
+      "birthYear": 1655,
+      "birthDate": "ca 1650–1665",
+      "birthPlace": "Ytterkulla, Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Ytterkulla, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "karin-hansdotter-ytterkulla"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 13 på mormors raka farfars gren). Bonde på Ytterkulla Yttergård i Dragsfjärd vid sekelskiftet 1700, gift med Karin Hansdotter och far till bl.a. Anna Hindersdotter (vigd 1709 till Björkboda) och Erich Hindersson.",
+      "notes": "Trippel-verifierad genom Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 33, s. 32, Ytterkulla Yttergård): enda bonden med döttrarna Lisa och 'D. Anna Henrichsdotter' samt sonen 'S. Erich Hindersson' i hela Ytterkulla (övriga två gårdar i Ytterkulla saknar dottern Anna!). När Anna gifte sig 10 okt 1709 ('Pigan Anna Hindersdr i Ytterkulla') med Anders Hansson i Björkboda och fick dottern Carin/Caisa 8 nov 1710 stod hennes bror 'Erich Hindersson i Ytterkulla' som fadder.",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 33, s. 32 (Ytterkulla Yttergård: Henrich Erichsson B., H. Karin Hansdr, D. Anna Henrichsdotter, S. Erich Hindersson)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-ytterkulla-rk"
+      ],
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1700,
+          "type": "other",
+          "title": "Bonde på Ytterkulla Yttergård",
+          "placeId": "dragsfjard",
+          "place": "Ytterkulla, Dragsfjärd",
+          "description": "Upptagen som bonde på Ytterkulla Yttergård (s. 32) med hustrun Karin Hansdotter och barnen bl.a. Anna och Erich.",
+          "artifactId": "art-fi-kimito-1699-ytterkulla-rk"
+        }
+      ]
+    },
+    {
+      "id": "karin-hansdotter-ytterkulla",
+      "name": "Karin Hansdotter (Ytterkulla Yttergård · belagd 1699–1716)",
+      "shortName": "Karin Hansdotter",
+      "initials": "KH",
+      "gender": "F",
+      "birthYear": 1658,
+      "birthDate": "ca 1652–1668",
+      "birthPlace": "Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Ytterkulla, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "henrich-erichsson-ytterkulla"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 13 på mormors raka farfars gren). Bondhustru på Ytterkulla Yttergård i Dragsfjärd, gift med bonden Henrich Erichsson och mor till Anna Hindersdotter.",
+      "notes": "Belagd tillsammans med maken 'Henrich Erichsson B.' och barnen 'D. Anna Henrichsdotter' och 'S. Erich Hindersson' på Ytterkulla Yttergård i Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 33, s. 32).",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 33, s. 32 (Ytterkulla Yttergård: H. Karin Hansdr)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-ytterkulla-rk"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-hansson-bjorkboda",
+      "name": "Anders Hansson (Björkboda, Dragsfjärd · vigd 1709)",
+      "shortName": "Anders Hansson",
+      "initials": "AH",
+      "gender": "M",
+      "birthYear": 1684,
+      "birthDate": "ca 1680–1690",
+      "birthPlace": "Björkboda, Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Björkboda, Dragsfjärd, Finland",
+      "fatherId": "hans-johansson-bjorkboda",
+      "motherId": "marta-erichsdotter-bjorkboda",
+      "spouses": [
+        "anna-hindersdotter-ytterkulla"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 12 på mormors raka farfars gren). Bondeson på Björkboda i Dragsfjärd (son till Hans Johansson och Märta Erichsdotter), vigd den 10 oktober 1709 med Anna Hindersdotter från Ytterkulla och far till Carin/Caisa Andersdotter (döpt 8 november 1710 i Björkboda).",
+      "notes": "Sexfaldigt bevisad i Dragsfjärd/Kimito (v84): (1) Kimito RK 1699–1716 s. 40 Birckboda ('S. Anders Hansson' hos Hans Johansson & Märta Erichsdr, med hustrun 'H. Anna Hindersdr' och systrarna Karin & Chirstin); (2) Dragsfjärd Vihityt 10 okt 1709 (JK626 Kuva 54: 'Biörkboda · Anders Hansson med Pigan Anna Hindersdr i Ytterkulla'); (3) Dragsfjärd Syntyneet 8 nov 1710 (JK626 Kuva 81: 'Biörkboda · Anders Hanssons Carin bn: · Modren Anna', med systrarna Carin Hansdr & Chirstin Hansdr, svågern Erich Hindersson i Långnäs samt svågern Erich Hindersson i Ytterkulla som faddrar — enda Carin/Caisa född till en Anders i Björkboda år 1710!).",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 39, s. 40 (Birckboda: S. Anders Hansson)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 54 (10 okt 1709: vigsel)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 81 (8 nov 1710: dottern Carins/Caisas dop)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-bjorkboda-rk",
+        "art-fi-dragsfjard-1709-anders-anna-vigsel",
+        "art-fi-dragsfjard-1710-caisa-bjorkboda-dop"
+      ],
+      "events": [
+        {
+          "date": "10 oktober 1709",
+          "year": 1709,
+          "type": "marriage",
+          "title": "Vigs med Anna Hindersdotter från Ytterkulla",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Anders Hansson i Björkboda vigs 10 oktober 1709 med pigan Anna Hindersdotter från Ytterkulla.",
+          "artifactId": "art-fi-dragsfjard-1709-anders-anna-vigsel"
+        },
+        {
+          "date": "8 november 1710",
+          "year": 1710,
+          "type": "other",
+          "title": "Dottern Carin (Caisa) döps i Björkboda",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Anders Hanssons och Annas dotter Carin (Caisa) döps i Björkboda med syskon från både Björkboda och Ytterkulla som faddrar.",
+          "artifactId": "art-fi-dragsfjard-1710-caisa-bjorkboda-dop"
+        }
+      ]
+    },
+    {
+      "id": "anna-hindersdotter-ytterkulla",
+      "name": "Anna Hindersdotter (Ytterkulla → Björkboda · vigd 1709)",
+      "shortName": "Anna Hindersdotter",
+      "initials": "AH",
+      "gender": "F",
+      "birthYear": 1686,
+      "birthDate": "ca 1682–1692",
+      "birthPlace": "Ytterkulla Yttergård, Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Björkboda, Dragsfjärd, Finland",
+      "fatherId": "henrich-erichsson-ytterkulla",
+      "motherId": "karin-hansdotter-ytterkulla",
+      "spouses": [
+        "anders-hansson-bjorkboda"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 12 på mormors raka farfars gren). Bondedotter från Ytterkulla Yttergård (dotter till Henrich Erichsson och Karin Hansdotter), vigd den 10 oktober 1709 i Dragsfjärd med Anders Hansson i Björkboda och mor till Carin/Caisa Andersdotter (döpt 8 november 1710).",
+      "notes": "Belagd i tre oberoende originalböcker (v84): Kimito RK 1699–1716 både som dotter på Ytterkulla Yttergård (s. 32: 'D. Anna Henrichsdotter' bredvid brodern 'S. Erich Hindersson') och som nygift på Björkboda (s. 40: 'H. Anna Hindersdr'), i Dragsfjärd Vihityt 10 okt 1709 ('Pigan Anna Hindersdr i Ytterkulla') samt vid dottern Carins/Caisas dop 8 nov 1710 där hennes bror 'Erich Hindersson i Ytterkulla' stod fadder.",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 33, s. 32 (Ytterkulla Yttergård) & Kuva 39, s. 40 (Birckboda)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 54 (10 okt 1709: vigsel)",
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 81 (8 nov 1710: dottern Carins dop)"
+      ],
+      "artifacts": [
+        "art-fi-kimito-1699-ytterkulla-rk",
+        "art-fi-kimito-1699-bjorkboda-rk",
+        "art-fi-dragsfjard-1709-anders-anna-vigsel",
+        "art-fi-dragsfjard-1710-caisa-bjorkboda-dop"
+      ],
+      "events": [
+        {
+          "date": "10 oktober 1709",
+          "year": 1709,
+          "type": "marriage",
+          "title": "Vigs med Anders Hansson i Björkboda",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Pigan Anna Hindersdotter från Ytterkulla vigs med Anders Hansson i Björkboda.",
+          "artifactId": "art-fi-dragsfjard-1709-anders-anna-vigsel"
         }
       ]
     }
@@ -30137,6 +30476,329 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "HORSENS SOGN ÆGTE FØDDE 1766 (bsid=719357, op 92, fol. 115)\n\nd. 31te Dito Martij døbt Jens Jensen og Birgithe Andersd: Barn Nafnl: Jens af Horsens.\nFadd: Huusholdersken Margrethe, Lars Ladefoged, Karen Stuepige, Jens Bødker, Chresten Blok af Horsens.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, op 92)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1709-anders-anna-vigsel",
+      "title": "Dragsfjärd Vihityt 1709 · Anders Hansson (Björkboda) & Anna Hindersdotter (Ytterkulla)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "10 oktober 1709",
+      "year": 1709,
+      "imageUrl": "assets/images/fi_dragsfjard_1709_anders_anna_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet-vihityt 1705–1729 (SSHY JK626), Kuva 54",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/54.htm",
+      "summary": "Vigselnotis 10 oktober 1709 i Dragsfjärd mellan Anders Hansson i Björkboda och pigan Anna Hindersdotter från Ytterkulla (tretton månader före dottern Carins/Caisas dop!). Överst på samma utdrag syns också systern Karin Hansdotters vigsel 28 dec 1708 till Långnäs.",
+      "peopleIds": [
+        "anders-hansson-bjorkboda",
+        "anna-hindersdotter-ytterkulla"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Oct: d. 10 [1709] · Biörkboda · Anders Hansson med Pigan Anna Hindersdr i Ytterkulla",
+          "x": 0.48,
+          "y": 0.37,
+          "zoom": 1.8,
+          "note": "Nyckelvigseln som öppnar generation 12 och 13 på både Björkboda och Ytterkulla."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT 1709 (JK626 Kuva 54)\n\nAo 1709 · Oct: d. 10 · Biörkboda:\nAnders Hansson med Pigan Anna Hindersdr i Ytterkulla.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 54)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1710-caisa-bjorkboda-dop",
+      "title": "Dragsfjärd Syntyneet 1710 · Carin (Caisa) Andersdotters dop i Björkboda",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "8 november 1710",
+      "year": 1710,
+      "imageUrl": "assets/images/fi_dragsfjard_1710_caisa_bjorkboda_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet-vihityt 1705–1729 (SSHY JK626), Kuva 81",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/81.htm",
+      "summary": "Originaldopnotis 8 november 1710 i Björkboda: Anders Hanssons och Annas dotter Carin (Caisa) — med faddrar ur både Björkboda- och Ytterkullasläkterna (Erich Hindersson i Långnäs, Erich Hindersson i Ytterkulla, Carin Hansdr och Pigan Kirstin Hansdr i Björkboda).",
+      "peopleIds": [
+        "caisa-andersdotter-dalsby",
+        "anders-hansson-bjorkboda",
+        "anna-hindersdotter-ytterkulla"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nov. d. 8 [1710] · Biörkboda · Anders Hanssons Carin bn: · Modren Anna",
+          "x": 0.48,
+          "y": 0.45,
+          "zoom": 1.8,
+          "note": "Enda Carin/Caisa född till en Anders i Björkboda 1710."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1710 (JK626 Kuva 81)\n\nNov. d. 8 · Biörkboda:\nAnders Hanssons Carin bn: · Modren Anna.\nWittnen: Erich Hindersson i Långnäs, Erich Hindersson i Ytterkulla, Hust: Kirstin Johansdr i Långnäs, Carin Hansdr Ibidem, Pigan Kirstin Hansdr i Biörkboda.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 81)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1699-bjorkboda-rk",
+      "title": "Kimito Kommunionbok 1699–1716 · Björkboda s. 40 (Hans Johansson, Märta & Anders Hansson)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1699–1716",
+      "year": 1700,
+      "imageUrl": "assets/images/fi_kimito_1699_bjorkboda_rk.jpg",
+      "archiveRef": "Kimito (Kemiö) Rippikirja 1699–1716 (SSHY JK598), Kuva 39, s. 40",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1699-1716_jk598/39.htm",
+      "summary": "Hushållet på Björkboda s. 40 i Kimito sockens äldsta kommunionbok: bonden Hans Johansson och hustrun Märta Erichsdotter med sonen Anders Hansson, hans hustru Anna Hindersdotter samt döttrarna Karin och Chirstin (båda faddrar 1710).",
+      "peopleIds": [
+        "hans-johansson-bjorkboda",
+        "marta-erichsdotter-bjorkboda",
+        "anders-hansson-bjorkboda",
+        "anna-hindersdotter-ytterkulla"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Hans Johansson B., H. Märta Erichsdr, S. Anders Hansson, D. Karin, D. Chirstin & H. Anna Hindersdr",
+          "x": 0.22,
+          "y": 0.45,
+          "zoom": 1.8,
+          "note": "Binder samman tre generationer på Björkboda med 1709 års vigsel och 1710 års dop."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO RIPPIKIRJA 1699–1716 · BIRCKBODA (s. 40, JK598 Kuva 39)\n\nHans Johansson B.\nH. Märta Erichsdr\nS. Anders Hansson\nB. Lars Johansson (Obiit 1703)\nD. Karin Hansdotter\nD. Chirstin Hansdotter\nH. Anna Hindersdr",
+        "notes": "Originalscan från SSHY (Kimito JK598, Kuva 39)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1699-ytterkulla-rk",
+      "title": "Kimito Kommunionbok 1699–1716 · Ytterkulla Yttergård s. 32 (Henrich Erichsson & Karin Hansdr)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1699–1716",
+      "year": 1700,
+      "imageUrl": "assets/images/fi_kimito_1699_ytterkulla_rk.jpg",
+      "archiveRef": "Kimito (Kemiö) Rippikirja 1699–1716 (SSHY JK598), Kuva 33, s. 32",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1699-1716_jk598/33.htm",
+      "summary": "Hushållet på Ytterkulla Yttergård s. 32: bonden Henrich Erichsson och hustrun Karin Hansdotter med barnen bl.a. dottern Anna Henrichsdotter (vigd 1709 till Björkboda) och sonen Erich Hindersson (fadder vid Annas dotters dop 1710).",
+      "peopleIds": [
+        "henrich-erichsson-ytterkulla",
+        "karin-hansdotter-ytterkulla",
+        "anna-hindersdotter-ytterkulla"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Henrich Erichsson B., H. Karin Hansdr, D. Anna Henrichsdotter & S. Erich Hindersson",
+          "x": 0.22,
+          "y": 0.48,
+          "zoom": 1.8,
+          "note": "Enda gården i Ytterkulla med dottern Anna Henrichsdotter."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO RIPPIKIRJA 1699–1716 · YTTERKULLA YTTERGÅRD (s. 32, JK598 Kuva 33)\n\nHenrich Erichsson B.\nH. Karin Hansdr\n...\nD. Lisa Henrichsdotter\nS. Pehr Henrichsson\nD. Anna Henrichsdotter\nS. Erich Hindersson",
+        "notes": "Originalscan från SSHY (Kimito JK598, Kuva 33)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1712-brita-dalen-dop",
+      "title": "Dragsfjärd Syntyneet 1712 · Rättaren Johan Mattssons dotter Britas dop i Dalen",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "28 september 1712",
+      "year": 1712,
+      "imageUrl": "assets/images/fi_dragsfjard_1712_brita_dalen_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet-vihityt 1705–1729 (SSHY JK626), Kuva 84",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/84.htm",
+      "summary": "Originaldopnotis 28 september 1712 i Dalen: Rättaren Johan Mattssons och hustrun Barbros dotter Brita — som 1731 gifte sig med bonden Henrik Larsson på Tynglax Wästergård.",
+      "peopleIds": [
+        "brita-johansdotter-dalen",
+        "johan-mattsson-dalen",
+        "barbro-dalen"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Sept. d. 28 [1712] · Dahln · Rättaren Johan Mattssons bn: Brita · Modren Barbro",
+          "x": 0.45,
+          "y": 0.34,
+          "zoom": 1.8,
+          "note": "Bekräftar yrkestiteln 'Rättaren' i originalhandskrift."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1712 (JK626 Kuva 84)\n\nSept. d. 28 · Dahln:\nRättaren Johan Mattssons bn: Brita · Modren Barbro.\nWittnen: Sr: Jacob Riuth och dess Hust: Catharina Blom, Båtsman Johan Gran, Hust: Lisa Simonsdr och Anna Andersdr i Dahln.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 84)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1763-stusnas-v-rk",
+      "title": "Dragsfjärd Kommunionbok 1763–1768 · Stusnäs Wästergård s. 69 (Henric, Anna & Carin 1687–1765)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1763–1768",
+      "year": 1763,
+      "imageUrl": "assets/images/fi_dragsfjard_1763_stusnas_v_rk.jpg",
+      "archiveRef": "Dragsfjärd Rippikirja 1746–1768 (SSHY JK623), Kuva 145, s. 69",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1746-1768_jk623/145.htm",
+      "summary": "Kommunionboken för Stusnäs Wästergård s. 69 med exakta datum för Bonden Henric Ersson (24 jan 1727), hustrun Anna Mattsdr (3 sep 1727) och modern Carin Carlsdr (10 apr 1687 – 25 nov 1765).",
+      "peopleIds": [
+        "henric-ersson-stusnas",
+        "anna-mattsdotter-stusnas",
+        "carin-carlsdotter-stusnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Bond. Henric Ersson (1/24 1727), H. Anna Mattsdr (9/3 1727) & Mod. Carin Carlsdr (4/10 1687, Obiit 11/25 1765)",
+          "x": 0.5,
+          "y": 0.42,
+          "zoom": 1.8,
+          "note": "Månad/dag-bråk i 1763 års bok ger exakta datum för alla tre."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD RIPPIKIRJA 1763–1768 · STUSNÄS WÄSTERGÅRD (s. 69, JK623 Kuva 145)\n\nBond. Henric Ersson · Natus 1/24 1727 [24 jan 1727]\nH. Anna Mattsdr · Natus 9/3 1727 [3 sep 1727]\nMod. Carin Carlsdr · Natus 4/10 1687 [10 apr 1687], Obiit 11/25 1765 [25 nov 1765]",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK623, Kuva 145)."
+      }
+    },
+    {
+      "id": "art-dk-hals-1784-mads-karen-vigsel",
+      "title": "Färgscan · Hals Viede 1784: Mads Pedersen & Karen Larsdatter (Forlovere: Lars Lassen & Per Nielsen)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "12 mars 1784",
+      "year": 1784,
+      "imageUrl": "assets/images/dk_hals_1784_mads_karen_vigsel.jpg",
+      "archiveRef": "Hals Sogn (Kær herred) Enesteministerialbog 1768–1814, opslag 92/139, nr 1 (bild 97269415) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97269415",
+      "summary": "Högupplöst färgscan av trolovning (13 feb) och vigsel (12 mar) 1784 i Hals Kirke mellan Mads Pedersen (Kierkegaard) och Karen Larsdatter af Hals — med Karens far Lars Lassen och Per Nielsen som förlovare.",
+      "peopleIds": [
+        "mads-pedersen-kierkegaard-hals",
+        "karen-larsdatter-hals",
+        "lars-larsen-hals-1715"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "1784 Nr 1 · Mads Pedersen & Karen Larsdatter af Hals · Trolov. 13 Febr / Viede 12 Martii",
+          "x": 0.45,
+          "y": 0.8,
+          "zoom": 1.8,
+          "note": "Förlovarna Lars Lassen (Karens far) och Per Nielsen står tydligt längst ned."
+        }
+      ],
+      "parsedText": {
+        "sv": "HALS SOGN TROLOVEDE OG ÆGTEVIEDE 1784 (op 92/139, nr 1, bild 97269415)\n\nÆrlige og Velagte unge Karl Mads Pedersen samt Ærlige og Gudfrygtige Pige Karen Larsdatter af Hals, ere hver andre ubeslægtede, det love vi underskrevne 2de Mænd: Lars Lassen, Per Nielsen.\nTrolovelses Dag: Torsdagen d. 13de Februarii.\nVielses Dag: den 12 Martii.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97269415)."
+      }
+    },
+    {
+      "id": "art-dk-aggersborg-1772-birte-bentsdatter",
+      "title": "Färgscan · Aggersborg Fødte 1772: 'Birte Bentsdaatter, Christen Nielsens hustru i Torup'",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "8 juni 1772",
+      "year": 1772,
+      "imageUrl": "assets/images/dk_aggersborg_1772_birte_bentsdatter_fadder.jpg",
+      "archiveRef": "Aggersborg Sogn (Øster Han herred) FVD 1743–1804, opslag 55/185, s. 99 (bild 91412052) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412052",
+      "summary": "Högupplöst färgscan ur Aggersborgs dopbok juni 1772 (vid Karen Maries dop i Thorup): bland faddrarna nämns uttryckligen 'Birte Bentsdaatter, Christen Nielsens hustru i Torup' — ett år före sonen Lars Christensen Thorups födelse 1 juli 1773.",
+      "peopleIds": [
+        "bergitte-bentsdatter-thorup",
+        "christen-nielsen-thorup"
+      ],
+      "placeId": "fjerritslev",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Birte Bentsdaatter, Christen Nielsens hustru i Torup (juni 1772)",
+          "x": 0.5,
+          "y": 0.78,
+          "zoom": 1.8,
+          "note": "Bekräftar att paret redan bodde gifta i Thorup ett år före sonen Lars födelse."
+        }
+      ],
+      "parsedText": {
+        "sv": "AGGERSBORG SOGN FØDDE 1772 (op 55/185, s. 99, bild 91412052)\n\nKaren Marie, Niels Andersens og Maren Sørensdaatters Datter af Thorup, hiemmedøbt d. 5te Junii, publiceret d. 8de ditto 2den Pintsedag.\nFadderne vare: Anne Magrethe Madsdaatter, Michel Christensens hustru som bar det, Birte Bentsdaatter, Christen Nielsens hustru, Christen Clemensen og Anders Jensen alle af Thorup...",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412052)."
+      }
+    },
+    {
+      "id": "art-dk-vestero-1723-drage-gaj-dop",
+      "title": "Vesterø (Læsø) Fødte 1723 · Två anpar på exakt samma dag (Svend Drage & Peder Gaj)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "29 september 1723",
+      "year": 1723,
+      "imageUrl": "assets/images/dk_vestero_1723_drage_gaj_dop.jpg",
+      "archiveRef": "Vesterø Sogn (Læsø) Enesteministerialbog 1646–1813, bsid=172035, opslag 225, s. 242 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=172035",
+      "summary": "Unikt kyrkboksuppslag från Mickelsmäss 29 september 1723 i Vesterø på ön Læsø: två av dina gen. 10-anpar står direkt efter varandra på exakt samma dopdag — Svend Hansen Drage & Gjertrud Pedersdatter Buch (dotter Ane) samt Peder Pedersen Gaj & Karen Larsdatter (son Lars)! Deras yngre barn Hans (1727) och Anne (1726) gifte sig sedan med varandra 1751.",
+      "peopleIds": [
+        "svend-hansen-drage",
+        "gjertrud-pedersdatter-buch",
+        "peder-pedersen-gaj",
+        "karen-larsdatter-gaj"
+      ],
+      "placeId": "laeso",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Mickelsmäss 1723: Sven Hansen og Giertrud Pedersd. datter Ane",
+          "x": 0.65,
+          "y": 0.16,
+          "zoom": 1.8,
+          "note": "Svend Hansen Drage & Gjertrud Pedersdatter Buch (gen. 10)."
+        },
+        {
+          "id": "h2",
+          "label": "Dito [29 sep 1723]: Peder Peders. Gaj og Karen Larsd. Søn Lars",
+          "x": 0.65,
+          "y": 0.42,
+          "zoom": 1.8,
+          "note": "Peder Pedersen Gaj & Karen Larsdatter (gen. 10) — direkt under Svend och Gjertrud!"
+        }
+      ],
+      "parsedText": {
+        "sv": "VESTERØ SOGN (LÆSØ) FØDDE 1723 (bsid=172035, op 225, s. 242)\n\nMickelsmäss [29 sep 1723]:\nSven Hansen og Giertrud Pedersd. datter Ane.\n\nDito [29 sep 1723]:\nPeder Peders. Gaj og Karen Larsd. Søn Lars.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=172035, op 225)."
       }
     }
   ],
