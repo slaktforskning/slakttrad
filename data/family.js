@@ -5,7 +5,7 @@
 window.FAMILY_DATA_DEFAULT = {
   "meta": {
     "title": "Släkten Sandblom",
-    "subtitle": "Från Tjörn, Hedekas, Västanfjärd och Nordjylland tillbaka till medeltidens adels- och kungahus",
+    "subtitle": "Från Tjörn, Hedekas, Älvdalen, Västanfjärd och Nordjylland tillbaka till medeltidens adels- och kungahus",
     "rootPersonId": "utgangsperson",
     "language": "sv",
     "lastUpdated": "2026-12-29"
@@ -1642,23 +1642,36 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anna-Lisa Nyqvist",
       "initials": "AN",
       "gender": "F",
-      "birthYear": null,
-      "birthDate": "",
-      "birthPlace": "Bohuslän",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "birthYear": 1930,
+      "birthDate": "1930",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1973,
+      "deathDate": "1973",
+      "fatherId": "anders-johan-nyqvist",
+      "motherId": "emma-kristina-andersdotter-knif",
       "spouses": [
         "gustav-johansson"
       ],
       "branch": "fm",
-      "summary": "Utgångspersonens gammelfarmor (farmors mor), gift med Gustav Johansson (1927–2016, Brattöns gård i Hedekas).",
-      "notes": "Namnet bekräftat via familjeuppgifter. Födelse- och dödsår samt Nyqvist-släktens rötter är ett öppet forskningsspår.",
+      "summary": "Utgångspersonens gammelfarmor (farmors mor), född 1930 i Klitten, Älvdalen i Dalarna som dotter till arrendatorn och skogsarbetaren Anders Johan Nyqvist och Emma Kristina Andersdotter (Knif). Gift med Gustav Johansson (1927–2016, Brattöns gård i Hedekas). Bakom henne öppnar sig en helt ny 100 % kyrkboksbelagd dalasläkt ända tillbaka till 1677!",
+      "notes": "Bekräftad i 1930 års folkräkning för Älvdalen (Klitten N:o 18 b 1, församlingsboken s. 60) som yngsta dotter 'Anna Lisa' f. 1930 hos Anders Johan Nyqvist och Emma Kristina Andersdotter. Dödsår 1973 enligt familjeuppgifter. (Tidigare stod Bohuslän som platshållare — nu rättat till Klitten, Älvdalen, Dalarna.)",
       "sources": [
-        "Familjeuppgifter"
+        "Riksarkivet: Folkräkningen 1930, Älvdalen (Klitten N:o 18 b 1, s. 9 rad 2, Folk_131927644)",
+        "Familjeuppgifter (dödsår 1973 & giftermål med Gustav Johansson)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1930",
+          "year": 1930,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen, Dalarna",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Upptagen i 1930 års folkräkning på Klitten N:o 18 b 1 i Älvdalen som dotter till arrendatorn och skogsarbetaren Anders Johan Nyqvist och Emma Kristina Andersdotter.",
+          "artifactId": "art-alvdalen-kyrka"
+        }
+      ],
+      "deathPlace": ""
     },
     {
       "id": "martin-nielsen",
@@ -21589,6 +21602,1618 @@ window.FAMILY_DATA_DEFAULT = {
           "artifactId": "art-fi-dragsfjard-1709-anders-anna-vigsel"
         }
       ]
+    },
+    {
+      "id": "anders-johan-nyqvist",
+      "name": "Anders Johan Nyqvist",
+      "shortName": "Anders Johan Nyqvist",
+      "initials": "AN",
+      "gender": "M",
+      "birthYear": 1887,
+      "birthDate": "1887",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "johannes-nilsson-nyqvist",
+      "motherId": "marit-ersdotter-frojd",
+      "spouses": [
+        "emma-kristina-andersdotter-knif"
+      ],
+      "branch": "fm",
+      "summary": "Arrendator och skogsarbetare på Klitten N:o 18 b 1 i Älvdalen, Dalarna. Gift 1912 med Emma Kristina Andersdotter (Knif) och far till gammelfarmor Anna-Lisa Nyqvist (1930–1973).",
+      "notes": "Belagd i 1890 års folkräkning (Klitten, son till Johannes Nilsson Nyqvist och Marit Ersdotter) och 1930 års folkräkning (Klitten N:o 18 b 1, församlingsboken s. 60, vigselår 1912).",
+      "sources": [
+        "Riksarkivet: Folkräkningen 1930, Älvdalen (Klitten N:o 18 b 1, Folk_131927644)",
+        "Riksarkivet: Folkräkningen 1890, Elfdalens moder (Klitten, Folk_104198631)"
+      ],
+      "events": [
+        {
+          "date": "1887",
+          "year": 1887,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född i Klitten som son till värmlänningen Johannes Nilsson Nyqvist och Marit Ersdotter (Fröjd)."
+        },
+        {
+          "date": "1912",
+          "year": 1912,
+          "type": "Vigsel",
+          "title": "Gift med Emma Kristina Andersdotter (Knif)",
+          "placeId": "alvdalen",
+          "place": "Älvdalen, Dalarna",
+          "description": "Vigselår 1912 belagt i 1930 års folkräkning (Klitten N:o 18 b 1).",
+          "artifactId": "art-alvdalen-kyrka"
+        }
+      ]
+    },
+    {
+      "id": "emma-kristina-andersdotter-knif",
+      "name": "Emma Kristina Andersdotter (Knif)",
+      "shortName": "Emma Kristina Knif",
+      "initials": "EK",
+      "gender": "F",
+      "birthYear": 1892,
+      "birthDate": "1892",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "anders-andersson-knif",
+      "motherId": "marit-ersdotter-hurtig",
+      "spouses": [
+        "anders-johan-nyqvist"
+      ],
+      "branch": "fm",
+      "summary": "Husmor på Klitten N:o 18 b 1 i Älvdalen, Dalarna. Dotter till jordbrukaren Anders Andersson Knif och Marit Ersdotter Hurtig. Gift 1912 med Anders Johan Nyqvist och mor till gammelfarmor Anna-Lisa Nyqvist.",
+      "notes": "Belagd i 1900 års folkräkning (Klitten N:o 13) hos föräldrarna Knif Anders Andersson & Marit Ersdotter Hurtig, samt i 1930 års folkräkning (Klitten N:o 18 b 1).",
+      "sources": [
+        "Riksarkivet: Folkräkningen 1900, Älvdalen (Klitten N:o 13, Folk_108105879)",
+        "Riksarkivet: Folkräkningen 1930, Älvdalen (Klitten N:o 18 b 1, Folk_131927644)"
+      ],
+      "events": [
+        {
+          "date": "1892",
+          "year": 1892,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född i Klitten som dotter till Knif Anders Andersson och Marit Ersdotter Hurtig."
+        },
+        {
+          "date": "1912",
+          "year": 1912,
+          "type": "Vigsel",
+          "title": "Gift med Anders Johan Nyqvist",
+          "placeId": "alvdalen",
+          "place": "Älvdalen, Dalarna",
+          "description": "Vigselår 1912 belagt i 1930 års folkräkning."
+        }
+      ]
+    },
+    {
+      "id": "johannes-nilsson-nyqvist",
+      "name": "Johannes Nilsson Nyqvist",
+      "shortName": "Johannes Nyqvist",
+      "initials": "JN",
+      "gender": "M",
+      "birthYear": 1853,
+      "birthDate": "1853",
+      "birthPlace": "Eda, Värmland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "marit-ersdotter-frojd"
+      ],
+      "branch": "fm",
+      "summary": "Värmlänningen som förde släktnamnet Nyqvist till Dalarna! Född 1853 i Eda socken i västra Värmland (vid norska gränsen). Flyttade till Klitten i Älvdalen där han som arbetare och jordbrukare gifte in sig som måg hos soldaten Erik Ersson Fröjd genom äktenskapet med dottern Marit Ersdotter.",
+      "notes": "Belagd i 1880 års folkräkning (Klitten, arbetare, gift med Marit Ersdotter) och 1890 års folkräkning (Klitten, jordbrukare & 'mågen' i Erik Fröjds hushåll, född i Eda Värmlands län).",
+      "sources": [
+        "Riksarkivet: Folkräkningen 1890, Elfdalens moder (Klitten, s. 21 rad 45, Folk_104198631)",
+        "Riksarkivet: Folkräkningen 1880, Elfdalens moder (Klitten, Folk_118614702)"
+      ],
+      "events": [
+        {
+          "date": "1853",
+          "year": 1853,
+          "type": "Födelse",
+          "title": "Född i Eda, Värmland",
+          "placeId": "eda",
+          "place": "Eda, Värmland",
+          "description": "Född i Eda socken i Värmlands län (enligt 1880 och 1890 års folkräkningar).",
+          "artifactId": "art-eda-kyrka"
+        },
+        {
+          "date": "1880–1890",
+          "year": 1887,
+          "type": "Bosättning",
+          "title": "Måg och jordbrukare i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Gift med Marit Ersdotter (Fröjd) och noterad som 'mågen' i soldaten Erik Ersson Fröjds hushåll i Klitten."
+        }
+      ]
+    },
+    {
+      "id": "marit-ersdotter-frojd",
+      "name": "Marit Ersdotter (Fröjd)",
+      "shortName": "Marit Fröjd",
+      "initials": "MF",
+      "gender": "F",
+      "birthYear": 1856,
+      "birthDate": "december 1856",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-ersson-frojd",
+      "motherId": "anna-andersdotter-klitten-1829",
+      "spouses": [
+        "johannes-nilsson-nyqvist"
+      ],
+      "branch": "fm",
+      "summary": "Född i december 1856 på Klitten i Älvdalen som dotter till soldaten Erik Ersson Fröjd och Anna Andersdotter. Gift med värmlänningen Johannes Nilsson Nyqvist och mor till Anders Johan Nyqvist (f. 1887).",
+      "notes": "Upptagen som 'D. Marit' född 2/12 (eller 7/12) 1856 i Älvdalen A I/23 s. 253 (Klitten N:o 19 1/2, C0014459_00263) samt i 1880 och 1890 års folkräkningar (Klitten).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 253 (bild C0014459_00263)",
+        "Riksarkivet: Folkräkningen 1890, Elfdalens moder (Klitten, Folk_104198631)"
+      ],
+      "events": [
+        {
+          "date": "December 1856",
+          "year": 1856,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född i december 1856 (2/12 eller 7/12) på Klitten N:o 19 1/2 som dotter till Erik Ersson (Fröjd) och Anna Andersdotter."
+        }
+      ]
+    },
+    {
+      "id": "erik-ersson-frojd",
+      "name": "Soldat Erik Ersson Fröjd",
+      "shortName": "Erik Ersson Fröjd",
+      "initials": "EF",
+      "gender": "M",
+      "birthYear": 1830,
+      "birthDate": "11 juni 1830",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-persson-orsit",
+      "motherId": "marit-olsdotter-naset",
+      "spouses": [
+        "anna-andersdotter-klitten-1829"
+      ],
+      "branch": "fm",
+      "summary": "Indelt soldat under soldatnamnet Fröjd samt jordägare i Klitten, Älvdalen. Född 11 juni 1830 i Näset som son till Erik Persson Orsit och Marit Olsdotter. Gift 1854 med Anna Andersdotter från Klitten.",
+      "notes": "Döpt 13 juni 1830 i Älvdalen (C/5 nr 50, C0014481_00153). Flyttade 1851 från N:o 24 Näset till N:o 21 Grund i Klitten (A I/23 s. 255, C0014459_00265) och 1854 vid vigseln till N:o 19 1/2 Klitten (s. 253, C0014459_00263). Står som 'Soldat' 1880 och 'Jordegare, f. soldat' 1890.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 50 (bild C0014481_00153)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 253 & 255 (C0014459_00263 & C0014459_00265)",
+        "Riksarkivet: Folkräkningen 1880 (Folk_118614702) & 1890 (Folk_104198631)"
+      ],
+      "events": [
+        {
+          "date": "11 juni 1830",
+          "year": 1830,
+          "type": "Födelse",
+          "title": "Född i Näset, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Näset, Älvdalen, Dalarna",
+          "description": "Född 11 juni och döpt 13 juni 1830 som son till Erik Persson Orsit och Marit Olsdotter i Näset."
+        },
+        {
+          "date": "1854",
+          "year": 1854,
+          "type": "Vigsel",
+          "title": "Gift i Klitten med Anna Andersdotter",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Vigsel 1854 och bosättning på Klitten N:o 19 1/2."
+        }
+      ]
+    },
+    {
+      "id": "anna-andersdotter-klitten-1829",
+      "name": "Anna Andersdotter (Klitten)",
+      "shortName": "Anna Andersdotter",
+      "initials": "AA",
+      "gender": "F",
+      "birthYear": 1829,
+      "birthDate": "27 januari 1829",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "anders-matsson-klitten",
+      "motherId": "kerstin-andersdotter-klitten-1804",
+      "spouses": [
+        "erik-ersson-frojd"
+      ],
+      "branch": "fm",
+      "summary": "Född 27 januari 1829 i Klitten, Älvdalen som dotter till Anders Matsson och Kerstin Andersdotter. Gift 1854 med soldaten Erik Ersson Fröjd och mor till bl.a. Marit Ersdotter (f. 1856).",
+      "notes": "Döpt 1 februari 1829 i Älvdalen (C/5 nr 6, C0014481_00139). Uppvuxen hos farfadern, avskedade soldaten Mats Larsson, på Klitten N:o 12 (A I/20 s. 246, C0014456_00258) efter faderns tidiga död.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1829 nr 6 (bild C0014481_00139)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 246 (bild C0014456_00258)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 253 (bild C0014459_00263)"
+      ],
+      "events": [
+        {
+          "date": "27 januari 1829",
+          "year": 1829,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 27 januari och döpt 1 februari 1829 som dotter till Anders Matsson och Kerstin Andersdotter i Klitten."
+        }
+      ]
+    },
+    {
+      "id": "erik-persson-orsit",
+      "name": "Erik Persson Orsit",
+      "shortName": "Erik Persson Orsit",
+      "initials": "EO",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "marit-olsdotter-naset"
+      ],
+      "branch": "fm",
+      "summary": "Bosatt i byn Näset i Älvdalen med gårdsnamnet Orsit. Gift med Marit Olsdotter och far till soldaten Erik Ersson Fröjd (f. 11 juni 1830).",
+      "notes": "Belagd i Älvdalens födelsebok 1830 (C/5 nr 50, C0014481_00153): 'Eric Persson Orsit / Marit Olsd:r / Näset'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 50 (bild C0014481_00153)"
+      ],
+      "events": []
+    },
+    {
+      "id": "marit-olsdotter-naset",
+      "name": "Marit Olsdotter (Näset)",
+      "shortName": "Marit Olsdotter",
+      "initials": "MO",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-persson-orsit"
+      ],
+      "branch": "fm",
+      "summary": "Hustru till Erik Persson Orsit i Näset, Älvdalen och mor till soldaten Erik Ersson Fröjd (f. 11 juni 1830).",
+      "notes": "Belagd i Älvdalens födelsebok 1830 (C/5 nr 50, C0014481_00153).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 50 (bild C0014481_00153)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-matsson-klitten",
+      "name": "Anders Matsson (Klitten)",
+      "shortName": "Anders Matsson",
+      "initials": "AM",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "före 1847",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "mats-larsson-klitten-1774",
+      "motherId": null,
+      "spouses": [
+        "kerstin-andersdotter-klitten-1804"
+      ],
+      "branch": "fm",
+      "summary": "Son till avskedade soldaten Mats Larsson på Klitten N:o 12 i Älvdalen. Gift med Kerstin Andersdotter (f. 1804) och far till Anna Andersdotter (f. 27 januari 1829) samt flera syskon (1827–1835). Avled ung, varefter hustrun står som änka ('Sonhustru Enk.') i svärfaderns hushåll.",
+      "notes": "Belagd som far vid dottern Annas dop 1829 (C/5 nr 6, C0014481_00139) och via hustrun Kerstin Andersdotter ('Sonhustru Enk.') samt barnen i faderns hushåll på Klitten N:o 12 i A I/20 s. 246 (C0014456_00258).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1829 nr 6 (bild C0014481_00139)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 246 (bild C0014456_00258)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-andersdotter-klitten-1804",
+      "name": "Kerstin Andersdotter (Klitten)",
+      "shortName": "Kerstin Andersdotter",
+      "initials": "KA",
+      "gender": "F",
+      "birthYear": 1804,
+      "birthDate": "1804",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-matsson-klitten"
+      ],
+      "branch": "fm",
+      "summary": "Född 1804 och bosatt på Klitten N:o 12 i Älvdalen. Gift med Anders Matsson och mor till bl.a. Anna Andersdotter (f. 27 januari 1829). Blev tidigt änka hos svärfadern Mats Larsson och gifte senare om sig med Olof Ersson.",
+      "notes": "Exakt födelseår 1804 direkt läst i Älvdalens husförhörslängd A I/20 (1837–1847) s. 246 (Klitten N:o 12, C0014456_00258: 'Sonhustru Enk. Kjerst. Andersd:r 1804').",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 246 (bild C0014456_00258)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1829 nr 6 (bild C0014481_00139)"
+      ],
+      "events": []
+    },
+    {
+      "id": "mats-larsson-klitten-1774",
+      "name": "Avskedad soldat Mats Larsson",
+      "shortName": "Mats Larsson",
+      "initials": "ML",
+      "gender": "M",
+      "birthYear": 1774,
+      "birthDate": "1774",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Avskedad soldat på Klitten N:o 12 i Älvdalen, född 1774 (rättat från 1776 direkt ur kyrkbokshandstilen!). Gift 1802 med hustrun Anna Andersdotter (f. 1771) och far till Anders Matsson.",
+      "notes": "Originalkontroll i Älvdalen A I/20 (1837–1847) s. 246 (Klitten N:o 12, C0014456_00258): 'Afsked. Sold. Mats Larsson 1774, Gift 1802; H. Ana Andersd:r 1771' (4:an i 1774 matchar 1804 och 1834).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 246 (bild C0014456_00258)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anders-andersson-knif",
+      "name": "Anders Andersson Knif",
+      "shortName": "Anders Knif",
+      "initials": "AK",
+      "gender": "M",
+      "birthYear": 1862,
+      "birthDate": "23 mars 1862",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "knif-anders-ersson",
+      "motherId": "knif-marit-ersdotter",
+      "spouses": [
+        "marit-ersdotter-hurtig"
+      ],
+      "branch": "fm",
+      "summary": "Jordbrukare på Klitten N:o 13 i Älvdalen, född 23 mars 1862 på släktgården Knif i Klitten. Gift med soldatdottern Marit Ersdotter Hurtig och far till Emma Kristina Andersdotter (f. 1892).",
+      "notes": "Exakt födelsedatum 23 mars 1862 direkt läst i Älvdalen A I/26 (1857–1867) s. 259 (Klitten Knif, C0014462_00270). Följd i 1880 års folkräkning hos änkan Knif Marit och som jordbrukare på Klitten N:o 13 i 1900 års folkräkning.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 259 (Klitten Knif, bild C0014462_00270)",
+        "Riksarkivet: Folkräkningen 1880 (Folk_118614719) & 1900 (Folk_108105879)"
+      ],
+      "events": [
+        {
+          "date": "23 mars 1862",
+          "year": 1862,
+          "type": "Födelse",
+          "title": "Född på gården Knif i Klitten",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 23 mars 1862 som son till Knif-Anders Ersson och Marit Ersdotter."
+        }
+      ]
+    },
+    {
+      "id": "marit-ersdotter-hurtig",
+      "name": "Marit Ersdotter Hurtig",
+      "shortName": "Marit Hurtig",
+      "initials": "MH",
+      "gender": "F",
+      "birthYear": 1866,
+      "birthDate": "18 december 1866",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-ersson-hurtig",
+      "motherId": "anna-ersdotter-krak",
+      "spouses": [
+        "anders-andersson-knif"
+      ],
+      "branch": "fm",
+      "summary": "Född 18 december 1866 på Klitten N:o 2 Back i Älvdalen som dotter till soldaten Erik Ersson Hurtig och Anna Ersdotter (Kråk). Gift med jordbrukaren Anders Andersson Knif på Klitten N:o 13 och mor till Emma Kristina Andersdotter (f. 1892).",
+      "notes": "Exakt födelsedatum 18 december 1866 direkt läst i Älvdalen A I/26 s. 254 (C0014462_00265). Följd i 1880 och 1900 års folkräkning för Älvdalen.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 254 (bild C0014462_00265)",
+        "Riksarkivet: Folkräkningen 1880 (Folk_118614664) & 1900 (Folk_108105879)"
+      ],
+      "events": [
+        {
+          "date": "18 december 1866",
+          "year": 1866,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 18 december 1866 som dotter till soldaten Erik Ersson Hurtig och Anna Ersdotter."
+        }
+      ]
+    },
+    {
+      "id": "knif-anders-ersson",
+      "name": "Knif-Anders Ersson",
+      "shortName": "Knif-Anders Ersson",
+      "initials": "KE",
+      "gender": "M",
+      "birthYear": 1826,
+      "birthDate": "17 november 1826",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "före 1880 (ca 1876)",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "erik-persson-knif",
+      "motherId": "marit-andersdotter-knif",
+      "spouses": [
+        "knif-marit-ersdotter"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården Knif i Klitten, Älvdalen, född 17 november 1826. Gift 1851 med Marit Ersdotter (Bil) och far till en stor barnaskara, däribland Anders Andersson Knif (f. 23 mars 1862). Avled före 1880 års folkräkning (enligt familjeutredning 1876).",
+      "notes": "Samtliga tre generationer Knif — föräldrarna Eric Persson (16/6 1790) & Marit Andersdotter (6/9 1799), Knif-Anders (17/11 1826) & Marit Ersdotter (9/1 1830, gift 1851) samt sonen Anders (23/3 1862) — är direkt verifierade på samma sida i Älvdalen A I/26 s. 259 (C0014462_00270).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 259 (Klitten Knif, bild C0014462_00270)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 236 (Klitten N:o 2 Knif, bild C0014456_00247)",
+        "Riksarkivet: Folkräkningen 1880 (Folk_118614719, hustrun noterad som änka)"
+      ],
+      "events": [
+        {
+          "date": "17 november 1826",
+          "year": 1826,
+          "type": "Födelse",
+          "title": "Född på gården Knif i Klitten",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 17 november 1826 som son till Erik Persson Knif och Marit Andersdotter."
+        },
+        {
+          "date": "1851",
+          "year": 1851,
+          "type": "Vigsel",
+          "title": "Gift med Marit Ersdotter (Bil)",
+          "placeId": "alvdalen",
+          "place": "Älvdalen, Dalarna",
+          "description": "Vigsel 1851 bekräftad i Älvdalen A I/26 s. 259 (Klitten Knif)."
+        }
+      ]
+    },
+    {
+      "id": "knif-marit-ersdotter",
+      "name": "Knif-Marit Ersdotter (Bil)",
+      "shortName": "Knif-Marit Ersdotter",
+      "initials": "KM",
+      "gender": "F",
+      "birthYear": 1830,
+      "birthDate": "9 januari 1830",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-ersson-bil",
+      "motherId": "anna-andersdotter-bil",
+      "spouses": [
+        "knif-anders-ersson"
+      ],
+      "branch": "fm",
+      "summary": "Född 9 januari 1830 på gården Bil (Klitten N:o 7) i Älvdalen och döpt dagen därpå. Gift 1851 med Knif-Anders Ersson och mor till bl.a. Anders Andersson Knif (f. 1862). Som änka med många små barn står hon i 1880 års folkräkning noterad som fattighjon i Klitten.",
+      "notes": "Exakt födelsedatum 9 jan 1830 (döpt 10 jan) belagt i Älvdalen C/5 1830 nr 4 (C0014481_00148), A I/20 s. 241 (Klitten N:o 7 Bil, C0014456_00252) och A I/26 s. 259 (Klitten Knif, C0014462_00270).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 4 (bild C0014481_00148)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 241 (bild C0014456_00252)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 259 (bild C0014462_00270)",
+        "Riksarkivet: Folkräkningen 1880, Elfdalens moder (Klitten, Folk_118614719)"
+      ],
+      "events": [
+        {
+          "date": "9 januari 1830",
+          "year": 1830,
+          "type": "Födelse",
+          "title": "Född på gården Bil i Klitten",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 9 januari och döpt 10 januari 1830 som dotter till Erik Ersson Bil och Anna Andersdotter."
+        }
+      ]
+    },
+    {
+      "id": "erik-persson-knif",
+      "name": "Erik Persson Knif",
+      "shortName": "Erik Persson Knif",
+      "initials": "EK",
+      "gender": "M",
+      "birthYear": 1790,
+      "birthDate": "16 juni 1790",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "per-persson-knif",
+      "motherId": "marit-olsdotter-hall",
+      "spouses": [
+        "marit-andersdotter-knif"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården N:o 2 Knif i Klitten, Älvdalen, född 16 juni 1790. Gift 1819 med Marit Andersdotter (f. 6 sep 1799) och far till bl.a. Knif-Anders Ersson (f. 1826).",
+      "notes": "Exakt födelsedatum 16/6 1790 direkt läst i A I/26 s. 259 (C0014462_00270); även följd som 'S Eric Persson 1790 Junii' hos änkan Marit Olsdotter i A I/11 s. 76 (C0014447_00087) och som husbonde i A I/20 s. 236 (C0014456_00247).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 76 (Klitten N:o 1 Knif, bild C0014447_00087)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 236 (bild C0014456_00247)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 259 (bild C0014462_00270)"
+      ],
+      "events": []
+    },
+    {
+      "id": "marit-andersdotter-knif",
+      "name": "Marit Andersdotter (Knif)",
+      "shortName": "Marit Andersdotter",
+      "initials": "MA",
+      "gender": "F",
+      "birthYear": 1799,
+      "birthDate": "6 september 1799",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-persson-knif"
+      ],
+      "branch": "fm",
+      "summary": "Född 6 september 1799, gift 1819 med bonden Erik Persson Knif på gården N:o 2 Knif i Klitten, Älvdalen, och mor till bl.a. Knif-Anders Ersson (f. 1826).",
+      "notes": "Exakt födelsedatum 6/9 1799 direkt läst i A I/26 s. 259 (C0014462_00270); även belagd i A I/20 s. 236 (C0014456_00247).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 236 (bild C0014456_00247)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 259 (bild C0014462_00270)"
+      ],
+      "events": []
+    },
+    {
+      "id": "per-persson-knif",
+      "name": "Per Persson Knif",
+      "shortName": "Per Persson Knif",
+      "initials": "PK",
+      "gender": "M",
+      "birthYear": 1745,
+      "birthDate": "1745",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "före 1814",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "knif-per-jonsson",
+      "motherId": "elin-persdotter-knif",
+      "spouses": [
+        "marit-olsdotter-hall"
+      ],
+      "branch": "fm",
+      "summary": "Född 1745 på gården Knif i Klitten, Älvdalen som son till Knif Per Jonsson och Elin Persdotter. Gifte sig 1776 till gården 15 Håll i Näset med Marit Olsdotter och övertog därefter Knif-gården i Klitten. Far till bl.a. Erik Persson Knif (f. 1790). Död före 1814 (hustrun är änka i A I/11).",
+      "notes": "Obrutet följd från föräldrahemmet i Klitten ('gift till Näset', A I/3 s. 223, C0014439_00118) till svärföräldrarna på 15 Håll i Näset ('Måg Pehr Pehrsson 1745, gift 1776', A I/5 s. 124, C0014441_00136) och tillbaka till Klitten N:o 1 Knif (A I/11 s. 76, C0014447_00087).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 223 (bild C0014439_00118)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 124 (bild C0014441_00136)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 76 (bild C0014447_00087)"
+      ],
+      "events": []
+    },
+    {
+      "id": "marit-olsdotter-hall",
+      "name": "Marit Olsdotter (Håll / Knif)",
+      "shortName": "Marit Olsdotter",
+      "initials": "MO",
+      "gender": "F",
+      "birthYear": 1757,
+      "birthDate": "1757",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "olof-andersson-hall",
+      "motherId": "kerstin-ersdotter-hall",
+      "spouses": [
+        "per-persson-knif"
+      ],
+      "branch": "fm",
+      "summary": "Bonddotter från gården 15 Håll i Näset, Älvdalen, född 1757 som dotter till Olof Andersson och Kerstin Ersdotter. Gift 1776 med Per Persson Knif och mor till Erik Persson Knif (f. 1790).",
+      "notes": "Belagd hos föräldrarna på 15 Håll i Näset (A I/5 s. 124, C0014441_00136) och som 'Enk. Marit Olsd:r 1757' på Klitten N:o 1 Knif (A I/11 s. 76, C0014447_00087).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 124 (Näset 15 Håll, bild C0014441_00136)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 76 (Klitten N:o 1 Knif, bild C0014447_00087)"
+      ],
+      "events": []
+    },
+    {
+      "id": "knif-per-jonsson",
+      "name": "Knif Per Jonsson",
+      "shortName": "Knif Per Jonsson",
+      "initials": "KJ",
+      "gender": "M",
+      "birthYear": 1696,
+      "birthDate": "1696",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1773,
+      "deathDate": "1773",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "elin-persdotter-knif"
+      ],
+      "branch": "fm",
+      "summary": "Stamfar till gårdsnamnet Knif i din släkttavla! Född 1696 under Karl XI:s regeringstid och bonde på Klitten i Älvdalen. Gift med Elin Persdotter (f. 1705) och far till Per Persson Knif (f. 1745). Avled 1773.",
+      "notes": "Originalkontroll i Älvdalen A I/3 (1747–1774) s. 223 (Klitten nr 2, C0014439_00118): 'Knif Per Jonsson, Nativ 1696, Mortuus 1773; Elin Persdotter 1705; S. Per Persson 1745 gift till Näset'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 223 (bild C0014439_00118)"
+      ],
+      "events": [
+        {
+          "date": "1696–1773",
+          "year": 1696,
+          "type": "Liv",
+          "title": "Bonde på gården Knif i Klitten",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 1696, avled 1773 på gården Knif i Klitten (Älvdalen A I/3 s. 223)."
+        }
+      ]
+    },
+    {
+      "id": "elin-persdotter-knif",
+      "name": "Elin Persdotter (Knif)",
+      "shortName": "Elin Persdotter",
+      "initials": "EP",
+      "gender": "F",
+      "birthYear": 1705,
+      "birthDate": "1705",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "knif-per-jonsson"
+      ],
+      "branch": "fm",
+      "summary": "Född 1705 under stora nordiska kriget, gift med Knif Per Jonsson (1696–1773) på gården Knif i Klitten, Älvdalen, och mor till Per Persson Knif (f. 1745).",
+      "notes": "Belagd i Älvdalen A I/3 (1747–1774) s. 223 (Klitten nr 2, C0014439_00118).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 223 (bild C0014439_00118)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-andersson-hall",
+      "name": "Olof Andersson (Håll)",
+      "shortName": "Olof Andersson",
+      "initials": "OA",
+      "gender": "M",
+      "birthYear": 1731,
+      "birthDate": "1731",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kerstin-ersdotter-hall"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården 15 Håll i byn Näset, Älvdalen, född 1731. Gift 1751 med Kerstin Ersdotter (f. 1733) och far till Marit Olsdotter (f. 1757).",
+      "notes": "Belagd i Älvdalen A I/5 (1775–1785) s. 124 (Näset 15 Håll, C0014441_00136): 'Olof And:son 1731, Gift 1751'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 124 (bild C0014441_00136)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-ersdotter-hall",
+      "name": "Kerstin Ersdotter (Håll)",
+      "shortName": "Kerstin Ersdotter",
+      "initials": "KE",
+      "gender": "F",
+      "birthYear": 1733,
+      "birthDate": "1733",
+      "birthPlace": "Näset, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "olof-andersson-hall"
+      ],
+      "branch": "fm",
+      "summary": "Född 1733, gift 1751 med bonden Olof Andersson på gården 15 Håll i Näset, Älvdalen, och mor till Marit Olsdotter (f. 1757).",
+      "notes": "Rättad direkt mot originalhandstilen i Älvdalen A I/5 s. 124 (C0014441_00136): står tydligt som 'H. Kierst. Ersd:r 1733' (inte utan efternamn / ca 1728).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 124 (bild C0014441_00136)"
+      ],
+      "events": []
+    },
+    {
+      "id": "erik-ersson-bil",
+      "name": "Erik Ersson Bil",
+      "shortName": "Erik Ersson Bil",
+      "initials": "EB",
+      "gender": "M",
+      "birthYear": 1805,
+      "birthDate": "1805",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-olsson-bil",
+      "motherId": "marit-larsdotter-hedbergs",
+      "spouses": [
+        "anna-andersdotter-bil"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården Bil (Klitten N:o 7) i Älvdalen, född 1805 som son till Erik Olsson Bil och Marit Larsdotter (Hedbergs). Gift 1825 med Anna Andersdotter (f. 1801) och far till Knif-Marit Ersdotter (f. 9 jan 1830).",
+      "notes": "Belagd i A I/11 s. 78 (Klitten N:o 5 Bil, C0014447_00089), A I/20 s. 241 (Klitten N:o 7 Bil, C0014456_00252) och dottern Marits dopnotis 1830 nr 4 (C0014481_00148).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 78 (bild C0014447_00089)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 241 (bild C0014456_00252)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 4 (bild C0014481_00148)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-andersdotter-bil",
+      "name": "Anna Andersdotter (Bil)",
+      "shortName": "Anna Andersdotter",
+      "initials": "AA",
+      "gender": "F",
+      "birthYear": 1801,
+      "birthDate": "1801",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-ersson-bil"
+      ],
+      "branch": "fm",
+      "summary": "Född 1801, gift 1825 med Erik Ersson Bil på gården Klitten N:o 7 Bil i Älvdalen och mor till bl.a. Knif-Marit Ersdotter (f. 9 jan 1830).",
+      "notes": "Belagd i A I/20 s. 241 (C0014456_00252) och C/5 1830 nr 4 (C0014481_00148).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/20 (1837–1847), s. 241 (bild C0014456_00252)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1830 nr 4 (bild C0014481_00148)"
+      ],
+      "events": []
+    },
+    {
+      "id": "erik-olsson-bil",
+      "name": "Erik Olsson Bil",
+      "shortName": "Erik Olsson Bil",
+      "initials": "EB",
+      "gender": "M",
+      "birthYear": 1759,
+      "birthDate": "1759",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "olof-olsson-bil",
+      "motherId": "anna-nilsdotter-bil",
+      "spouses": [
+        "marit-larsdotter-hedbergs"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården N:o 5 Bil i Klitten, Älvdalen, född 1759 som son till Olof Olsson Bil och Anna Nilsdotter. Gift 1786 med Marit Larsdotter från Hedbergs och far till bl.a. Erik Ersson Bil (f. 1805).",
+      "notes": "Belagd i föräldrahemmet på Klitten N:o 5 i A I/7 s. 95 (C0014443_00114) samt som husbonde på N:o 5 Bil i A I/11 s. 78 (C0014447_00089).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 95 (bild C0014443_00114)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 78 (bild C0014447_00089)"
+      ],
+      "events": []
+    },
+    {
+      "id": "marit-larsdotter-hedbergs",
+      "name": "Marit Larsdotter (Hedbergs / Bil)",
+      "shortName": "Marit Larsdotter",
+      "initials": "ML",
+      "gender": "F",
+      "birthYear": 1768,
+      "birthDate": "1768",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "lars-andersson-hedbergs",
+      "motherId": "anna-persdotter-hedbergs",
+      "spouses": [
+        "erik-olsson-bil"
+      ],
+      "branch": "fm",
+      "summary": "Född 1768 på gården N:o 21 Hedbergs i Klitten, Älvdalen som dotter till Lars Andersson Finne (Hedbergs) och Anna Persdotter. Gift 1786 till N:o 5 Bil med Erik Olsson Bil och mor till Erik Ersson Bil (f. 1805).",
+      "notes": "Belagd med exakt flyttnotis 'Gift till N:o 5' hos föräldrarna på N:o 21 Hedbergs (A I/7 s. 103, C0014443_00122) samt på N:o 5 Bil (A I/7 s. 95, C0014443_00114 & A I/11 s. 78, C0014447_00089).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103 (N:o 21 Hedbergs, bild C0014443_00122) & s. 95 (C0014443_00114)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/11 (1807–1814), s. 78 (bild C0014447_00089)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-olsson-bil",
+      "name": "Olof Olsson Bil",
+      "shortName": "Olof Olsson Bil",
+      "initials": "OB",
+      "gender": "M",
+      "birthYear": 1715,
+      "birthDate": "1715",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1791,
+      "deathDate": "1791",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-nilsdotter-bil"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården 5 Bil i Klitten, Älvdalen, född 1715 och död 1791. Gift 1735 med Anna Nilsdotter (f. 1716) och far till Erik Olsson Bil (f. 1759).",
+      "notes": "Belagd i A I/5 s. 88 (Klitten 5 Bil, C0014441_00098) och A I/7 s. 95 (Klitten N:o 5, C0014443_00114: 'Olof Olsson 1715, Gift 1735, död 1791').",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 88 (bild C0014441_00098)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 95 (bild C0014443_00114)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-nilsdotter-bil",
+      "name": "Anna Nilsdotter (Bil)",
+      "shortName": "Anna Nilsdotter",
+      "initials": "AN",
+      "gender": "F",
+      "birthYear": 1716,
+      "birthDate": "1716",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "olof-olsson-bil"
+      ],
+      "branch": "fm",
+      "summary": "Född 1716, gift 1735 med Olof Olsson Bil på gården 5 Bil i Klitten, Älvdalen, och mor till Erik Olsson Bil (f. 1759).",
+      "notes": "Belagd i A I/5 s. 88 (C0014441_00098) och A I/7 s. 95 (C0014443_00114; svag dödsnotis 1794 eller 1796).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 88 (bild C0014441_00098)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 95 (bild C0014443_00114)"
+      ],
+      "events": []
+    },
+    {
+      "id": "lars-andersson-hedbergs",
+      "name": "Lars Andersson Finne (Hedbergs)",
+      "shortName": "Lars Andersson",
+      "initials": "LA",
+      "gender": "M",
+      "birthYear": 1725,
+      "birthDate": "1725",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": "kerstin-persdotter-hedbergs-1682",
+      "spouses": [
+        "anna-persdotter-hedbergs"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården Hedbergs (24/21 Hedbergs) i Klitten, Älvdalen, född 1725 som son till änkan Kerstin Persdotter (1682–1765). I 1747–1774 års husförhörslängd skrivs han med det spännande tillnamnet 'Lars anderss. Finne'! Gift 1749 med Anna Persdotter (f. 1727) och far till Marit Larsdotter (f. 1768).",
+      "notes": "Belagd som 'S. Lars anderss. Finne 1725' hos modern på 24 Hedberg i A I/3 s. 46 (C0014439_00029) samt på N:o 21 Hedbergs i A I/7 s. 103 (C0014443_00122).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 46 (24 Hedberg, bild C0014439_00029)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103 (N:o 21 Hedbergs, bild C0014443_00122)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-persdotter-hedbergs",
+      "name": "Anna Persdotter (Hedbergs)",
+      "shortName": "Anna Persdotter",
+      "initials": "AP",
+      "gender": "F",
+      "birthYear": 1727,
+      "birthDate": "1727",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lars-andersson-hedbergs"
+      ],
+      "branch": "fm",
+      "summary": "Född 1727, gift 1749 med Lars Andersson Finne på gården Hedbergs i Klitten, Älvdalen, och mor till bl.a. Marit Larsdotter (f. 1768).",
+      "notes": "Belagd i A I/3 s. 46 (C0014439_00029) och A I/7 s. 103 (C0014443_00122).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 46 (bild C0014439_00029)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103 (bild C0014443_00122)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-persdotter-hedbergs-1682",
+      "name": "Kerstin Persdotter (Hedbergs)",
+      "shortName": "Kerstin Persdotter",
+      "initials": "KP",
+      "gender": "F",
+      "birthYear": 1682,
+      "birthDate": "1682",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1765,
+      "deathDate": "1765",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "fm",
+      "summary": "Född 1682 och bosatt på gården 24 Hedberg i Klitten, Älvdalen. Mor till Lars Andersson Finne (f. 1725). Avled 1765 vid omkring 83 års ålder!",
+      "notes": "Belagd i Älvdalen A I/3 (1747–1774) s. 46 (C0014439_00029): '24 Hedberg hust: Kierst: Persdr 682, Obitus 1765; S. Lars anderss. Finne 725'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 46 (bild C0014439_00029)"
+      ],
+      "events": []
+    },
+    {
+      "id": "erik-ersson-hurtig",
+      "name": "Soldat Erik Ersson Hurtig",
+      "shortName": "Erik Ersson Hurtig",
+      "initials": "EH",
+      "gender": "M",
+      "birthYear": 1839,
+      "birthDate": "17 september 1839",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-olsson-back",
+      "motherId": "kerstin-persdotter-back-1810",
+      "spouses": [
+        "anna-ersdotter-krak"
+      ],
+      "branch": "fm",
+      "summary": "Vargeringskarl, indelt soldat under soldatnamnet Hurtig och mindre jordägare i Klitten, Älvdalen. Född 17 september 1839 på Klitten N:o 2 Back. Vigd 15 november 1863 med Anna Ersdotter från Väsa och far till Marit Ersdotter Hurtig (f. 18 dec 1866).",
+      "notes": "Exakt födelsedatum 17/9 1839 och vigsel 15/11 1863 direkt lästa i Älvdalen A I/26 s. 254 (Klitten N:o 2 Back, C0014462_00265). Följd som 'Soldat' i 1880 års folkräkning och 'Jordägare (mindre) f. d. Soldat' på Klitten N:o 13 i 1900 års folkräkning.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 254 (Klitten N:o 2 Back, bild C0014462_00265)",
+        "Riksarkivet: Folkräkningen 1880 (Folk_118614664) & 1900 (Folk_108105879)"
+      ],
+      "events": [
+        {
+          "date": "17 september 1839",
+          "year": 1839,
+          "type": "Födelse",
+          "title": "Född på Klitten N:o 2 Back",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 17 september 1839 som son till Erik Olsson Back och Kerstin Persdotter."
+        },
+        {
+          "date": "15 november 1863",
+          "year": 1863,
+          "type": "Vigsel",
+          "title": "Vigd med Anna Ersdotter från Väsa",
+          "placeId": "alvdalen",
+          "place": "Älvdalen, Dalarna",
+          "description": "Gifte sig som vargeringskarl/soldat Hurtig med Anna Ersdotter (Kråk) från Väsa."
+        }
+      ]
+    },
+    {
+      "id": "anna-ersdotter-krak",
+      "name": "Anna Ersdotter (Kråk / Hurtig)",
+      "shortName": "Anna Ersdotter",
+      "initials": "AE",
+      "gender": "F",
+      "birthYear": 1845,
+      "birthDate": "25 februari 1845",
+      "birthPlace": "Väsa, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "erik-larsson-krak",
+      "motherId": "anna-andersdotter-vasa",
+      "spouses": [
+        "erik-ersson-hurtig"
+      ],
+      "branch": "fm",
+      "summary": "Född 25 februari 1845 på gården 6 Kråk i byn Väsa, Älvdalen (döpt 26 feb). Förlorade sin far redan som sexåring 1851. Flyttade 1863 till Klitten och vigdes 15 november 1863 med soldaten Erik Ersson Hurtig. Mor till Marit Ersdotter Hurtig (f. 1866).",
+      "notes": "Obrutet följd: dop 25/26 feb 1845 i Väsa (C/5 nr 18, C0014481_00261), hos föräldrarna på 6 Kråk i Väsa (A I/23 s. 144, C0014459_00144), som 'Kråk Eric Larss. d:r Anna Ersd:r' på Väsa N:o 8 med flyttnotis '1863 till s. 254 Klitten' (A I/26 s. 145, C0014462_00159) och som hustru i Klitten (A I/26 s. 254, C0014462_00265).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1845 nr 18 (bild C0014481_00261)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (Väsa 6 Kråk, bild C0014459_00144)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 145 (C0014462_00159) & s. 254 (C0014462_00265)"
+      ],
+      "events": [
+        {
+          "date": "25 februari 1845",
+          "year": 1845,
+          "type": "Födelse",
+          "title": "Född på gården Kråk i Väsa",
+          "placeId": "alvdalen",
+          "place": "Väsa, Älvdalen, Dalarna",
+          "description": "Född 25 februari och döpt 26 februari 1845 som dotter till Erik Larsson Kråk och Anna Andersdotter."
+        }
+      ]
+    },
+    {
+      "id": "erik-larsson-krak",
+      "name": "Erik Larsson Kråk",
+      "shortName": "Erik Larsson Kråk",
+      "initials": "EK",
+      "gender": "M",
+      "birthYear": 1816,
+      "birthDate": "18 april 1816",
+      "birthPlace": "Väsa, Älvdalen, Dalarna",
+      "deathYear": 1851,
+      "deathDate": "19 juli 1851",
+      "deathPlace": "Väsa, Älvdalen, Dalarna",
+      "fatherId": "lars-ersson-krak",
+      "motherId": "anna-mattsdotter-krak",
+      "spouses": [
+        "anna-andersdotter-vasa"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården 6 Kråk i byn Väsa, Älvdalen. Född 18 april 1816, gift 1839 med Anna Andersdotter (f. 18 nov 1815) och far till Anna Ersdotter (f. 25 feb 1845). Avled ung, bara 35 år gammal, den 19 juli 1851.",
+      "notes": "Exakta födelse-, vigsel- och dödsdatum direkt lästa i Älvdalen A I/23 (1847–1856) s. 144 (Väsa 6 Kråk, C0014459_00144): '+ 6. Kråk Eric Larsson 18/4 1816, Gift 1839, dog den 19 Julii 1851'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (Väsa 6 Kråk, bild C0014459_00144)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1845 nr 18 (bild C0014481_00261)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-andersdotter-vasa",
+      "name": "Anna Andersdotter (Kråk, Väsa)",
+      "shortName": "Anna Andersdotter",
+      "initials": "AA",
+      "gender": "F",
+      "birthYear": 1815,
+      "birthDate": "18 november 1815",
+      "birthPlace": "Väsa, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-larsson-krak"
+      ],
+      "branch": "fm",
+      "summary": "Född 18 november 1815, gift 1839 med Erik Larsson Kråk på gården 6 Kråk i Väsa, Älvdalen, och mor till Anna Ersdotter (f. 25 feb 1845).",
+      "notes": "Exakt födelsedatum 18/11 1815 och vigselår 1839 direkt lästa i A I/23 s. 144 (C0014459_00144).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (bild C0014459_00144)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1845 nr 18 (bild C0014481_00261)"
+      ],
+      "events": []
+    },
+    {
+      "id": "lars-ersson-krak",
+      "name": "Lars Ersson Kråk",
+      "shortName": "Lars Ersson Kråk",
+      "initials": "LK",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "",
+      "birthPlace": "Väsa, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-mattsdotter-krak"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården Kråk i byn Väsa, Älvdalen. Gift med Anna Mattsdotter (1794–1858) och far till Erik Larsson Kråk (1816–1851).",
+      "notes": "Belagd i A I/23 s. 144 (Väsa 6 Kråk, C0014459_00144), där änkan Anna Mattsdotter upptas som 'Kråk Lars Erssons Moder Enka' i sonen Erik Larssons hushåll.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (bild C0014459_00144)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-mattsdotter-krak",
+      "name": "Anna Mattsdotter (Kråk, Väsa)",
+      "shortName": "Anna Mattsdotter",
+      "initials": "AM",
+      "gender": "F",
+      "birthYear": 1794,
+      "birthDate": "maj 1794",
+      "birthPlace": "Väsa, Älvdalen, Dalarna",
+      "deathYear": 1858,
+      "deathDate": "1858",
+      "deathPlace": "Väsa, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "lars-ersson-krak"
+      ],
+      "branch": "fm",
+      "summary": "Född i maj 1794, gift med Lars Ersson Kråk i Väsa, Älvdalen, och mor till Erik Larsson Kråk (1816–1851). Överlevde både maken och sonen Erik, och avled 1858.",
+      "notes": "Belagd i A I/23 s. 144 (C0014459_00144): 'Kråk Lars Erssons Moder Enka Anna Mattsd:r 20/5 [eller 29/5] 1794, afled 58'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/23 (1847–1856), s. 144 (bild C0014459_00144)"
+      ],
+      "events": []
+    },
+    {
+      "id": "erik-olsson-back",
+      "name": "Erik Olsson Back",
+      "shortName": "Erik Olsson Back",
+      "initials": "EB",
+      "gender": "M",
+      "birthYear": 1810,
+      "birthDate": "9 oktober 1810",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1861,
+      "deathDate": "14 april 1861",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "olof-persson-klitten-1786",
+      "motherId": "marit-ersdotter-klitten-1777",
+      "spouses": [
+        "kerstin-persdotter-back-1810"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården N:o 2 Back i Klitten, Älvdalen. Född 9 oktober 1810 (döpt 12 okt) i Klitten som son till Olof Persson och Marit Ersdotter. Gift 1833 med Kerstin Persdotter (f. 22 maj 1810) och far till bl.a. soldaten Erik Ersson Hurtig (f. 1839). Står noterad som 'Bräckl.' och avled den 14 april 1861.",
+      "notes": "Födelse- och föräldrakoppling 100 % verifierad direkt i Älvdalens födelsebok C/5 1810 nr 51 (C0014481_00014: född 9 okt, döpt 12 okt, föräldrar Olof Persson & Marit Ersdotter, 34 år, Klitten — senare HFL s. 254 skrev 2/10 1810). Dödsdatum 14 april 1861 ur A I/26 s. 254 (C0014462_00265).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1810 nr 51 (bild C0014481_00014)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 254 (Klitten N:o 2 Back, bild C0014462_00265)"
+      ],
+      "events": [
+        {
+          "date": "9 oktober 1810",
+          "year": 1810,
+          "type": "Födelse",
+          "title": "Född i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 9 oktober och döpt 12 oktober 1810 som son till Olof Persson och Marit Ersdotter i Klitten (C/5 nr 51)."
+        },
+        {
+          "date": "14 april 1861",
+          "year": 1861,
+          "type": "Död",
+          "title": "Avlider på Klitten N:o 2 Back",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Död 14 april 1861 (noterad som 'Bräckl.' i A I/26 s. 254)."
+        }
+      ]
+    },
+    {
+      "id": "kerstin-persdotter-back-1810",
+      "name": "Kerstin Persdotter (Back)",
+      "shortName": "Kerstin Persdotter",
+      "initials": "KP",
+      "gender": "F",
+      "birthYear": 1810,
+      "birthDate": "22 maj 1810",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erik-olsson-back"
+      ],
+      "branch": "fm",
+      "summary": "Född 22 maj 1810, gift 1833 med Erik Olsson Back på gården N:o 2 Back i Klitten, Älvdalen, och mor till bl.a. soldaten Erik Ersson Hurtig (f. 17 sep 1839).",
+      "notes": "Exakt födelsedatum 22/5 1810 direkt läst i Älvdalen A I/26 s. 254 (C0014462_00265).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 254 (bild C0014462_00265)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-persson-klitten-1786",
+      "name": "Olof Persson (Djup / Klitten)",
+      "shortName": "Olof Persson",
+      "initials": "OP",
+      "gender": "M",
+      "birthYear": 1786,
+      "birthDate": "25 oktober 1786",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1862,
+      "deathDate": "31 augusti 1862",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "per-olsson-djup-1754",
+      "motherId": "kerstin-persdotter-orsit-1762",
+      "spouses": [
+        "marit-ersdotter-klitten-1777"
+      ],
+      "branch": "fm",
+      "summary": "Bonde i Klitten, Älvdalen, född 25 oktober 1786 som son till Per Olsson (Djup) och Kerstin Persdotter (Orsit). Gift 1809 med Marit Ersdotter (1777–1863) och far till Erik Olsson Back (f. 9 okt 1810). Avled den 31 augusti 1862 vid 75 års ålder.",
+      "notes": "Obrutet följd från föräldrarna på N:o 22 Djup (A I/7 s. 103–104, C0014443_00122–123) via sonen Eriks dop 1810 nr 51 (C0014481_00014) till ålderdomen och dödsdatumet 31 aug 1862 i A I/26 s. 256 (C0014462_00267).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103–104 (bild C0014443_00122 & C0014443_00123)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1810 nr 51 (bild C0014481_00014)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 256 (bild C0014462_00267)"
+      ],
+      "events": []
+    },
+    {
+      "id": "marit-ersdotter-klitten-1777",
+      "name": "Marit Ersdotter (Klitten)",
+      "shortName": "Marit Ersdotter",
+      "initials": "ME",
+      "gender": "F",
+      "birthYear": 1777,
+      "birthDate": "2 december 1777",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1863,
+      "deathDate": "3 juni 1863",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "olof-persson-klitten-1786"
+      ],
+      "branch": "fm",
+      "summary": "Född 2 december 1777, gift 1809 med den nio år yngre Olof Persson i Klitten, Älvdalen, och mor till Erik Olsson Back (f. 9 okt 1810). Avled den 3 juni 1863, 85 år gammal — mindre än ett år efter maken.",
+      "notes": "Exakta födelse- och dödsdatum (2/12 1777 – 3/6 1863) direkt lästa i A I/26 s. 256 (C0014462_00267) samt belagd som mor (34 år) i C/5 1810 nr 51 (C0014481_00014).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/26 (1857–1867), s. 256 (bild C0014462_00267)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, C/5 (1809–1851), år 1810 nr 51 (bild C0014481_00014)"
+      ],
+      "events": []
+    },
+    {
+      "id": "per-olsson-djup-1754",
+      "name": "Per Olsson (Djup)",
+      "shortName": "Per Olsson",
+      "initials": "PO",
+      "gender": "M",
+      "birthYear": 1754,
+      "birthDate": "1754",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "olof-svensson-djup",
+      "motherId": "kerstin-olsdotter-djup-1730",
+      "spouses": [
+        "kerstin-persdotter-orsit-1762"
+      ],
+      "branch": "fm",
+      "summary": "Bonde på gården N:o 22 Djup i Klitten, Älvdalen, född 1754 som son till Olof Svensson och Kerstin Olsdotter. Gift 1780 med Kerstin Persdotter från granngården 28 Orsit och far till Olof Persson (f. 1786).",
+      "notes": "Belagd som 'Måg: Pehr Olsson 1754, Gift 1780' på 28 Orsit (A I/5 s. 100, C0014441_00110) samt med hustrun och sonen Olof (1786) hos sina föräldrar på N:o 22 Djup (A I/7 s. 103–104, C0014443_00122 & C0014443_00123).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 100 (bild C0014441_00110)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103–104 (bild C0014443_00122 & C0014443_00123)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-persdotter-orsit-1762",
+      "name": "Kerstin Persdotter (Orsit)",
+      "shortName": "Kerstin Persdotter",
+      "initials": "KP",
+      "gender": "F",
+      "birthYear": 1762,
+      "birthDate": "1762",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "per-olsson-orsit-1714",
+      "motherId": "anna-olsdotter-orsit-1721",
+      "spouses": [
+        "per-olsson-djup-1754"
+      ],
+      "branch": "fm",
+      "summary": "Född 1762 på gården 28 Orsit i Klitten, Älvdalen som dotter till Per Olsson Orsit och Anna Olsdotter. Gift 1780 med Per Olsson (Djup) och mor till Olof Persson (f. 1786).",
+      "notes": "Belagd i A I/5 s. 100 (28 Orsit, C0014441_00110) och A I/7 s. 103–104 (N:o 22 Djup, C0014443_00122 & C0014443_00123).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 100 (bild C0014441_00110)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103–104 (bild C0014443_00122 & C0014443_00123)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-svensson-djup",
+      "name": "Olof Svensson (Djup)",
+      "shortName": "Olof Svensson",
+      "initials": "OS",
+      "gender": "M",
+      "birthYear": 1726,
+      "birthDate": "1726",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kerstin-olsdotter-djup-1730"
+      ],
+      "branch": "fm",
+      "summary": "Född 1726, måg på 27 Klitten och bonde på gården N:o 22 Djup i Klitten, Älvdalen. Gift 1750 med Kerstin Olsdotter (f. 1730) och far till Per Olsson (f. 1754).",
+      "notes": "Belagd som 'måg Olof Svensson 726' på 27 Klitten i A I/3 s. 48 (C0014439_00030) och som husbonde på N:o 22 Djup i A I/7 s. 103 (C0014443_00122).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 48 (bild C0014439_00030)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103 (bild C0014443_00122)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-olsdotter-djup-1730",
+      "name": "Kerstin Olsdotter (Djup)",
+      "shortName": "Kerstin Olsdotter",
+      "initials": "KO",
+      "gender": "F",
+      "birthYear": 1730,
+      "birthDate": "1730",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "olof-persson-klitten-1701",
+      "motherId": "kerstin-olsdotter-klitten-1705",
+      "spouses": [
+        "olof-svensson-djup"
+      ],
+      "branch": "fm",
+      "summary": "Född 1730 i Klitten, Älvdalen som dotter till Olof Persson (f. 1701) och Kerstin Olsdotter (f. 1705). Gift 1750 med Olof Svensson (Djup) och mor till Per Olsson (f. 1754).",
+      "notes": "Belagd i fyra generationers sällskap på samma uppslag i A I/3 s. 48 (27 Klitten, C0014439_00030) samt på N:o 22 Djup i A I/7 s. 103 (C0014443_00122).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 48 (bild C0014439_00030)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/7 (1786–1796), s. 103 (bild C0014443_00122)"
+      ],
+      "events": []
+    },
+    {
+      "id": "per-olsson-orsit-1714",
+      "name": "Per Olsson Orsit",
+      "shortName": "Per Olsson Orsit",
+      "initials": "PO",
+      "gender": "M",
+      "birthYear": 1714,
+      "birthDate": "1714",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anna-olsdotter-orsit-1721"
+      ],
+      "branch": "fm",
+      "summary": "Född 1714, måg hos korpral Olof Persson på gård 28 (Orsit) i Klitten, Älvdalen. Gift 1745 med korpralsdottern Anna Olsdotter (1721–1780) och far till Kerstin Persdotter (f. 1762).",
+      "notes": "Belagd som 'Måg: Per Ols: Orsit 714' i A I/3 s. 49 (C0014439_00030) och som husbonde på 28 Orsit i A I/5 s. 100 (C0014441_00110).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 49 (bild C0014439_00030)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 100 (bild C0014441_00110)"
+      ],
+      "events": []
+    },
+    {
+      "id": "anna-olsdotter-orsit-1721",
+      "name": "Anna Olsdotter (Orsit)",
+      "shortName": "Anna Olsdotter",
+      "initials": "AO",
+      "gender": "F",
+      "birthYear": 1721,
+      "birthDate": "1721",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1780,
+      "deathDate": "1780",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": "korpral-olof-persson-klitten",
+      "motherId": "brita-persdotter-klitten-1691",
+      "spouses": [
+        "per-olsson-orsit-1714"
+      ],
+      "branch": "fm",
+      "summary": "Korpralsdotter född 1721 på gård 28 i Klitten, Älvdalen (dotter till korpral Olof Persson och Brita Persdotter). Gift 1745 med Per Olsson Orsit och mor till Kerstin Persdotter (f. 1762). Avled 1780.",
+      "notes": "Belagd i A I/3 s. 49 (C0014439_00030) och A I/5 s. 100 (28 Orsit, C0014441_00110: 'H. Anna Olsd:r 1721, Död 1780').",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 49 (bild C0014439_00030)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/5 (1775–1785), s. 100 (bild C0014441_00110)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-persson-klitten-1701",
+      "name": "Olof Persson (Klitten)",
+      "shortName": "Olof Persson",
+      "initials": "OP",
+      "gender": "M",
+      "birthYear": 1701,
+      "birthDate": "1701",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kerstin-olsdotter-klitten-1705"
+      ],
+      "branch": "fm",
+      "summary": "Född 1701, måg på gården Hyggen och därefter husbonde på 27 Klitten i Älvdalen. Gift med Kerstin Olsdotter (f. 1705) och far till Kerstin Olsdotter (f. 1730).",
+      "notes": "Belagd som 'Olof Persson måger' i A I/1 s. 208 (C0014437_00122) och som '27. Klitt. Olof Persson 701' i A I/3 s. 48 (C0014439_00030).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/1 (1719–1743), s. 208 (bild C0014437_00122)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 48 (bild C0014439_00030)"
+      ],
+      "events": []
+    },
+    {
+      "id": "kerstin-olsdotter-klitten-1705",
+      "name": "Kerstin Olsdotter (Klitten)",
+      "shortName": "Kerstin Olsdotter",
+      "initials": "KO",
+      "gender": "F",
+      "birthYear": 1705,
+      "birthDate": "1705",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "olof-olofsson-hyggen",
+      "motherId": "kerstin-palsdotter-hyggen",
+      "spouses": [
+        "olof-persson-klitten-1701"
+      ],
+      "branch": "fm",
+      "summary": "Född 1705 i Klitten, Älvdalen som dotter till Olof Olofsson Hyggen (1677–1763) och Kerstin Pålsdotter (f. 1678). Gift med Olof Persson (f. 1701) och mor till Kerstin Olsdotter (f. 1730).",
+      "notes": "Belagd som 'Kierstin Olofsdotter dottern 705' i A I/1 s. 208 (C0014437_00122) och på 27 Klitten i A I/3 s. 48 (C0014439_00030).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/1 (1719–1743), s. 208 (bild C0014437_00122)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 48 (bild C0014439_00030)"
+      ],
+      "events": []
+    },
+    {
+      "id": "olof-olofsson-hyggen",
+      "name": "Olof Olofsson Hyggen",
+      "shortName": "Olof Hyggen",
+      "initials": "OH",
+      "gender": "M",
+      "birthYear": 1677,
+      "birthDate": "1677",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1763,
+      "deathDate": "1763",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kerstin-palsdotter-hyggen"
+      ],
+      "branch": "fm",
+      "summary": "Din äldsta kända dalaförfader! Född 1677 under skånska kriget och bonde på gården N:o 3 Hyggen i Klitten, Älvdalen. Gift med Kerstin Pålsdotter (f. 1678) och far till Kerstin Olsdotter (f. 1705). Avled 1763 vid 86 års ålder — fyra generationer bodde samtidigt på gården!",
+      "notes": "Belagd i Älvdalens äldsta husförhörslängd A I/1 (1719–1743) s. 208 (C0014437_00122: 'Olof Olofsson Hyggen 677') samt som gammal husfar i A I/3 s. 48 (C0014439_00030: 'Fader Olof Olofsson 677, Obitus 1763').",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/1 (1719–1743), s. 208 (bild C0014437_00122)",
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 48 (bild C0014439_00030)"
+      ],
+      "events": [
+        {
+          "date": "1677–1763",
+          "year": 1677,
+          "type": "Liv",
+          "title": "Äldsta kända förfadern i Klitten, Älvdalen",
+          "placeId": "alvdalen",
+          "place": "Klitten, Älvdalen, Dalarna",
+          "description": "Född 1677, bonde på gården Hyggen i Klitten, avled 1763 vid 86 års ålder.",
+          "artifactId": "art-alvdalen-harbre"
+        }
+      ]
+    },
+    {
+      "id": "kerstin-palsdotter-hyggen",
+      "name": "Kerstin Pålsdotter (Hyggen)",
+      "shortName": "Kerstin Pålsdotter",
+      "initials": "KP",
+      "gender": "F",
+      "birthYear": 1678,
+      "birthDate": "1678",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "olof-olofsson-hyggen"
+      ],
+      "branch": "fm",
+      "summary": "Född 1678 och hustru till Olof Olofsson Hyggen (1677–1763) i Klitten, Älvdalen. Mor till Kerstin Olsdotter (f. 1705).",
+      "notes": "Originalkontroll i A I/1 (1719–1743) s. 208 (C0014437_00122): hennes patronymikon kan läsas som 'Kierstin Pålsd:r hustrun 678'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/1 (1719–1743), s. 208 (bild C0014437_00122)"
+      ],
+      "events": []
+    },
+    {
+      "id": "korpral-olof-persson-klitten",
+      "name": "Korpral Olof Persson (Klitten)",
+      "shortName": "Korpral Olof Persson",
+      "initials": "OP",
+      "gender": "M",
+      "birthYear": 1688,
+      "birthDate": "1688",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "brita-persdotter-klitten-1691"
+      ],
+      "branch": "fm",
+      "summary": "Korpral på gård 28 i Klitten, Älvdalen, född 1688 under Karl XI:s regeringstid. Gift med Brita Persdotter (1691–1756) och far till Anna Olsdotter (1721–1780).",
+      "notes": "Belagd i Älvdalen A I/3 (1747–1774) s. 49 (Klitten 28, C0014439_00030): '28 Corporals Olof Persson 688'.",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 49 (bild C0014439_00030)"
+      ],
+      "events": []
+    },
+    {
+      "id": "brita-persdotter-klitten-1691",
+      "name": "Brita Persdotter (Klitten)",
+      "shortName": "Brita Persdotter",
+      "initials": "BP",
+      "gender": "F",
+      "birthYear": 1691,
+      "birthDate": "1691",
+      "birthPlace": "Klitten, Älvdalen, Dalarna",
+      "deathYear": 1756,
+      "deathDate": "1756",
+      "deathPlace": "Klitten, Älvdalen, Dalarna",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "korpral-olof-persson-klitten"
+      ],
+      "branch": "fm",
+      "summary": "Född 1691, gift med korpral Olof Persson (f. 1688) på gård 28 i Klitten, Älvdalen, och mor till Anna Olsdotter (1721–1780). Avled 1756.",
+      "notes": "Originalkontroll i Älvdalen A I/3 s. 49 (C0014439_00030): tydligt läst som 'h: Brita Pårsd:r/Pärsd:r 691, Obitus 1756' (både patronymikon och dödsår!).",
+      "sources": [
+        "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 49 (bild C0014439_00030)"
+      ],
+      "events": []
     }
   ],
   "places": [
@@ -22920,6 +24545,90 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactIds": [
         "art-otto-ii-theophanu",
         "art-otto-theophanu-972"
+      ]
+    },
+    {
+      "id": "alvdalen",
+      "name": "Älvdalen (Klitten, Näset & Väsa)",
+      "region": "Dalarna, Sverige",
+      "lat": 61.2286,
+      "lng": 14.0419,
+      "yearSpan": "1677 – 1930",
+      "description": "Övre Dalarna — hembygd i hela tio generationer för din gammelfarmor Anna-Lisa Nyqvists (1930–1973) släkt! I byarna Klitten, Näset och Väsa möter de klassiska älvdalska gårds- och soldatnamnen Knif, Fröjd, Hurtig, Bil, Back, Kråk, Hedbergs, Djup, Håll, Orsit och Hyggen, ända ner till Olof Olofsson Hyggen (1677–1763).",
+      "peopleIds": [
+        "gammelfarmor-johansson",
+        "anders-johan-nyqvist",
+        "emma-kristina-andersdotter-knif",
+        "marit-ersdotter-frojd",
+        "erik-ersson-frojd",
+        "anna-andersdotter-klitten-1829",
+        "erik-persson-orsit",
+        "marit-olsdotter-naset",
+        "anders-matsson-klitten",
+        "kerstin-andersdotter-klitten-1804",
+        "mats-larsson-klitten-1774",
+        "anders-andersson-knif",
+        "marit-ersdotter-hurtig",
+        "knif-anders-ersson",
+        "knif-marit-ersdotter",
+        "erik-persson-knif",
+        "marit-andersdotter-knif",
+        "per-persson-knif",
+        "marit-olsdotter-hall",
+        "knif-per-jonsson",
+        "elin-persdotter-knif",
+        "olof-andersson-hall",
+        "kerstin-ersdotter-hall",
+        "erik-ersson-bil",
+        "anna-andersdotter-bil",
+        "erik-olsson-bil",
+        "marit-larsdotter-hedbergs",
+        "olof-olsson-bil",
+        "anna-nilsdotter-bil",
+        "lars-andersson-hedbergs",
+        "anna-persdotter-hedbergs",
+        "kerstin-persdotter-hedbergs-1682",
+        "erik-ersson-hurtig",
+        "anna-ersdotter-krak",
+        "erik-larsson-krak",
+        "anna-andersdotter-vasa",
+        "lars-ersson-krak",
+        "anna-mattsdotter-krak",
+        "erik-olsson-back",
+        "kerstin-persdotter-back-1810",
+        "olof-persson-klitten-1786",
+        "marit-ersdotter-klitten-1777",
+        "per-olsson-djup-1754",
+        "kerstin-persdotter-orsit-1762",
+        "olof-svensson-djup",
+        "kerstin-olsdotter-djup-1730",
+        "per-olsson-orsit-1714",
+        "anna-olsdotter-orsit-1721",
+        "olof-persson-klitten-1701",
+        "kerstin-olsdotter-klitten-1705",
+        "olof-olofsson-hyggen",
+        "kerstin-palsdotter-hyggen",
+        "korpral-olof-persson-klitten",
+        "brita-persdotter-klitten-1691"
+      ],
+      "artifactIds": [
+        "art-alvdalen-kyrka",
+        "art-alvdalen-harbre"
+      ]
+    },
+    {
+      "id": "eda",
+      "name": "Eda",
+      "region": "Värmland, Sverige",
+      "lat": 59.8406,
+      "lng": 12.3108,
+      "yearSpan": "1853",
+      "description": "Eda socken i västra Värmland vid norska gränsen — födelseort för Johannes Nilsson Nyqvist (f. 1853), som flyttade upp till Klitten i Älvdalen och förde släktnamnet Nyqvist in i familjen.",
+      "peopleIds": [
+        "johannes-nilsson-nyqvist"
+      ],
+      "artifactIds": [
+        "art-eda-kyrka"
       ]
     }
   ],
@@ -31071,6 +32780,127 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "KIMITO HÄRADSRÄTTS DOMBOK 1855 (KA KO a:59, s. 200–201, § 16)\n\nÅtal mot 'Torparen Isak Fagerström, från Pörtsnäs by i denne socken' (torpet Norra Mågsholm lydde under Pörtsnäs by i Västanfjärd) för att ha hyst och i arbete begagnat en försvarslös person vid namn Vass från Sagu socken. Vittnet Erik Sjöberg intygade att Vass deltagit i arbetet på torpet, bl.a. dragit not och gärdat. Drängen Gustaf Andersson vittnade under ed att Isak Fagerström själv burit ut mat till Vass i boningsstugan.\n\nUtslag (s. 201): 'finner Härads Rätten... lagligen utredt vara att Isak Fagerström under Januari månad år 1853, å det af honom i Pörtsnäs by åboende torp någon tid hyst och i sitt arbete begagnat en försvarslös person vid namn Vass utan att, såsom ske bordt, derom underrätta eller vidtaga någon författning om Vassens öfverlemnande till Kronobetjeningen; Fördenskull och med stöd af Kongl. Förordningen den 27. Februari 1804, varder Isak Fagerström för nämnde förbrytelse fälld att böta Sex Riksdaler trettiotvå skillingar Banko, eller Nio Rubel sextio kopek silfver, Aktor Herr Kronolänsmannen Hertells ensak, eller att vid felande tillgång af Isak Fagerström, afsittas med åtta dagars fängelse vid vatten och bröd.' Dessutom ålades han betala 50 kopek silver vardera till två vittnen.",
         "notes": "Originaluppslag ur Finska Riksarkivets digitaliserade domböcker (1662787.KA p. 100, fol. 201)."
       }
+    },
+    {
+      "id": "art-alvdalen-kyrka",
+      "title": "Älvdalens kyrka i Dalarna (1677–1930)",
+      "branch": "fm",
+      "category": "places",
+      "type": "Platsfoto · Dalarna",
+      "date": "1677 – 1930",
+      "year": 1887,
+      "imageUrl": "assets/images/alvdalen-kyrka.jpg",
+      "archiveRef": "Älvdalens församling, Dalarnas län (Klitten, Näset & Väsa)",
+      "credit": "Calle Eklund / V-wolf · Wikimedia Commons, CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84lvdalens_kyrka_02.jpg",
+      "summary": "Församlingskyrkan för 53 av dina kyrkboksbelagda förfäder i Älvdalen (1677–1930) — från gammelfarmor Anna-Lisa Nyqvist (f. 1930 i Klitten) och soldaterna Erik Ersson Fröjd & Erik Ersson Hurtig ända ner till korpral Olof Persson (f. 1688) och Olof Olofsson Hyggen (1677–1763)!",
+      "peopleIds": [
+        "gammelfarmor-johansson",
+        "anders-johan-nyqvist",
+        "emma-kristina-andersdotter-knif",
+        "erik-ersson-frojd",
+        "erik-ersson-hurtig",
+        "knif-anders-ersson",
+        "knif-marit-ersdotter"
+      ],
+      "placeId": "alvdalen",
+      "compareWith": [
+        "art-alvdalen-harbre",
+        "art-eda-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Älvdalens kyrka",
+          "x": 0.45,
+          "y": 0.52,
+          "zoom": 2.0,
+          "note": "Här döptes och vigdes generation efter generation av bönder och indelta soldater från Klitten, Näset och Väsa (kyrkböcker SE/ULA/12223)."
+        }
+      ],
+      "parsedText": {
+        "sv": "ÄLVDALENS KYRKA — KLITTEN, NÄSET & VÄSA (1677–1930)\n\nTio kyrkboksbelagda generationer i Älvdalens socken bakom Anna-Lisa Nyqvist (1930–1973):\n• Klitten: Nyqvist, Fröjd, Knif, Bil, Hedbergs, Back, Hurtig, Djup, Orsit & Hyggen\n• Näset: Erik Persson Orsit & gården 15 Håll\n• Väsa: Gården 6 Kråk\n\nSamtliga 54 anor direktkontrollerade i Riksarkivets folkräkningar (1880–1930) och Älvdalens kyrkoarkiv (A I/1–A I/26 & C/5).",
+        "notes": "Foto: Calle Eklund / V-wolf, CC BY-SA 3.0."
+      }
+    },
+    {
+      "id": "art-alvdalen-harbre",
+      "title": "Kyrkhärbret i Älvdalen (ca 1285) — Sveriges äldsta profana träbyggnad",
+      "branch": "fm",
+      "category": "places",
+      "type": "Platsfoto · Medeltida timmerarv i Dalarna",
+      "date": "ca 1285 – 1763",
+      "year": 1677,
+      "imageUrl": "assets/images/alvdalen-harbre.jpg",
+      "archiveRef": "Kyrkhärbret vid Älvdalens kyrka, Dalarna",
+      "credit": "Johan Jönsson (Julle) · Wikimedia Commons, CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84lvdalens_kyrka_%E2%80%93_h%C3%A4rbre.jpg",
+      "summary": "Kyrkhärbret invid Älvdalens kyrka, timrat redan omkring 1285 (dendrokronologiskt daterat till Sveriges äldsta bevarade profana träbyggnad!), stod redan 400 år gammalt när dina tidigaste kända älvdalsanor — Olof Olofsson Hyggen (1677–1763), Kerstin Persdotter på Hedbergs (1682–1765), korpral Olof Persson (f. 1688) och Knif Per Jonsson (1696–1773) — gick till kyrkan här.",
+      "peopleIds": [
+        "olof-olofsson-hyggen",
+        "kerstin-palsdotter-hyggen",
+        "kerstin-persdotter-hedbergs-1682",
+        "korpral-olof-persson-klitten",
+        "brita-persdotter-klitten-1691",
+        "knif-per-jonsson"
+      ],
+      "placeId": "alvdalen",
+      "compareWith": [
+        "art-alvdalen-kyrka",
+        "art-eda-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Kyrkhärbret (ca 1285)",
+          "x": 0.52,
+          "y": 0.48,
+          "zoom": 2.0,
+          "note": "Sockenmagasinets tiondebod vid Älvdalens kyrka — en levande tidsmaskin till dina 1600-talsbönder i Klitten."
+        }
+      ],
+      "parsedText": {
+        "sv": "KYRKHÄRBRET I ÄLVDALEN (TIMRAT CA 1285)\n\nDina äldsta kända dalaförfäder i Älvdalens kyrkböcker (SE/ULA/12223 A I/1 & A I/3):\n• Olof Olofsson Hyggen (1677–1763) & Kerstin Pålsdotter (f. 1678)\n• Kerstin Persdotter på 24 Hedberg (1682–1765)\n• Korpral Olof Persson (f. 1688) & Brita Persdotter (1691–1756)\n• Knif Per Jonsson (1696–1773) & Elin Persdotter (f. 1705)",
+        "notes": "Foto: Johan Jönsson (Julle), CC BY-SA 4.0."
+      }
+    },
+    {
+      "id": "art-eda-kyrka",
+      "title": "Eda kyrka i västra Värmland (Johannes Nyqvists födelseort 1853)",
+      "branch": "fm",
+      "category": "places",
+      "type": "Platsfoto · Värmland",
+      "date": "1853",
+      "year": 1853,
+      "imageUrl": "assets/images/eda-kyrka.jpg",
+      "archiveRef": "Eda socken, Värmlands län",
+      "credit": "Wikimedia Commons, CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eda_kyrka.jpg",
+      "summary": "Eda sockenkyrka i västra Värmland (invigd 1841), bara ett stenkast från norska gränsen — födelseförsamling för Johannes Nilsson Nyqvist (f. 1853), som flyttade upp till Klitten i Älvdalen och blev farfar till gammelfarmor Anna-Lisa Nyqvist.",
+      "peopleIds": [
+        "johannes-nilsson-nyqvist",
+        "anders-johan-nyqvist",
+        "gammelfarmor-johansson"
+      ],
+      "placeId": "eda",
+      "compareWith": [
+        "art-alvdalen-kyrka",
+        "art-alvdalen-harbre"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Eda kyrka (1841)",
+          "x": 0.42,
+          "y": 0.45,
+          "zoom": 2.0,
+          "note": "Här i Eda socken föddes Johannes Nilsson Nyqvist 1853 innan flyttlasset gick till Dalarna."
+        }
+      ],
+      "parsedText": {
+        "sv": "EDA SOCKEN, VÄRMLANDS LÄN (1853)\n\nJohannes Nilsson Nyqvist (f. 1853 i Eda) flyttade till Klitten i Älvdalen och gifte sig där med soldatdottern Marit Ersdotter Fröjd (f. 1856). I 1890 års folkräkning (Folk_104198631) står han som jordbrukare och 'mågen' i Erik Ersson Fröjds hushåll i Klitten.",
+        "notes": "Foto: Wikimedia Commons, CC BY-SA 3.0."
+      }
     }
   ],
   "stories": [
@@ -31512,6 +33342,22 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "anchor"
     },
     {
+      "id": "story-1677-alvdalen-klitten",
+      "yearLabel": "1677–1773",
+      "year": 1677,
+      "title": "Fyra generationer i Klitten: Hyggen, Hedbergs, Korpralen & Knif",
+      "text": "I Älvdalens äldsta husförhörslängder (A I/1 & A I/3) kliver din helt nyupptäckta dalasläkt fram under skånska kriget och Karl XI:s tid: Olof Olofsson Hyggen (1677–1763) och Kerstin Pålsdotter (f. 1678), Kerstin Persdotter på Hedbergs (1682–1765, mor till 'Lars Andersson Finne'), korpral Olof Persson (f. 1688) & Brita Persdotter (1691–1756) samt stamfadern Knif Per Jonsson (1696–1773) i Klitten!",
+      "peopleIds": [
+        "olof-olofsson-hyggen",
+        "kerstin-palsdotter-hyggen",
+        "kerstin-persdotter-hedbergs-1682",
+        "korpral-olof-persson-klitten",
+        "knif-per-jonsson"
+      ],
+      "artifactId": "art-alvdalen-harbre",
+      "icon": "shield"
+    },
+    {
       "id": "story-1680",
       "yearLabel": "1680",
       "year": 1680,
@@ -31810,6 +33656,23 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "coins"
     },
     {
+      "id": "story-1851-alvdalen-soldater",
+      "yearLabel": "1830–1866",
+      "year": 1854,
+      "title": "Soldaterna Fröjd & Hurtig och tre generationer Knif i Klitten",
+      "text": "I mitten av 1800-talet flätas de klassiska älvdalska gårds- och soldatnamnen samman i byn Klitten: 1851 gifter sig Knif-Anders Ersson (f. 1826) med Marit Ersdotter från gården Bil (f. 9 jan 1830), 1854 gifter sig soldaten Erik Ersson Fröjd (f. 1830 i Näset) med Anna Andersdotter, och 1863 gifter sig soldaten Erik Ersson Hurtig (f. 1839 på Back) med Anna Ersdotter från gården Kråk i Väsa!",
+      "peopleIds": [
+        "knif-anders-ersson",
+        "knif-marit-ersdotter",
+        "erik-ersson-frojd",
+        "anna-andersdotter-klitten-1829",
+        "erik-ersson-hurtig",
+        "anna-ersdotter-krak"
+      ],
+      "artifactId": "art-alvdalen-kyrka",
+      "icon": "sword"
+    },
+    {
       "id": "story-1855-fagerstrom-dom",
       "yearLabel": "1853–1855",
       "year": 1855,
@@ -31854,6 +33717,22 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "artifactId": "art-stenkyrka",
       "icon": "rings"
+    },
+    {
+      "id": "story-1887-nyqvist-eda-klitten",
+      "yearLabel": "1853–1930",
+      "year": 1887,
+      "title": "Från Eda i Värmland till Klitten i Älvdalen: Släkten Nyqvist",
+      "text": "Johannes Nilsson Nyqvist (f. 1853 i Eda vid norska gränsen i Värmland) flyttar upp till Klitten i Älvdalen och gifter in sig som måg hos soldaten Erik Ersson Fröjd. Sonen Anders Johan Nyqvist (f. 1887) gifter sig 1912 med Emma Kristina Andersdotter (Knif, f. 1892) — och 1930 föds deras dotter Anna-Lisa Nyqvist på Klitten N:o 18 b 1, som senare blir farmors mor på Brattön i Hedekas!",
+      "peopleIds": [
+        "johannes-nilsson-nyqvist",
+        "marit-ersdotter-frojd",
+        "anders-johan-nyqvist",
+        "emma-kristina-andersdotter-knif",
+        "gammelfarmor-johansson"
+      ],
+      "artifactId": "art-eda-kyrka",
+      "icon": "compass"
     },
     {
       "id": "story-1918",
@@ -32062,9 +33941,31 @@ window.FAMILY_DATA_DEFAULT = {
       "eyebrow": "Kapitel 7 · Masthugget & Valla · 1798–1934"
     },
     {
+      "id": "ch-4c",
+      "branch": "fm",
+      "eyebrow": "Kapitel 8 · Älvdalen (Dalarna) & Eda (Värmland) · 1677–1973",
+      "title": "Soldatnamnen i Klitten: Knif, Fröjd, Hurtig, Bil & gammelfarmor Anna-Lisa från Älvdalen",
+      "paragraphs": [
+        {
+          "text": "Länge var farmors mor [[gammelfarmor-johansson|Anna-Lisa Nyqvist]] (1930–1973) — gift med [[gustav-johansson|Gustav Johansson]] på Brattön i Hedekas — en helt vit fläck på trädet. Men genom 1930 års folkräkning och Riksarkivets skannade originalkyrkböcker för Älvdalen har en hel ny del av släktkartan slagit upp portarna i övre Dalarna: 54 nya, hundraprocentigt kyrkboksbelagda förfäder ända ner till år 1677! Anna-Lisa växte upp på gården Klitten N:o 18 b 1 i Älvdalen som dotter till arrendatorn och skogsarbetaren [[anders-johan-nyqvist|Anders Johan Nyqvist]] (f. 1887) och [[emma-kristina-andersdotter-knif|Emma Kristina Andersdotter]] (f. 1892). Släktnamnet Nyqvist hade i sin tur kommit med farfadern [[johannes-nilsson-nyqvist|Johannes Nilsson Nyqvist]] (f. 1853 i Eda socken i västra Värmland), som gifte in sig som måg i Klitten hos den indelte soldaten [[erik-ersson-frojd|Erik Ersson Fröjd]] (f. 1830 i Näset) och [[anna-andersdotter-klitten-1829|Anna Andersdotter]] (f. 1829, sondotter till avskedade soldaten [[mats-larsson-klitten-1774|Mats Larsson]], f. 1774).",
+          "footnote": "Samtliga 54 anor är direktkontrollerade i Riksarkivets folkräkningar 1880, 1890, 1900 och 1930 (Folk_131927644, Folk_104198631, Folk_118614702, Folk_108105879, Folk_118614719, Folk_118614664) samt Älvdalens kyrkoarkiv SE/ULA/12223 (A I/1–A I/26 & C/5)."
+        },
+        {
+          "text": "I Älvdalen bär gårdarna och soldatrotarna ålderdomliga namn som följer familjerna i generation efter generation — och bakom Emma Kristina (f. 1892) möts ett helt galleri av dessa klassiska dalasläkter i byarna Klitten, Näset och Väsa. På gården Knif i Klitten sitter tre hela generationer på samma uppslag i husförhörslängden 1857–1867: [[erik-persson-knif|Erik Persson Knif]] (f. 1790) och [[marit-andersdotter-knif|Marit Andersdotter]] (f. 1799), sonen [[knif-anders-ersson|Knif-Anders Ersson]] (f. 1826, gift 1851 med [[knif-marit-ersdotter|Knif-Marit Ersdotter]] från gården Bil, f. 9 jan 1830) samt sonsonen [[anders-andersson-knif|Anders Andersson Knif]] (f. 23 mars 1862). Bakom Knif-namnet sträcker sig linjen tillbaka via [[per-persson-knif|Per Persson Knif]] (f. 1745) och [[marit-olsdotter-hall|Marit Olsdotter]] (f. 1757 på gården 15 Håll i Näset, dotter till [[olof-andersson-hall|Olof Andersson]] f. 1731 och [[kerstin-ersdotter-hall|Kerstin Ersdotter]] f. 1733) till stamfadern [[knif-per-jonsson|Knif Per Jonsson]] (1696–1773) — och bakom gården Bil via [[olof-olsson-bil|Olof Olsson Bil]] (1715–1791) till gården Hedbergs, där [[lars-andersson-hedbergs|Lars Andersson Finne]] (f. 1725) och hans mor [[kerstin-persdotter-hedbergs-1682|Kerstin Persdotter]] (1682–1765) brukade jorden!",
+          "footnote": "Älvdalens kyrkoarkiv SE/ULA/12223: A I/26 s. 259 (Klitten Knif, C0014462_00270), A I/20 s. 236 & 241, A I/11 s. 76 & 78, A I/7 s. 95 & 103, A I/5 s. 88 & 124 (där Kerstin Ersdotter f. 1733 lästes direkt i originalet) och A I/3 s. 46 & 223."
+        },
+        {
+          "text": "Längst ner i dalatiden — ända till Karl XI:s regeringstid år 1677 — når linjen genom soldaten [[erik-ersson-hurtig|Erik Ersson Hurtig]] (f. 17 sep 1839 på Klitten N:o 2 Back) och hans hustru [[anna-ersdotter-krak|Anna Ersdotter]] (f. 25 feb 1845 på gården 6 Kråk i Väsa, dotter till [[erik-larsson-krak|Erik Larsson Kråk]], 1816–1851). Via Hurtigs far [[erik-olsson-back|Erik Olsson Back]] (född 9 oktober 1810 i Klitten, död 14 april 1861), farföräldrarna [[olof-persson-klitten-1786|Olof Persson]] (1786–1862) och [[marit-ersdotter-klitten-1777|Marit Ersdotter]] (1777–1863) och gårdarna N:o 22 Djup och 28 Orsit ([[per-olsson-djup-1754|Per Olsson]] f. 1754 & [[kerstin-persdotter-orsit-1762|Kerstin Persdotter]] f. 1762) löper två obrutna kedjor ner i 1600-talets Älvdalen: dels till [[korpral-olof-persson-klitten|Korpral Olof Persson]] (f. 1688) och [[brita-persdotter-klitten-1691|Brita Persdotter]] (1691–1756) på gård 28, dels till din äldsta kända dalaförfader [[olof-olofsson-hyggen|Olof Olofsson Hyggen]] (1677–1763) och [[kerstin-palsdotter-hyggen|Kerstin Pålsdotter]] (f. 1678) på gården Hyggen i Klitten!",
+          "footnote": "Älvdalens kyrkoarkiv SE/ULA/12223: C/5 1810 nr 51 (Erik f. 9 okt 1810, C0014481_00014) & 1845 nr 18 (Anna f. 25 feb 1845), A I/26 s. 145, 254 & 256, A I/23 s. 144 (Väsa 6 Kråk), A I/7 s. 103–104, A I/5 s. 100 (28 Orsit), A I/3 s. 48–49 (fyra generationer samtidigt, inkl. Brita Pårsdotter d. 1756) och A I/1 s. 208 (Olof Olofsson Hyggen f. 1677 & Kerstin Pålsdotter f. 1678)."
+        }
+      ],
+      "artifactId": "art-alvdalen-kyrka",
+      "artifactCaption": "Älvdalens kyrka i Dalarna — sockenkyrka i tio kyrkboksbelagda generationer (1677–1930) för din gammelfarmor Anna-Lisa Nyqvists släkt i byarna Klitten, Näset och Väsa."
+    },
+    {
       "id": "ch-4b",
       "branch": "ff",
-      "eyebrow": "Kapitel 8 · Sanne, Rännelanda, Krokstad & Stockholm · ca 1650–2022",
+      "eyebrow": "Kapitel 9 · Sanne, Rännelanda, Krokstad & Stockholm · ca 1650–2022",
       "title": "Från Stora Lersäter (1650) till soldatnamnet Sandblom",
       "artifactId": "art-edvin-dop-1866",
       "artifactCaption": "Originalscan ur Krokstads födelsebok 1866 (Riksarkivet, C/7 s. 71): rad nr 40 visar Edvin Tobiasson (f. 2 maj) på Hoffoss — på samma sida står även hans anfamiljer på Åseröd (nr 38) och Bodilsröd (nr 43)!",
@@ -32087,7 +33988,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "id": "ch-5",
       "branch": "mm",
-      "eyebrow": "Kapitel 9 · Kimitoön & Åboland, Finland · 1540–1976",
+      "eyebrow": "Kapitel 10 · Kimitoön & Åboland, Finland · 1540–1976",
       "title": "Över havet från Kimitoön: Tynglax (1540), Bolax & Västanfjärd",
       "paragraphs": [
         {
@@ -32120,7 +34021,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "id": "ch-5a",
       "branch": "mm",
-      "eyebrow": "Kapitel 10 · Kimito häradsrätt, Finland · 1831–1855",
+      "eyebrow": "Kapitel 11 · Kimito häradsrätt, Finland · 1831–1855",
       "title": "Inför tinget på Kimitoön: Den skjutna oxen, lösdrivardomen & 1800-talets domböcker",
       "paragraphs": [
         {
@@ -32146,7 +34047,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "id": "ch-5b",
       "branch": "mf",
-      "eyebrow": "Kapitel 11 · Læsø & Nordjylland, Danmark · 1615–1976",
+      "eyebrow": "Kapitel 12 · Læsø & Nordjylland, Danmark · 1615–1976",
       "title": "1600-talsbönderna på Læsø, skogvaktaren i Hals & gården i Ørum",
       "paragraphs": [
         {
@@ -32176,7 +34077,7 @@ window.FAMILY_DATA_DEFAULT = {
     {
       "id": "ch-6",
       "branch": "shared",
-      "eyebrow": "Kapitel 12 · Källkritik & forskning",
+      "eyebrow": "Kapitel 13 · Källkritik & forskning",
       "title": "Pärmens misstag, Birger Jarl-myten & olåsta spår",
       "paragraphs": [
         {
@@ -32234,7 +34135,7 @@ window.FAMILY_DATA_DEFAULT = {
   "openLeads": [
     {
       "region": "Sverige · Sandblom (Sanne 1650 & Krokstad) & Hallstahammar",
-      "title": "Originalkontroll i Sanne/Krokstad HFL, farfars mors släkt i Hallstahammar & Anna-Lisa Nyqvist",
+      "title": "Originalkontroll i Sanne/Krokstad HFL, farfars mors släkt i Hallstahammar",
       "detail": "Farfars Sandblom-linje når nu ända ner till ca 1650 (Gen 12: Göde Jonsson & Karin Jonsdotter på Stora Lersäter i Sanne → Ingeborg 1701 & Sven Rasmusson i Rännelanda → Rasmus Svensson Fiman 1728–1785 i Österbön) och avslöjade kusinäktenskapet mellan soldaten Edvin Sandblom (1866) och Augusta Carlsdotter (1872) samt rättade Anna Lisas far på Åseröd till Johannes Eriksson (1822–1891). Kvarvarande spår: originalkontroll i Krokstads husförhörslängder för Catharina Andersdotter, Johanna Andersdotter (1833), Anna Maria Johansdotter (ca 1825, Åseröd pag. 266) och Anders Andersson (1833, Mo), samt Elin Andersdotter i Österbön, farfars mors familj i Hallstahammar och Anna-Lisa Nyqvist."
     },
     {
