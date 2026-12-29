@@ -6484,23 +6484,25 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AH",
       "gender": "M",
       "birthYear": 1731,
-      "birthDate": "4 oktober 1731",
-      "birthPlace": "Dahlsby (Dalsby), Dragsfjärd, Finland",
+      "birthDate": "10 april 1731",
+      "birthPlace": "Björkboda mellangård (senare Dalsby), Dragsfjärd, Finland",
       "deathYear": 1789,
       "deathDate": "begr. 8 april 1789",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "henric-henricsson-dalsby",
+      "motherId": "caisa-andersdotter-dalsby",
       "spouses": [
         "lisa-martensdotter-langnas"
       ],
       "branch": "mm",
       "summary": "Bonde på Långnäs Östergård i Dragsfjärd, gift med Lisa Mårtensdotter och far till Anna Andersdotter (f. 24 jan 1766).",
-      "notes": "Vigd 25 oktober 1752 i Dragsfjärd (SSHY JK626 Kuva 97): 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs' — avslöjar hans hemby Dahlsby (Dalsby) i Dragsfjärd.",
+      "notes": "Arkivrättelse & föräldrabevis (v82): Födelsedatumet '4/10 1731' i Dragsfjärds kommunionbok (månad/dag = 10 april 1731, tidigare felläst som 4 oktober) bekräftas på dagen i Dragsfjärds dopbok 1731 (SSHY JK626 Kuva 6): 'April d. 10 · Biörkboda: Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, döptes d. 11 Dito K. Andreas'. Han återfinns som 'S. Anders 1731 4/10' hos föräldrarna Henric Henricsson & Caisa Andersdotter i Dahlsby (RK 1746–1759, JK623 Kuva 5 & 38, med hänvisning 'pag. 19' till Långnäs Östergård) och vigdes 25 oktober 1752 som 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs' (JK626 Kuva 97).",
       "sources": [
         "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, SSHY JK623, Kuva 52 & 114)",
         "Dragsfjärd Syntyneet 1766 (JK626, Kuva 78)",
         "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 184 (begr. 8 apr 1789: Långnäs Östergårds Bonden Anders Henricsson, rötfeber, 58 år)",
-        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 97 (25 okt 1752: Bondesonen Anders Henricsson i Dahlsby & Lisa Mårtensdotter från Långnäs)"
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 97 (25 okt 1752: Bondesonen Anders Henricsson i Dahlsby & Lisa Mårtensdotter från Långnäs)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 6 (10 april 1731: Henric Henricsson & Caisa Andersdotter i Biörkboda mellangård — Andreas)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1759 (JK623), Kuva 5 & 38 (Dahlsby: S. Anders Henricsson 1731 4/10 → pag. 19 Långnäs Östergård)"
       ],
       "events": [
         {
@@ -6530,6 +6532,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärd (från Dahlsby)",
           "description": "Dragsfjärd vigselbok 1752 (Kuva 97): 'Bondesonen Anders Henricsson i Dahlsby med Pigan Lisa Mårtensdotter ifrån Långnäs.'",
           "artifactId": "art-fi-dragsfjard-1752-anders-lisa-vigsel"
+        },
+        {
+          "date": "10 april 1731",
+          "year": 1731,
+          "type": "Födelse",
+          "title": "Född på Björkboda mellangård (10 april 1731)",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Dragsfjärd dopbok 1731 (Kuva 6): 'April d. 10 · Biörkboda: Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas.'",
+          "artifactId": "art-fi-dragsfjard-1731-anders-biorkboda-dop"
         }
       ],
       "deathPlace": "Långnäs Östergård, Dragsfjärd, Finland"
@@ -6625,7 +6637,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Kemiö Syntyneet 1695–1753 (SSHY JK609, Kuva 7, s. 8)",
         "Dragsfjärd Vihityt 1731 (JK626, Kuva 92)",
-        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149, s. 75)"
+        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149, s. 75)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: Henric Larsson ifrån Tynglax & Pigan Brita Johansdtr ifrån Dahlen)"
       ],
       "artifacts": [
         "art-kimito-kyrka",
@@ -6659,6 +6672,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Tynglax Wästergård, Dragsfjärd",
           "description": "Avled 71 år gammal på släktgården."
+        },
+        {
+          "date": "1 november 1731",
+          "year": 1731,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Brita Johansdotter (Dalen)",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd (Tynglax & Dalen)",
+          "description": "Dragsfjärd vigselbok 1731 (Kuva 92): 'Nov. d. 1: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.'",
+          "artifactId": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel"
         }
       ]
     },
@@ -6684,7 +6707,8 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "Dragsfjärd Syntyneet 1705–1729 (SSHY JK626, Kuva 84)",
         "Dragsfjärd Vihityt 1731 (Kuva 92)",
-        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149)"
+        "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: vigsel med Henric Larsson ifrån Tynglax)"
       ],
       "events": [
         {
@@ -6695,6 +6719,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Dalen, Dragsfjärd",
           "description": "Dotter till rättaren Johan Mattsson och Barbro."
+        },
+        {
+          "date": "1 november 1731",
+          "year": 1731,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Henrik Larsson (Tynglax)",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd (Dalen → Tynglax)",
+          "description": "Dragsfjärd vigselbok 1731 (Kuva 92): 'Nov. d. 1: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.'",
+          "artifactId": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel"
         }
       ]
     },
@@ -20500,6 +20534,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev deres Drengebarn fød Løverdag d. 13 Maji, døbt Bededag d. 16 og kaldt Niels.'",
           "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
+        },
+        {
+          "date": "17 december 1738",
+          "year": 1738,
+          "type": "Familj",
+          "title": "Äldre dottern Margrete nöddöps i Fjerritslev",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1738 (fol. 88, nr 12): 'Lars Olufsen og Anne Larsdatter af Ferslev deres Pigebarn hiemmedøbt d. 17 Decemb: og kaldt Margrete, og strax derefter døde.'",
+          "artifactId": "art-dk-kollerup-1738-margrete-larsd-dop"
         }
       ]
     },
@@ -20536,6 +20580,205 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Fjerritslev, Kollerup sogn",
           "description": "Kollerup Fødte 1742 (fol. 102, nr 9): 'Lars Olufsen og Anne Larsdatter af Ferslev — Niels.'",
           "artifactId": "art-dk-kollerup-1742-niels-lausen-dop"
+        },
+        {
+          "date": "17 december 1738",
+          "year": 1738,
+          "type": "Familj",
+          "title": "Äldre dottern Margrete nöddöps i Fjerritslev",
+          "placeId": "kollerup",
+          "place": "Fjerritslev, Kollerup sogn",
+          "description": "Kollerup Fødte 1738 (fol. 88, nr 12): dottern Margrete (uppkallad 1776 av sonen Niels Lausen i Ane Magrete).",
+          "artifactId": "art-dk-kollerup-1738-margrete-larsd-dop"
+        }
+      ]
+    },
+    {
+      "id": "hindrich-eriksson-karra",
+      "name": "Hindrich Eriksson (Klockare · Kärra, Dragsfjärd · belagd 1709)",
+      "shortName": "Hindrich Eriksson",
+      "initials": "HE",
+      "gender": "M",
+      "birthYear": 1678,
+      "birthDate": "ca 1670–1685",
+      "birthPlace": "Dragsfjärd / Kimito, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "kirstin-karra"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 12 på mormors sida). Klockare i Dragsfjärds kapellförsamling, bosatt i Kärra. Far till Henric Henricsson (född 14 oktober 1709).",
+      "notes": "Direkt styrkt i Dragsfjärds dopbok 1709 (SSHY JK626, Kuva 81, s. 78): 'Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich [bn.] Mod: Kirstin' — vilket på dagen stämmer med 'Natus 10/14 1709' för bonden Henric Henricsson i Dalsby (RK 1763–1768 s. 8) och ytterligare bekräftas av att tre faddrar från Kärra (bl.a. Margeta Hinricsdotter i Kärra) står faddrar vid sonsonen Anders dop 10 april 1731 i Björkboda (JK626 Kuva 6).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 81, s. 78 (14 okt 1709: Kära · Klockaren Hindrich Erssons Hindrich, Mod: Kirstin)"
+      ],
+      "events": [
+        {
+          "date": "14 oktober 1709",
+          "year": 1709,
+          "type": "Familj",
+          "title": "Klockare i Kärra — sonen Hindrich föds",
+          "placeId": "dragsfjard",
+          "place": "Kärra, Dragsfjärd",
+          "description": "Dragsfjärds dopbok 1709 (s. 78): 'Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich, Mod: Kirstin.'",
+          "artifactId": "art-fi-dragsfjard-1709-henric-karra-dop"
+        }
+      ]
+    },
+    {
+      "id": "kirstin-karra",
+      "name": "Kirstin (Klockarhustru · Kärra, Dragsfjärd · belagd 1709)",
+      "shortName": "Kirstin (Kärra)",
+      "initials": "KK",
+      "gender": "F",
+      "birthYear": 1682,
+      "birthDate": "ca 1675–1688",
+      "birthPlace": "Dragsfjärd / Kimito, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "hindrich-eriksson-karra"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 12 på mormors sida). Hustru till klockaren Hindrich Eriksson i Kärra, Dragsfjärd, och mor till Henric Henricsson (född 14 oktober 1709).",
+      "notes": "Direkt belagd som 'Mod: Kirstin' vid sonen Hindrichs dop 14 oktober 1709 i Kärra, Dragsfjärd (SSHY JK626, Kuva 81, s. 78).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 81, s. 78 (14 okt 1709: Kära · Klockaren Hindrich Erssons Hindrich, Mod: Kirstin)"
+      ],
+      "events": [
+        {
+          "date": "14 oktober 1709",
+          "year": 1709,
+          "type": "Familj",
+          "title": "Sonen Hindrich föds i Kärra",
+          "placeId": "dragsfjard",
+          "place": "Kärra, Dragsfjärd",
+          "description": "Dragsfjärds dopbok 1709 (s. 78): 'Klockaren Hindrich Erssons Hindrich, Mod: Kirstin.'",
+          "artifactId": "art-fi-dragsfjard-1709-henric-karra-dop"
+        }
+      ]
+    },
+    {
+      "id": "henric-henricsson-dalsby",
+      "name": "Henric Henricsson (Dalsby, Dragsfjärd · 1709–1768)",
+      "shortName": "Henric Henricsson",
+      "initials": "HH",
+      "gender": "M",
+      "birthYear": 1709,
+      "birthDate": "14 oktober 1709",
+      "birthPlace": "Kärra, Dragsfjärd, Åboland, Finland",
+      "deathYear": 1768,
+      "deathDate": "15 december 1768",
+      "deathPlace": "Dalsby (Dahlsby), Dragsfjärd, Finland",
+      "fatherId": "hindrich-eriksson-karra",
+      "motherId": "kirstin-karra",
+      "spouses": [
+        "caisa-andersdotter-dalsby"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 11 på mormors sida). Klockarson från Kärra, sedan bonde i Dalsby (Dahlsby) i Dragsfjärd. Far till Anders Henricsson (född 10 april 1731).",
+      "notes": "Femfaldigt styrkt i Dragsfjärds originalkyrkböcker (SSHY): (1) född 14 okt 1709 i Kärra till klockaren Hindrich Eriksson & Kirstin (JK626 Kuva 81, s. 78); (2) vigd 18 maj 1730 med pigan Caisa Andersdotter från Björkboda (JK626 Kuva 92); (3) sonen Anders född 10 april 1731 på Björkboda mellangård med tre faddrar från Kärra (JK626 Kuva 6); (4) husbonde i Dahlsby/Dalsby i tre raka kommunionböcker 1746–1768 (JK623 Kuva 5, 38 & 84, s. 8: 'Bd. Henr. Henricsson, Natus 10/14 1709, Obiit 12/15 1768', med sonen Anders utflyttad till Långnäs Östergård 'pag. 19').",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1705–1729 (JK626), Kuva 81, s. 78 (14 okt 1709: dop i Kärra)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (18 maj 1730: vigsel med Caisa Andersdotter ifrån Biörkboda)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 6 (10 april 1731: sonen Anders dop på Biörkboda mellangård)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 5, 38 & 84, s. 8 (Dalsby: Natus 10/14 1709, Obiit 12/15 1768)"
+      ],
+      "events": [
+        {
+          "date": "14 oktober 1709",
+          "year": 1709,
+          "type": "Födelse",
+          "title": "Född i Kärra (klockarson)",
+          "placeId": "dragsfjard",
+          "place": "Kärra, Dragsfjärd",
+          "description": "Dragsfjärd dopbok 1709 (s. 78): 'Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich, Mod: Kirstin.'",
+          "artifactId": "art-fi-dragsfjard-1709-henric-karra-dop"
+        },
+        {
+          "date": "18 maj 1730",
+          "year": 1730,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Caisa Andersdotter (Björkboda)",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Dragsfjärd vigselbok 1730 (Kuva 92): 'Drängen Hinrich Hinrichsson med Pigan Caisa Andersdtr ifrån Biörkboda.'",
+          "artifactId": "art-fi-dragsfjard-1730-henric-caisa-vigsel"
+        },
+        {
+          "date": "10 april 1731",
+          "year": 1731,
+          "type": "Familj",
+          "title": "Sonen Anders föds på Björkboda mellangård",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Dragsfjärd dopbok 1731 (Kuva 6): 'April d. 10 · Biörkboda: Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas.'",
+          "artifactId": "art-fi-dragsfjard-1731-anders-biorkboda-dop"
+        },
+        {
+          "date": "15 december 1768",
+          "year": 1768,
+          "type": "Död",
+          "title": "Död som bonde i Dalsby",
+          "placeId": "dragsfjard",
+          "place": "Dalsby, Dragsfjärd",
+          "description": "Dragsfjärds kommunionbok 1763–1768 (s. 8, Dalsby): 'Bd. Henr. Henricsson, Natus 10/14 1709, Obiit 12/15 1768.'",
+          "artifactId": "art-fi-dragsfjard-1763-dalsby-rk"
+        }
+      ]
+    },
+    {
+      "id": "caisa-andersdotter-dalsby",
+      "name": "Caisa Andersdotter (Björkboda → Dalsby · f. 1710)",
+      "shortName": "Caisa Andersdotter",
+      "initials": "CA",
+      "gender": "F",
+      "birthYear": 1710,
+      "birthDate": "1710",
+      "birthPlace": "Björkboda, Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Dalsby, Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "henric-henricsson-dalsby"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 11 på mormors sida). Från Björkboda i Dragsfjärd, vigd 18 maj 1730 med Henric Henricsson och sedan bondhustru i Dalsby. Mor till Anders Henricsson (född 10 april 1731).",
+      "notes": "Belagd vid vigseln 18 maj 1730 ('Pigan Caisa Andersdtr ifrån Biörkboda', SSHY JK626 Kuva 92), sonen Anders dop 10 april 1731 på Björkboda mellangård (Kuva 6) samt i Dragsfjärds kommunionböcker 1746–1768 i Dalsby (JK623 Kuva 5, 38 & 84, s. 8: 'H. Caisa Andersdr, Natus 1710').",
+      "sources": [
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (18 maj 1730: Pigan Caisa Andersdtr ifrån Biörkboda)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 6 (10 april 1731: sonen Anders dop)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 84, s. 8 (Dalsby: H. Caisa Andersdr, f. 1710)"
+      ],
+      "events": [
+        {
+          "date": "18 maj 1730",
+          "year": 1730,
+          "type": "Vigsel",
+          "title": "Vigd i Dragsfjärd med Henric Henricsson",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Dragsfjärd vigselbok 1730 (Kuva 92): 'Drängen Hinrich Hinrichsson med Pigan Caisa Andersdtr ifrån Biörkboda.'",
+          "artifactId": "art-fi-dragsfjard-1730-henric-caisa-vigsel"
+        },
+        {
+          "date": "10 april 1731",
+          "year": 1731,
+          "type": "Familj",
+          "title": "Sonen Anders föds på Björkboda mellangård",
+          "placeId": "dragsfjard",
+          "place": "Björkboda, Dragsfjärd",
+          "description": "Dragsfjärd dopbok 1731 (Kuva 6): 'Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas.'",
+          "artifactId": "art-fi-dragsfjard-1731-anders-biorkboda-dop"
         }
       ]
     }
@@ -28958,6 +29201,212 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "DRAGSFJÄRD VIHITYT ANNO 1753 (SSHY JK626, Kuva 98)\n\nDecembris d. 22:\nBondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.",
         "notes": "Originalscan från SSHY (JK626, Kuva 98)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1709-henric-karra-dop",
+      "title": "Originalscan · Dragsfjärd dopbok 1709: Klockaren Hindrich Erssons son Hindrich i Kärra (14 okt 1709)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "14 oktober 1709",
+      "year": 1709,
+      "imageUrl": "assets/images/fi_dragsfjard_1709_henric_karra_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1705–1729, JK626, Kuva 81, s. 78 (14 okt 1709, Kära) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/81.htm",
+      "summary": "1709 års dopnotis som förlänger mormors Dalsby/Långnäs-gren till generation 12: i Kärra föds 14 oktober 1709 'Klockaren Hindrich Erssons Hindrich, Mod: Kirstin' — matchar på dagen 'Natus 10/14 1709' i Dalsbys kommunionbok.",
+      "peopleIds": [
+        "henric-henricsson-dalsby",
+        "hindrich-eriksson-karra",
+        "kirstin-karra"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Oct. d. 14 · Kära: Klockaren Hindrich Erssons Hindrich, Mod: Kirstin",
+          "x": 0.45,
+          "y": 0.54,
+          "zoom": 2.0,
+          "note": "Wittnen: Lt. Jacob Ruut, Hindrich Berttillsson i Kära, Hust. Margeta Hind:dr på Capell Backan."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1709 (s. 78, SSHY JK626 Kuva 81)\n\nOct. d. 14 · Kära:\nKlockaren Hindrich Erssons Hindrich [bn.] Mod: Kirstin.\nWittnen: Lt. Jacob Ruut, Hindrich Berttillsson i Kära, Hust. Margeta Hind:dr på Capell Backan.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 81)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1730-henric-caisa-vigsel",
+      "title": "Originalscan · Dragsfjärd vigselbok 1730: Henric Henricsson & Caisa Andersdotter från Björkboda (18 maj 1730)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "18 maj 1730",
+      "year": 1730,
+      "imageUrl": "assets/images/fi_dragsfjard_1730_henric_caisa_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782, JK626, Kuva 92 (Anno 1730, Maji d. 18) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/92.htm",
+      "summary": "Vigseln 18 maj 1730 i Dragsfjärd mellan mormors gen. 11-anfäder drängen Henric Henricsson (klockarson från Kärra) och pigan Caisa Andersdotter från Björkboda.",
+      "peopleIds": [
+        "henric-henricsson-dalsby",
+        "caisa-andersdotter-dalsby"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Maji d. 18 [1730]: Drängen Hinrich Hinrichsson med Pigan Caisa Andersdtr ifrån Biörkboda",
+          "x": 0.48,
+          "y": 0.24,
+          "zoom": 1.9,
+          "note": "Elva månader senare föds sonen Anders på Björkboda mellangård."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT ANNO 1730 · BRUDA-FOLCK (SSHY JK626, Kuva 92)\n\nMaji d. 18:\nSammanvigdes och Copulerades Drängen Hinrich Hinrichsson med Pigan Caisa Andersdtr ifrån Biörkboda.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 92)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1731-anders-biorkboda-dop",
+      "title": "Originalscan · Dragsfjärd dopbok 1731: Anders Henricsson på Björkboda mellangård (10 april 1731)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "10 april 1731",
+      "year": 1731,
+      "imageUrl": "assets/images/fi_dragsfjard_1731_anders_biorkboda_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782, JK626, Kuva 6 (Anno 1731, April d. 10, Biörkboda) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/6.htm",
+      "summary": "Originalnotisen 10 april 1731 som både rättar Anders Henricssons födelsedatum (från felläst 4 okt till 10 april, '4/10') och bevisar hans föräldrar Henric Henricsson & Caisa Andersdotter — med tre faddrar från faderns hemby Kärra.",
+      "peopleIds": [
+        "anders-hindersson-langnas",
+        "henric-henricsson-dalsby",
+        "caisa-andersdotter-dalsby"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "April d. 10 · Biörkboda: Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas",
+          "x": 0.48,
+          "y": 0.66,
+          "zoom": 1.9,
+          "note": "Bland vittnena finns Hinric Hinricsson i Kärra, Ingeborg Gabrielsdotter i Kärra och Margeta Hinricsdotter i Kärra."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET ANNO 1731 (SSHY JK626, Kuva 6)\n\nApril d. 10 · Biörkboda:\nFöddes Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd. Döptes d. 11 Dito K. Andreas.\nWittnen: Jonas Persson, Eric Hinricsson Nämdeman, Hinric Hinricsson i Kärra, Christin Hansdtr i Smedskulla, Ingeborg Gabrielsdtr i Kärra, och Margeta Hinricsdtr ibidem.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 6)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel",
+      "title": "Originalscan · Dragsfjärd vigselbok 1731: Henrik Larsson i Tynglax & Brita Johansdotter i Dalen (1 nov 1731)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1 november 1731",
+      "year": 1731,
+      "imageUrl": "assets/images/fi_dragsfjard_1731_henrik_brita_tynglax_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782, JK626, Kuva 92 (Anno 1731, Nov. d. 1) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/92.htm",
+      "summary": "Vigseln 1 november 1731 i Dragsfjärd mellan mormors gen. 11-anfäder Henrik Larsson från Tynglax Wästergård och Brita Johansdotter från Dalen.",
+      "peopleIds": [
+        "henrik-larsson-tynglax",
+        "brita-johansdotter-dalen"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nov. d. 1 [1731]: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen",
+          "x": 0.45,
+          "y": 0.44,
+          "zoom": 1.9,
+          "note": "Knyter 1540-släkten på Tynglax Wästergård till rättarfamiljen på Dalen."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT ANNO 1731 (SSHY JK626, Kuva 92)\n\nNov. d. 1:\nHenric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 92)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1763-dalsby-rk",
+      "title": "Originalscan · Dragsfjärd kommunionbok 1763–1768: Dalsby (Henric Henricsson 1709–1768 & Caisa Andersdotter)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1763–1768",
+      "year": 1768,
+      "imageUrl": "assets/images/fi_dragsfjard_1763_dalsby_rk.jpg",
+      "archiveRef": "Dragsfjärd Rippikirja 1746–1768, JK623, Kuva 84, s. 8 (Dalsby) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1746-1768_jk623/84.htm",
+      "summary": "Sidan för Dalsby (s. 8) i Dragsfjärds kommunionbok med exakta livsdata för bonden Henric Henricsson (Natus 10/14 1709, Obiit 12/15 1768) och hustrun Caisa Andersdotter (f. 1710).",
+      "peopleIds": [
+        "henric-henricsson-dalsby",
+        "caisa-andersdotter-dalsby"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Bd. Henr. Henricsson (Natus 10/14 1709, Obiit 12/15 1768) & H. Caisa Andersdr (1710)",
+          "x": 0.45,
+          "y": 0.36,
+          "zoom": 1.9,
+          "note": "Kopplar exakt 14 okt 1709 tillbaka till klockaren Hindrich Erssons son i Kärra."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD KOMMUNIONBOK 1763–1768 · DALSBY (s. 8, Kuva 84)\n\nBd. Henr. Henricsson | Natus 10/14 1709 | Obiit 12/15 1768\nH. Caisa Andersdr | Natus 1710",
+        "notes": "Originalscan från SSHY (JK623, Kuva 84)."
+      }
+    },
+    {
+      "id": "art-dk-kollerup-1738-margrete-larsd-dop",
+      "title": "Färgscan · Kollerup Fødte 1738: Lars Olufsen & Anne Larsdatters dotter Margrete i Fjerritslev",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "17 december 1738",
+      "year": 1738,
+      "imageUrl": "assets/images/dk_kollerup_1738_margrete_larsd_dop.jpg",
+      "archiveRef": "Kollerup Sogn (Vester Han herred) FVD 1712–1771, fol. 88, nr 12 (bild 91412456) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/91412456",
+      "summary": "Högupplöst färgscan av dopnotisen 17 december 1738 i Fjerritslev: Lars Olufsen och Anne Larsdatters spädbarnsdöda dotter Margrete — nyckelbeviset bakom att sonen Niels Lausen döpte sin dotter till Ane Magrete 1776.",
+      "peopleIds": [
+        "lars-olufsen-fjerritslev",
+        "anne-larsdatter-fjerritslev"
+      ],
+      "placeId": "kollerup",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "12. Lars Olufsen og Anne Larsdatter af Ferslev — Margrete, 17 Decemb 1738",
+          "x": 0.48,
+          "y": 0.45,
+          "zoom": 1.9,
+          "note": "Styrker Lars Olufsen & Anne Larsdatter som Niels Lausens föräldrar i Fjerritslev."
+        }
+      ],
+      "parsedText": {
+        "sv": "KOLLERUP SOGN FØDTE 1738 (fol. 88, nr 12, bild 91412456)\n\n12. Lars Olufsen og Anne Larsdatter af Ferslev [Fjerritslev]:\nderes Pigebarn hiemmedøbt d. 17 Decemb: [1738] og kaldt Margrete, og strax derefter døde.\nIntrod: Dom. Sexages. 1739.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412456)."
       }
     }
   ],
