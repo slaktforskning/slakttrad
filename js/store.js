@@ -1,6 +1,6 @@
 // LocalStorage-backed state & genealogy helper store
 (function () {
-  const STORAGE_KEY = "sandblom_slakttrad_v88";
+  const STORAGE_KEY = "sandblom_slakttrad_v89";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));

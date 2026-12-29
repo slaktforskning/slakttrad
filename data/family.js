@@ -411,24 +411,35 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AA",
       "gender": "M",
       "birthYear": 1833,
-      "birthDate": "1833",
-      "birthPlace": "Mo församling, Bohuslän",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "Krokstad, Bohuslän",
-      "fatherId": null,
-      "motherId": null,
+      "birthDate": "20 januari 1833",
+      "birthPlace": "Hökelund under Svenungseröd, Mo församling, Bohuslän",
+      "deathYear": 1906,
+      "deathDate": "25 juni 1906",
+      "deathPlace": "Fjället Östra, Krokstads församling, Bohuslän",
+      "fatherId": "anders-jacobsson-mo",
+      "motherId": "elisabeth-larsdotter-mo",
       "spouses": [
         "anna-lisa-johannesdotter-krokstad"
       ],
       "branch": "ff",
-      "summary": "Generation 6 på farfars sida! Född 1833 i Mo socken (Bohuslän), hemmansbrukare i Budalen/Fjället (1880) och skogvaktare / skogsarbetare på Östra Fjället i Krokstad. Gift 1:a med Elisabeth Andersdotter (1824–1887, d. 26 apr 1887 på Fjället) och 2:a den 24 september 1890 med den 29 år yngre Anna Lisa Johannesdotter (f. 1862 på Åseröd). Far till Hulda Emilia Andersson (1898–1980, farfars farmor).",
-      "notes": "Väl primärkällbelagd via Riksarkivet Folkräkningen 1880 (Budalen och Fjellet, post 118255896), Folkräkningen 1900 (Fjället Östra, post 110120139) samt Släktdata (Krokstad V2, lysning 24 sep 1890, SLD-id: 143008_V2_14720; 1:a hustrun Elisabets död 26 apr 1887, SLD-id: 143008_D2_52300). Tidigare dödsår '1906' har avförts då Krokstad D2 1906-06-26 avsåg ett spädbarn f. 1904. I Mo (O)-F2 föddes två kandidater 1833 (20 jan på Hökelund och 29 dec i Hofveröd), så hans föräldrar lämnas öppna tills husförhörslängden ger exakt födelsedatum.",
+      "summary": "Generation 6 på farfars sida — nu 100 % spårad tillbaka till Mo socken i Bullaren! Född den 20 januari 1833 (döpt 25 jan) på Hökelund under Svenungseröd i Mo som son till Anders Jacobsson och Elisabeth Larsdotter. Hemmansbrukare och skogvaktare på Östra Fjället i Krokstad. Gift 1:a med Elisabeth Andersdotter (1824–1887) och 2:a den 24 september 1890 med Anna Lisa Johannesdotter (f. 1862 på Åseröd). Far till Hulda Emilia Andersson (1898–1980). Avled den 25 juni 1906 på Östra Fjället.",
+      "notes": "Originalbelagd i Krokstad A I/25 s. 68 (Fjället Östra, C0041356_00074: 'Anders Andersson 1833 20/1 Moo'), Krokstad A II a/1 s. 74 (00094623_00077: död 25/6 1906, hustrun Anna Lisa noterad 'Enka 25/6 06'), Mo C/5 s. 507 (71001323_00263: född 20 jan, döpt 25 jan 1833, föräldrar Anders Jacobsson & H. Elisabet und. Svanungsröd) samt Naverstad/Mo A I/6 s. 211 & A I/7 s. 426.",
       "sources": [
         "Riksarkivet Folkräkningen 1880 & 1900 (post 118255896 & post 110120139)",
-        "Släktdata: Krokstad (O)-V2 (1890-09-24, SLD-id: 143008_V2_14720) & D2 (SLD-id: 143008_D2_52300)"
+        "Släktdata: Krokstad (O)-V2 (1890-09-24, SLD-id: 143008_V2_14720) & D2 (SLD-id: 143008_D2_52300)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/25 s. 68 (C0041356_00074) & A II a/1 s. 74 (00094623_00077 — död 25/6 1906)",
+        "Riksarkivet: Mo kyrkoarkiv C/5 (1826–1852) s. 507 (71001323_00263 — född 20/1, döpt 25/1 1833)"
       ],
       "events": [
+        {
+          "date": "20 januari 1833",
+          "year": 1833,
+          "type": "Födelse",
+          "title": "Född på Hökelund under Svenungseröd i Mo",
+          "placeId": "mo-bohuslan",
+          "place": "Hökelund under Svenungseröd, Mo, Bohuslän",
+          "description": "Född 20 januari och döpt 25 januari 1833 som son till Anders Jacobsson och Elisabeth Larsdotter (Mo C/5 s. 507)."
+        },
         {
           "date": "24 sep 1890",
           "year": 1890,
@@ -437,6 +448,15 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "krokstad",
           "place": "Krokstad, Bohuslän",
           "description": "Skogvaktaren Anders Andersson på Östra Fjället vigdes med Anna Lisa Johannesdotter från Åseröd (SLD-id: 143008_V2_14720)."
+        },
+        {
+          "date": "25 juni 1906",
+          "year": 1906,
+          "type": "Död",
+          "title": "Avlider på Fjället Östra i Krokstad",
+          "placeId": "krokstad",
+          "place": "Fjället Östra, Krokstad, Bohuslän",
+          "description": "Avled 25 juni 1906 på Östra Fjället i Krokstad (Krokstad A II a/1 s. 74)."
         }
       ]
     },
@@ -549,23 +569,34 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "AM",
       "gender": "F",
       "birthYear": 1825,
-      "birthDate": "ca 1825",
-      "birthPlace": "Bohuslän (okänd födelsesocken)",
-      "deathYear": null,
-      "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "birthDate": "4 mars 1825",
+      "birthPlace": "Åsane under Bergeröd, Sanne församling, Bohuslän",
+      "deathYear": 1894,
+      "deathDate": "4 oktober 1894",
+      "fatherId": "eric-algren-hogsater",
+      "motherId": "anna-lisa-andreasdotter-sanne",
       "spouses": [
         "johannes-eriksson-aserod"
       ],
       "branch": "ff",
-      "summary": "Generation 7 på farfars sida — rättad genom originalkyrkboken! Född omkring 1825 (37 år vid dottern Anna Lisas födelse i november 1862 och 41 år vid Augusta Mathildas födelse i april 1866). Piga i Långeland under Krokstads prästgård vid vigseln den 27 oktober 1848 med Johannes Eriksson på Åseröd.",
-      "notes": "Väl primärkällbelagd direkt i skannade originalböckerna Krokstad C/7 (1862 nr 110, bildid=A0019121_00017; 1866 nr 38, bildid=A0019121_00040) och C/8 (1872 nr 30, bildid=A0019122_00020) samt vigsel i Släktdata (Krokstad V2 1848-10-27). Ingen Anna Maria med far Johan föddes i Krokstad, Sanne, Mo eller Hede 1824–1826, så hon kom sannolikt från en grannsocken (födelsesocken återfinns i Krokstads husförhörslängd för Åseröd pag. 266).",
+      "summary": "Generation 7 på farfars sida — gåtan kring hennes okända ursprung är nu löst i originalkyrkböckerna! Född den 4 mars 1825 (döpt 6 mars) som oäkta dotter 'Anna Maja' på Åsane under Bergeröd i Sanne socken av ogifta pigan Anna Lisa Andreasdotter (f. 29 sep 1800) och uppgivne barnafadern, ogifte drängen Eric Algrén vid Skjäter i Högsäter (Dalsland). Fick efternamnet Johansdotter efter moderns senare giftermål. Vigdes 27 oktober 1848 med torparen Johannes Eriksson på Åseröd i Krokstad och blev mor till Anna Lisa Johannesdotter (f. 1862). Avled som torpareänka och fattighjon den 4 oktober 1894.",
+      "notes": "Obrutet bevisad i originalböckerna: Sanne C/4 s. 185 (C0042088_00100: född 4 mars, döpt 6 mars 1825 på Åsane under Bergeröd), Sanne A I/1 s. 9 (C0042076_00195: 'Inh. Piga Lisa Andreasd:r 1800 29/9 & dess oäkta barn Anna Maja 1825 4/3'), Krokstad E/2 nr 14 (00192879_00063: vigsel 27/10 1848 med samtycke från modern 'Enkan Lisa Andreasdotter under Gertrudseröd', exakt födelsedatum 4 mars 1825), Krokstad A I/26 s. 418 & 439 (C0041357_00166 & _00186, där HFL skrev 7/3 1825 i Sanne) samt dödboken Krokstad C/8 nr 37 (A0019122_00253: död 4 okt 1894).",
       "sources": [
         "Krokstads kyrkoarkiv C/7 & C/8 (bildid=A0019121_00017, A0019121_00040 & A0019122_00020 — lästa i original)",
-        "Släktdata: Krokstad (O)-V2 (1848-10-27)"
+        "Släktdata: Krokstad (O)-V2 (1848-10-27)",
+        "Riksarkivet: Sanne kyrkoarkiv C/4 s. 185 (C0042088_00100) & A I/1 s. 9 (C0042076_00195)",
+        "Riksarkivet: Krokstads kyrkoarkiv E/2 nr 14 (00192879_00063), A I/26 s. 418 & 439 (C0041357_00166 & _00186) & C/8 nr 37 (A0019122_00253)"
       ],
       "events": [
+        {
+          "date": "4 mars 1825",
+          "year": 1825,
+          "type": "Födelse",
+          "title": "Född på Åsane under Bergeröd i Sanne",
+          "placeId": "sanne",
+          "place": "Åsane under Bergeröd, Sanne, Bohuslän",
+          "description": "Född 4 mars och döpt 6 mars 1825 som 'Anna Maja', oäkta dotter till Anna Lisa Andreasdotter och uppgivne fadern Eric Algrén från Högsäter."
+        },
         {
           "date": "27 okt 1848",
           "year": 1848,
@@ -574,8 +605,18 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "krokstad",
           "place": "Krokstad, Bohuslän",
           "description": "Pigan Anna Maria Johansdotter i Långeland u. Prästgården vigdes med drängen Johannes Eriksson i Åseröd."
+        },
+        {
+          "date": "4 oktober 1894",
+          "year": 1894,
+          "type": "Död",
+          "title": "Avlider som torpareänka i Krokstad",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Avled 4 oktober 1894, 69 år och 6 månader gammal (Krokstad C/8 nr 37, HFL s. 439)."
         }
-      ]
+      ],
+      "deathPlace": "Krokstads församling, Bohuslän"
     },
     {
       "id": "erik-johnsson-krokstad",
@@ -649,20 +690,21 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1819,
       "birthDate": "4 juni 1819",
       "birthPlace": "Bodilsröd, Krokstads församling, Bohuslän",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1893,
+      "deathDate": "23 november 1893",
       "fatherId": "nils-pehrsson-sanne",
       "motherId": "catharina-andersdotter-krokstad",
       "spouses": [
         "johanna-andersdotter-krokstad"
       ],
       "branch": "ff",
-      "summary": "Generation 7 på farfars sida — och äldre bror till Edvin Sandbloms mor Maria Nilsdotter (anförlust/kusinäktenskap)! Född den 4 juni 1819 ('Kalle') på Bodilsröd i Krokstad som äldste son till torparen Nils Pehrsson och Catharina Andersdotter. Bodde på Halmstad under Prästgården vid 1:a vigseln (1842) med Sara Jönsdotter (d. 11 feb 1871 på Bodilsröd; dottern Gustafva föddes 11 maj 1866 på samma kyrkbokssida som systersonen Edvin!). Gift 2:a den 5 september 1871 med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951).",
-      "notes": "Väl primärkällbelagd i skannade originalböckerna Krokstad C/7 (1866 nr 43, bildid=A0019121_00040, s. 71) och C/8 (1872 nr 57, bildid=A0019122_00022, s. 17), Folkräkningen 1880 (Krokstads Prästgård, post 118256976) samt Släktdata (F2 1819-06-04 SLD-id: 143008_F2_9810, V2 1842-05-27 & 1871-09-05 SLD-id: 143008_V2_12000). Alla åtta syskon efter Nils Pehrsson & Catharina Andersdotter har kartlagts i Krokstad F2 och bekräftar att Carl (1819) och Maria (1827) var helsyskon!",
+      "summary": "Generation 7 på farfars sida — och äldre bror till Edvin Sandbloms mor Maria Nilsdotter (anförlust/kusinäktenskap)! Född den 4 juni 1819 ('Kalle') på Bodilsröd i Krokstad som äldste son till torparen Nils Pehrsson och Catharina Andersdotter. Bodde på Halmstad under Prästgården vid 1:a vigseln (1842) med Sara Jönsdotter (d. 11 feb 1871 på Bodilsröd; dottern Gustafva föddes 11 maj 1866 på samma kyrkbokssida som systersonen Edvin!). Gift 2:a den 5 september 1871 med Johanna Andersdotter och far till Augusta Carlsdotter (1872–1951). Avled den 23 november 1893 i Krokstad.",
+      "notes": "Väl primärkällbelagd i skannade originalböckerna Krokstad C/7 (1866 nr 43, bildid=A0019121_00040, s. 71) och C/8 (1872 nr 57, bildid=A0019122_00022, s. 17), Folkräkningen 1880 (Krokstads Prästgård, post 118256976) samt Släktdata (F2 1819-06-04 SLD-id: 143008_F2_9810, V2 1842-05-27 & 1871-09-05 SLD-id: 143008_V2_12000). Alla åtta syskon efter Nils Pehrsson & Catharina Andersdotter har kartlagts i Krokstad F2 och bekräftar att Carl (1819) och Maria (1827) var helsyskon! Exakt dödsdatum 23/11 1893 direkt läst i Krokstad A I/26 s. 430 (C0041357_00177); även följd i A I/21 s. 35 & 38 (Bodilsröd / Långenäs Torp) och A I/25 s. 210 (Lugnet Backstuga).",
       "sources": [
         "Krokstads kyrkoarkiv C/7 & C/8 (bildid=A0019121_00040 nr 43 & A0019122_00022 nr 57 — lästa i original)",
         "Släktdata: Krokstad (O)-F2 (1819-06-04, SLD-id: 143008_F2_9810) & V2 (1871-09-05, SLD-id: 143008_V2_12000)",
-        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"
+        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/26 s. 430 (C0041357_00177 — död 23/11 1893) & A I/21 s. 35, 38"
       ],
       "events": [
         {
@@ -682,8 +724,18 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "krokstad",
           "place": "Bodilsröd, Krokstad, Bohuslän",
           "description": "Torparen Carl Nilsson och pigan Johanna Andersdotter på Bodilsröd (SLD-id: 143008_V2_12000)."
+        },
+        {
+          "date": "23 november 1893",
+          "year": 1893,
+          "type": "Död",
+          "title": "Avlider i Krokstad",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Avled 23 november 1893 i Krokstad (Krokstad A I/26 s. 430)."
         }
-      ]
+      ],
+      "deathPlace": "Krokstads församling, Bohuslän"
     },
     {
       "id": "johanna-andersdotter-krokstad",
@@ -692,25 +744,36 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "JA",
       "gender": "F",
       "birthYear": 1833,
-      "birthDate": "8 mars 1833 (enl. dödbok)",
-      "birthPlace": "Krokstads församling, Bohuslän",
+      "birthDate": "29 april 1833",
+      "birthPlace": "Allmuntorp (Almtorp), Krokstads församling, Bohuslän",
       "deathYear": 1908,
       "deathDate": "28 oktober 1908",
       "deathPlace": "Krokstad, Bohuslän",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "andreas-persson-allmuntorp",
+      "motherId": "sara-akerman-allmuntorp",
       "spouses": [
         "carl-nilsson-krokstad"
       ],
       "branch": "ff",
-      "summary": "Generation 7 på farfars sida! Född 1833 (8 mars 1833 enligt dödboken), piga på Bodilsröd vid vigseln den 5 september 1871 med torparen Carl Nilsson, mor till Augusta Carlsdotter (1872–1951). Avled den 28 oktober 1908 i Krokstad som torpareänka.",
-      "notes": "Väl primärkällbelagd i skannad originalbok Krokstad C/8 (1872 nr 57, bildid=A0019122_00022), Folkräkningen 1880 (post 118256976) samt Släktdata (V2 1871-09-05 SLD-id: 143008_V2_12000; D2 1908-10-28 SLD-id: 143008_D2_61150). Enda Johanna med far Anders i Krokstad F2 1833 föddes 29 april 1833 på Almtorp (Anders Larsson & Sara Johansdotter) — på grund av datumskillnaden (8 mars vs 29 april) lämnas hennes föräldrar öppna tills husförhörslängden kontrollerats.",
+      "summary": "Generation 7 på farfars sida — datumgåtan löst i Krokstads husförhörslängd! Född den 29 april 1833 (döpt 1 maj) på 1/4 Allmuntorp (Almtorp) i Krokstad som dotter till arrendatorn Andreas Persson och Sara (Johansdotter) Åkerman. Piga på Bodilsröd vid vigseln den 5 september 1871 med torparen Carl Nilsson (med äldste brodern Pehr Anderssons samtycke) och mor till Augusta Carlsdotter (1872–1951). När prästen flyttade över paret från s. 35 till s. 38 i A I/21 råkade han skriva fel födelsedatum ('8/3 1833'), vilket sedan hängde med till dödboken den 28 oktober 1908!",
+      "notes": "Källkritiskt skolexempel ur Riksarkivet: På Krokstad A I/21 s. 35 (1 Bodilsröd, C0041352_00039) står Johanna Andersdotter med exakt rätt datum '1833 29/4 Krokst.', gift 5/9 1871 med Carl Nilsson, flyttad 20/11 1871 till s. 38. På s. 38 (Långenäs Torp under Bodilsröd, C0041352_00041) råkade skrivaren av misstag ändra datumet till '1833 8/3', vilket sedan ärvdes vidare till A I/25 s. 210, A I/26 s. 430 och dödboken 1908! Hennes födelse 29 april 1833 på Allmuntorp bekräftas av C/5 s. 148 (C0041365_00084), A I/13 s. 62 (C0041344_00054), A I/17 s. 2 (C0041348_00012) och vigseln 5 sep 1871 i C/8 nr 12 (A0019122_00258).",
       "sources": [
         "Krokstads kyrkoarkiv C/8 1870–1880 (bildid=A0019122_00022, nr 57 — läst i original)",
         "Släktdata: Krokstad (O)-V2 (1871-09-05, SLD-id: 143008_V2_12000) & D2 (1908-10-28, SLD-id: 143008_D2_61150)",
-        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)"
+        "Riksarkivet Folkräkningen 1880 (Krokstads Prästgård, post 118256976)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084), A I/13 s. 62 (C0041344_00054) & A I/17 s. 2 (C0041348_00012)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/21 s. 35 & 38 (C0041352_00039 & _00041) & C/8 vigsel 1871 nr 12 (A0019122_00258)"
       ],
       "events": [
+        {
+          "date": "29 april 1833",
+          "year": 1833,
+          "type": "Födelse",
+          "title": "Född på 1/4 Allmuntorp i Krokstad",
+          "placeId": "krokstad",
+          "place": "Allmuntorp, Krokstad, Bohuslän",
+          "description": "Född 29 april och döpt 1 maj 1833 på Allmuntorp som dotter till Andreas Persson och Sara Åkerman."
+        },
         {
           "date": "28 okt 1908",
           "year": 1908,
@@ -23214,6 +23277,240 @@ window.FAMILY_DATA_DEFAULT = {
         "Riksarkivet: Älvdalens kyrkoarkiv, A I/3 (1747–1774), s. 49 (bild C0014439_00030)"
       ],
       "events": []
+    },
+    {
+      "id": "anders-jacobsson-mo",
+      "name": "Anders Jacobsson (Hökelund, Mo)",
+      "shortName": "Anders Jacobsson",
+      "initials": "AJ",
+      "gender": "M",
+      "birthYear": 1792,
+      "birthDate": "oktober 1792",
+      "birthPlace": "Gerebohagen, Mo församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": "jacob-ersson-mo",
+      "motherId": "elin-jonsdotter-mo",
+      "spouses": [
+        "elisabeth-larsdotter-mo"
+      ],
+      "branch": "ff",
+      "summary": "Född i oktober 1792 (22 okt i födelseboken, 12 okt i husförhörslängderna) på Gerebohagen i Mo socken (Bullaren, Bohuslän) som son till soldaten Jacob Ersson och Elin Jönsdotter. Bosatt på Hökelund under Svenungseröd i Mo tillsammans med hustrun Elisabeth Larsdotter och modern Elin. Far till skogvaktaren Anders Andersson (1833–1906).",
+      "notes": "Originalbelagd i Naverstad/Mo C/4 1792 (C0041811_00215: född 22 okt, döpt 25 okt, föräldrar Sold. Jacob Ersson & Elin Jönsdotter från Gerebohagen), Mo C/5 s. 507 (71001323_00263) samt Naverstad/Mo A I/5 s. 105 (C0041795_00118), A I/6 s. 211 (G0000200_00114) och A I/7 s. 426 (C0041797_00225).",
+      "sources": [
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv C/4 1792 (bild C0041811_00215)",
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv A I/5 s. 105 (C0041795_00118), A I/6 s. 211 (G0000200_00114) & A I/7 s. 426 (C0041797_00225)",
+        "Riksarkivet: Mo kyrkoarkiv C/5 s. 507 (71001323_00263)"
+      ],
+      "events": [
+        {
+          "date": "Oktober 1792",
+          "year": 1792,
+          "type": "Födelse",
+          "title": "Född på Gerebohagen i Mo socken",
+          "placeId": "mo-bohuslan",
+          "place": "Gerebohagen, Mo, Bohuslän",
+          "description": "Född 22 oktober och döpt 25 oktober 1792 (HFL skriver 12/10) som son till soldaten Jacob Ersson och Elin Jönsdotter."
+        }
+      ]
+    },
+    {
+      "id": "elisabeth-larsdotter-mo",
+      "name": "Elisabeth Larsdotter (Hökelund, Mo)",
+      "shortName": "Elisabeth Larsdotter",
+      "initials": "EL",
+      "gender": "F",
+      "birthYear": 1797,
+      "birthDate": "1 januari 1797",
+      "birthPlace": "Bohuslän (Mo-trakten)",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-jacobsson-mo"
+      ],
+      "branch": "ff",
+      "summary": "Född 1 januari 1797 och gift med Anders Jacobsson på Hökelund under Svenungseröd i Mo socken, Bohuslän. Mor till skogvaktaren Anders Andersson (1833–1906) samt syskonen Elias (1830), Johannes (1835) och Johanna (1838).",
+      "notes": "Belagd i tre raka husförhörslängder på Hökelund under Svenungseröd: Naverstad/Mo A I/5 s. 105 (C0041795_00118), A I/6 s. 211 (G0000200_00114) och A I/7 s. 426 (C0041797_00225), samt i Mo C/5 s. 507 (71001323_00263). Födelseförsamling utanför Mo ej ännu spårad.",
+      "sources": [
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv A I/5 s. 105 (C0041795_00118), A I/6 s. 211 (G0000200_00114) & A I/7 s. 426 (C0041797_00225)",
+        "Riksarkivet: Mo kyrkoarkiv C/5 s. 507 (71001323_00263)"
+      ],
+      "events": []
+    },
+    {
+      "id": "jacob-ersson-mo",
+      "name": "Soldat Jacob Ersson (Gerebohagen, Mo)",
+      "shortName": "Jacob Ersson",
+      "initials": "JE",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "1700-tal",
+      "birthPlace": "Mo församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "före 1824",
+      "deathPlace": "Mo församling, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "elin-jonsdotter-mo"
+      ],
+      "branch": "ff",
+      "summary": "Indelt soldat på Gerebohagen i Mo socken (Bullaren, Bohuslän). Gift med Elin Jönsdotter (1748–1827) och far till Anders Jacobsson (f. okt 1792). Avled före 1824 då hustrun bor som änka hos sonen på Hökelund.",
+      "notes": "Belagd i Naverstads/Mo födelsebok C/4 1792 (C0041811_00215): 'Sold. Jacob Ersson och Elin Jönsdotter från Gerebohagen'.",
+      "sources": [
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv C/4 (1778–1826), år 1792 (bild C0041811_00215)"
+      ],
+      "events": []
+    },
+    {
+      "id": "elin-jonsdotter-mo",
+      "name": "Elin Jönsdotter (Gerebohagen & Hökelund, Mo)",
+      "shortName": "Elin Jönsdotter",
+      "initials": "EJ",
+      "gender": "F",
+      "birthYear": 1748,
+      "birthDate": "26 mars 1748",
+      "birthPlace": "Bohuslän (Mo-trakten)",
+      "deathYear": 1827,
+      "deathDate": "5 maj 1827",
+      "deathPlace": "Hökelund under Svenungseröd, Mo, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "jacob-ersson-mo"
+      ],
+      "branch": "ff",
+      "summary": "Född 26 mars 1748, gift med soldaten Jacob Ersson på Gerebohagen i Mo socken (Bohuslän) och mor till Anders Jacobsson (f. 1792). Tillbringade ålderdomen som änka hos sonen på Hökelund under Svenungseröd och avled där den 5 maj 1827, 79 år gammal.",
+      "notes": "Belagd i Naverstad/Mo C/4 1792 (C0041811_00215: 'Elin Jönsdotter från Gerebohagen') och A I/5 s. 105 (C0041795_00118: 'Modr. Enkan Elin Jonsdotter 26/3 1748, död 5/5 1827').",
+      "sources": [
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv A I/5 (1824–1831), s. 105 (Hökelund, bild C0041795_00118)",
+        "Riksarkivet: Naverstads/Mo kyrkoarkiv C/4 1792 (bild C0041811_00215)"
+      ],
+      "events": [
+        {
+          "date": "5 maj 1827",
+          "year": 1827,
+          "type": "Död",
+          "title": "Avlider på Hökelund i Mo socken",
+          "placeId": "mo-bohuslan",
+          "place": "Hökelund under Svenungseröd, Mo, Bohuslän",
+          "description": "Avled 5 maj 1827 som änka hos sonen Anders Jacobsson, 79 år gammal."
+        }
+      ]
+    },
+    {
+      "id": "anna-lisa-andreasdotter-sanne",
+      "name": "Anna Lisa Andreasdotter (Bergeröd & Gertrudseröd)",
+      "shortName": "Anna Lisa Andreasdotter",
+      "initials": "AA",
+      "gender": "F",
+      "birthYear": 1800,
+      "birthDate": "29 september 1800",
+      "birthPlace": "Sanne / Krokstad-trakten, Bohuslän",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "ff",
+      "summary": "Född 29 september 1800. Födde som ogift 24-årig piga den 4 mars 1825 dottern Anna Maja (senare Anna Maria Johansdotter) på Åsane under Bergeröd i Sanne socken, med ogifte drängen Eric Algrén från Högsäter uppgiven som far. Gifte sig senare med en Johan/Johannes och bodde som änka på Gertrudseröd Backstuga i Krokstad, där hon 1848 gav sitt skriftliga samtycke till dotterns vigsel.",
+      "notes": "Belagd i Sanne C/4 s. 185 (C0042088_00100: ogifta Anna Lisa Andreasdotter 24 år), Sanne A I/1 s. 9 (C0042076_00195: 'Inh. Piga Lisa Andreasd:r 1800 29/9' på Hagen under Bergeröd), Krokstad A I/17 s. 48 (C0041348_00036: 'Enk. Anna Lisa Andreasd:r 1800 29/9' på Gertrudseröd Backstuga) och Krokstad E/2 nr 14 (00192879_00063).",
+      "sources": [
+        "Riksarkivet: Sanne kyrkoarkiv C/4 s. 185 (C0042088_00100) & A I/1 s. 9 (C0042076_00195)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/17 s. 48 (C0041348_00036) & E/2 nr 14 (00192879_00063)"
+      ],
+      "events": []
+    },
+    {
+      "id": "eric-algren-hogsater",
+      "name": "Eric Algrén (Skjäter, Högsäter)",
+      "shortName": "Eric Algrén",
+      "initials": "EA",
+      "gender": "M",
+      "birthYear": null,
+      "birthDate": "ca 1790–1805",
+      "birthPlace": "Högsäters socken, Dalsland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "ff",
+      "summary": "Ogift dräng vid Skjäter i Högsäters socken i Dalsland — uttryckligen uppgiven som barnafader i Sanne födelsebok när ogifta pigan Anna Lisa Andreasdotter födde dottern Anna Maja (Anna Maria Johansdotter) den 4 mars 1825 på Åsane under Bergeröd i Sanne.",
+      "notes": "Originalbelagd i Sanne kyrkoarkiv C/4 (1823–1856) s. 185 (bild C0042088_00100): 'Åsane under Bergeröd, född 4 Mars, döpt 6 Mars 1825: Anna Maja (oäkta); uppgiven far ogifte drängen Eric Algrén vid Skjäter i Högsäters socken'.",
+      "sources": [
+        "Riksarkivet: Sanne kyrkoarkiv C/4 (1823–1856), s. 185 (bild C0042088_00100)"
+      ],
+      "events": []
+    },
+    {
+      "id": "andreas-persson-allmuntorp",
+      "name": "Andreas (Anders) Persson (Allmuntorp, Krokstad)",
+      "shortName": "Andreas Persson",
+      "initials": "AP",
+      "gender": "M",
+      "birthYear": 1781,
+      "birthDate": "26 januari 1781",
+      "birthPlace": "Krokstad-trakten, Bohuslän",
+      "deathYear": 1846,
+      "deathDate": "30 juni 1846",
+      "deathPlace": "Allmuntorp, Krokstads församling, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "sara-akerman-allmuntorp"
+      ],
+      "branch": "ff",
+      "summary": "Arrendator på 1/4 Allmuntorp (Almtorp) i Krokstads socken, född 26 januari 1781. Gift med Sara (Johansdotter) Åkerman (f. 1786) och far till sex barn på Allmuntorp, däribland yngsta dottern Johanna Andersdotter (f. 29 april 1833) och sonen Peter (Pehr) Andersson (f. 1825). Avled den 30 juni 1846 på Allmuntorp.",
+      "notes": "Belagd i Krokstad A I/13 s. 62 (1/4 Allmuntorp, C0041344_00054: '1/4 Arr: Andreas Persson 1781 26/1') och A I/17 s. 2 (1 Allmuntorp, C0041348_00012: död 30 juni 1846). Vid dottern Johannas dop 29 april 1833 (C/5 s. 148) skrev prästen av misstag faderns patronymikon som 'Anders Larsson', men både A I/13, A I/17 och brodern Pehr Anderssons vigselsamtycke 1871 bevisar att fadern var Andreas Persson på Allmuntorp.",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv A I/13 (1830–1834), s. 62 (1/4 Allmuntorp, bild C0041344_00054)",
+        "Riksarkivet: Krokstads kyrkoarkiv A I/17 (1846–1850), s. 2 (1 Allmuntorp, bild C0041348_00012 — död 30/6 1846)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)"
+      ],
+      "events": [
+        {
+          "date": "30 juni 1846",
+          "year": 1846,
+          "type": "Död",
+          "title": "Avlider på Allmuntorp i Krokstad",
+          "placeId": "krokstad",
+          "place": "Allmuntorp, Krokstad, Bohuslän",
+          "description": "Avled 30 juni 1846, 65 år gammal, som arrendator på 1/4 Allmuntorp i Krokstad."
+        }
+      ]
+    },
+    {
+      "id": "sara-akerman-allmuntorp",
+      "name": "Sara (Johansdotter) Åkerman (Allmuntorp, Krokstad)",
+      "shortName": "Sara Åkerman",
+      "initials": "SÅ",
+      "gender": "F",
+      "birthYear": 1786,
+      "birthDate": "13 augusti 1786",
+      "birthPlace": "Bohuslän",
+      "deathYear": null,
+      "deathDate": "före 1871",
+      "deathPlace": "Krokstad, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "andreas-persson-allmuntorp"
+      ],
+      "branch": "ff",
+      "summary": "Född 13 augusti 1786, gift med arrendatorn Andreas Persson (1781–1846) på 1/4 Allmuntorp i Krokstads socken. I husförhörslängderna bär hon det borgerliga släktnamnet 'Sara S. Åkerman' (och i dottern Johannas födelsebok 1833 'Sara Johansdr, 46 år'). Mor till sex barn, bl.a. Johanna Andersdotter (1833–1908). Avled före dotterns vigsel i september 1871.",
+      "notes": "Belagd som 'H: Sara S. Åkerman 1786 13/8' i både Krokstad A I/13 s. 62 (C0041344_00054) och A I/17 s. 2 (C0041348_00012), samt som 'Mod. Sara Johansdr 46 år' (exakt ålder i april 1833!) i Krokstad C/5 s. 148 (C0041365_00084).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv A I/13 s. 62 (C0041344_00054) & A I/17 s. 2 (C0041348_00012)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/5 s. 148 (C0041365_00084)"
+      ],
+      "events": []
     }
   ],
   "places": [
@@ -23435,7 +23732,9 @@ window.FAMILY_DATA_DEFAULT = {
         "anders-ragnar-sandblom",
         "hulda-emilia-andersson",
         "herder-sandblom",
-        "farfar-sandblom"
+        "farfar-sandblom",
+        "andreas-persson-allmuntorp",
+        "sara-akerman-allmuntorp"
       ],
       "artifactIds": [
         "art-edvin-dop-1866",
@@ -23445,11 +23744,11 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "sanne",
-      "name": "Sanne (Stora Lersäter & Ulkeröd · ca 1650–1800)",
+      "name": "Sanne (Stora Lersäter, Ulkeröd & Bergeröd · ca 1650–1825)",
       "region": "Sörbygden, Munkedals kommun, Bohuslän",
       "lat": 58.7167,
       "lng": 11.8667,
-      "yearSpan": "ca 1650 – 1800",
+      "yearSpan": "ca 1650 – 1825",
       "branch": "ff",
       "description": "Grannsocknen strax nordost om Krokstad i Sörbygden, där farfar Sandbloms äldsta spårade rötter nu når ca 1650 (Gen 12, under norsk-danska tiden före freden i Roskilde 1658)! På Stora Lersäter levde Göde Jonsson (ca 1650–1740) och Karin Jonsdotter (ca 1665–1719), vars dotter Ingeborg (1701–1766) blev trolig mor till Rasmus Svensson Fiman (döpt 6 aug 1728). På Ulkeröd i samma socken föddes 1793 även Nils Pehrsson (son till Per Hansson & Marta Nilsdotter), gemensam anfader till både Edvin Sandblom och Augusta Carlsdotter!",
       "peopleIds": [
@@ -23460,7 +23759,10 @@ window.FAMILY_DATA_DEFAULT = {
         "rasmus-svensson-siman",
         "per-hansson-ulkerod",
         "marta-nilsdotter-ulkerod",
-        "nils-pehrsson-sanne"
+        "nils-pehrsson-sanne",
+        "anna-maria-johansdotter-aserod",
+        "anna-lisa-andreasdotter-sanne",
+        "eric-algren-hogsater"
       ],
       "artifactIds": [
         "art-sanne-kyrka"
@@ -24630,6 +24932,23 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactIds": [
         "art-eda-kyrka"
       ]
+    },
+    {
+      "id": "mo-bohuslan",
+      "name": "Mo socken (Svenungseröd, Hökelund & Gerebohagen)",
+      "region": "Bullaren, Bohuslän, Sverige",
+      "lat": 58.7031,
+      "lng": 11.5536,
+      "yearSpan": "1748 – 1842",
+      "description": "Mo socken i norra Bohuslän (Bullaren) — här verkade soldaten Jacob Ersson och Elin Jönsdotter (1748–1827) på Gerebohagen, sonen Anders Jacobsson (f. 1792) & Elisabeth Larsdotter på Hökelund under Svenungseröd, och sonsonen Anders Andersson (f. 20 jan 1833) innan han blev skogvaktare i Krokstad.",
+      "peopleIds": [
+        "anders-andersson-mo",
+        "anders-jacobsson-mo",
+        "elisabeth-larsdotter-mo",
+        "jacob-ersson-mo",
+        "elin-jonsdotter-mo"
+      ],
+      "artifactIds": []
     }
   ],
   "artifacts": [
@@ -33580,6 +33899,25 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "document"
     },
     {
+      "id": "story-1833-bohuslan-genombrott",
+      "yearLabel": "1748–1833",
+      "year": 1833,
+      "title": "Tre lösta gåtor i Bohuslän: Soldaten i Mo, Sara Åkerman & prästens felskrivning",
+      "text": "I Riksarkivets originalböcker för Krokstad, Sanne och Mo löstes tre gamla luckor på farfars sida samtidigt: skogvaktaren Anders Andersson (1833–1906) kunde spåras till Hökelund i Mo och farföräldrarna soldaten Jacob Ersson & Elin Jönsdotter (1748–1827); Anna Maria Johansdotter (1825–1894) visade sig vara född på Åsane i Sanne som dotter till Anna Lisa Andreasdotter och Eric Algrén från Högsäter; och för Johanna Andersdotter (f. 29 april 1833 på Allmuntorp) fångades prästens felavskrivning ('8/3 1833') på bar gärning när hon flyttades från sida 35 till sida 38 i husförhörslängden — vilket öppnade vägen till föräldrarna Andreas Persson (1781–1846) och Sara Åkerman (f. 1786)!",
+      "peopleIds": [
+        "anders-andersson-mo",
+        "anders-jacobsson-mo",
+        "elin-jonsdotter-mo",
+        "anna-maria-johansdotter-aserod",
+        "anna-lisa-andreasdotter-sanne",
+        "johanna-andersdotter-krokstad",
+        "andreas-persson-allmuntorp",
+        "sara-akerman-allmuntorp"
+      ],
+      "artifactId": "art-krokstad-1866-edvin",
+      "icon": "book"
+    },
+    {
       "id": "story-1835-venoxa-arv",
       "yearLabel": "1831–1836",
       "year": 1835,
@@ -33982,6 +34320,10 @@ window.FAMILY_DATA_DEFAULT = {
         {
           "text": "På farfars farmors sida gav direkt läsning av Krokstads originalfödelseböcker (C/7 1862 & 1866) även en viktig rättelse: [[anna-lisa-johannesdotter-krokstad|Anna Lisa Johannesdotter]] (f. 28 nov 1862 på Åseröd, gift 1890 med skogvaktaren [[anders-andersson-mo|Anders Andersson]] på Östra Fjället) var dotter till torparen [[johannes-eriksson-aserod|Johannes Eriksson]] (1822–1891, son till [[erik-johnsson-krokstad|Erik Johnsson]] & [[brita-larsdotter-krokstad|Brita Larsdotter]]) och [[anna-maria-johansdotter-aserod|Anna Maria Johansdotter]] (f. ca 1825) — inte Johannes Olofsson i Borgen som tidigare antagits. Deras dotter [[hulda-emilia-andersson|Hulda Emilia Andersson]] (1898–1980) gifte sig med Edvins son [[anders-ragnar-sandblom|Anders Ragnar Sandblom]] (1901–1991) på Röd Lilla, där farfars far [[herder-sandblom|Herder Natanael Sandblom]] (1925–1994, senare i Stockholm och gravsatt på Skogskyrkogården) föddes, far till farfar [[farfar-sandblom|Tommy Frank Morgan Sandblom]] (1949–2022) i Hedekas.",
           "footnote": "Led från 1862 till 1994 samt Krokstad C/3–C/8 är lästa direkt i Riksarkivets skannade originalböcker (bl.a. C/7 bildid=A0019121_00017 & A0019121_00040, C/8 A0019122_00022) och folkräkningarna 1880–1930. De djupare leden i Krokstad, Sanne och Rännelanda (1650–1839) bygger på Släktdatas kyrkboksavskrifter och står därför öppet märkta som 'troliga' tills skannade originalböcker och husförhörslängder kontrollerats."
+        },
+        {
+          "text": "Genom originalgranskning i Riksarkivets husförhörslängder för Krokstad, Sanne och Mo (Bullaren) löstes dessutom tre stora gåtor på farfars bohuslänska sidogrenar. Skogvaktaren [[anders-andersson-mo|Anders Andersson]] (20 jan 1833 – 25 juni 1906) på Östra Fjället kunde följas hem till Hökelund under Svenungseröd i Mo socken — till föräldrarna [[anders-jacobsson-mo|Anders Jacobsson]] (f. 1792) & [[elisabeth-larsdotter-mo|Elisabeth Larsdotter]] (f. 1797) och farföräldrarna [[jacob-ersson-mo|soldaten Jacob Ersson]] och [[elin-jonsdotter-mo|Elin Jönsdotter]] (1748–1827) på Gerebohagen. [[anna-maria-johansdotter-aserod|Anna Maria Johansdotter]] (4 mars 1825 – 4 okt 1894) på Åseröd visade sig vara född på Åsane under Bergeröd i Sanne som dotter till [[anna-lisa-andreasdotter-sanne|Anna Lisa Andreasdotter]] (f. 1800) och drängen [[eric-algren-hogsater|Eric Algrén]] från Högsäter i Dalsland — och för [[johanna-andersdotter-krokstad|Johanna Andersdotter]] (gift med [[carl-nilsson-krokstad|Carl Nilsson]], 1819–1893) avslöjades en prästfelskrivning på bar gärning när hennes rätta födelsedatum 29 april 1833 skrevs fel till '8/3' mellan sida 35 och sida 38 i A I/21, vilket öppnade vägen till arrendatorn [[andreas-persson-allmuntorp|Andreas Persson]] (1781–1846) och [[sara-akerman-allmuntorp|Sara Åkerman]] (f. 1786) på 1/4 Allmuntorp i Krokstad!",
+          "footnote": "Riksarkivet: Krokstad A I/13 s. 62, A I/17 s. 2 & 48, A I/21 s. 35 & 38, A I/25 s. 68, A I/26 s. 418, 430 & 439, A II a/1 s. 74, C/5 s. 148, C/8 nr 12 & 37, E/2 nr 14; Sanne C/4 s. 185 & A I/1 s. 9; Mo C/5 s. 507; Naverstad/Mo C/4 1792 & A I/5–A I/7."
         }
       ]
     },
