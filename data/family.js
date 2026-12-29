@@ -5025,12 +5025,13 @@ window.FAMILY_DATA_DEFAULT = {
         "lovisa-danielsdotter"
       ],
       "branch": "mm",
-      "summary": "Sjöman och före detta landbonde på Stusnäs i Dragsfjärd. Gifte sig som 51-årig änkling på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern Lovisa Danielsdotter — och var hela 61 år gammal när sonen Samuel föddes 1854. Avled i nervfeber 1860.",
-      "notes": "Född i Lill-Finnhova (Lill-Sinhofva), döpt 16 dec 1792. Begravd 24 sep 1860 i Dragsfjärd vid 67 år, 9 månader och 1 dags ålder. Barn i hushållet på Stusnäs: Erica Charlotta (1837, från 1:a giftet), Berndt (1845), Magnus (1847), Alexander (1849), Samuel (1854) och Edla Lovisa (1859).",
+      "summary": "Sjöman och före detta landbonde på Stusnäs i Dragsfjärd. Gifte sig som 51-årig änkling på skottdagen den 29 februari 1844 med den 26 år yngre bonddottern Lovisa Danielsdotter — och var hela 61 år gammal när sonen Samuel föddes 1854. Avled i nervfeber 1860. I Kimito häradsrätts dombok 1852 vann han dessutom ett dråpligt skuldmål om 30 rubel silver efter att gäldenären påstått sig ha betalat av på lånet ett halvår innan skuldsedeln ens skrevs under!",
+      "notes": "Född i Lill-Finnhova (Lill-Sinhofva), döpt 16 dec 1792. Begravd 24 sep 1860 i Dragsfjärd vid 67 år, 9 månader och 1 dags ålder. Barn i hushållet på Stusnäs: Erica Charlotta (1837, från 1:a giftet), Berndt (1845), Magnus (1847), Alexander (1849), Samuel (1854) och Edla Lovisa (1859). Domboksbelagd i Kimito häradsrätt 1852 (KA KO a:56, 1662784.KA s. 196–197, § 22): 'Landboen / Arendatorn Henric Ericsson från Stusnäs' hade den 13 april 1850 i Engelsby lånat ut 30 rubel silver mot 5 % ränta till bonden Johan Leander Fredriksson på Långnäs Nästgård. Gäldenären påstod i rätten att han betalat av 10 rubel redan hösten 1849 — vilket rätten avfärdade som 'orimligt' och dömde honom att genast betala 30 rubel silver + 5 % ränta + 2 rubel i rättegångskostnader.",
       "sources": [
         "Dragsfjärd Syntyneet 1783–1819 (SSHY JK626, Kuva 52, s. 103)",
         "Dragsfjärd Vihityt 1820–1855 (SSHY JK626, Kuva 20, s. 35)",
-        "Dragsfjärd Kuolleet 1856–1885 (SSHY JK627, Kuva 16, nr 54)"
+        "Dragsfjärd Kuolleet 1856–1885 (SSHY JK627, Kuva 16, nr 54)",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:56 (1852, 1662784.KA s. 196–197, § 22) — landbonde/arrendator Henrik Eriksson från Stusnäs skuldsedel 13 april 1850 (30 rubel silver)"
       ],
       "artifacts": [
         "art-dragsfjard-kyrka"
@@ -5054,6 +5055,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärds kyrka",
           "description": "Bondeänklingen Henrik Eriksson gifte om sig med bonddottern Lovisa Danielsdotter på Stusnäs.",
           "artifactId": "art-dragsfjard-kyrka"
+        },
+        {
+          "date": "1850–1852",
+          "year": 1852,
+          "type": "Domstol",
+          "title": "Vinner skuldmål om 30 rubel silver i Kimito häradsrätt",
+          "placeId": "dragsfjard",
+          "place": "Stusnäs, Dragsfjärd / Kimito häradsrätt",
+          "description": "Lånade 13 april 1850 ut 30 rubel silver (5 % ränta) till bonden Johan Leander Fredriksson i Långnäs. När gäldenären 1852 hävdade att han redan avbetalat 10 rubel hösten 1849 — ett halvår före lånet — avfärdade rätten påståendet som 'orimligt' och dömde till Henriks fördel.",
+          "artifactId": "art-fi-ka-1852-henrik-eriksson"
         },
         {
           "date": "15 sep 1860",
@@ -5371,11 +5382,13 @@ window.FAMILY_DATA_DEFAULT = {
         "anna-andersdotter-hitis"
       ],
       "branch": "mm",
-      "summary": "Landbonde på Tynglax Westergård i Dragsfjärd. Son till en inflyttad måg från Nagu och en dotter ur den gamla Tynglax-släkten. Far till Johan Johansson (f. 1837).",
-      "notes": "Född 11 december 1807 (senare rippikirja skriver 18/12) och döpt 13 december i Dragsfjärd.",
+      "summary": "Landbonde på Tynglax Westergård i Dragsfjärd. Son till en inflyttad måg från Nagu och en dotter ur den gamla Tynglax-släkten. Far till Johan Johansson (f. 1837). I Finska Riksarkivets domböcker träder han fram som en stridbar skärgårdsbonde: 1833–1836 stämde han svågerns släkt på Vänoxa i en arvstvist om hustruns fädernegård, och i juli 1844 sköt han ihjäl grannen Adam Söderströms oxe med 'tvänne kulor och särskilde hagel' när oxen tagit sig in i hans hage i Tynglax!",
+      "notes": "Född 11 december 1807 (senare rippikirja skriver 18/12) och döpt 13 december i Dragsfjärd. Domboksbelagd i Kimito häradsrätt: (1) 1835–1836 (KA KO a:39 s. 1403–1412, KO a:40 s. 743): klandrade svärfadern Anders Hindssons testamente om Vänoxa Mellangård tills parterna förliktes i vänlighet 1836. (2) 1844–1845 (KA KO a:48 s. 1096–1097, KO a:49 s. 276): stämning av grannen Adam Söderström på Tynglax Östergård för den ihjälskjutna oxen; Johan uteblev 1844, tvångshämtades av nämndemannen Johan Isaksson och skallfogden Henrik Holmberg till vintertinget 1845 och fick enligt förlikning betala 55 rubel bankoassignationer + 3 rubel silver i hämtningsersättning.",
       "sources": [
         "Dragsfjärd Syntyneet 1783–1819 (SSHY JK626, Kuva 104, s. 207)",
-        "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)"
+        "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:39 (1835, 1662766.KA s. 1403–1412) & KO a:40 (1836, 1662767.KA s. 743) — arvstvisten om Vänoxa Mellangård",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:48 (1844, 1662776.KA s. 1096–1097, § 30) & KO a:49 (1845, 1662777.KA s. 276, § 25) — grannfejden om den ihjälskjutna oxen i Tynglax"
       ],
       "events": [
         {
@@ -5386,6 +5399,26 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Tynglax Westergård, Dragsfjärd",
           "description": "Son till bondemågen Abraham Abrahamsson (från Nagu) och Lisa Johansdotter."
+        },
+        {
+          "date": "1833–1836",
+          "year": 1835,
+          "type": "Domstol",
+          "title": "Arvstvist om svärfaderns gård Vänoxa Mellangård",
+          "placeId": "hitis",
+          "place": "Kimito häradsrätt",
+          "description": "Stämmer tillsammans med svågern Johan Nästgård (Galtarby) halvsvågern Erik Andersson i Vänoxa för att klandra testamentet från 1821; parterna förliks i vänlighet vid sommartinget 1836.",
+          "artifactId": "art-fi-ka-1835-venoxa"
+        },
+        {
+          "date": "Juli 1844 – 1845",
+          "year": 1844,
+          "type": "Domstol",
+          "title": "Grannfejden på Tynglax: skjuter ihjäl grannens oxe",
+          "placeId": "dragsfjard",
+          "place": "Tynglax, Dragsfjärd / Kimito häradsrätt",
+          "description": "När grannen Adam Söderströms oxe från Tynglax Östergård kom in i Johan Westergårds hage i juli 1844 sköt Johan ihjäl den med två kulor och hagel. Efter att ha uteblivit från hösttinget 1844 hämtades han med tvång av nämndeman och skallfogde till vintertinget 1845 och förliktes för 55 rubel bankoassignationer plus 3 rubel silver i hämtningskostnad.",
+          "artifactId": "art-fi-ka-1844-tynglax-oxen"
         }
       ]
     },
@@ -5406,13 +5439,14 @@ window.FAMILY_DATA_DEFAULT = {
         "johan-abrahamsson-tynglax"
       ],
       "branch": "mm",
-      "summary": "Generation 7 på mormor Eiras sida — nu 100 % spårad till skärgårdsön Vänoxa i Hitis! Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson (f. 3 dec 1769) och Anna Svensdotter. Flyttade 1831 från Hitis till Tynglax Westergård i Dragsfjärd och gifte sig med bondsonen Johan Abrahamsson. (Tidigare angivet datum '1 mars 1809' visade sig vara en prästfelskrivning i Dragsfjärds senare husförhörslängd — inflyttningslängden 1831 och Hitis födelsebok bevisar exakt 12 maj 1809!)",
+      "summary": "Generation 7 på mormor Eiras sida — nu 100 % spårad till skärgårdsön Vänoxa i Hitis! Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson (f. 3 dec 1769) och Anna Svensdotter. Flyttade 1831 från Hitis till Tynglax Westergård i Dragsfjärd och gifte sig med bondsonen Johan Abrahamsson. (Tidigare angivet datum '1 mars 1809' visade sig vara en prästfelskrivning i Dragsfjärds senare husförhörslängd — inflyttningslängden 1831 och Hitis födelsebok bevisar exakt 12 maj 1809!) Åren 1833–1836 drev maken Johan Abrahamsson och svågern Johan Nästgård en uppmärksammad arvstvist i Kimito häradsrätt för att klandra fadern Anders Hindssons testamente och hävda systrarnas arvsrätt till halva Vänoxa Mellangård — målet slutade med förlikning i vänlighet vid sommartinget 1836.",
       "notes": "Källnotis: Dragsfjärds rippikirja 1854–1860 anger 1 mars 1809 i Hitis, men någon födelsenotis på exakt detta datum återfanns inte i Hitis dopbok (möjligen född i grannförsamling eller annat datum 1808–1809).",
       "sources": [
         "Dragsfjärd Rippikirja 1854–1860 (Tynglax Westergård, s. 148)",
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård, f. 12 maj, döpt 14 maj 1809)",
         "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 & 1826–1840 (Kuva 26: flyttar till Dragsfjärd 1831)",
-        "SSHY: Dragsfjärd Muuttaneet 1803–1862 (JK627), Kuva 59 (1831 nr 15: inflyttad från Hitis, f. 12/5 1809)"
+        "SSHY: Dragsfjärd Muuttaneet 1803–1862 (JK627), Kuva 59 (1831 nr 15: inflyttad från Hitis, f. 12/5 1809)",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:39 (1835, 1662766.KA s. 1403–1412) & KO a:40 (1836, 1662767.KA s. 743) — kapellan Ekqvists prästbevis (f. 1809, gift med Johan Abrahamsson i Tynglax) & arvstvisten om Vänoxa Mellangård"
       ],
       "events": [
         {
@@ -5433,6 +5467,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vänoxa Mellangård, Hitis",
           "description": "Född 12 maj och döpt 14 maj 1809 som dotter till bonden Anders Hindsson och Anna Svensdotter på Vänoxa Mellangård.",
           "artifactId": "art-fi-venoxa-1809"
+        },
+        {
+          "date": "1833–1836",
+          "year": 1835,
+          "type": "Domstol",
+          "title": "Arvstvist om fädernegården Vänoxa Mellangård",
+          "placeId": "hitis",
+          "place": "Kimito häradsrätt (Rövik, Hitis tingslag)",
+          "description": "Maken Johan Abrahamsson Westergård och svågern Johan Johansson Nästgård klandrar svärfadern Anders Hindssons testamente från 1821 för att återvinna systrarna Annas och Elisabeths ärvda halva av Mellangård; parterna förliks i vänlighet vid sommartinget 1836.",
+          "artifactId": "art-fi-ka-1835-venoxa"
         }
       ],
       "photoUrl": "assets/images/fi-venoxa-1809-anna.jpg",
@@ -5455,13 +5499,14 @@ window.FAMILY_DATA_DEFAULT = {
         "eva-eriksdotter-bolax"
       ],
       "branch": "mm",
-      "summary": "Född på gården Nybondas i yttersta skärgården på Hitis och döpt i Hitis träkyrka från 1686. Flyttade 1826 in från Hitis till ön Norra Mågsholmen i Västanfjärd där han blev torpare under släktnamnet Fagerström.",
-      "notes": "Född 19 december 1804 (Västanfjärds rippikirja skriver 14/12), döpt 23 december 1804 i Hitis. Mor till dottern Edla Gustava Fagerström var Eva Eriksdotter från grannön Bolax.",
+      "summary": "Född på gården Nybondas i yttersta skärgården på Hitis och döpt i Hitis träkyrka från 1686. Flyttade 1826 in från Hitis till ön Norra Mågsholmen i Västanfjärd där han blev torpare under släktnamnet Fagerström. År 1855 fälldes han vid Kimito häradsrätt enligt 1804 års stränga lösdrivarlag efter att i januari 1853 ha hyst, gett mat åt och låtit en försvarslös man vid namn Vass arbeta med notdragning och stängsel på torpet i Pörtsnäs/Mågsholm utan att ange honom till länsmannen.",
+      "notes": "Född 19 december 1804 (Västanfjärds rippikirja skriver 14/12), döpt 23 december 1804 i Hitis. Mor till dottern Edla Gustava Fagerström var Eva Eriksdotter från grannön Bolax. Domboksbelagd i Kimito häradsrätt 1855 (KA KO a:59, 1662787.KA s. 200–201, § 16): 'Torparen Isak Fagerström, från Pörtsnäs by' (torpet Norra Mågsholm lydde under Pörtsnäs by i Västanfjärd) dömdes enligt Kongl. Förordningen 27 feb 1804 att böta 6 rdr 32 sk banko = 9 rubel 60 kopek silver (kronolänsmannens ensak) samt 50 kopek silver var till två vittnen — eller vid bristande tillgång avtjäna 8 dagars fängelse vid vatten och bröd.",
       "sources": [
         "Hitis Syntyneet 1788–1833 (SSHY, Kuva 90)",
         "Hitis Rippikirjat 1803–1825 (JK722, Kuva 30 & 46)",
         "Västanfjärd Rippikirjat 1823–1864 (Norra Mågsholmen)",
-        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 90 (f. 19 dec, döpt 23 dec 1804, Hitis Nybondas)"
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 90 (f. 19 dec, döpt 23 dec 1804, Hitis Nybondas)",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:59 (1855, 1662787.KA s. 200–201, § 16) — dom mot torparen Isak Fagerström från Pörtsnäs by för hysande av försvarslöse Vass"
       ],
       "artifacts": [
         "art-hitis-kyrka"
@@ -5495,6 +5540,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "vastanfjard",
           "place": "Norra Mågsholm, Västanfjärd",
           "description": "Kom tillsammans med Eva Eriksdotter från Hitis och slog sig ner som torpare med namnet Fagerström."
+        },
+        {
+          "date": "1853–1855",
+          "year": 1855,
+          "type": "Domstol",
+          "title": "Dömd för olaga hysande av försvarslös (9 rubel 60 kopek eller vatten & bröd)",
+          "placeId": "vastanfjard",
+          "place": "Pörtsnäs / Norra Mågsholm, Västanfjärd (Kimito häradsrätt)",
+          "description": "Fälls vid Kimito häradsrätt 1855 enligt 1804 års lösdrivarförordning för att i januari 1853 ha hyst, gett mat åt och låtit en försvarslös man vid namn Vass från Sagu hjälpa till med notdragning och gärdesgårdar på torpet utan att anmäla honom. Böter: 9 rubel 60 kopek silver (+ 1 rubel i vittnesersättning), eller vid bristande tillgång 8 dagars fängelse vid vatten och bröd.",
+          "artifactId": "art-fi-ka-1855-isak-fagerstrom"
         }
       ],
       "photoUrl": "assets/images/fi-hitis-1804-isak.jpg",
@@ -15744,9 +15799,9 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1768,
       "birthDate": "5 oktober 1768",
       "birthPlace": "Vänoxa, Hitis, Åbolands skärgård, Finland",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1831,
+      "deathDate": "1 juli 1831",
+      "deathPlace": "Vänoxa Mellangård, Hitis, Finland",
       "fatherId": "henrich-andersson-venoxa",
       "motherId": "brita-andersdotter-venoxa",
       "spouses": [
@@ -15755,13 +15810,14 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "photoUrl": "assets/images/fi-venoxa-1768-anders.jpg",
       "photoFit": "cover",
-      "summary": "Generation 8 på mormor Eiras sida — nu spårad ytterligare två led bakåt på skärgårdsön Vänoxa! Född 5 oktober och döpt 7 oktober 1768 på Vänoxa Mellangård i Hitis som son till bonden Henrich Andersson (1732–1777) och Brita Andersdotter (f. 1744) (senare husförhörslängder råkade förskjuta året till 1769). Vigdes midsommardagen 24 juni 1795 i Hitis med bonddottern Anna Svensdotter från Bolax Södergård och blev far till bl.a. Anna Andersdotter (f. 12 maj 1809). Efter första hustruns död i hetsig feber 27 maj 1811 gifte han om sig med Lisa Ericsdotter från Bolax.",
-      "notes": "Obruten kedja via Hitis Syntyneet 1809 (JK723, Kuva 111), Hitis Rippikirja 1815–1825 (JK722, Kuva 28: 'Bond. And. Hindsson 17 3/12 69'), Hitis Rippikirja 1826–1840 (Kuva 26) och Dragsfjärd Muuttaneet 1831 (JK627, Kuva 59). Gift 2:o med Lisa Ericsdotter (f. 3 aug 1792 i Bolax).",
+      "summary": "Generation 8 på mormor Eiras sida — nu spårad ytterligare två led bakåt på skärgårdsön Vänoxa! Född 5 oktober och döpt 7 oktober 1768 på Vänoxa Mellangård i Hitis som son till bonden Henrich Andersson (1732–1777) och Brita Andersdotter (f. 1744) (senare husförhörslängder råkade förskjuta året till 1769). Vigdes midsommardagen 24 juni 1795 i Hitis med bonddottern Anna Svensdotter från Bolax Södergård och blev far till bl.a. Anna Andersdotter (f. 12 maj 1809). Efter första hustruns död i hetsig feber 27 maj 1811 gifte han om sig med Lisa Ericsdotter från Bolax. Avled 1 juli 1831 på Vänoxa Mellangård (belagt i kapellanens prästbevis och bouppteckningen i Kimito häradsrätts dombok 1835). Redan 6 augusti 1821 hade han skrivit ett detaljerat testamente och sytningskontrakt som utlöste en treårig arvstvist mellan döttrarnas män och äldste sonen Erik ur andra giftet.",
+      "notes": "Obruten kedja via Hitis Syntyneet 1809 (JK723, Kuva 111), Hitis Rippikirja 1815–1825 (JK722, Kuva 28: 'Bond. And. Hindsson 17 3/12 69'), Hitis Rippikirja 1826–1840 (Kuva 26) och Dragsfjärd Muuttaneet 1831 (JK627, Kuva 59). Gift 2:o med Lisa Ericsdotter (f. 3 aug 1792 i Bolax). Domboksbelagd i Kimito häradsrätt 1835–1836 (KA KO a:39 s. 1403–1412, KO a:40 s. 743): död 1 juli 1831, bouppteckning 5 sep 1831 (boets behållning 590 rdr 40 sk rgs exkl. hemmanet). Testamentet 6 aug 1821 förbehöll honom bl.a. 4 tunnor råg, 8 stackar hö, 400 kärvar löv, 6 famnar ved, båtvirke, potatisland på Båthusbacken och bete för 2 kor och 4 får, samt förbjöd mer än 50 famnar vedhuggning/år.",
       "sources": [
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangd Bonden Anders Hindsson & Anna Svensdotter)",
         "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård: Bond. And. Hindsson 3/12 1769)",
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 182 (f. 5 okt, döpt 7 okt 1768, Vänoxa Mellangård)",
-        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795 med Anna Svensdotter från Bolax Södergård)"
+        "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795 med Anna Svensdotter från Bolax Södergård)",
+        "Kansallisarkisto (Tuomiokirjahaku): Piikkiön ja Halikon alisen tuomiokunnan tuomiokirjat KO a:39 (1835, 1662766.KA s. 1403–1412) & KO a:40 (1836, 1662767.KA s. 743) — prästbevis (död 1 juli 1831), testamente 6 aug 1821 & arvstvist om Vänoxa Mellangård"
       ],
       "events": [
         {
@@ -15792,6 +15848,26 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vänoxa Mellangård, Hitis",
           "description": "Född 12 maj och döpt 14 maj 1809 på Vänoxa Mellangård som dotter till bonden Anders Hindsson och hustrun Anna Svensdotter.",
           "artifactId": "art-fi-venoxa-1809"
+        },
+        {
+          "date": "6 augusti 1821",
+          "year": 1821,
+          "type": "Testamente",
+          "title": "Skriver sytningskontrakt & testamente på Vänoxa Mellangård",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Överlåter i sin sjuklighet Mellangård till äldste sonen Erik ur andra giftet mot 400 riksdaler i lösen och detaljerade sytningsförmåner (bl.a. 4 tunnor råg, 8 stackar hö, 400 kärvar löv, 6 famnar ved, potatisland på Båthusbacken och skogsskydd på max 50 famnar ved/år).",
+          "artifactId": "art-fi-ka-1835-venoxa"
+        },
+        {
+          "date": "1 juli 1831",
+          "year": 1831,
+          "type": "Död",
+          "title": "Avlider på Vänoxa Mellangård i Hitis",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Död 1 juli 1831 enligt kapellan Erik Johan Ekqvists prästbevis och bouppteckningen 5 september 1831, återgivna i Kimito häradsrätts dombok 1835.",
+          "artifactId": "art-fi-ka-1835-venoxa"
         }
       ]
     },
@@ -15814,14 +15890,15 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Generation 8 på mormor Eiras sida — och en äkta skärgårds-anförlust! Bonddotter från Bolax Södergård/Wästergård i Hitis (f. 27 november 1766), dotter till Sven Eriksson (f. 22 nov 1741) och Stina Johansdotter (f. 19 feb 1748) och därmed helsyster till vår andra ana Erik Svensson (f. 5 nov 1771)! Vigdes 24 juni 1795 i Hitis med bondsonen Anders Hindsson på Vänoxa Mellangård och blev mor till bl.a. Anna Andersdotter (f. 12 maj 1809). Avled 27 maj 1811 på Vänoxa Mellangård i 'Hetsig feber', 44 år gammal (begr. 28 maj).",
-      "notes": "Verifierad som 'Dotter Anna Svensdotter 27/11 1766' hemma hos föräldrarna Sven Ersson (22/11 1741) och Stina Johansdr (19/2 1748) på Bolax Wästergård i Hitis RK 1779–1784 (Kuva 99, s. 189) och 1785–1790 (Kuva 201, s. 197) — rakt ovanför brodern Erik Svensson (f. 5 nov 1771). Exakt samma datum 27/11 1766 följer henne till Vänoxa Mellangård (RK 1791–1802 Kuva 197).",
+      "notes": "Verifierad som 'Dotter Anna Svensdotter 27/11 1766' hemma hos föräldrarna Sven Ersson (22/11 1741) och Stina Johansdr (19/2 1748) på Bolax Wästergård i Hitis RK 1779–1784 (Kuva 99, s. 189) och 1785–1790 (Kuva 201, s. 197) — rakt ovanför brodern Erik Svensson (f. 5 nov 1771). Exakt samma datum 27/11 1766 följer henne till Vänoxa Mellangård (RK 1791–1802 Kuva 197). Enligt boupptecknings- och skiftesinstrumentet 15 nov 1811 (citerat i Kimito häradsrätt 1835, KA KO a:39 s. 1404–1405; där anges dödsdagen 26 maj) värderades boet inkl. Mellangård till 338 rdr 20 sk 3 rst svenskt banco, varav änklingen fick 2/3 och döttrarna Lisa och Anna tillsammans 1/3.",
       "sources": [
         "SSHY: Hitis Syntyneet 1788–1833 (JK723), Kuva 111 (1809 nr 3: Wenoxa Mellangård)",
         "SSHY: Hitis Rippikirja 1815–1825 (JK722), Kuva 28 (s. 24, Wenoxa Mellangård)",
         "SSHY: Hitis Syntyneet-vihityt 1788–1833 (JK723), Kuva 206 (vigsel 24 jun 1795: från Bolax Södergård)",
         "SSHY: Hitis Kuolleet 1807–1859 (JK723), Kuva 6 (död 27 maj, begr. 28 maj 1811 i hetsig feber, 44 år 11 mån)",
         "SSHY: Hitis Rippikirja 1779–1790 (JK721), Kuva 99 (s. 189, Bolax Wästergård: Bonde Sven Ersson 22/11 1741, Hustru Stina Johansdr 19/2 1748, Dotter Anna Svensdotter 27/11 1766)",
-        "SSHY: Hitis Rippikirja 1791–1802 (JK721), Kuva 197 (s. 106, Vänoxa Mellangård: Hust. Anna Svensdr 27/11 1766)"
+        "SSHY: Hitis Rippikirja 1791–1802 (JK721), Kuva 197 (s. 106, Vänoxa Mellangård: Hust. Anna Svensdr 27/11 1766)",
+        "Kansallisarkisto (Tuomiokirjahaku): Kimito häradsrätt KO a:39 (1835, 1662766.KA s. 1403–1405) — prästbevis & bouppteckning 15 nov 1811 efter Anna Svensdotter på Vänoxa Mellangård"
       ],
       "events": [
         {
@@ -16492,11 +16569,12 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "photoUrl": "assets/images/fi-hitis-1732-henrich.jpg",
       "photoFit": "cover",
-      "summary": "Generation 10 på mormor Eiras sida — nyupptäckt anfader på skärgårdsön Vänoxa i Hitis! Vigdes annandag pingst den 18 maj 1730 i Hitis med Lisa Andersdotter från Lammala, och fick med henne sonen Henrich Andersson (döpt 2 mars 1732 på Vänoxa, senare bonde på Vänoxa Mellangård).",
+      "summary": "Generation 10 på mormor Eiras sida — nyupptäckt anfader på skärgårdsön Vänoxa i Hitis! Vigdes annandag pingst den 18 maj 1730 i Hitis med Lisa Andersdotter från Lammala, och fick med henne sonen Henrich Andersson (döpt 2 mars 1732 på Vänoxa, senare bonde på Vänoxa Mellangård). Enligt ett skattebrev citerat i Kimito häradsrätts dombok 1835 skatteköpte han Mellangårds hemman nr 1 i Vänoxa från kronan genom Kungl. Svenska Kammarkollegium den 8 juli 1746.",
       "notes": "Verifierad i Hitis Vihityt 18 maj 1730 (JK723, Kuva 122) och Hitis Syntyneet 2 mar 1732 (JK723, Kuva 148).",
       "sources": [
         "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 122 (vigsel 18 maj 1730: Wänöx Anders Henricsson & Lisa Andersdotter från Lammala)",
-        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 148 (dop 2 mar 1732: Wänöx Anders Henricssons barn Henrich)"
+        "SSHY: Hitis Syntyneet-vihityt 1698–1787 (JK723), Kuva 148 (dop 2 mar 1732: Wänöx Anders Henricssons barn Henrich)",
+        "Kansallisarkisto (Tuomiokirjahaku): Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:39 (1835, 1662766.KA s. 1409) — citerar Kammarkollegii skattebrev 8 juli 1746 för Anders Henriksson på Vänoxa Mellangård"
       ],
       "events": [
         {
@@ -16517,6 +16595,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Vänoxa, Hitis",
           "description": "'d: 2. Martij [1732]: Wänöx Anders Henricssons barn Henrich, Mod. Lisa Andersdotter.'",
           "artifactId": "art-fi-hitis-1732"
+        },
+        {
+          "date": "8 juli 1746",
+          "year": 1746,
+          "type": "Skatteköp",
+          "title": "Skattebrev från Kammarkollegium på Vänoxa Mellangård",
+          "placeId": "hitis",
+          "place": "Vänoxa Mellangård, Hitis",
+          "description": "Kungl. Svenska Kammarkollegium utfärdar den 8 juli 1746 skattebrev för åbon Anders Henriksson å Mellangårds hemman nr 1 i Vänoxa by (3/16 mantal) — citerat vid arvstvisten i Kimito häradsrätt 1835.",
+          "artifactId": "art-fi-ka-1835-venoxa"
         }
       ]
     },
@@ -30800,6 +30888,189 @@ window.FAMILY_DATA_DEFAULT = {
         "sv": "VESTERØ SOGN (LÆSØ) FØDDE 1723 (bsid=172035, op 225, s. 242)\n\nMickelsmäss [29 sep 1723]:\nSven Hansen og Giertrud Pedersd. datter Ane.\n\nDito [29 sep 1723]:\nPeder Peders. Gaj og Karen Larsd. Søn Lars.",
         "notes": "Originalscan från Rigsarkivet Arkivalieronline (bsid=172035, op 225)."
       }
+    },
+    {
+      "id": "art-fi-ka-1835-venoxa",
+      "title": "Originaldombok · Arvstvisten om Vänoxa Mellangård & Anders Hindssons död (1835)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Häradsrättsdombok · Finska Riksarkivet",
+      "date": "1831 – 1836 (protokoll 1835)",
+      "year": 1835,
+      "imageUrl": "assets/images/fi-ka-1835-venoxa-mellangard.jpg",
+      "archiveRef": "Kansallisarkisto: Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:39 (1835, 1662766.KA), s. 1403 (§ 23)",
+      "credit": "Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, CC BY 4.0 / Public domain)",
+      "sourceUrl": "https://tuomiokirjat.kansallisarkisto.fi/",
+      "summary": "Originalprotokoll från Kimito häradsrätt 1835 (s. 1403) i arvstvisten om Vänoxa Mellangård i Hitis! Sidan återger både stämningen från dina anfäder Johan Abrahamsson (Tynglax) och svågern Johan Nästgård (Galtarby) samt kapellan Erik Johan Ekqvists prästbevis som avslöjar Anders Hindssons exakta dödsdatum — 1 juli 1831 — och bekräftar hela familjekedjan.",
+      "peopleIds": [
+        "anders-hindsson-venoxa",
+        "anna-svensdotter-venoxa",
+        "anna-andersdotter-hitis",
+        "johan-abrahamsson-tynglax",
+        "anders-henricsson-venoxa"
+      ],
+      "placeId": "hitis",
+      "compareWith": [
+        "art-fi-ka-1844-tynglax-oxen",
+        "art-hitis-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Stämningen (23 maj 1833): Johan Abrahamsson från Tynglax & Johan Nästgård",
+          "x": 0.45,
+          "y": 0.23,
+          "zoom": 2.2,
+          "note": "'såsom mågar till aflidne Bonden [Anders] Henricsson Mellangård, vela i grund af börd och arf tillvinna sig Mellangårds hemman uti förenämnde Wenoxa by'."
+        },
+        {
+          "id": "h2",
+          "label": "Prästbeviset: Anders Henriksson död 1 juli 1831, Anna Svensdotter död 1811, dottern Anna f. 1809",
+          "x": 0.46,
+          "y": 0.78,
+          "zoom": 2.3,
+          "note": "'Bemäldte Anders Henriksson, som blef död den 1. Julii år 1831, var i lifstiden första gången gift med Anna Svensdotter, som blef död år 1811... samt Dottren Anna, född år 1809, som är gift med Johan Abrahamsson ifrån Tynglax'."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO HÄRADSRÄTTS DOMBOK 1835 (KA KO a:39, s. 1403, § 23)\n\nStämning (Haarla den 23 maj 1833): Bonden Johan Johansson Nästgård från Galtarby och bondesonen Johan Abrahamsson från Tynglax stämmer Erik Andersson Mellangård i Vänoxa för att såsom mågar till avlidne Anders Henriksson Mellangård i grund av börd och arv klandra testamentet från 6 augusti 1821.\n\nPrästbevis (utdrag enligt Hitis kapells kyrkobok): 'Bemäldte Anders Henriksson, som blef död den 1. Julii år 1831, var i lifstiden första gången gift med Anna Svensdotter, som blef död år 1811, och sammanaflade med Henne Dottren Elisabeth, född år 1800, och gift med Johan Johansson ifrån Galtarby Nästgård samt Dottren Anna, född år 1809, som är gift med Johan Abrahamsson ifrån Tynglax.'\n\nUtgång (Sommartinget 1836, KO a:40 s. 743): Parterna förliktes i vänlighet och målet avskrevs. I målet citeras även Kungl. Svenska Kammarkollegii skattebrev den 8 juli 1746 för din Gen 10-anfader Anders Henriksson på Vänoxa Mellangård.",
+        "notes": "Originaluppslag ur Finska Riksarkivets digitaliserade domböcker (1662766.KA p. 708, fol. 1403)."
+      }
+    },
+    {
+      "id": "art-fi-ka-1844-tynglax-oxen",
+      "title": "Originaldombok · Grannfejden på Tynglax: Den skjutna oxen (1844–1845)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Häradsrättsdombok · Finska Riksarkivet",
+      "date": "Juli 1844 – Vintertinget 1845",
+      "year": 1844,
+      "imageUrl": "assets/images/fi-ka-1844-tynglax-oxen.jpg",
+      "archiveRef": "Kansallisarkisto: Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:48 (1844, 1662776.KA), s. 1096 (§ 30) & KO a:49 (1845, 1662777.KA), s. 276 (§ 25)",
+      "credit": "Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, CC BY 4.0 / Public domain)",
+      "sourceUrl": "https://tuomiokirjat.kansallisarkisto.fi/",
+      "summary": "Hösttinget 1844 (§ 30): Grannen Adam Söderström på Tynglax Östergård stämmer din Gen 7-anfader Johan Abrahamsson Westergård i samma by! När Söderströms oxe råkat komma in i Johan Westergårds hage i juli 1844 hade Johan skjutit ihjäl oxen på fläcken med 'tvänne kulor och särskilde hagel' — och sedan uteblivit från tinget tills han tvångshämtades 1845!",
+      "peopleIds": [
+        "johan-abrahamsson-tynglax",
+        "anna-andersdotter-hitis"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-ka-1835-venoxa",
+        "art-dragsfjard-kyrka"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "§ 30: Adam Söderström Östergård vs Johan Abrahamsson Westergård från Tynglax",
+          "x": 0.48,
+          "y": 0.14,
+          "zoom": 2.3,
+          "note": "Delgivningen intygades av nämndemannen Gustaf Hällstén i närvaro av bondesonen Gustaf Johansson Westergård från Tynglax."
+        },
+        {
+          "id": "h2",
+          "label": "'med tvänne kulor och särskilde hagel skjutit samma oxe, som deraf dött å stället'",
+          "x": 0.49,
+          "y": 0.56,
+          "zoom": 2.3,
+          "note": "Adam Söderström drog av den genomborrade huden och tog tillvara lite av köttet (värderat till 4 rubel) och krävde 19 rubel silver minus 4 rubel."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO HÄRADSRÄTTS DOMBOK 1844 (KA KO a:48, s. 1096, § 30)\n\nMålet mellan bonden Adam Söderström Östergård i Tynglax by (kärande) och bonden Johan Abrahamsson Westergård i samma by (svarande). Johan Westergård uteblev utan anmält förfall trots laglig stämning i närvaro av bondesonen Gustaf Johansson Westergård.\n\nKronolänsman Carl Johan Carlsson anförde att sedan en Adam Söderström tillhörig oxe någon dag i juli 1844 råkat komma in i en Johan Westergårds hemman i Tynglax tillhörande hage, 'hade Johan Westergård med tvänne kulor och särskilde hagel skjutit samma oxe, som deraf dött å stället'. Söderström hade dragit av den genomborrade huden och nyttjat något av köttet (värderat till 4 rubel) och krävde 19 rubel silver i ersättning.\n\nBeslut 1844: Målet uppsköts och rätten beslöt att Johan Westergård skulle inställas på egen bekostnad med handräckning av kronobetjäningen.\n\nUtslag vid Vintertinget 1845 (KA KO a:49, s. 276, § 25): Nämndemannen Johan Isaksson och skallfogden Henrik Holmberg inställde Johan Westergård till rätten. Parterna förliktes: Johan ålades betala 55 rubel bankoassignationer till Adam Söderström senast 1 maj 1845 samt 3 rubel silver (1,50 var) i ersättning till nämndemannen och skallfogden för tvångshämtningen.",
+        "notes": "Originaluppslag ur Finska Riksarkivets digitaliserade domböcker (1662776.KA p. 550, fol. 1096)."
+      }
+    },
+    {
+      "id": "art-fi-ka-1852-henrik-eriksson",
+      "title": "Originaldombok · Henrik Erikssons skuldsedel på 30 rubel silver (1852)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Häradsrättsdombok · Finska Riksarkivet",
+      "date": "13 april 1850 – 1852",
+      "year": 1852,
+      "imageUrl": "assets/images/fi-ka-1852-henrik-eriksson.jpg",
+      "archiveRef": "Kansallisarkisto: Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:56 (1852, 1662784.KA), s. 196–197 (§ 22)",
+      "credit": "Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, CC BY 4.0 / Public domain)",
+      "sourceUrl": "https://tuomiokirjat.kansallisarkisto.fi/",
+      "summary": "Kimito häradsrätt 1852 (§ 22): Din Gen 6-anfader, sjömannen och arrendatorn Henrik Eriksson från Stusnäs i Dragsfjärd, kräver tillbaka 30 rubel silver som han lånat ut den 13 april 1850. Nederst på sidan syns gäldenärens dråpliga försvar — att han minsann redan betalat av 10 rubel 'hösten 1849', ett halvår innan lånet ens togs!",
+      "peopleIds": [
+        "henrik-eriksson-stusnas",
+        "lovisa-danielsdotter"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [
+        "art-fi-dragsfjard-1844-vigsel",
+        "art-fi-ka-1855-isak-fagerstrom"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Skuldsedeln 13 april 1850: 'Af Arendatorn Henric Ericsson från Stusnäs... Trätio /30./ Rubel Silfver'",
+          "x": 0.46,
+          "y": 0.3,
+          "zoom": 2.3,
+          "note": "Utställd i Engelsby den 13 april 1850 med 5 % årlig ränta av Johan Leander Fredriksson, ägare av 1/2 Nästgårds hemman i Långnäs."
+        },
+        {
+          "id": "h2",
+          "label": "Den omöjliga bortförklaringen: 'redan om hösten år 1849 derå guldit tio rubel silfver'",
+          "x": 0.48,
+          "y": 0.9,
+          "zoom": 2.3,
+          "note": "På nästföljande sida (s. 197) avfärdade häradsrätten detta som 'det orimliga uti berörde förebärande' och dömde till Henrik Erikssons fulla fördel."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO HÄRADSRÄTTS DOMBOK 1852 (KA KO a:56, s. 196–197, § 22)\n\nKronolänsman Johan Abraham Nyström inlämnade som ombud för landbonde Henrik Eriksson från Stusnäs en skuldsedel:\n'Af Arendatorn Henric Ericsson från Stusnäs, har underteknad till låns bekommit Päningar en summa Trätio /30./ Rubel Silfver, hvilka päningar jag förbinder mig vid anfordran Riktigt betala jemte fem procents ränta. Waluta är bekomet som Revarseres. Engelsby den 13. Aprill 1850. Joh: Leand: Fredricsson, ägare af 1/2 Nästgårds hemman i Långnäss i Kimito.'\n\nGäldenären erkände skuldsedeln men påstod att han redan om hösten 1849 betalat av tio rubel silver — ett halvår innan skuldsedeln utfärdades — och stod fast vid detta trots rättens påpekande om det orimliga i påståendet.\n\nUtslag (s. 197): Rätten dömde Johan Leander Fredriksson att genast betala 30 rubel silver jämte 5 % ränta från 13 april 1850 samt 2 rubel silver i rättegångskostnader till Henrik Eriksson.",
+        "notes": "Originaluppslag ur Finska Riksarkivets digitaliserade domböcker (1662784.KA p. 101, fol. 196)."
+      }
+    },
+    {
+      "id": "art-fi-ka-1855-isak-fagerstrom",
+      "title": "Originaldombok · Isak Fagerströms lösdrivardom (1855)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Häradsrättsdombok · Finska Riksarkivet",
+      "date": "Januari 1853 – Dom 1855",
+      "year": 1855,
+      "imageUrl": "assets/images/fi-ka-1855-isak-fagerstrom.jpg",
+      "archiveRef": "Kansallisarkisto: Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat KO a:59 (1855, 1662787.KA), s. 200–201 (§ 16)",
+      "credit": "Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, CC BY 4.0 / Public domain)",
+      "sourceUrl": "https://tuomiokirjat.kansallisarkisto.fi/",
+      "summary": "Kimito häradsrätt 1855 (§ 16, s. 201): Din Gen 7-anfader, torparen Isak Fagerström från Pörtsnäs by (= torpet Norra Mågsholm i Västanfjärd), döms enligt 1804 års stränga lösdrivarlag efter att i januari 1853 ha gett husrum, mat och arbete (notdragning och stängsel) åt en försvarslös man vid namn Vass från Sagu utan att ange honom till kronobetjäningen!",
+      "peopleIds": [
+        "isak-fagerstrom",
+        "edla-gustava-fagerstrom"
+      ],
+      "placeId": "vastanfjard",
+      "compareWith": [
+        "art-fi-magsholm-1764",
+        "art-fi-ka-1844-tynglax-oxen"
+      ],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Drängen Gustaf Anderssons vittnesmål: Isak bar ut mat till Vass i stugan",
+          "x": 0.45,
+          "y": 0.16,
+          "zoom": 2.3,
+          "note": "'att Vass för ungefär två år sedan... varit någon tid i arbete hos Isak Fagerström, hvilken derunder understundom till vittnets boningsstuga, der Vass bott, åt denne hemtat mat.'"
+        },
+        {
+          "id": "h2",
+          "label": "Utslag: 9 rubel 60 kopek silver i böter — eller 8 dagars fängelse vid vatten och bröd",
+          "x": 0.47,
+          "y": 0.72,
+          "zoom": 2.3,
+          "note": "'fälld att böta Sex Riksdaler trettiotvå skillingar Banko, eller Nio Rubel sextio kopek silfver... eller att vid felande tillgång af Isak Fagerström, afsittas med åtta dagars fängelse vid vatten och bröd.'"
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO HÄRADSRÄTTS DOMBOK 1855 (KA KO a:59, s. 200–201, § 16)\n\nÅtal mot 'Torparen Isak Fagerström, från Pörtsnäs by i denne socken' (torpet Norra Mågsholm lydde under Pörtsnäs by i Västanfjärd) för att ha hyst och i arbete begagnat en försvarslös person vid namn Vass från Sagu socken. Vittnet Erik Sjöberg intygade att Vass deltagit i arbetet på torpet, bl.a. dragit not och gärdat. Drängen Gustaf Andersson vittnade under ed att Isak Fagerström själv burit ut mat till Vass i boningsstugan.\n\nUtslag (s. 201): 'finner Härads Rätten... lagligen utredt vara att Isak Fagerström under Januari månad år 1853, å det af honom i Pörtsnäs by åboende torp någon tid hyst och i sitt arbete begagnat en försvarslös person vid namn Vass utan att, såsom ske bordt, derom underrätta eller vidtaga någon författning om Vassens öfverlemnande till Kronobetjeningen; Fördenskull och med stöd af Kongl. Förordningen den 27. Februari 1804, varder Isak Fagerström för nämnde förbrytelse fälld att böta Sex Riksdaler trettiotvå skillingar Banko, eller Nio Rubel sextio kopek silfver, Aktor Herr Kronolänsmannen Hertells ensak, eller att vid felande tillgång af Isak Fagerström, afsittas med åtta dagars fängelse vid vatten och bröd.' Dessutom ålades han betala 50 kopek silver vardera till två vittnen.",
+        "notes": "Originaluppslag ur Finska Riksarkivets digitaliserade domböcker (1662787.KA p. 100, fol. 201)."
+      }
     }
   ],
   "stories": [
@@ -31463,6 +31734,22 @@ window.FAMILY_DATA_DEFAULT = {
       "icon": "document"
     },
     {
+      "id": "story-1835-venoxa-arv",
+      "yearLabel": "1831–1836",
+      "year": 1835,
+      "title": "Arvstvisten om Vänoxa Mellangård & 1746 års skattebrev",
+      "text": "När Anders Hindsson avled den 1 juli 1831 på Vänoxa Mellangård i Hitis efterlämnade han ett detaljerat testamente från 1821 (med 4 tunnor råg, 400 kärvar löv, potatisland och skogsskydd) som gav hela gården till sonen Erik ur andra giftet. Svärsönerna Johan Abrahamsson i Tynglax och Johan Nästgård i Galtarby klandrade testamentet i Kimito häradsrätt för sina hustrurs arvsrätt — tills familjen förliktes i vänlighet 1836. Domboken avslöjade även att din Gen 10-anfader skatteköpt gården redan 8 juli 1746!",
+      "peopleIds": [
+        "anders-hindsson-venoxa",
+        "anna-svensdotter-venoxa",
+        "anna-andersdotter-hitis",
+        "johan-abrahamsson-tynglax",
+        "anders-henricsson-venoxa"
+      ],
+      "artifactId": "art-fi-ka-1835-venoxa",
+      "icon": "scales"
+    },
+    {
       "id": "story-1839",
       "yearLabel": "1687–1839",
       "year": 1839,
@@ -31495,6 +31782,45 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "artifactId": "art-dragsfjard-kyrka",
       "icon": "anchor"
+    },
+    {
+      "id": "story-1844-tynglax-oxen",
+      "yearLabel": "1844–1845",
+      "year": 1845,
+      "title": "Grannfejden på Tynglax: Den ihjälskjutna oxen",
+      "text": "I juli 1844 råkade grannen Adam Söderströms oxe på Tynglax Östergård ta sig in i Johan Abrahamsson Westergårds hage — varpå Johan sköt ihjäl oxen på fläcken med 'tvänne kulor och särskilde hagel'! När han struntade i stämningen hösten 1844 tvångshämtades han av nämndeman och skallfogde till vintertinget 1845, där grannarna förliktes: Johan fick betala 55 rubel bankoassignationer för oxen plus 3 rubel silver för hämtningen.",
+      "peopleIds": [
+        "johan-abrahamsson-tynglax",
+        "anna-andersdotter-hitis"
+      ],
+      "artifactId": "art-fi-ka-1844-tynglax-oxen",
+      "icon": "scales"
+    },
+    {
+      "id": "story-1852-stusnas-skuld",
+      "yearLabel": "1850–1852",
+      "year": 1852,
+      "title": "30 rubel silver på Stusnäs & bortförklaringen från 1849",
+      "text": "Sjömannen och arrendatorn Henrik Eriksson på Stusnäs lånade den 13 april 1850 ut 30 rubel silver med 5 % ränta till en bonde i Långnäs. När Henrik krävde betalt vid Kimito häradsrätt 1852 påstod bonden att han redan betalat av 10 rubel hösten 1849 — ett halvår innan lånet ens togs! Rätten avfärdade försvaret som 'orimligt' och gav Henrik full seger.",
+      "peopleIds": [
+        "henrik-eriksson-stusnas",
+        "lovisa-danielsdotter"
+      ],
+      "artifactId": "art-fi-ka-1852-henrik-eriksson",
+      "icon": "coins"
+    },
+    {
+      "id": "story-1855-fagerstrom-dom",
+      "yearLabel": "1853–1855",
+      "year": 1855,
+      "title": "Lösdrivardomen på Mågsholm: Böter eller vatten & bröd",
+      "text": "I januari 1853 gav torparen Isak Fagerström (Pörtsnäs / Norra Mågsholm) husrum, mat och jobb med notdragning och gärdesgårdar åt en arbetslös 'försvarslös' man vid namn Vass från Sagu utan att ange honom till länsmannen. Enligt 1804 års stenhårda lösdrivarlag dömdes Isak vid Kimito häradsrätt 1855 till 9 rubel 60 kopek silver i böter — eller vid bristande tillgång 8 dagars fängelse vid vatten och bröd.",
+      "peopleIds": [
+        "isak-fagerstrom",
+        "edla-gustava-fagerstrom"
+      ],
+      "artifactId": "art-fi-ka-1855-isak-fagerstrom",
+      "icon": "scales"
     },
     {
       "id": "story-1866",
@@ -31780,6 +32106,10 @@ window.FAMILY_DATA_DEFAULT = {
         },
         {
           "text": "Sonen [[gustaf-edvin-henriksson|Gustaf Edvin Henriksson]] och [[vaini-juliana-holmstrom|Väini Juliana Holmström]] (1900–1969) gifte sig den 22 maj 1920 och fick mellan 1921 och 1941 sexton barn — inklusive två tvillingpar. Som barn nummer tolv föddes mormor [[eira-viola-henriksson|Eira Viola]] (1936–2026). Hennes äldre tvillingsyster Gertrud Elise (1923–2017, gift Leppänen) utvandrade senare till Toronto i Kanada, medan systern Gunvor Elisabeth (1927–1995) flyttade till Halland och vilar i Oskarström."
+        },
+        {
+          "text": "Finska Riksarkivets digitaliserade häradsrättsdomböcker från Kimito tingslag har dessutom blåst färgstarkt 1800-talsliv i flera av dina skärgårdsanor! År 1833–1836 drev [[johan-abrahamsson-tynglax|Johan Abrahamsson]] på Tynglax Westergård en arvstvist om svärfadern [[anders-hindsson-venoxa|Anders Hindssons]] (d. 1 juli 1831) gård Vänoxa Mellangård — ett mål som samtidigt bekräftade att din Gen 10-anfader [[anders-henricsson-venoxa|Anders Henricsson]] skatteköpte gården redan 8 juli 1746. Tio år senare, i juli 1844, tappade samme Johan Abrahamsson tålamodet när grannen Adam Söderströms oxe tog sig in i hans hage i Tynglax och sköt ihjäl den med två kulor och hagel (vilket slutade med tvångshämtning till tinget och 55 rubel i förlikning 1845!). På Stusnäs vann [[henrik-eriksson-stusnas|Henrik Eriksson]] 1852 ett dråpligt skuldmål om 30 rubel silver när gäldenären påstod sig ha amorterat ett halvår innan lånet ens togs — och 1855 fälldes torparen [[isak-fagerstrom|Isak Fagerström]] i Pörtsnäs (Norra Mågsholm) enligt 1804 års stenhårda lösdrivarlag till 9 rubel 60 kopek silver i böter (eller 8 dagar vid vatten och bröd) för att ha gett mat, husrum och arbete med notdragning åt en försvarslös man från Sagu utan att ange honom till länsmannen.",
+          "footnote": "Originalkällor i Finska Riksarkivet (Kansallisarkisto · Tuomiokirjahaku, Piikkiön ja Halikon alisen tuomiokunnan renovoidut tuomiokirjat): KO a:39 (1835, s. 1403–1412), KO a:40 (1836, s. 743), KO a:48 (1844, s. 1096–1097), KO a:49 (1845, s. 276), KO a:56 (1852, s. 196–197) och KO a:59 (1855, s. 200–201)."
         },
         {
           "text": "Grävandet på Väinis morslinje (där kopplingen från Väini via [[julia-augusta-henriksdotter|Julia Augusta]] till [[henrik-johan-pusulin|Henrik Johan Pusulin]] och [[eva-laxell|Eva Stinasdotter / Laxell]] ännu väntar på bekräftelse i Västanfjärds födelsebok 1900) bjöd dessutom på ett klassiskt exempel på varför originalkyrkböcker är oumbärliga. Släktträd på nätet angav sjömannen [[gustaf-adolf-laxell|Gustaf Adolf Laxell]] (1809–1863) som Evas far — vilket skulle ha öppnat en ny gren in i präst- och länsmanssläkten Ullner. Men Hitis födelsebok 1839 visar att Eva föddes utom äktenskapet på ön Vänoxa utan angiven far, att modern [[hedvig-christina-hoglund|Hedda Stina Höglund]] gifte sig med Laxell först två år senare (1841), och att prästen behöll beteckningen 'oäkta/Notha' vid Evas namn i sexton år efter vigseln! I stället kunde Evas biologiska mor Hedda Stina (rättat födelseår 9 september 1812 i Purunpää, Dragsfjärd) följas fyra hela generationer längre bak i Dragsfjärds originalböcker: via [[johan-ersson-rosendal|Johan Ersson]] (f. 1783) och [[maria-eriksdotter-stusnas|Maria Eriksdotter]] (f. 1790) till bondesläkterna på Rosendal Mellangård ([[eric-johansson-rosendal|Eric Johansson]] f. 1700 & [[margeta-henricsdotter-rosendal|Margeta Henricsdotter]] f. 1708) och Stusnäs Västergård ([[eric-hindrichsson-stusnas|Eric Hindrichsson]] d. 1754 & [[carin-carlsdotter-stusnas|Carin Carlsdotter]] f. 10 april 1687)!",
