@@ -8,7 +8,7 @@ window.FAMILY_DATA_DEFAULT = {
     "subtitle": "Från Tjörn, Hedekas, Västanfjärd och Nordjylland tillbaka till medeltidens adels- och kungahus",
     "rootPersonId": "utgangsperson",
     "language": "sv",
-    "lastUpdated": "2026-12-27"
+    "lastUpdated": "2026-12-29"
   },
   "branches": {
     "ff": {
@@ -5546,11 +5546,11 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Johan Gabrielsson",
       "initials": "JG",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "ca 1730",
+      "birthYear": 1728,
+      "birthDate": "ca 1728",
       "birthPlace": "Öfver Ölmås, Dragsfjärd / Kimito, Finland",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1787,
+      "deathDate": "begr. 9 december 1787",
       "fatherId": "gabriel-pehrsson-olmas",
       "motherId": "brita-johansdotter-olmas",
       "spouses": [
@@ -5558,14 +5558,16 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Son till bonden Gabriel Pehrsson i Öfver Ölmås. Vigdes den 3 mars 1754 i Kimito med bonddottern Lisa Andersdotter från Galtarby Norrgård — exakt den gård i Västanfjärd där hans ättlingar i familjen Henriksson bodde 150 år senare! Bonde i Ölmus Norrgård 1757 och bondemåg i Lill-Finnhova 1761.",
-      "notes": "Vigselnotisen 3 mars 1754 i Kimito (SSHY JK609, Kuva 203): 'Drängen Johan Gabrielsson (Öfwer Ölmås) och Bondedottern Pigan Lisa Andersdotter (Galtarby Norrgård)'.",
+      "notes": "Vigselnotisen 3 mars 1754 i Kimito (SSHY JK609, Kuva 203): 'Drängen Johan Gabrielsson (Öfwer Ölmås) och Bondedottern Pigan Lisa Andersdotter (Galtarby Norrgård)'. Originaldödbok (v83, Dragsfjärd Kuolleet 1783–1819, SSHY JK626 Kuva 183): begravd 9 december 1787, 'Lillfinhofva · Bonden Johan Gabrielsson död i lungsot · 59 [år]' (→ f. ca 1728).",
       "sources": [
         "Kemiö Vihityt 1754 (SSHY JK609, Kuva 203)",
         "Kemiö Syntyneet 1747–1766 (Kuva 81)",
-        "Dragsfjärd Rippikirja 1746–1768 (Öfver Ölmås, JK623, Kuva 56)"
+        "Dragsfjärd Rippikirja 1746–1768 (Öfver Ölmås, JK623, Kuva 56)",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 183 (begr. 9 dec 1787: Lillfinhofva, Bonden Johan Gabrielsson död i lungsot, 59 år)"
       ],
       "artifacts": [
-        "art-kimito-kyrka"
+        "art-kimito-kyrka",
+        "art-fi-dragsfjard-1787-anders-johan-dod"
       ],
       "events": [
         {
@@ -5586,10 +5588,21 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Ölmus / Lill-Finnhova, Dragsfjärd",
           "description": "Fick sonen Erik på Ölmus Norrgård 1757 och nämns som bondemåg i Lill-Finnhova 1761."
+        },
+        {
+          "date": "9 december 1787",
+          "year": 1787,
+          "type": "death",
+          "title": "Begravs i Dragsfjärd (död i lungsot)",
+          "placeId": "dragsfjard",
+          "place": "Lill-Finnhova, Dragsfjärd",
+          "description": "Begravd 9 december 1787 som 'Lillfinhofva · Bonden Johan Gabrielsson död i lungsot, 59 år'.",
+          "artifactId": "art-fi-dragsfjard-1787-anders-johan-dod"
         }
       ],
       "photoUrl": "assets/images/kimito-kyrka.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "deathPlace": "Lill-Finnhova, Dragsfjärd, Åboland, Finland"
     },
     {
       "id": "lisa-andersdotter-kimito",
@@ -6230,7 +6243,7 @@ window.FAMILY_DATA_DEFAULT = {
       "initials": "LH",
       "gender": "F",
       "birthYear": 1734,
-      "birthDate": "10 januari 1734",
+      "birthDate": "10 januari 1734 (döpt 13 jan)",
       "birthPlace": "Tynglax Westergård, Dragsfjärd, Finland",
       "deathYear": null,
       "deathDate": "",
@@ -6246,10 +6259,12 @@ window.FAMILY_DATA_DEFAULT = {
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 9, s. 12)",
         "Dragsfjärd Vihityt 1753 & 1759 (Kuva 98–99)",
         "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 69 & 149)",
-        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (22 dec 1753: vigsel med Eric Johansson ifrån Nordanå)"
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (22 dec 1753: vigsel med Eric Johansson ifrån Nordanå)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 9 (10/13 jan 1734: Tynglax, Bondens Hinrich Larssons och Brita Johansdrs Barn, N. Elisabeth)"
       ],
       "artifacts": [
-        "art-dragsfjard-kyrka"
+        "art-dragsfjard-kyrka",
+        "art-fi-dragsfjard-1734-lisa-tynglax-dop"
       ],
       "events": [
         {
@@ -6279,6 +6294,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Tynglax Wästergård, Dragsfjärd",
           "description": "Dragsfjärd vigselbok 1753 (Kuva 98): 'Bondesonen Eric Johansson ifrån Nordanå med Bondedottern Lisa Henricsdotter ifrån Tynglax Wästergård.'",
           "artifactId": "art-fi-dragsfjard-1753-erik-lisa-tynglax-vigsel"
+        },
+        {
+          "date": "10 januari 1734",
+          "year": 1734,
+          "type": "birth",
+          "title": "Född på Tynglax (döpt 13 jan)",
+          "placeId": "dragsfjard",
+          "place": "Tynglax, Dragsfjärd",
+          "description": "Född 10 jan och döpt 13 jan 1734 som 'Bondens Hinrich Larssons och Brita Johansdrs Barn i Tynglax, N. Elisabeth'.",
+          "artifactId": "art-fi-dragsfjard-1734-lisa-tynglax-dop"
         }
       ]
     },
@@ -6624,7 +6649,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthDate": "24 januari 1704",
       "birthPlace": "Tynglax Wästergård, Kimito / Dragsfjärd, Finland",
       "deathYear": 1775,
-      "deathDate": "18 februari 1775",
+      "deathDate": "16 februari 1775 (begr. 26 feb)",
       "deathPlace": "Tynglax Wästergård, Dragsfjärd, Finland",
       "fatherId": "lars-eriksson-tynglax",
       "motherId": "margeta-eriksdotter-tynglax",
@@ -6633,16 +6658,19 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bonde på Tynglax Wästergård — född mitt under Karl XII:s stora nordiska krig den 24 januari 1704! Överlevde Stora ofreden som barn, gifte sig den 1 november 1731 med rättardottern Brita Johansdotter från Dalen och brukade fädernegården till sin död 1775 (71 år gammal).",
-      "notes": "Exakta födelse- och dödsdatum ('Natus 24/1 1704, Obiit 18/2 1775') bekräftade både i Kimito dopbok 1704 (SSHY JK609, Kuva 7) och Dragsfjärds husförhörslängd 1763–1768 (JK623, Kuva 149).",
+      "notes": "Exakta födelse- och dödsdatum ('Natus 24/1 1704, Obiit 18/2 1775') bekräftade både i Kimito dopbok 1704 (SSHY JK609, Kuva 7) och Dragsfjärds husförhörslängd 1763–1768 (JK623, Kuva 149). Originaldödbok (v83, Dragsfjärd Kuolleet JK626 Kuva 159): begravd 26 februari 1775, 'Tynglax gl. bonden Hend. Larsson 76 år gl, död d. 16 Febr. i and täppa'.",
       "sources": [
         "Kemiö Syntyneet 1695–1753 (SSHY JK609, Kuva 7, s. 8)",
         "Dragsfjärd Vihityt 1731 (JK626, Kuva 92)",
         "Dragsfjärd Rippikirja 1746–1768 (JK623, Kuva 149, s. 75)",
-        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: Henric Larsson ifrån Tynglax & Pigan Brita Johansdtr ifrån Dahlen)"
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 92 (1 nov 1731: Henric Larsson ifrån Tynglax & Pigan Brita Johansdtr ifrån Dahlen)",
+        "SSHY: Dragsfjärd Kuolleet 1730–1782 (JK626), Kuva 159 (begr. 26 feb 1775: Tynglax gl. bonden Hend. Larsson, 76 år, död 16 feb i andtäppa)"
       ],
       "artifacts": [
         "art-kimito-kyrka",
-        "art-dragsfjard-kyrka"
+        "art-dragsfjard-kyrka",
+        "art-fi-dragsfjard-1775-henrik-tynglax-dod",
+        "art-fi-dragsfjard-1734-lisa-tynglax-dop"
       ],
       "events": [
         {
@@ -6682,6 +6710,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Dragsfjärd (Tynglax & Dalen)",
           "description": "Dragsfjärd vigselbok 1731 (Kuva 92): 'Nov. d. 1: Henric Larsson ifrån Tynglax med Pigan Brita Johansdtr ifrån Dahlen.'",
           "artifactId": "art-fi-dragsfjard-1731-henrik-brita-tynglax-vigsel"
+        },
+        {
+          "date": "16 februari 1775",
+          "year": 1775,
+          "type": "death",
+          "title": "Avlider i andtäppa på Tynglax",
+          "placeId": "dragsfjard",
+          "place": "Tynglax, Dragsfjärd",
+          "description": "Avled 16 februari och begravdes 26 februari 1775 som 'Tynglax gl. bonden Hend. Larsson, 76 år gl, i and täppa'.",
+          "artifactId": "art-fi-dragsfjard-1775-henrik-tynglax-dod"
         }
       ]
     },
@@ -8221,7 +8259,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Langholt Godsarkiv: Fästebrev 29 maj 1782 (Vester Kinderup)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 72/111 (trolovning 29 aug / vigsel 11 nov 1781, bild 97151547)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 74 (dop 26 feb 1747: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren)",
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (äldre brodern Peders dop 8 apr 1736 i Øster Kinderup — forlover 1781)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (äldre brodern Peders dop 8 apr 1736 i Øster Kinderup — forlover 1781)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 74, fol. 97 (dop 26 feb 1747: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren)"
       ],
       "events": [
         {
@@ -8265,7 +8304,10 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "photoUrl": "assets/images/dk-ft1787-kinderup-soren.jpg",
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "artifacts": [
+        "art-dk-horsens-1747-soren-kinderup-dop"
+      ]
     },
     {
       "id": "anne-christensdatter-kinderup",
@@ -13534,7 +13576,8 @@ window.FAMILY_DATA_DEFAULT = {
       "notes": "Kyrkbokskontrollerad i original på SSHY: Född 30/9 1751 enligt tre raka husförhörslängder på Stusnäs Västergård — RK 1763–1768 s. 69 (bild 145, som son till Henric Ersson & Anna Mattsdotter), RK 1786–1790 s. 53 (bild 215, anteckning 'afträtt wärdskapet till Son Eric 1788') och RK 1791–1796 s. 65 (bild 68).",
       "sources": [
         "SSHY Dragsfjärd rippikirja 1763–1768 s. 69 (bild 145), 1786–1790 s. 53 (bild 215) & 1791–1796 s. 65 (bild 68)",
-        "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (dottern Maria f. 30 apr 1790)"
+        "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (dottern Maria f. 30 apr 1790)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 104, nr 5 (17 nov 1782: Stusnäs Wästergårds Son Eric Henricsson & Gretha Ericsdotter ifr. Ytter Ölmos)"
       ],
       "events": [
         {
@@ -13554,7 +13597,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Stusnäs Västergård, Dragsfjärd",
           "description": "Fadern Henric Ersson avträdde värdskapet till sonen Eric 1788 (RK s. 53)."
+        },
+        {
+          "date": "17 november 1782",
+          "year": 1782,
+          "type": "marriage",
+          "title": "Vigs med Gretha Ericsdotter från Ytter Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Stusnäs Wästergårds son Eric Henricsson vigs med bondedottern Gretha Ericsdotter från Ytter Ölmås.",
+          "artifactId": "art-fi-dragsfjard-1782-eric-gretha-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1782-eric-gretha-vigsel"
       ]
     },
     {
@@ -13582,7 +13638,9 @@ window.FAMILY_DATA_DEFAULT = {
       "sources": [
         "SSHY Dragsfjärd rippikirja 1786–1790 s. 53 (bild 215) & 1791–1796 s. 65 (bild 68)",
         "SSHY Dragsfjärd SVK 1783–1819, bild 44 nr 13 (Stusnäs Västergård 1790)",
-        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761) & Vigda Kuva 104 (17 nov 1782)"
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761) & Vigda Kuva 104 (17 nov 1782)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 104, nr 5 (17 nov 1782: Bondedotter Gretha Ericsdotter ifr. Ytter Ölmos)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 126, s. 50 & 1780–1790, Kuva 82, s. 78 (Ytter Ölmås: D. Margeta/Greta 8/2 1761, till Stusnäs 1782)"
       ],
       "events": [
         {
@@ -13594,7 +13652,32 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Öfver Ölmos, Dragsfjärd",
           "description": "Född 30 juli och döpt 2 augusti 1761 som dotter till bonden Eric Andersson och Anna Mattsdotter.",
           "artifactId": "art-fi-olmos-1761"
+        },
+        {
+          "date": "30 juli 1761",
+          "year": 1761,
+          "type": "birth",
+          "title": "Född på Öfver Ölmås (döpt 2 aug)",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Född 30 juli och döpt 2 augusti 1761 som dotter till Eric Andersson och Anna Mattsdotter.",
+          "artifactId": "art-fi-dragsfjard-1761-gretha-olmos-dop"
+        },
+        {
+          "date": "17 november 1782",
+          "year": 1782,
+          "type": "marriage",
+          "title": "Vigs med Eric Henricsson i Stusnäs Wästergård",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Vigd 17 november 1782 som 'Bondedotter Gretha Ericsdotter ifr. Ytter Ölmos' med Stusnäs Wästergårds son Eric Henricsson.",
+          "artifactId": "art-fi-dragsfjard-1782-eric-gretha-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1761-gretha-olmos-dop",
+        "art-fi-dragsfjard-1763-ytterolmos-rk",
+        "art-fi-dragsfjard-1782-eric-gretha-vigsel"
       ]
     },
     {
@@ -14394,8 +14477,8 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Jens Jensen Blok",
       "initials": "JB",
       "gender": "M",
-      "birthYear": 1765,
-      "birthDate": "ca 1765",
+      "birthYear": 1766,
+      "birthDate": "döpt 31 mars 1766",
       "birthPlace": "Horsens sogn, Kær herred, Ålborg amt, Danmark",
       "deathYear": null,
       "deathDate": "",
@@ -14407,11 +14490,12 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 7 på morfars danska sida! Husman med jord i Horsens Bye (Kær herred, Ålborg amt), född ca 1765 och gift med Marie Jensdatter (f. ca 1763). Deras 7-åriga dotter Maren Jensdatter i FT 1801 är den enda exakta åldersmatchen (f. 1794) i hela Horsens sogn för din anmoder Maren Anne Jensdatter (vigd 1821 i Horsens vid 27 års ålder, f. i Horsens enl. FT 1845).",
-      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
+      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801. Direkt färgscan av dopnotisen (v83, Horsens FVD 1733–1769, bsid=719357, opslag 92, fol. 115): '1766 d. 31te Martij døbt Jens Jensen og Birgithe Andersd: Barn Nafnl: Jens af Horsens' med farbrodern 'Chresten Blok af Horsens' samt herrgårdsfolk ('Huusholdersken Margrethe, Lars Ladefoged, Karen Stuepige') som faddrar! Vigsel 3 aug 1794 i Horsens med Maren Jepsdatter (i FT 1801 skriven Marie Jensdatter).",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
         "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
-        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 77/111 (trolovning 19 jun / vigsel 3 aug 1794, bild 97151552)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn Enesteministerialbog 1770–1815, opslag 77/111 (trolovning 19 jun / vigsel 3 aug 1794, bild 97151552)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 92, fol. 115 (dop 31 mars 1766: Jens Jensen & Birgithe Andersd: Barn Jens af Horsens)"
       ],
       "events": [
         {
@@ -14432,13 +14516,27 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hals",
           "place": "Horsens Bye, Ålborg amt",
           "description": "Bosatt med hustrun Marie Jensdatter (f. ca 1763) och barnen Maren (7 år, f. ca 1794) och Jens (3 år)."
+        },
+        {
+          "date": "31 mars 1766",
+          "year": 1766,
+          "type": "birth",
+          "title": "Döps i Horsens Kirke",
+          "placeId": "hals",
+          "place": "Horsens Bye, Kær herred, Danmark",
+          "description": "Döpt 31 mars 1766 som son till Jens Jensen (Blok) och Birgithe Andersdatter i Horsens, med farbrodern Chresten Blok som fadder.",
+          "artifactId": "art-dk-horsens-1766-jens-blok-dop"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1766-jens-blok-dop",
+        "art-dk-horsens-1794-jens-marie-vigsel"
       ]
     },
     {
       "id": "marie-jensdatter-horsens",
-      "name": "Marie Jensdatter (Horsens Bye)",
-      "shortName": "Marie Jensdatter",
+      "name": "Maren Jepsdatter (i FT 1801 skriven Marie Jensdatter)",
+      "shortName": "Maren Jepsdatter",
       "initials": "MJ",
       "gender": "F",
       "birthYear": 1763,
@@ -14453,8 +14551,8 @@ window.FAMILY_DATA_DEFAULT = {
         "jens-jensen-blok"
       ],
       "branch": "mf",
-      "summary": "Generation 7 på morfars danska sida! Född ca 1763, hustru till husmannen Jens Jensen Blok i Horsens Bye (FT 1801) och mor till Maren (Anne) Jensdatter (f. ca 1794 i Horsens).",
-      "notes": "Nu 100 % kyrkboksbevisad via dottern/sondottern Maren Jensdatters dopnotis 22/28 sep 1794 i Horsens (opslag 29/111) samt FT 1787 & FT 1801.",
+      "summary": "Generation 8 på morfars danska sida! Tjänade på herrgården Langholt i Horsens sogn när hon den 3 augusti 1794 gifte sig med Jens Jensen Blok i Striben/Horsens Bye, och blev mor till Maren Jensdatter (f. 22 sep 1794). I folkräkningen 1801 råkade skrivaren anteckna henne som 'Marie Jensdatter' (38 år), men både vigselboken och dotterns dopnotis 1794 visar tydligt att hennes rätta namn var Maren Jepsdatter.",
+      "notes": "Viktig arkivrättelse från originalkyrkböckerna i Horsens (v83): Både trolovningen 19 jun / vigseln 3 aug 1794 (opslag 77/111, bild 97151552: 'Jens Jensen Bloch t: i Striben og Maren Jepsdatter t: paa Langholt') OCH dottern Marens dop 22/28 sep 1794 (opslag 29/111, bild 97151504: 'Jens Jensen Blochs og Maren Jepsdatters B. af Horsens') anger tydligt Maren Jepsdatter — FT 1801 skrev felaktigt 'Marie Jensdatter'. Nyckelspår vid dotterns dop 1794: faddern 'Johanne Jepsdtr fra Fløskov i Hellevad Sogn', sannolikt Marens syster från grannsocknen Hellevad.",
       "sources": [
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, Kær herred (https://link-lives.dk/en/#/pa/1-897025/related-people)",
         "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
@@ -14469,7 +14567,20 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "hals",
           "place": "Horsens sogn, Kær herred",
           "description": "Trolovade 19 jun och vigda 3 aug 1794: Jens Jensen Blok i Striben och Maren Jepsdatter (i FT 1801 Marie Jensdatter) på Langholt."
+        },
+        {
+          "date": "3 augusti 1794",
+          "year": 1794,
+          "type": "marriage",
+          "title": "Vigs med Jens Jensen Blok i Horsens Kirke",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred, Danmark",
+          "description": "Trolovad 19 juni och vigd 3 augusti 1794: 'Jens Jensen Bloch t: i Striben og Maren Jepsdatter t: paa Langholt'.",
+          "artifactId": "art-dk-horsens-1794-jens-marie-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1794-jens-marie-vigsel"
       ]
     },
     {
@@ -14547,7 +14658,8 @@ window.FAMILY_DATA_DEFAULT = {
         "Rigsarkivet / Link-Lives: FT 1801 Horsens Bye, s. 116 (https://link-lives.dk/en/#/pa/1-897027)",
         "Rigsarkivet Arkivalieronline: Horsens Enesteministerialbog 1770–1815, opslag 29/111 (22/28 sep 1794)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (dop 2 maj 1734: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens)",
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 112 (trolovning 21 apr / vigsel 20 okt 1765: Jens Jensen Blok og Birgithe Andersd: af Horsens)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 112 (trolovning 21 apr / vigsel 20 okt 1765: Jens Jensen Blok og Birgithe Andersd: af Horsens)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (dop 2 maj 1734: Jens Bloche og Mette Marie Chrestsd: barn af Horsens kaldt Jens)"
       ],
       "events": [
         {
@@ -14570,6 +14682,10 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Trolovade 21 april och vigda 20 oktober 1765: 'Jens Jensen Blok og Birgithe Andersd: af Horsens'.",
           "artifactId": "art-dk-horsens-1765-jens-birgithe-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1734-jens-blok-dop",
+        "art-dk-horsens-1766-jens-blok-dop"
       ]
     },
     {
@@ -14618,6 +14734,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Horsens Bye, Ålborg amt",
           "description": "68-årig änka, antecknad som 'Mandens moder' i Jens Jensen Bloks hushåll."
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1766-jens-blok-dop"
       ]
     },
     {
@@ -14990,14 +15109,14 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Eric Andersson",
       "initials": "EA",
       "gender": "M",
-      "birthYear": 1730,
-      "birthDate": "1730-tal",
-      "birthPlace": "Öfver Ölmos, Dragsfjärd, Finland",
+      "birthYear": 1735,
+      "birthDate": "2 maj 1735 (döpt 4 maj)",
+      "birthPlace": "Rosendal Kullas, Dragsfjärd, Åboland, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "anders-ersson-rosendal-olmos",
+      "motherId": "anna-ersdotter-rosendal-olmos",
       "spouses": [
         "anna-mattsdotter-olmos"
       ],
@@ -15006,11 +15125,15 @@ window.FAMILY_DATA_DEFAULT = {
       "certainty": "probable",
       "photoUrl": "assets/images/fi-olmos-1761-gretha.jpg",
       "photoFit": "cover",
-      "summary": "Bonde på Öfver Ölmos i Dragsfjärd på Kimitoön (100 % belagd i Dragsfjärds kyrkböcker 1746–1768 och dopboken 1761; märkt trolig i trädet enbart eftersom Väinis dop 1900 i Västanfjärd ännu ej kunnat kontrolleras). Gift med Anna Mattsdotter och far till Margreta/Gretha Ericsdotter (f. 30 juli 1761 på Öfver Ölmos, gift 1782 till Stusnäs Västergård).",
-      "notes": "Direkt verifierad i Dragsfjärd Syntyneet 1761 (Kuva 68) och Rippikirja 1746–1768 (Kuva 56, Öfver Ölmos).",
+      "summary": "Landbonde på Öfver Ölmås och därefter på Ytter Ölmås Rusthåll/Södergård i Dragsfjärd på Kimitoön (100 % kyrkboksbelagd i Dragsfjärd 1735–1785; märkt trolig i trädet enbart p.g.a. Väinis ännu ej öppnade dop 1900). Född 2 maj 1735 på Rosendal Kullas som son till Anders Ersson och Anna Erichsdotter, vigd 28 december 1756 med Anna Mattsdotter från Norrkulla och far till bl.a. Gretha/Margreta Ericsdotter (f. 30 juli 1761).",
+      "notes": "Nu helt källspårad i fyra raka originalböcker (v83): (1) Dop 2/4 maj 1735 på Rosendal Kullas (JK626 Kuva 11: 'Bondens Anders Erssons och Anna Erichsdrs Barn i Rosendahl Kullas, N. Ericus'); (2) Vigsel 28 dec 1756 (JK626 Kuva 98: 'Öfwer Ölmås Bondeson Eric Andersson med Pigan Anna Mattsdotter ifrån Norrkulla'); (3) Dottern Margetas/Grethas dop 30 jul / 2 aug 1761 på Öfver Ölmås (JK626 Kuva 68); (4) Kommunionböckerna för Ytter Ölmås Rusthåll/Södergård 1763–1768 (JK623 Kuva 126 s. 50: 'L.B. Eric Andersson, Natus 5/2 1735', bosatt med Fad. Anders Ersson & Mod. Anna Ersdr) och 1780–1785 (JK623–624 Kuva 82 s. 78).",
       "sources": [
         "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (dop 30 jul / 2 aug 1761)",
-        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 56 (Öfver Ölmos)"
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 56 (Öfver Ölmos)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 11 (2/4 maj 1735: dop i Rosendal Kullas)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (28 dec 1756: vigsel med Anna Mattsdotter ifrån Norrkulla)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 126, s. 50 (Ytter Ölmås Rusthåll: L.B. Eric Andersson, Natus 5/2 1735)",
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 82, s. 78 (Ytter Ölmois Södergård)"
       ],
       "events": [
         {
@@ -15022,7 +15145,33 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Öfver Ölmos, Dragsfjärd",
           "description": "Bonden Eric Andersson och hustrun Anna Mattsdotter på Öfver Ölmos fick dottern Margreta/Gretha 30 juli 1761 (döpt 2 aug).",
           "artifactId": "art-fi-olmos-1761"
+        },
+        {
+          "date": "2 maj 1735",
+          "year": 1735,
+          "type": "birth",
+          "title": "Född på Rosendal Kullas (döpt 4 maj)",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Kullas, Dragsfjärd",
+          "description": "Född 2 maj och döpt 4 maj 1735 som son till bonden Anders Ersson och Anna Erichsdotter.",
+          "artifactId": "art-fi-dragsfjard-1735-eric-rosendal-dop"
+        },
+        {
+          "date": "28 december 1756",
+          "year": 1756,
+          "type": "marriage",
+          "title": "Vigs med Anna Mattsdotter från Norrkulla",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Vigd som 'Öfwer Ölmås Bondeson Eric Andersson med Pigan Anna Mattsdotter ifrån Norrkulla'.",
+          "artifactId": "art-fi-dragsfjard-1756-eric-anna-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1735-eric-rosendal-dop",
+        "art-fi-dragsfjard-1756-eric-anna-vigsel",
+        "art-fi-dragsfjard-1761-gretha-olmos-dop",
+        "art-fi-dragsfjard-1763-ytterolmos-rk"
       ]
     },
     {
@@ -15031,9 +15180,9 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Anna Mattsdotter",
       "initials": "AM",
       "gender": "F",
-      "birthYear": 1732,
-      "birthDate": "1730-tal",
-      "birthPlace": "Dragsfjärd, Kimitoön, Finland",
+      "birthYear": 1731,
+      "birthDate": "1731",
+      "birthPlace": "Norrkulla / Kimitoön, Åboland, Finland",
       "deathYear": null,
       "deathDate": "",
       "deathPlace": "",
@@ -15045,12 +15194,31 @@ window.FAMILY_DATA_DEFAULT = {
       "branch": "mm",
       "isProbable": true,
       "certainty": "probable",
-      "summary": "Bondhustru på Öfver Ölmos i Dragsfjärd (kyrkboksbelagd 1761; märkt trolig i trädet tills Väinis dop 1900 kontrollerats). Gift med bonden Eric Andersson och mor till Gretha (Margreta) Ericsdotter (f. 30 juli 1761).",
-      "notes": "Verifierad i Dragsfjärd Syntyneet 1761 (Kuva 68) och Rippikirja 1746–1768 (Kuva 56).",
+      "summary": "Från Norrkulla, vigd 28 december 1756 i Dragsfjärd med Eric Andersson och sedan bondhustru på Öfver Ölmås och Ytter Ölmås Södergård (100 % kyrkboksbelagd 1756–1785; märkt trolig i trädet tills Väinis dop 1900 kontrollerats). Född 1731 och mor till bl.a. Gretha (Margreta) Ericsdotter (f. 30 juli 1761).",
+      "notes": "Kompletterad i v83 med exakt vigselnotis 28 dec 1756 ('Pigan Anna Mattsdotter ifrån Norrkulla', SSHY JK626 Kuva 98) samt konsekvent födelseår 1731 i både Dragsfjärds RK 1763–1768 s. 50 (JK623 Kuva 126) och RK 1780–1785 s. 78 (JK623–624 Kuva 82).",
       "sources": [
-        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761)"
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 68 (30 jul 1761)",
+        "SSHY: Dragsfjärd Vihityt 1730–1782 (JK626), Kuva 98 (28 dec 1756: Pigan Anna Mattsdotter ifrån Norrkulla)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 126, s. 50 (Ytter Ölmås Rusthåll: H. Anna Mattsdr, f. 1731)",
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 82, s. 78 (Ytter Ölmois Södergård)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "28 december 1756",
+          "year": 1756,
+          "type": "marriage",
+          "title": "Vigs med Eric Andersson från Öfver Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd",
+          "description": "Vigd som 'Pigan Anna Mattsdotter ifrån Norrkulla' med Eric Andersson.",
+          "artifactId": "art-fi-dragsfjard-1756-eric-anna-vigsel"
+        }
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1756-eric-anna-vigsel",
+        "art-fi-dragsfjard-1761-gretha-olmos-dop",
+        "art-fi-dragsfjard-1763-ytterolmos-rk"
+      ]
     },
     {
       "id": "anders-ersson-galtarby",
@@ -20131,7 +20299,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 9 på morfar Alfreds sida! Bonde i byn Kinderup (Øster Kinderup), Horsens sogn i Kær herred, gift med Johanne Pedersdatter. I Horsens kyrkbok 1736–1747 döper paret fyra söner i Kinderup: Peder (8 apr 1736 — senare forlover åt Søren 1781!), Laurs (4 maj 1738), Christen (11 aug 1743) och vår ana Søren Jørgensen (26 feb 1747).",
-      "notes": "Fullt belagd i Horsens originalkyrkböcker (Kær herred, färgscans): var först gift med Kirsten Thomasdatter i Kinderup (barn: Jens 1725, Else 1727, Tomas 1730; hustrun begr. 31 maj 1735, 44 år, bsid=719357 op 62). Omgift 16 oktober 1735 i Horsens kirke med vår anmoder Johanne Pedersdatter af Kinderup (bsid=719357, op 99; sponsorer: Chresten Pedersen af Horsens och Søren Poulsen i Kinderup). Barn i 2:a giftet bl.a. Peder (döpt 8 april 1736, op 62) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Begravd 28 december 1760 som 'Jørgen Andresen i Kinderup gl: 62½ [Aar]' (bsid=719357, op 86), vilket ger födelseår ca 1698. Notis om möjlig härkomst: i Horsens dopbok 1693–1700 finns bara en Jørgen född till en Anders (11 okt 1696, son till Anders Jørgensen & Anne Pedersdatter i Horsens, bsid=509145 op 38), men eftersom kopplingen mellan Horsens och Kinderup ännu saknar skifte/direktbevis läggs de inte in som anfäder.",
+      "notes": "Fullt belagd i Horsens originalkyrkböcker (Kær herred, färgscans): var först gift med Kirsten Thomasdatter i Kinderup (barn: Jens 1725, Else 1727, Tomas 1730; hustrun begr. 31 maj 1735, 44 år, bsid=719357 op 62). Omgift 16 oktober 1735 i Horsens kirke med vår anmoder Johanne Pedersdatter af Kinderup (bsid=719357, op 99; sponsorer: Chresten Pedersen af Horsens och Søren Poulsen i Kinderup). Barn i 2:a giftet bl.a. Peder (döpt 8 april 1736, op 62) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Begravd 28 december 1760 som 'Jørgen Andresen i Kinderup gl: 62½ [Aar]' (bsid=719357, op 86), vilket ger födelseår ca 1698. Notis om möjlig härkomst: i Horsens dopbok 1693–1700 finns bara en Jørgen född till en Anders (11 okt 1696, son till Anders Jørgensen & Anne Pedersdatter i Horsens, bsid=509145 op 38), men eftersom kopplingen mellan Horsens och Kinderup ännu saknar skifte/direktbevis läggs de inte in som anfäder. Forskningsspår om föräldrar (ej inlagt som 100 %-nod): Enda Jørgen född till en Anders i Horsens sogn 1694–1702 är Jørgen döpt 11 okt 1696 (bsid=509145 op 38, son till Anders Jørgensen & Anne Andersdatter af Horsens — ca 1¾ år äldre än dödsåldern '62½ Aar' 1760), men utan skifte hålls föräldrarna medvetet utanför trädet.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (8 apr 1736 Peder), opslag 64 (4 maj 1738 Laurs), opslag 71 (11 aug 1743 Christen) & opslag 74 (26 feb 1747 Søren)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 99 (vigd 16 okt 1735: Jørgen Andersen & Johanne Pedersdatter af Kienderup)",
@@ -20168,6 +20336,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Begravd 28 december 1760 i Horsens sogn som 'Jørgen Andresen i Kinderup gl: 62½' (bsid=719357, op 86).",
           "artifactId": "art-dk-horsens-1760-jorgen-kinderup-dod"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1747-soren-kinderup-dop"
       ]
     },
     {
@@ -20189,7 +20360,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Jørgen Andersen i Kinderup, Horsens sogn, och mor till Peder (1736), Laurs (1738), Christen (1743) och vår ana Søren Jørgensen (döpt 26 februari 1747).",
-      "notes": "Vigd 16 oktober 1735 i Horsens kirke med änklingen Jørgen Andersen i Kinderup (bsid=719357, op 99, färgscan; sponsorer: Chresten Pedersen af Horsens — sannolikt hennes bror — och Søren Poulsen i Kinderup). Mor till bl.a. Peder (döpt 8 april 1736, förlover vid broderns vigsel 1781) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Flera Johanne Pedersdöttrar döptes i Horsens/Kinderup 1701–1715, så hennes föräldrar lämnas medvetet obelagda tills dödsålder/skifte hittas.",
+      "notes": "Vigd 16 oktober 1735 i Horsens kirke med änklingen Jørgen Andersen i Kinderup (bsid=719357, op 99, färgscan; sponsorer: Chresten Pedersen af Horsens — sannolikt hennes bror — och Søren Poulsen i Kinderup). Mor till bl.a. Peder (döpt 8 april 1736, förlover vid broderns vigsel 1781) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Flera Johanne Pedersdöttrar döptes i Horsens/Kinderup 1701–1715, så hennes föräldrar lämnas medvetet obelagda tills dödsålder/skifte hittas. Forskningsspår om föräldrar (ej inlagt som 100 %-nod): En stark kandidat i exakt samma by är Johanna döpt 21 aug 1701 i Kinderup (Horsens 1657–1732, bsid=509145 op 40, dotter till Peder Christensen i Kinderup), men då fler Pedersdøtre fanns i trakten avvaktar vi skifte innan föräldrar läggs in.",
       "sources": [
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 & 74 (1736–1747)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 99 (vigd 16 okt 1735: Jørgen Andersen & Johanne Pedersdatter af Kienderup)"
@@ -20215,6 +20386,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Vigd 16 oktober 1735 i Horsens kirke (sponsor: Chresten Pedersen af Horsens; bsid=719357, op 99).",
           "artifactId": "art-dk-horsens-1735-jorgen-johanne-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1747-soren-kinderup-dop"
       ]
     },
     {
@@ -20274,6 +20448,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Trolovad 11 juni och vigd 8 oktober 1724 i Horsens kirke (forlover #1: Henrich Christensen; bsid=509145, op 121).",
           "artifactId": "art-dk-horsens-1724-jens-mette-vigsel"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1734-jens-blok-dop"
       ]
     },
     {
@@ -20332,6 +20509,9 @@ window.FAMILY_DATA_DEFAULT = {
           "description": "Begravd 7 december 1766 i Horsens sogn som 'Jens Bloks Enke i Horsens', tre år efter maken Jens Blok (bsid=719357, op 94).",
           "artifactId": "art-dk-horsens-1766-mette-marie-dod"
         }
+      ],
+      "artifacts": [
+        "art-dk-horsens-1734-jens-blok-dop"
       ]
     },
     {
@@ -20779,6 +20959,207 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Björkboda, Dragsfjärd",
           "description": "Dragsfjärd dopbok 1731 (Kuva 6): 'Henric Henricssons och Caisa Andersd:rs Barn i Biörkboda mellangd, K. Andreas.'",
           "artifactId": "art-fi-dragsfjard-1731-anders-biorkboda-dop"
+        }
+      ]
+    },
+    {
+      "id": "erich-hindersson-rosendal-kullas",
+      "name": "Erich Hindersson (Rosendal, Dragsfjärd · belagd 1699–1708)",
+      "shortName": "Erich Hindersson",
+      "initials": "EH",
+      "gender": "M",
+      "birthYear": 1675,
+      "birthDate": "ca 1670–1682",
+      "birthPlace": "Rosendal, Dragsfjärd / Kimito, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Dragsfjärd, Åboland, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "margeta-mattsdotter-rosendal-kullas"
+      ],
+      "branch": "mm",
+      "certainty": "probable",
+      "summary": "Bonde i Rosendal i Dragsfjärd på Kimitoön kring sekelskiftet 1700 (100 % belagd i Dragsfjärds dopbok 1708 och Kimito rippikirja 1699–1716; märkt trolig i trädet enbart eftersom Väinis dop 1900 ännu inte öppnats i original). Gift med Margeta Mattsdotter och far till Anders Ersson (f. 8 okt, döpt 12 okt 1708 i Rosendal).",
+      "notes": "Quintuple-verifierad kedja i Dragsfjärds och Kimitos originalkyrkböcker (v83): I Dragsfjärds dopbok 1708 (SSHY JK626, Kuva 80, s. 77) står 'Oct. d. 12 · Rosendahl · Erich Hinderssons Anders bn: · Modren Margeta Mattsdr' (enda Anders född till en Erich i Dragsfjärd okt 1708, fyra dagar efter födelsedatumet 10/8 1708 som anges för 'Fad. Anders Ersson' på Ytter Ölmås 1763–1785!). Erich Hindersson och hustrun Margeta Mattsdotter återfinns också direkt i Kimito rippikirja 1699–1716 i Rosendal (SSHY JK598, Kuva 54, s. 55).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 80, s. 77 (12 oktober 1708: Rosendahl, Erich Hinderssons Anders, Modren Margeta Mattsdr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 54, s. 55 (Rosendahl: Erich Hindersson & H. Margeta Mattsdr)"
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1708-anders-rosendal-dop"
+      ],
+      "events": [
+        {
+          "date": "12 oktober 1708",
+          "year": 1708,
+          "type": "other",
+          "title": "Sonen Anders döps i Rosendal",
+          "placeId": "dragsfjard",
+          "place": "Rosendal, Dragsfjärd",
+          "description": "Erich Hindersson och Margeta Mattsdotters son Anders döps i Rosendal (född 8 oktober 1708).",
+          "artifactId": "art-fi-dragsfjard-1708-anders-rosendal-dop"
+        }
+      ]
+    },
+    {
+      "id": "margeta-mattsdotter-rosendal-kullas",
+      "name": "Margeta Mattsdotter (Rosendal, Dragsfjärd · belagd 1699–1708)",
+      "shortName": "Margeta Mattsdotter",
+      "initials": "MM",
+      "gender": "F",
+      "birthYear": 1678,
+      "birthDate": "ca 1672–1685",
+      "birthPlace": "Dragsfjärd / Kimito, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Dragsfjärd, Åboland, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "erich-hindersson-rosendal-kullas"
+      ],
+      "branch": "mm",
+      "certainty": "probable",
+      "summary": "Bondhustru i Rosendal i Dragsfjärd på Kimitoön (100 % belagd i Dragsfjärds dopbok 1708 och Kimito rippikirja 1699–1716; märkt trolig i trädet enbart p.g.a. Väinis ännu ej öppnade dop 1900). Gift med Erich Hindersson och mor till Anders Ersson (f. 8 okt, döpt 12 okt 1708 i Rosendal).",
+      "notes": "Direkt styrkt som mor i Dragsfjärds dopbok 12 oktober 1708 ('Rosendahl: Erich Hinderssons Anders bn: · Modren Margeta Mattsdr', med Jöran Mattsson och Maria Mattsdotter i Rosendal som vittnen, SSHY JK626 Kuva 80) samt i Kimito rippikirja 1699–1716 (SSHY JK598 Kuva 54, s. 55).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 80, s. 77 (12 oktober 1708: Modren Margeta Mattsdr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 54, s. 55 (Rosendahl)"
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1708-anders-rosendal-dop"
+      ],
+      "events": [
+        {
+          "date": "12 oktober 1708",
+          "year": 1708,
+          "type": "other",
+          "title": "Sonen Anders döps i Rosendal",
+          "placeId": "dragsfjard",
+          "place": "Rosendal, Dragsfjärd",
+          "description": "Margeta Mattsdotter står som mor till sonen Anders i Dragsfjärds dopbok.",
+          "artifactId": "art-fi-dragsfjard-1708-anders-rosendal-dop"
+        }
+      ]
+    },
+    {
+      "id": "anders-ersson-rosendal-olmos",
+      "name": "Anders Ersson (Rosendal Kullas → Ytter Ölmås · 1708–1787)",
+      "shortName": "Anders Ersson",
+      "initials": "AE",
+      "gender": "M",
+      "birthYear": 1708,
+      "birthDate": "8 oktober 1708 (döpt 12 okt)",
+      "birthPlace": "Rosendal, Dragsfjärd, Åboland, Finland",
+      "deathYear": 1787,
+      "deathDate": "18 maj 1787 (begr. 28 maj)",
+      "deathPlace": "Ytter Ölmås, Dragsfjärd, Åboland, Finland",
+      "fatherId": "erich-hindersson-rosendal-kullas",
+      "motherId": "margeta-mattsdotter-rosendal-kullas",
+      "spouses": [
+        "anna-ersdotter-rosendal-olmos"
+      ],
+      "branch": "mm",
+      "certainty": "probable",
+      "summary": "Bonde på Rosendal Kullas och senare bosatt hos sonen Eric Andersson på Ytter Ölmås Rusthåll/Södergård i Dragsfjärd (100 % belagd i fem originalkyrkböcker 1708–1787; märkt trolig i trädet enbart tills Väinis dop 1900 öppnats). Född 8 oktober 1708 i Rosendal som son till Erich Hindersson och Margeta Mattsdotter, gift med Anna Erichsdotter (1704–1774) och far till Eric Andersson (f. 2 maj 1735). Avled i bröstvärk den 18 maj 1787, nära 79 år gammal.",
+      "notes": "Quintuple-bevisad i Dragsfjärds originalböcker (v83): (1) Dop 12 okt 1708 i Rosendal (JK626 Kuva 80: Erich Hinderssons Anders, Modren Margeta Mattsdr); (2) Sonen Eric Anderssons dop 2/4 maj 1735 på Rosendal Kullas (JK626 Kuva 11: Bondens Anders Erssons och Anna Erichsdrs Barn i Rosendahl Kullas, N. Ericus); (3) Kommunionbok 1763–1768 Ytter Ölmås Rusthåll s. 50 (JK623 Kuva 126: 'Fad. Anders Ersson, Natus 10/8 1708' hos sonen L.B. Eric Andersson f. 5/2 1735); (4) Kommunionbok 1780–1785 Ytter Ölmois Södergård s. 78 (JK623–624 Kuva 82: 'Fad. Anders Ericsson, Natus 10/8 1708, Obiit 18/5 1787', omgift som änkling med Anna Ersdr f. 1730); (5) Dödbok 1787 (JK626 Kuva 183: begr. 28 maj 'Ytter Ölmos Gl. Bonden Anders Ersson död i bröstwärk, 80 år').",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet-vihityt 1705–1729 (JK626), Kuva 80, s. 77 (12 okt 1708: dop)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 11 (2/4 maj 1735: sonen Erics dop i Rosendal Kullas)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 126, s. 50 (Ytter Ölmås Rusthåll: Fad. Anders Ersson, Natus 10/8 1708)",
+        "SSHY: Dragsfjärd Rippikirja 1780–1790 (JK623–624), Kuva 82, s. 78 (Ytter Ölmois Södergård: Natus 10/8 1708, Obiit 18/5 1787)",
+        "SSHY: Dragsfjärd Kuolleet 1783–1819 (JK626), Kuva 183 (begr. 28 maj 1787: Gl. Bonden Anders Ersson död i bröstwärk)"
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1708-anders-rosendal-dop",
+        "art-fi-dragsfjard-1735-eric-rosendal-dop",
+        "art-fi-dragsfjard-1763-ytterolmos-rk",
+        "art-fi-dragsfjard-1787-anders-johan-dod"
+      ],
+      "events": [
+        {
+          "date": "8 oktober 1708",
+          "year": 1708,
+          "type": "birth",
+          "title": "Född i Rosendal (döpt 12 okt)",
+          "placeId": "dragsfjard",
+          "place": "Rosendal, Dragsfjärd",
+          "description": "Född 8 okt och döpt 12 okt 1708 som son till Erich Hindersson och Margeta Mattsdotter i Rosendal.",
+          "artifactId": "art-fi-dragsfjard-1708-anders-rosendal-dop"
+        },
+        {
+          "date": "2 maj 1735",
+          "year": 1735,
+          "type": "other",
+          "title": "Sonen Eric föds på Rosendal Kullas",
+          "placeId": "dragsfjard",
+          "place": "Rosendal Kullas, Dragsfjärd",
+          "description": "Bonde på Rosendal Kullas när sonen Eric Andersson föds 2 maj (döpt 4 maj) 1735.",
+          "artifactId": "art-fi-dragsfjard-1735-eric-rosendal-dop"
+        },
+        {
+          "date": "18 maj 1787",
+          "year": 1787,
+          "type": "death",
+          "title": "Avlider i bröstvärk på Ytter Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Ytter Ölmås, Dragsfjärd",
+          "description": "Avled 18 maj och begravdes 28 maj 1787 som 'Gl. Bonden Anders Ersson' på Ytter Ölmås.",
+          "artifactId": "art-fi-dragsfjard-1787-anders-johan-dod"
+        }
+      ]
+    },
+    {
+      "id": "anna-ersdotter-rosendal-olmos",
+      "name": "Anna Erichsdotter (Rosendal Kullas → Ytter Ölmås · 1704–1774)",
+      "shortName": "Anna Erichsdotter",
+      "initials": "AE",
+      "gender": "F",
+      "birthYear": 1704,
+      "birthDate": "29 oktober 1704",
+      "birthPlace": "Dragsfjärd / Kimito, Åboland, Finland",
+      "deathYear": 1774,
+      "deathDate": "30 september 1774",
+      "deathPlace": "Ytter Ölmås, Dragsfjärd, Åboland, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "anders-ersson-rosendal-olmos"
+      ],
+      "branch": "mm",
+      "certainty": "probable",
+      "summary": "Bondhustru på Rosendal Kullas och senare på Ytter Ölmås Rusthåll i Dragsfjärd (100 % belagd i Dragsfjärds kyrkböcker 1735–1774; märkt trolig i trädet enbart tills Väinis dop 1900 kontrollerats). Född 29 oktober 1704, gift med Anders Ersson (1708–1787) och mor till bl.a. Eric Andersson (f. 2 maj 1735), Christer (1738), Christina (1741) och Sara (1746). Avled 30 september 1774.",
+      "notes": "Direkt styrkt som mor i sonen Erics dopnotis 2/4 maj 1735 på Rosendal Kullas (SSHY JK626 Kuva 11: 'Bondens Anders Erssons och Anna Erichsdrs Barn i Rosendahl Kullas, N. Ericus') samt i Dragsfjärds kommunionbok 1763–1768 på Ytter Ölmås Rusthåll s. 50 (SSHY JK623 Kuva 126: 'Mod. Anna Ersdr, Natus 10/29 1704, Obiit 9/30 1774' — skrivet med månad/dag-bråk).",
+      "sources": [
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 11 (2/4 maj 1735: sonen Erics dop i Rosendal Kullas)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 126, s. 50 (Ytter Ölmås Rusthåll: Mod. Anna Ersdr, Natus 10/29 1704, Obiit 9/30 1774)"
+      ],
+      "artifacts": [
+        "art-fi-dragsfjard-1735-eric-rosendal-dop",
+        "art-fi-dragsfjard-1763-ytterolmos-rk"
+      ],
+      "events": [
+        {
+          "date": "29 oktober 1704",
+          "year": 1704,
+          "type": "birth",
+          "title": "Född 29 oktober 1704",
+          "placeId": "dragsfjard",
+          "place": "Dragsfjärd / Kimito",
+          "description": "Exakt födelsedatum (10/29 1704) antecknat i Dragsfjärds kommunionbok 1763–1768 (s. 50).",
+          "artifactId": "art-fi-dragsfjard-1763-ytterolmos-rk"
+        },
+        {
+          "date": "30 september 1774",
+          "year": 1774,
+          "type": "death",
+          "title": "Avlider på Ytter Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Ytter Ölmås, Dragsfjärd",
+          "description": "Avled 30 september 1774 (antecknat 'Obiit 9/30 1774' i kommunionboken s. 50).",
+          "artifactId": "art-fi-dragsfjard-1763-ytterolmos-rk"
         }
       ]
     }
@@ -25957,7 +26338,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog 1770–1815, opslag 29/111 · Bild 97151504",
       "credit": "Rigsarkivet Danmark · Arkivalieronline (Public domain)",
       "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24024543#719378,97151504",
-      "summary": "Originalblad ur Horsens kyrkbok år 1794 (nr 5): 'Maren, født d. 22 Sept., døbt 15. Søndag efter Trinit. (28 sep) — Jens Jensen Blochs og Maren Jensdatters af Horsens'. Dopnotisen som 100 % bevisade länken upp till Jens Jensen Blok och hans föräldrar (f. ca 1733)!",
+      "summary": "Dopnotis 22/28 september 1794 i Horsens: Jens Jensen Blochs och Maren Jepsdatters dotter Maren (med Johanne Jepsdatter från Fløskov i Hellevad Sogn som fadder — bevisar tillsammans med vigseln 1794 att modern hette Maren Jepsdatter, ej 'Marie Jensdatter' som i FT 1801).",
       "peopleIds": [
         "maren-jensdatter-horsens",
         "jens-jensen-blok",
@@ -25979,7 +26360,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "HORSENS SOGN (KÆR HERRED) DOPBOK 1794 — NR 5\n\nMaren, født d. 22 Sept. 1794, døbt 15. Søndag efter Trinit. (28 sep 1794).\nFöräldrar: Jens Jensen Blochs og Maren Jensdatters af Horsens.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 29/111, bild 97151504).",
+        "sv": "HORSENS SOGN (KÆR HERRED) DOPBOK 1794 — NR 5\n\nMaren, født d. 22 Sept. 1794, døbt 15. Søndag efter Trinit. (28 sep 1794).\nFöräldrar: Jens Jensen Blochs og Maren Jepsdatters af Horsens.\n\nKälla: Rigsarkivet Danmark, Arkivalieronline (opslag 29/111, bild 97151504).",
         "notes": "Äkta 1700-talskyrkbok i färg (Public domain)."
       }
     },
@@ -28074,39 +28455,37 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "art-dk-horsens-1747-soren-kinderup-dop",
-      "title": "Färgscan · Horsens Fødte 1747: Søren Jørgensen i Kinderup (Jørgen Andersen & Johanne Pedersdatter)",
+      "title": "Färgscan · Horsens Fødte 1747: Søren Jørgensen i Kinderup (döpt 26 feb 1747)",
       "branch": "mf",
       "category": "documents",
       "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
       "date": "26 februari 1747",
       "year": 1747,
       "imageUrl": "assets/images/dk_horsens_1747_soren_kinderup_dop.jpg",
-      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog FVD 1733–1769 (bsid=719357), opslag 74 · 26 feb 1747 · Rigsarkivet AO",
+      "archiveRef": "Horsens Sogn (Kær herred) FVD 1733–1769, bsid=719357, opslag 74, fol. 97 · Rigsarkivet AO",
       "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357",
-      "summary": "Högupplöst färgscan av dopet 26 februari 1747 i Horsens: 'Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren' — stämmer exakt med '40 år' i FT 1787!",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357#719357,97149477",
+      "summary": "Högupplöst färgscan av dopnotisen 26 februari 1747 i Horsens Kirke: Jørgen Andersens och Johanne Pedersdatters son Søren i Kinderup.",
       "peopleIds": [
         "soren-jorgensen-kinderup",
         "jorgen-andersen-kinderup",
         "johanne-pedersdatter-kinderup"
       ],
       "placeId": "hals",
-      "compareWith": [
-        "art-dk-horsens-1781-soren-anne-vigsel"
-      ],
+      "compareWith": [],
       "hotspots": [
         {
           "id": "h1",
-          "label": "d. 26 Febr. 1747: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren",
+          "label": "d. 26 Febr [1747] · Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren",
           "x": 0.45,
-          "y": 0.62,
-          "zoom": 2.0,
-          "note": "'d. 26 Febr. Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren.'"
+          "y": 0.45,
+          "zoom": 1.8,
+          "note": "Bland faddrarna står Peder Andersen."
         }
       ],
       "parsedText": {
-        "sv": "HORSENS SOGN ÆGTE FØDDE 1747 (bsid=719357, opslag 74)\n\nd. 26 Febr. [1747]\nJørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren.\nFad: Karen Lang, Anne Svendsen, Peder Svendsen, Anders Laursen og Christen Lang.",
-        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, opslag 74)."
+        "sv": "HORSENS SOGN ÆGTE FØDDE 1747 (bsid=719357, op 74, fol. 97)\n\nd. 26 Febr: Jørgen Andersens og Johanne Pedersdatters Barn af Kinderup døbt Søren.\nFad: Karen Lang, Anne Svendsen, Peder Andersen, Chresten Berds: og Chresten Lang.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, op 74)."
       }
     },
     {
@@ -28147,39 +28526,37 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "art-dk-horsens-1734-jens-blok-dop",
-      "title": "Färgscan · Horsens Fødte 1734: Jens Jensen Blok (Jens Blok & Mette Marie Christensdatter)",
+      "title": "Färgscan · Horsens Fødte 1734: Jens Jensen Blok (son till Jens Blok d.ä. & Mette Marie)",
       "branch": "mf",
       "category": "documents",
       "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
       "date": "2 maj 1734",
       "year": 1734,
       "imageUrl": "assets/images/dk_horsens_1734_jens_blok_dop.jpg",
-      "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog FVD 1733–1769 (bsid=719357), opslag 61, fol. 84 · 2 maj 1734 · Rigsarkivet AO",
+      "archiveRef": "Horsens Sogn (Kær herred) FVD 1733–1769, bsid=719357, opslag 61 · Rigsarkivet AO",
       "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
-      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357",
-      "summary": "Högupplöst färgscan av dopet 2 maj 1734 i Horsens: 'Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens' — föräldrarna till Jens Jensen Blok (vigd 1765, 54 år i FT 1787).",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357#719357,97149464",
+      "summary": "Högupplöst färgscan av dopnotisen 2 maj 1734 i Horsens Kirke: Jens Bloche och Mette Marie Christensdatters son Jens i Horsens Bye.",
       "peopleIds": [
         "jens-jensen-horsens-1733",
         "jens-jensen-blok-da",
         "mette-marie-christensdatter-horsens"
       ],
       "placeId": "hals",
-      "compareWith": [
-        "art-dk-horsens-1765-jens-birgithe-vigsel"
-      ],
+      "compareWith": [],
       "hotspots": [
         {
           "id": "h1",
-          "label": "d. 2 May 1734: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens",
+          "label": "d. 2 May [1734] · Jens Bloche og Mette Marie Chrestsd: barn af Horsens døbt Jens",
           "x": 0.48,
-          "y": 0.72,
-          "zoom": 2.0,
-          "note": "'d. 2 May: Jens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens.'"
+          "y": 0.42,
+          "zoom": 1.8,
+          "note": "Bekräftar rakt släktled mellan gen. 10 och gen. 9 i Horsens Bye."
         }
       ],
       "parsedText": {
-        "sv": "HORSENS SOGN ÆGTE FØDDE 1734 (bsid=719357, opslag 61, fol. 84)\n\nd. 2 May [1734]\nJens Bloks og Mette Marie Chrestsd: Barn af Horsens døbt Jens.\nFaddere: Kiersten Smeds, Maren Boesens, Jens Chrestensen, Thomas Møller, Chresten Nielsen.",
-        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, opslag 61)."
+        "sv": "HORSENS SOGN ÆGTE FØDDE 1734 (bsid=719357, op 61)\n\nd. 2 May: Jens Bloche og Mette Marie Chrestsd: barn af Horsens døbt Jens.\nFadd: Kiersten Rasmus:, Maren Bødker, Jens Chrestensen, Thomas Møller, Chresten Nielsen.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, op 61)."
       }
     },
     {
@@ -28220,37 +28597,35 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "art-dk-horsens-1794-jens-marie-vigsel",
-      "title": "Färgscan · Horsens Viede 1794: Jens Jensen Blok i Striben & Maren Jepsdatter på Langholt",
+      "title": "Färgscan · Horsens Viede 1794: Jens Jensen Blok & Maren Jepsdatter (bevisar hennes rätta namn)",
       "branch": "mf",
       "category": "documents",
       "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
-      "date": "19 juni / 3 augusti 1794",
+      "date": "3 augusti 1794",
       "year": 1794,
-      "imageUrl": "assets/images/dk_horsens_1794_jens_marie_vigsel.jpg",
+      "imageUrl": "assets/images/dk_horsens_1794_jens_maren_vigsel.jpg",
       "archiveRef": "Horsens Sogn (Kær herred) Enesteministerialbog 1770–1815, opslag 77/111 (bild 97151552) · Rigsarkivet AO",
       "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
       "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97151552",
-      "summary": "Högupplöst färgscan av trolovningen 19 juni och vigseln 3 augusti 1794 i Horsens: 'Jens Jensen Blok t: i Striben og Maren Jepsdatter t: paa Langholt'.",
+      "summary": "Högupplöst färgscan av trolovning (19 juni) och vigsel (3 augusti) 1794 i Horsens: Jens Jensen Bloch i Striben och Maren Jepsdatter på herrgården Langholt — bevisar tillsammans med dotterns dopnotis 1794 att hon hette Maren Jepsdatter (felaktigt skriven 'Marie Jensdatter' i FT 1801).",
       "peopleIds": [
         "jens-jensen-blok",
         "marie-jensdatter-horsens"
       ],
       "placeId": "hals",
-      "compareWith": [
-        "art-dk-horsens-1765-jens-birgithe-vigsel"
-      ],
+      "compareWith": [],
       "hotspots": [
         {
           "id": "h1",
-          "label": "den 19de Junii / den 3de Aug. 1794: Jens Jensen Blok t: i Striben & Maren Jepsdatter t: paa Langholt",
-          "x": 0.48,
-          "y": 0.25,
-          "zoom": 2.0,
-          "note": "Forlovere: Peder Erichsen fra Striben & Laurs Pedersen paa Langholt."
+          "label": "den 19de Junii / Viede den 3de Aug. [1794] · Jens Jensen Bloch & Maren Jepsdatter paa Langholt",
+          "x": 0.45,
+          "y": 0.37,
+          "zoom": 1.8,
+          "note": "Tydligt 'Maren Jepsdatter t: paa Langholt' i originalboken."
         }
       ],
       "parsedText": {
-        "sv": "HORSENS SOGN TROLOVEDE & VIEDE 1794 (bild 97151552)\n\nden 19de Junii [Trolovede]: Jens Jensen Blok t: i Striben og Maren Jepsdatter t: paa Langholt\nForlovere: Peder Erichsen fra Striben, Laurs Pedersen paa Langholt\nViede: den 3de Aug. [1794]",
+        "sv": "HORSENS SOGN TROLOVEDE & VIEDE 1794 (op 77/111, bild 97151552)\n\nden 19de Junii [Trolovede]: Jens Jensen Bloch t: i Striben og Maren Jepsdatter t: paa Langholt.\nForlovere: Per Erichsen fra Striben, Laurs Pedersen paa Langholt.\nViede: den 3de Aug.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97151552)."
       }
     },
@@ -29407,6 +29782,361 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "KOLLERUP SOGN FØDTE 1738 (fol. 88, nr 12, bild 91412456)\n\n12. Lars Olufsen og Anne Larsdatter af Ferslev [Fjerritslev]:\nderes Pigebarn hiemmedøbt d. 17 Decemb: [1738] og kaldt Margrete, og strax derefter døde.\nIntrod: Dom. Sexages. 1739.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 91412456)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1708-anders-rosendal-dop",
+      "title": "Dragsfjärd Syntyneet 1708 · Anders Erssons dop i Rosendal (Erich Hindersson & Margeta Mattsdr)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "12 oktober 1708",
+      "year": 1708,
+      "imageUrl": "assets/images/fi_dragsfjard_1708_anders_rosendal_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet-vihityt 1705–1729 (SSHY JK626), Kuva 80, s. 77",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/80.htm",
+      "summary": "Originalutdrag ur Dragsfjärds dopbok 12 oktober 1708: Erich Hinderssons och Margeta Mattsdotters son Anders i Rosendal — nyckelbeviset som öppnar generation 12 på Ytter Ölmås/Rosendal-linjen.",
+      "peopleIds": [
+        "anders-ersson-rosendal-olmos",
+        "erich-hindersson-rosendal-kullas",
+        "margeta-mattsdotter-rosendal-kullas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Oct. d. 12 · Rosendahl · Erich Hinderssons Anders",
+          "x": 0.45,
+          "y": 0.52,
+          "zoom": 1.8,
+          "note": "Modren Margeta Mattsdr; stämmer exakt med 'Natus 10/8 1708' på Ytter Ölmås."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1708 (JK626 Kuva 80, s. 77)\n\nOct. d. 12 · Rosendahl:\nErich Hinderssons Anders bn: · Modren Margeta Mattsdr.\nWittnen: Jöran Mattsson, Båtsman Anders Nordman, Hust: Anna Hindersdr på Cappelbacken, Maria Mattsdotter i Rosendahl.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 80)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1734-lisa-tynglax-dop",
+      "title": "Dragsfjärd Syntyneet 1734 · Elisabeth (Lisa) Henriksdotters dop på Tynglax",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "10 januari 1734",
+      "year": 1734,
+      "imageUrl": "assets/images/fi_dragsfjard_1734_lisa_tynglax_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626), Kuva 9",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/9.htm",
+      "summary": "Originaldopnotis för Lisa (Elisabeth) Henriksdotter på Tynglax, född 10 januari och döpt 13 januari 1734 som dotter till bonden Henrik Larsson och Brita Johansdotter.",
+      "peopleIds": [
+        "lisa-henriksdotter-tynglax",
+        "henrik-larsson-tynglax",
+        "brita-johansdotter-dalen"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Jan. d. 10 · Tynglax · Hinrich Larssons och Brita Johansdrs Barn Elisabeth",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 1.8,
+          "note": "Född 10 jan, döpt 13 jan 1734 i Dragsfjärd."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1734 (JK626 Kuva 9)\n\nAnno 1734 · Jan. d. 10 · Tynglax:\nFöddes Bondens Hinrich Larssons och Brita Johansdrs Barn i Tynglax, döptes d. 13 Ejusdem · N. Elisabet.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 9)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1735-eric-rosendal-dop",
+      "title": "Dragsfjärd Syntyneet 1735 · Eric Anderssons dop på Rosendal Kullas",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "2 maj 1735",
+      "year": 1735,
+      "imageUrl": "assets/images/fi_dragsfjard_1735_eric_rosendal_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626), Kuva 11",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/11.htm",
+      "summary": "Originaldopnotis för Eric Andersson på Rosendal Kullas, född 2 maj och döpt 4 maj 1735 som son till bonden Anders Ersson och Anna Erichsdotter — stämmer på dagen med kommunionboken på Ytter Ölmås.",
+      "peopleIds": [
+        "eric-andersson-olmos",
+        "anders-ersson-rosendal-olmos",
+        "anna-ersdotter-rosendal-olmos"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Maji d. 2 · Rosendahl · Anders Erssons och Anna Erichsdrs Barn Ericus",
+          "x": 0.48,
+          "y": 0.44,
+          "zoom": 1.8,
+          "note": "Född 2 maj, döpt 4 maj 1735 på Rosendal Kullas."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1735 (JK626 Kuva 11)\n\nMaji d. 2 · Rosendahl:\nFöddes Bondens Anders Erssons och Anna Erichsdrs Barn i Rosendahl Kullas, döptes d. 4 dito · N. Ericus.\nWittnen: bl.a. Eric Johansson i Mellangård, Eric Adamsson, Maria Ersdr och pigan Lisa Ersdr, alla i Rosendahl.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 11)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1756-eric-anna-vigsel",
+      "title": "Dragsfjärd Vihityt 1756 · Eric Andersson (Öfver Ölmås) & Anna Mattsdotter (Norrkulla)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "28 december 1756",
+      "year": 1756,
+      "imageUrl": "assets/images/fi_dragsfjard_1756_eric_anna_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782 (SSHY JK626), Kuva 98",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/98.htm",
+      "summary": "Vigselnotis i Dragsfjärd den 28 december 1756 mellan Öfver Ölmås bondeson Eric Andersson och pigan Anna Mattsdotter från Norrkulla.",
+      "peopleIds": [
+        "eric-andersson-olmos",
+        "anna-mattsdotter-olmos"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Dec. d. 28 [1756] · Öfwer Ölmås Bondeson Eric Andersson & Anna Mattsdotter ifrån Norrkulla",
+          "x": 0.48,
+          "y": 0.45,
+          "zoom": 1.8,
+          "note": "Avslöjar Anna Mattsdotters hemby Norrkulla."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT 1756 (JK626 Kuva 98)\n\n1756 Åhrs Wigde · Dec. d. 28:\nÖfwer Ölmås Bondeson Eric Andersson med Pigan Anna Mattsdotter ifrån Norrkulla.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 98)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1761-gretha-olmos-dop",
+      "title": "Dragsfjärd Syntyneet 1761 · Margeta (Gretha) Ericsdotters dop på Öfver Ölmås",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "2 augusti 1761",
+      "year": 1761,
+      "imageUrl": "assets/images/fi_dragsfjard_1761_gretha_olmos_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626), Kuva 68",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/68.htm",
+      "summary": "Originaldopnotis för Gretha (Margeta) Ericsdotter, född 30 juli och döpt 2 augusti 1761 på Öfver Ölmås som dotter till bonden Eric Andersson och hustrun Anna Mattsdotter.",
+      "peopleIds": [
+        "gretha-ericsdotter-stusnas",
+        "eric-andersson-olmos",
+        "anna-mattsdotter-olmos"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Aug. d. 2 [1761] · Öfwer Ölmos · Eric Andersson & Anna Mattsdotter · Margeta föd d. 30 Julii",
+          "x": 0.48,
+          "y": 0.48,
+          "zoom": 1.8,
+          "note": "Född 30 juli, döpt 2 augusti 1761."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET 1761 (JK626 Kuva 68)\n\nAug. d. 2 · Öfwer Ölmos:\nBonden Eric Andersson och Hustru Anna Mattsdotter · B. Margeta föd d. 30 Julii.\nWittnen: Bonden Gabriel Andersson och H. Lisa Henricsdr, B:d. Gabriel Gabrielsson m.fl., alla ifr. Öfwer Ölmos.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 68)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1763-ytterolmos-rk",
+      "title": "Dragsfjärd Kommunionbok 1763–1768 · Tre generationer samlade på Ytter Ölmås Rusthåll",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1763–1768",
+      "year": 1763,
+      "imageUrl": "assets/images/fi_dragsfjard_1763_ytterolmos_rk.jpg",
+      "archiveRef": "Dragsfjärd Rippikirja 1746–1768 (SSHY JK623), Kuva 126, s. 50",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1746-1768_jk623/126.htm",
+      "summary": "Nyckeluppslag på Ytter Ölmås Rusthåll s. 50 som samlar tre raka generationer på samma sida: landbonden Eric Andersson (5/2 1735) & Anna Mattsdr (1731), hans föräldrar Fad. Anders Ersson (10/8 1708) & Mod. Anna Ersdr (10/29 1704 – 9/30 1774) samt dottern Margeta/Greta (8/2 1761).",
+      "peopleIds": [
+        "eric-andersson-olmos",
+        "anna-mattsdotter-olmos",
+        "anders-ersson-rosendal-olmos",
+        "anna-ersdotter-rosendal-olmos",
+        "gretha-ericsdotter-stusnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "L.B. Eric Andersson (5/2 1735), Fad. Anders Ersson (10/8 1708) & Mod. Anna Ersdr (10/29 1704, Obiit 9/30 1774)",
+          "x": 0.45,
+          "y": 0.42,
+          "zoom": 1.7,
+          "note": "Månad/dag-bråk: 5/2 = 2 maj, 10/8 = 8 okt, 10/29 = 29 okt, 9/30 = 30 sep, 8/2 = 2 aug."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD RIPPIKIRJA 1763–1768 · YTTER ÖLMÅS RUSTHÅLL (s. 50, JK623 Kuva 126)\n\nL.B. Eric Andersson · Natus 5/2 1735 [2 maj 1735]\nH. Anna Mattsdr · Natus 1731\nFad. Anders Ersson · Natus 10/8 1708 [8 okt 1708]\nMod. Anna Ersdr · Natus 10/29 1704 [29 okt 1704], Obiit 9/30 1774 [30 sep 1774]\nD. Margeta Ericsdr · Natus 8/2 1761 [dopdag 2 aug 1761]",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK623, Kuva 126)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1775-henrik-tynglax-dod",
+      "title": "Dragsfjärd Kuolleet 1775 · Gamle bonden Henrik Larsson på Tynglax död 16 feb 1775",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "16 februari 1775",
+      "year": 1775,
+      "imageUrl": "assets/images/fi_dragsfjard_1775_henrik_tynglax_dod.jpg",
+      "archiveRef": "Dragsfjärd Kuolleet 1730–1782 (SSHY JK626), Kuva 159",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/159.htm",
+      "summary": "Originaldödsnotis i Dragsfjärd för gamla bonden Henrik Larsson på Tynglax: avled 16 februari 1775 i andtäppa och begravdes 26 februari, uppgiven ålder 76 år.",
+      "peopleIds": [
+        "henrik-larsson-tynglax"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Febr. 26 [1775] · Tynglax gl. bonden Hend. Larsson 76 år gl, död d. 16 Febr. i and täppa",
+          "x": 0.45,
+          "y": 0.25,
+          "zoom": 1.8,
+          "note": "Korrigerar dödsdatumet från 18 feb till 16 feb 1775 och anger dödsorsaken andtäppa."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD KUOLLEET 1775 (JK626 Kuva 159)\n\nFebr. 26 · Tynglax gl. bonden Hend. Larsson 76 år gl, död d. 16 Febr. i and täppa.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 159)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1782-eric-gretha-vigsel",
+      "title": "Dragsfjärd Vihityt 1782 · Eric Henricsson (Stusnäs) & Gretha Ericsdotter (Ytter Ölmås)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "17 november 1782",
+      "year": 1782,
+      "imageUrl": "assets/images/fi_dragsfjard_1782_eric_gretha_vigsel.jpg",
+      "archiveRef": "Dragsfjärd Vihityt 1730–1782 (SSHY JK626), Kuva 104, nr 5",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/104.htm",
+      "summary": "Vigselnotis nr 5 år 1782 i Dragsfjärd: Stusnäs Wästergårds son Eric Henricsson vigdes 17 november 1782 med bondedottern Gretha Ericsdotter från Ytter Ölmås.",
+      "peopleIds": [
+        "eric-henricsson-stusnas",
+        "gretha-ericsdotter-stusnas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Nr 5 · d. 17 Novbr [1782] · Eric Henricsson & Gretha Ericsdotter ifr. Ytter Ölmos",
+          "x": 0.48,
+          "y": 0.56,
+          "zoom": 1.8,
+          "note": "Binder samman Stusnäs Wästergård med Ytter Ölmås."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD VIHITYT 1782 (JK626 Kuva 104, nr 5)\n\nNr 5 · d. 17 Novbr:\nStusnäs Wästergårds Son Eric Henricsson med Bondedotter Gretha Ericsdotter ifr. Ytter Ölmos.",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 104)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1787-anders-johan-dod",
+      "title": "Dragsfjärd Kuolleet 1787 · Anders Ersson (Ytter Ölmås) & Johan Gabrielsson (Lill-Finnhova)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1787",
+      "year": 1787,
+      "imageUrl": "assets/images/fi_dragsfjard_1787_anders_johan_dod.jpg",
+      "archiveRef": "Dragsfjärd Kuolleet 1783–1819 (SSHY JK626), Kuva 183",
+      "credit": "SSHY / Kansallisarkisto (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1783-1819_jk626/183.htm",
+      "summary": "Samma sida i Dragsfjärds dödbok 1787 bevarar begravningsnotiserna för två av dina anförfäder: gamle bonden Anders Ersson på Ytter Ölmås (begr. 28 maj, död i bröstvärk) och bonden Johan Gabrielsson på Lill-Finnhova (begr. 9 dec, död i lungsot, 59 år).",
+      "peopleIds": [
+        "anders-ersson-rosendal-olmos",
+        "johan-gabrielsson-kimito"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Majus 28 · Ytter Ölmos · Gl. Bonden Anders Ersson död i bröstwärk (80 år)",
+          "x": 0.48,
+          "y": 0.25,
+          "zoom": 1.8,
+          "note": "Avled 18 maj och begravdes 28 maj 1787."
+        },
+        {
+          "id": "h2",
+          "label": "December 9 · Lillfinhofva · Bonden Johan Gabrielsson död i lungsot (59 år)",
+          "x": 0.48,
+          "y": 0.72,
+          "zoom": 1.8,
+          "note": "Fastställer Johan Gabrielssons dödsår (1787) och födelseår (ca 1728)."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD KUOLLEET 1787 (JK626 Kuva 183)\n\nMajus · d. 28 · Ytter Ölmos:\nGl. Bonden Anders Ersson död i bröstwärk · 80 [år].\n\nDecember · d. 9 · Lillfinhofva:\nBonden Johan Gabrielsson död i lungsot · 59 [år].",
+        "notes": "Originalscan från SSHY (Dragsfjärd JK626, Kuva 183)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1766-jens-blok-dop",
+      "title": "Färgscan · Horsens Fødte 1766: Jens Jensen Blok d.y. (döpt 31 mars 1766)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "31 mars 1766",
+      "year": 1766,
+      "imageUrl": "assets/images/dk_horsens_1766_jens_blok_dop.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) FVD 1733–1769, bsid=719357, opslag 92, fol. 115 · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=719357#719357,97149495",
+      "summary": "Högupplöst färgscan av dopnotisen 31 mars 1766 i Horsens Kirke: Jens Jensen och Birgithe Andersdatters son Jens i Horsens Bye, med farbrodern Chresten Blok som fadder — ersätter det tidigare uppskattade födelseåret ca 1765.",
+      "peopleIds": [
+        "jens-jensen-blok",
+        "jens-jensen-horsens-1733",
+        "birthe-andersdatter-horsens-1733"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 31te Martij [1766] · Jens Jensen og Birgithe Andersd: Barn Nafnl: Jens af Horsens",
+          "x": 0.45,
+          "y": 0.3,
+          "zoom": 1.8,
+          "note": "Farbrodern Chresten Blok af Horsens står bland faddrarna."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN ÆGTE FØDDE 1766 (bsid=719357, op 92, fol. 115)\n\nd. 31te Dito Martij døbt Jens Jensen og Birgithe Andersd: Barn Nafnl: Jens af Horsens.\nFadd: Huusholdersken Margrethe, Lars Ladefoged, Karen Stuepige, Jens Bødker, Chresten Blok af Horsens.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bsid=719357, op 92)."
       }
     }
   ],
