@@ -6152,7 +6152,7 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "M",
       "birthYear": 1733,
       "birthDate": "15 april 1733",
-      "birthPlace": "Nordanå Wästergård, Dragsfjärd, Finland",
+      "birthPlace": "Nordanå Bergas, Dragsfjärd, Finland",
       "deathYear": 1757,
       "deathDate": "25 mars 1757",
       "deathPlace": "Tynglax Westergård, Dragsfjärd, Finland",
@@ -6162,7 +6162,7 @@ window.FAMILY_DATA_DEFAULT = {
         "lisa-henriksdotter-tynglax"
       ],
       "branch": "mm",
-      "summary": "Bondeson från Nordanå Wästergård som den 22 december 1753 gifte in sig som bondemåg på Tynglax Westergård med Lisa Henriksdotter. Avled tragiskt ung den 25 mars 1757 — inte ens 24 år gammal, knappt två år efter att sonen Johan fötts!",
+      "summary": "Bondeson från Nordanå Bergas som den 22 december 1753 gifte in sig som bondemåg på Tynglax Westergård med Lisa Henriksdotter. Avled tragiskt ung den 25 mars 1757 — inte ens 24 år gammal, knappt två år efter att sonen Johan fötts!",
       "notes": "Källbelagd i Dragsfjärds dopbok 1733, vigselbok 1753 och husförhörslängd 1753–1759 ('Måg Eric Johansson, Obiit d. 25 Martii 1757').",
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 8, s. 10)",
@@ -6177,7 +6177,7 @@ window.FAMILY_DATA_DEFAULT = {
           "date": "15 apr 1733",
           "year": 1733,
           "type": "Födelse",
-          "title": "Född på Nordanå Wästergård",
+          "title": "Född på Nordanå Bergas",
           "placeId": "dragsfjard",
           "place": "Nordanå, Dragsfjärd",
           "description": "Son till bonden Johan Andersson och Kirstin Carlsdotter."
@@ -6199,6 +6199,16 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Tynglax Westergård, Dragsfjärd",
           "description": "Efterlämnade hustrun Lisa och lille sonen Johan (2 år)."
+        },
+        {
+          "date": "15 april 1733",
+          "year": 1733,
+          "type": "Födelse",
+          "title": "Född på Nordanå Bergas (15 april 1733)",
+          "placeId": "dragsfjard",
+          "place": "Nordanå Bergas, Dragsfjärd",
+          "description": "Dragsfjärds dopbok 1733 (JK626 Kuva 8): 'Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, döptes d. samma dagen, K. Ericus.'",
+          "artifactId": "art-fi-dragsfjard-1733-erik-nordana-dop"
         }
       ]
     },
@@ -6304,8 +6314,8 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "pehr-olmas",
-      "name": "Pehr Reiniksson / Eriksson (Öfver Ölmås)",
-      "shortName": "Pehr (Ölmås)",
+      "name": "Pehr Reinholdsson / Reiniksson (Öfver Ölmås)",
+      "shortName": "Pehr Reinholdsson",
       "initials": "PO",
       "gender": "M",
       "birthYear": null,
@@ -6320,14 +6330,26 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bondemåg i Öfver Ölmås under Stora nordiska kriget (Kimito husförhörslängd 1699–1716) och far till Gabriel Pehrsson.",
-      "notes": "Fadersnamnet är svårläst i 1699 års handskrift ('Reiniksson' eller 'Ericksson').",
+      "notes": "Högupplöst kontroll av Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 9, s. 8, Öfver Ölmås) visar honom inskriven som 'M: [Måg] Pehr Reinholss.' (Reinholdsson/Reiniksson) jämte hustrun 'M. H: Lisa Jöransdtr' i svärfadern Jöran Simonssons (ob. 1702) hushåll.",
       "sources": [
-        "Kemiö Rippikirja 1699–1716 (Öfver Ölmås, SSHY JK598, Kuva 9)"
+        "Kemiö Rippikirja 1699–1716 (Öfver Ölmås, SSHY JK598, Kuva 9)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 9, s. 8 (Öfver Ölmås: M: Pehr Reinholss.)"
       ],
       "artifacts": [
         "art-kimito-kyrka"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Måg på Öfver Ölmås (Kimito RK)",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Upptagen som 'M: Pehr Reinholss.' i svärfadern Jöran Simonssons hushåll på Öfver Ölmås (s. 8).",
+          "artifactId": "art-fi-kimito-1699-olmas-rk"
+        }
+      ]
     },
     {
       "id": "lisa-joransdotter-olmas",
@@ -6340,18 +6362,30 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Öfver Ölmås, Kimito, Finland",
       "deathYear": null,
       "deathDate": "",
-      "fatherId": null,
-      "motherId": null,
+      "fatherId": "joran-simonsson-olmas",
+      "motherId": "carin-henriksdotter-olmas",
       "spouses": [
         "pehr-olmas"
       ],
       "branch": "mm",
       "summary": "Hustru till bondemågen Pehr i Öfver Ölmås (Kimito husförhörslängd 1699–1716) och mor till Gabriel Pehrsson.",
-      "notes": "",
+      "notes": "Direkt styrkt som dotter till bonden Jöran Simonsson (ob. 1702) och Carin Hindriksdotter på Öfver Ölmås i Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 9, s. 8), där hon står som 'M. H: [Mågs Hustru] Lisa Jöransdtr' under maken 'M: [Måg] Pehr Reinholss.' i föräldrarnas gårdsfamilj.",
       "sources": [
-        "Kemiö Rippikirja 1699–1716 (Öfver Ölmås, SSHY JK598, Kuva 9)"
+        "Kemiö Rippikirja 1699–1716 (Öfver Ölmås, SSHY JK598, Kuva 9)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 9, s. 8 (Öfver Ölmås: M. H: Lisa Jöransdtr i Jöran Simonssons hushåll)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Mågs hustru i föräldrahemmet på Öfver Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Står som 'M. H: Lisa Jöransdtr' under fadern Jöran Simonsson (ob. 1702) och maken Måg Pehr Reinholss. i Kimito RK 1699–1716 (s. 8).",
+          "artifactId": "art-fi-kimito-1699-olmas-rk"
+        }
+      ]
     },
     {
       "id": "abraham-martensson-wallmo",
@@ -6477,7 +6511,7 @@ window.FAMILY_DATA_DEFAULT = {
       "birthDate": "25 augusti 1731",
       "birthPlace": "Långnäs Östergård, Dragsfjärd, Finland",
       "deathYear": 1777,
-      "deathDate": "9 oktober 1777",
+      "deathDate": "9 december 1777",
       "deathPlace": "Långnäs Östergård, Dragsfjärd, Finland",
       "fatherId": "marten-carlsson-langnas",
       "motherId": "chirstin-henriksdotter-langnas",
@@ -6486,10 +6520,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Född 25 augusti och döpt 28 augusti 1731 i Långnäs som dotter till bonden Mårten Carlsson och hans första hustru Chirstin Henriksdotter! Hustru till bonden Anders Hindersson på Långnäs Östergård och mor till Anna Andersdotter (f. 1766).",
-      "notes": "Källkritik: I senare husförhör (1753–1768) står Caisa Andersdotter (f. 1703) som Mårten Carlssons hustru, men originaldopboken 1731 (Dragsfjärd JK626, Kuva 7) bevisar att Lisas biologiska mor var Mårtens tidigare hustru Chirstin Henriksdotter!",
+      "notes": "Källkritik: I senare husförhör (1753–1768) står Caisa Andersdotter (f. 1703) som Mårten Carlssons hustru, men originaldopboken 1731 (Dragsfjärd JK626, Kuva 7) bevisar att Lisas biologiska mor var Mårtens tidigare hustru Chirstin Henriksdotter! Exakt dödsdatum 9 december 1777 styrkt i Dragsfjärds kommunionbok 1763–1768 (SSHY JK623, Kuva 114, s. 38, Långnäs Östergård: 'H. Lisa Mårtensdtr, Natus 25/8 1731, Obiit 9/12 1777').",
       "sources": [
         "Dragsfjärd Syntyneet 1730–1782 (SSHY JK626, Kuva 7, 25 aug 1731)",
-        "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, JK623, Kuva 52 & 114)"
+        "Dragsfjärd Rippikirja 1746–1768 (Långnäs Östergård, JK623, Kuva 52 & 114)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 114, s. 38 (Långnäs Östergård: H. Lisa Mårtensdtr, Obiit 9/12 1777)"
       ],
       "events": [
         {
@@ -6500,6 +6535,15 @@ window.FAMILY_DATA_DEFAULT = {
           "placeId": "dragsfjard",
           "place": "Långnäs Östergård, Dragsfjärd",
           "description": "Döpt 28 augusti 1731 som Elisabeta, dotter till Mårten Carlsson och Chirstin Henriksdotter."
+        },
+        {
+          "date": "9 december 1777",
+          "year": 1777,
+          "type": "Död",
+          "title": "Död på Långnäs Östergård",
+          "placeId": "dragsfjard",
+          "place": "Långnäs Östergård, Dragsfjärd",
+          "description": "Noterad död 9/12 1777 i Dragsfjärds kommunionbok 1763–1768 (s. 38, Långnäs Östergård)."
         }
       ]
     },
@@ -6601,28 +6645,52 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "johan-andersson-nordana",
-      "name": "Johan Andersson (Nordanå Wästergård)",
+      "name": "Johan Andersson (Nordanå Bergas)",
       "shortName": "Johan Andersson",
       "initials": "JA",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "ca 1700",
+      "birthYear": 1699,
+      "birthDate": "1699",
       "birthPlace": "Nordanå, Dragsfjärd, Finland",
-      "deathYear": null,
-      "deathDate": "",
+      "deathYear": 1766,
+      "deathDate": "20 februari 1766",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "kirstin-carlsdotter-nordana"
       ],
       "branch": "mm",
-      "summary": "Bonde på Nordanå Wästergård i Dragsfjärd, gift med Kirstin Carlsdotter och far till Erik Johansson (1733–1757).",
-      "notes": "På Nordanå 1699–1716 bodde även ett äldre par Johan Andersson & Anna Eriksdotter (möjliga men ännu ej bevisade föräldrar).",
+      "summary": "Bonde på Nordanå Bergas i Dragsfjärd, gift med Kirstin Carlsdotter och far till Erik Johansson (1733–1757).",
+      "notes": "Arkivrättelse & komplettering (v79): Direkt styrkt på hemmanet Nordanå Bergas (inte Wästergård) både vid sonen Eriks dop 15 april 1733 ('Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas', SSHY Dragsfjärd JK626 Kuva 8) och i Dragsfjärds kommunionbok 1763–1768 (SSHY JK623, Kuva 118, s. 42, Nordanå Bergas: 'Fad. Johan Andersson, Natus 1699, Obiit 20/2 1766', bosatt hos äldste sonen Bd. Anders Johansson f. 8/2 1727). Inget dop för en Johan Andersson i Nordanå finns bevarat 1699 (lucka i Dragsfjärds dopbok 1696–1697), så hans föräldrar lämnas medvetet obelagda tills ny källa hittas.",
       "sources": [
-        "Dragsfjärd Rippikirja 1746–1768 (Nordanå Wästergård, SSHY JK623, Kuva 54, s. 20)",
-        "Dragsfjärd Syntyneet 1733 (JK626, Kuva 8)"
+        "Dragsfjärd Rippikirja 1746–1768 (Nordanå Bergas, SSHY JK623, Kuva 54, s. 20)",
+        "Dragsfjärd Syntyneet 1733 (JK626, Kuva 8)",
+        "SSHY: Dragsfjärd Rippikirja 1746–1768 (JK623), Kuva 118, s. 42 (Nordanå Bergas: Fad. Johan Andersson, Natus 1699, Obiit 20/2 1766)",
+        "SSHY: Dragsfjärd Syntyneet 1730–1782 (JK626), Kuva 8 (15 april 1733: Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, K. Ericus)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "15 april 1733",
+          "year": 1733,
+          "type": "Familj",
+          "title": "Sonen Erik föds på Nordanå Bergas",
+          "placeId": "dragsfjard",
+          "place": "Nordanå Bergas, Dragsfjärd",
+          "description": "Dragsfjärds dopbok 1733 (JK626 Kuva 8): 'Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, K. Ericus.'",
+          "artifactId": "art-fi-dragsfjard-1733-erik-nordana-dop"
+        },
+        {
+          "date": "20 februari 1766",
+          "year": 1766,
+          "type": "Död",
+          "title": "Död på Nordanå Bergas",
+          "placeId": "dragsfjard",
+          "place": "Nordanå Bergas, Dragsfjärd",
+          "description": "Upptagen som 'Fad. Johan Andersson, Natus 1699, Obiit 20/2 1766' i Dragsfjärds kommunionbok (s. 42).",
+          "artifactId": "art-fi-dragsfjard-1763-nordana-bergas-rk"
+        }
+      ],
+      "deathPlace": "Nordanå Bergas, Dragsfjärd, Finland"
     },
     {
       "id": "kirstin-carlsdotter-nordana",
@@ -6635,17 +6703,17 @@ window.FAMILY_DATA_DEFAULT = {
       "birthPlace": "Dragsfjärd, Finland",
       "deathYear": 1755,
       "deathDate": "1 september 1755",
-      "deathPlace": "Nordanå Wästergård, Dragsfjärd, Finland",
+      "deathPlace": "Nordanå Bergas, Dragsfjärd, Finland",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "johan-andersson-nordana"
       ],
       "branch": "mm",
-      "summary": "Hustru till bonden Johan Andersson på Nordanå Wästergård och mor till Erik Johansson (f. 1733). Avled den 1 september 1755.",
+      "summary": "Hustru till bonden Johan Andersson på Nordanå Bergas och mor till Erik Johansson (f. 1733). Avled den 1 september 1755.",
       "notes": "",
       "sources": [
-        "Dragsfjärd Rippikirja 1746–1768 (Nordanå Wästergård, SSHY JK623, Kuva 54, s. 20)"
+        "Dragsfjärd Rippikirja 1746–1768 (Nordanå Bergas, SSHY JK623, Kuva 54, s. 20)"
       ],
       "events": []
     },
@@ -9312,7 +9380,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bonde på Långnäs Östergård i Dragsfjärd — född våren 1700, samma år som Stora nordiska kriget bröt ut! Gift 1:a med Chirstin Henriksdotter (mor till Lisa Mårtensdotter f. 25 aug 1731) och senare omgift med Caisa Andersdotter (f. 1703).",
-      "notes": "Födelsenotisen i Kimito 1700 (SSHY JK609, Kuva 5) visar Mårten född 19 april 1700 i Långnäs till Carl Olofsson & Carin Henriksdotter (senare husförhör råkade skriva 4/12 1700).",
+      "notes": "Födelsenotisen i Kimito 1700 (SSHY JK609, Kuva 5) visar Mårten född 19 april 1700 i Långnäs till Carl Carlsson & Carin Henriksdotter (senare husförhör råkade skriva 4/12 1700).",
       "sources": [
         "Kemiö Syntyneet 1695–1753 (SSHY JK609, Kuva 5)",
         "Dragsfjärd Syntyneet 1731 (JK626, Kuva 7)",
@@ -9329,8 +9397,18 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Född i Långnäs år 1700",
           "placeId": "dragsfjard",
           "place": "Långnäs, Kimito / Dragsfjärd",
-          "description": "Son till Carl Olofsson och Carin Henriksdotter.",
+          "description": "Son till Carl Carlsson och Carin Henriksdotter.",
           "artifactId": "art-kimito-kyrka"
+        },
+        {
+          "date": "19 april 1700",
+          "year": 1700,
+          "type": "Födelse",
+          "title": "Född på Långnäs (19 april 1700)",
+          "placeId": "dragsfjard",
+          "place": "Långnäs, Dragsfjärd",
+          "description": "Dopnotis i Kimito/Dragsfjärd 1700 (JK609 Kuva 5): 'Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr.'",
+          "artifactId": "art-fi-kimito-1700-marten-langnas-dop"
         }
       ]
     },
@@ -9360,9 +9438,9 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "carl-olofsson-langnas",
-      "name": "Carl Olofsson (Långnäs)",
-      "shortName": "Carl Olofsson",
-      "initials": "CO",
+      "name": "Carl Carlsson (Långnäs)",
+      "shortName": "Carl Carlsson",
+      "initials": "CC",
       "gender": "M",
       "birthYear": null,
       "birthDate": "1670-tal",
@@ -9376,15 +9454,28 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mm",
       "summary": "Bonde i Långnäs under 1600-talets slut (generation 12 på mormors sida!), belagd i Kimitos äldsta husförhörslängd 1699–1716 och i sonen Mårtens dopnotis 19 april 1700.",
-      "notes": "",
+      "notes": "Arkivrättelse (v79): Tidigare felläst som 'Carl Olofsson'. Högupplöst läsning av både sonen Mårtens dopnotis 19 april 1700 ('Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr', SSHY Kimito JK609 Kuva 5) och Kimito kommunionbok 1699–1716 ('Carl Carlsson B.', SSHY JK598 Kuva 19, s. 18) visar tydligt fadersnamnet Carlsson.",
       "sources": [
         "Kemiö Rippikirja 1699–1716 (Långnäs, SSHY JK598, Kuva 16)",
-        "Kemiö Syntyneet 1700 (JK609, Kuva 5)"
+        "Kemiö Syntyneet 1700 (JK609, Kuva 5)",
+        "SSHY: Kimito/Dragsfjärd Syntyneet 1695–1753 (JK609), Kuva 5 (19 april 1700: Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr)",
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 19, s. 18 (Långnäs: Carl Carlsson B. & H. Carin Henrichsdtr)"
       ],
       "artifacts": [
         "art-kimito-kyrka"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "19 april 1700",
+          "year": 1700,
+          "type": "Familj",
+          "title": "Sonen Mårten föds på Långnäs",
+          "placeId": "dragsfjard",
+          "place": "Långnäs, Dragsfjärd",
+          "description": "Kimito/Dragsfjärds dopbok 1700: 'April d. 19: Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr.'",
+          "artifactId": "art-fi-kimito-1700-marten-langnas-dop"
+        }
+      ]
     },
     {
       "id": "carin-henriksdotter-langnas",
@@ -9403,7 +9494,7 @@ window.FAMILY_DATA_DEFAULT = {
         "carl-olofsson-langnas"
       ],
       "branch": "mm",
-      "summary": "Hustru till bonden Carl Olofsson i Långnäs och mor till Mårten Carlsson (f. 19 april 1700) — generation 12 på mormors sida.",
+      "summary": "Hustru till bonden Carl Carlsson i Långnäs och mor till Mårten Carlsson (f. 19 april 1700) — generation 12 på mormors sida.",
       "notes": "",
       "sources": [
         "Kemiö Syntyneet 1700 (SSHY JK609, Kuva 5)",
@@ -19736,12 +19827,12 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Jørgen Andersen",
       "initials": "JA",
       "gender": "M",
-      "birthYear": 1708,
-      "birthDate": "ca 1700–1715",
+      "birthYear": 1698,
+      "birthDate": "ca 1698",
       "birthPlace": "Kær herred, Ålborg amt, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "Kinderup, Horsens sogn, Danmark",
+      "deathYear": 1760,
+      "deathDate": "begr. 28 december 1760",
+      "deathPlace": "Kinderup, Horsens sogn, Kær herred, Danmark",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -19749,9 +19840,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 9 på morfar Alfreds sida! Bonde i byn Kinderup (Øster Kinderup), Horsens sogn i Kær herred, gift med Johanne Pedersdatter. I Horsens kyrkbok 1736–1747 döper paret fyra söner i Kinderup: Peder (8 apr 1736 — senare forlover åt Søren 1781!), Laurs (4 maj 1738), Christen (11 aug 1743) och vår ana Søren Jørgensen (26 feb 1747).",
-      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357): opslag 62 (1736 Peder), opslag 64 (1738 Laurs), opslag 71 (1743 Christen) och opslag 74 (26 feb 1747 Søren).",
+      "notes": "Fullt belagd i Horsens originalkyrkböcker (Kær herred, färgscans): var först gift med Kirsten Thomasdatter i Kinderup (barn: Jens 1725, Else 1727, Tomas 1730; hustrun begr. 31 maj 1735, 44 år, bsid=719357 op 62). Omgift 16 oktober 1735 i Horsens kirke med vår anmoder Johanne Pedersdatter af Kinderup (bsid=719357, op 99; sponsorer: Chresten Pedersen af Horsens och Søren Poulsen i Kinderup). Barn i 2:a giftet bl.a. Peder (döpt 8 april 1736, op 62) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Begravd 28 december 1760 som 'Jørgen Andresen i Kinderup gl: 62½ [Aar]' (bsid=719357, op 86), vilket ger födelseår ca 1698. Notis om möjlig härkomst: i Horsens dopbok 1693–1700 finns bara en Jørgen född till en Anders (11 okt 1696, son till Anders Jørgensen & Anne Pedersdatter i Horsens, bsid=509145 op 38), men eftersom kopplingen mellan Horsens och Kinderup ännu saknar skifte/direktbevis läggs de inte in som anfäder.",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (8 apr 1736 Peder), opslag 64 (4 maj 1738 Laurs), opslag 71 (11 aug 1743 Christen) & opslag 74 (26 feb 1747 Søren)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62 (8 apr 1736 Peder), opslag 64 (4 maj 1738 Laurs), opslag 71 (11 aug 1743 Christen) & opslag 74 (26 feb 1747 Søren)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 99 (vigd 16 okt 1735: Jørgen Andersen & Johanne Pedersdatter af Kienderup)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 86 (begr. 28 dec 1760: Jørgen Andresen i Kinderup gl. 62½ Aar)"
       ],
       "events": [
         {
@@ -19763,6 +19856,26 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kinderup, Horsens sogn",
           "description": "Jørgen Andersen och Johanne Pedersdatter i Kinderup döper sonen Søren 26 feb 1747.",
           "artifactId": "art-dk-horsens-1747-soren-kinderup-dop"
+        },
+        {
+          "date": "16 oktober 1735",
+          "year": 1735,
+          "type": "Vigsel",
+          "title": "Vigd i Horsens med Johanne Pedersdatter",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Omgift 16 oktober 1735 i Horsens kirke med Johanne Pedersdatter af Kinderup (bsid=719357, op 99).",
+          "artifactId": "art-dk-horsens-1735-jorgen-johanne-vigsel"
+        },
+        {
+          "date": "28 december 1760",
+          "year": 1760,
+          "type": "Död",
+          "title": "Begravd i Horsens (Kinderup, 62½ år)",
+          "placeId": "hals",
+          "place": "Kinderup, Horsens sogn",
+          "description": "Begravd 28 december 1760 i Horsens sogn som 'Jørgen Andresen i Kinderup gl: 62½' (bsid=719357, op 86).",
+          "artifactId": "art-dk-horsens-1760-jorgen-kinderup-dod"
         }
       ]
     },
@@ -19785,9 +19898,10 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 9 på morfar Alfreds sida! Bondhustru till Jørgen Andersen i Kinderup, Horsens sogn, och mor till Peder (1736), Laurs (1738), Christen (1743) och vår ana Søren Jørgensen (döpt 26 februari 1747).",
-      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 och 74.",
+      "notes": "Vigd 16 oktober 1735 i Horsens kirke med änklingen Jørgen Andersen i Kinderup (bsid=719357, op 99, färgscan; sponsorer: Chresten Pedersen af Horsens — sannolikt hennes bror — och Søren Poulsen i Kinderup). Mor till bl.a. Peder (döpt 8 april 1736, förlover vid broderns vigsel 1781) och vår anfader Søren Jørgensen (döpt 26 feb 1747). Flera Johanne Pedersdöttrar döptes i Horsens/Kinderup 1701–1715, så hennes föräldrar lämnas medvetet obelagda tills dödsålder/skifte hittas.",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 & 74 (1736–1747)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 62, 64, 71 & 74 (1736–1747)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 99 (vigd 16 okt 1735: Jørgen Andersen & Johanne Pedersdatter af Kienderup)"
       ],
       "events": [
         {
@@ -19799,6 +19913,16 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Kinderup, Horsens sogn",
           "description": "Noterad vid sonen Sørens dop 26 feb 1747 i Kinderup.",
           "artifactId": "art-dk-horsens-1747-soren-kinderup-dop"
+        },
+        {
+          "date": "16 oktober 1735",
+          "year": 1735,
+          "type": "Vigsel",
+          "title": "Vigd i Horsens med Jørgen Andersen",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Vigd 16 oktober 1735 i Horsens kirke (sponsor: Chresten Pedersen af Horsens; bsid=719357, op 99).",
+          "artifactId": "art-dk-horsens-1735-jorgen-johanne-vigsel"
         }
       ]
     },
@@ -19821,11 +19945,12 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 10 på morfar Alfreds sida! Stamfar för den tre generationer långa Blok-familjen i Horsens Bye (Kær herred, Ålborg amt), född ca 1696 och begravd den 9 oktober 1763 i Horsens, 67 år gammal! Gift med Mette Marie Christensdatter och far till vår ana Jens Jensen Blok (döpt 2 maj 1734), Johanne (1736), Chresten (1738) och Chrester (1743).",
-      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357): opslag 61 (2 maj 1734 sonen Jens), opslag 63 (26 maj 1736 Johanne), opslag 64 (2 mar 1738 Chresten), opslag 70 (7 apr 1743 Chrester) och opslag 88 (begr. 9 okt 1763: 'Jens Blok gl. 67 aar').",
+      "notes": "Trolovad 11 juni 1724 och vigd 8 oktober 1724 i Horsens kirke med Mette Marie Christensdatter (Rigsarkivet Horsens sogn 1657–1732, bsid=509145, op 121, fol. 157; forlovere: Henrich Christensen och Niels Pedersen i Sønder Gaarde). Äldste sonen Christen döptes i juli 1725 (op 48; begr. 9 feb 1727, 1½ år), följd av bl.a. Anne (1729), vår anfader Jens (2 maj 1734) och Peder (7 april 1743). Begravd 9 oktober 1763 i Horsens som 'Jens Blok gl. 67 Aar' (bsid=719357, op 88, färgscan).",
       "sources": [
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (2 maj 1734: Jens Bloks og Mette Marie Chrestsd: Barn Jens)",
         "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 63 (1736), opslag 64 (1738) & opslag 70 (1743)",
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 88 (begr. 9 okt 1763: Jens Blok gl. 67 aar)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 88 (begr. 9 okt 1763: Jens Blok gl. 67 aar)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1657–1732 (bsid=509145), opslag 121, fol. 157 (trol. 11 jun / vigd 8 okt 1724: Jens Jensen & Mette Marie Christensdatter)"
       ],
       "events": [
         {
@@ -19845,7 +19970,18 @@ window.FAMILY_DATA_DEFAULT = {
           "title": "Begravd i Horsens, 67 år gammal",
           "placeId": "hals",
           "place": "Horsens Bye, Kær herred",
-          "description": "Horsens Døde 1763: 'd. 9de Octobr. begr: Jens Blok gl. 67 aar'."
+          "description": "Horsens Døde 1763: 'd. 9de Octobr. begr: Jens Blok gl. 67 aar'.",
+          "artifactId": "art-dk-horsens-1763-jens-blok-dod"
+        },
+        {
+          "date": "8 oktober 1724",
+          "year": 1724,
+          "type": "Vigsel",
+          "title": "Vigd i Horsens med Mette Marie Christensdatter",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Trolovad 11 juni och vigd 8 oktober 1724 i Horsens kirke (forlover #1: Henrich Christensen; bsid=509145, op 121).",
+          "artifactId": "art-dk-horsens-1724-jens-mette-vigsel"
         }
       ]
     },
@@ -19858,9 +19994,9 @@ window.FAMILY_DATA_DEFAULT = {
       "birthYear": 1705,
       "birthDate": "ca 1700–1714",
       "birthPlace": "Kær herred, Ålborg amt, Danmark",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "Horsens Bye, Horsens sogn, Danmark",
+      "deathYear": 1766,
+      "deathDate": "begr. 7 december 1766",
+      "deathPlace": "Horsens sogn, Kær herred, Ålborg amt, Danmark",
       "fatherId": null,
       "motherId": null,
       "spouses": [
@@ -19868,9 +20004,11 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "mf",
       "summary": "Generation 10 på morfar Alfreds sida! Hustru till Jens Jensen Blok d.ä. i Horsens Bye (Kær herred, Ålborg amt) och mor till bl.a. vår ana Jens Jensen Blok (döpt 2 maj 1734), Johanne (1736), Chresten (1738) och Chrester (1743).",
-      "notes": "Belagd i Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61, 63, 64 och 70.",
+      "notes": "Trolovad 11 juni och vigd 8 oktober 1724 i Horsens kirke med Jens Jensen Blok d.ä. (bsid=509145, op 121, fol. 157; forlover #1 var Henrich Christensen, troligen hennes bror). Begravd 7 december 1766 som 'Jens Bloks Enke i Horsens' (bsid=719357, op 94, fol. 117, färgscan). Bara ett år senare döpte sonen Jens Jensen Blok d.y. sin nyfödda dotter till Mette Marie efter farmodern (begr. 10 jan 1768, 4 veckor gammal).",
       "sources": [
-        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (2 maj 1734), 63 (1736), 64 (1738) & 70 (1743)"
+        "Rigsarkivet Arkivalieronline: Horsens Sogn FVD 1733–1769 (bsid=719357), opslag 61 (2 maj 1734), 63 (1736), 64 (1738) & 70 (1743)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1657–1732 (bsid=509145), opslag 121, fol. 157 (trol. 11 jun / vigd 8 okt 1724)",
+        "Rigsarkivet Arkivalieronline: Horsens Sogn 1733–1769 (bsid=719357), opslag 94, fol. 117 (begr. 7 dec 1766: Jens Bloks Enke i Horsens)"
       ],
       "events": [
         {
@@ -19882,6 +20020,108 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Horsens Bye, Kær herred",
           "description": "Noterad som 'Mette Marie Chrestsd:' vid sonen Jens dop 2 maj 1734 i Horsens.",
           "artifactId": "art-dk-horsens-1734-jens-blok-dop"
+        },
+        {
+          "date": "8 oktober 1724",
+          "year": 1724,
+          "type": "Vigsel",
+          "title": "Vigd i Horsens med Jens Jensen Blok d.ä.",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Trolovad 11 juni och vigd 8 oktober 1724 i Horsens kirke (bsid=509145, op 121).",
+          "artifactId": "art-dk-horsens-1724-jens-mette-vigsel"
+        },
+        {
+          "date": "7 december 1766",
+          "year": 1766,
+          "type": "Död",
+          "title": "Begravd i Horsens ('Jens Bloks Enke')",
+          "placeId": "hals",
+          "place": "Horsens sogn, Kær herred",
+          "description": "Begravd 7 december 1766 i Horsens sogn som 'Jens Bloks Enke i Horsens', tre år efter maken Jens Blok (bsid=719357, op 94).",
+          "artifactId": "art-dk-horsens-1766-mette-marie-dod"
+        }
+      ]
+    },
+    {
+      "id": "joran-simonsson-olmas",
+      "name": "Jöran Simonsson (Öfver Ölmås · d. 1702)",
+      "shortName": "Jöran Simonsson",
+      "initials": "JS",
+      "gender": "M",
+      "birthYear": 1645,
+      "birthDate": "ca 1640–1655",
+      "birthPlace": "Öfver Ölmås, Kimito / Dragsfjärd, Finland",
+      "deathYear": 1702,
+      "deathDate": "1702",
+      "deathPlace": "Öfver Ölmås, Kimito / Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "carin-henriksdotter-olmas"
+      ],
+      "branch": "mm",
+      "summary": "Anfader (gen. 11 på mormors sida). Bonde på Öfver Ölmås i Dragsfjärds bol, Kimito socken, död 1702 ('ob. 1702'). Far till Lisa Jöransdotter och svärfar till mågen Pehr Reinholdsson/Reiniksson.",
+      "notes": "Direkt styrkt i Kimito äldsta kommunionbok 1699–1716 (SSHY JK598, Kuva 9, s. 8, Dragsfjärd Bol, Öfver Ölmås): 'Jöran Simonsson B. (ob. 1702)' och 'H. Carin Hindricsd.', följda i samma gårdsfamilj av döttrarna Maria, Walborg och Margeta Jöransdöttrar samt 'M: [Måg] Pehr Reinholss.' och 'M. H: [Mågs Hustru] Lisa Jöransdtr'.",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 9, s. 8 (Dragsfjärd Bol, Öfver Ölmås: Jöran Simonsson B. ob. 1702 & H. Carin Hindricsd., M: Pehr Reinholss. & M. H: Lisa Jöransdtr)"
+      ],
+      "events": [
+        {
+          "date": "1699–1702",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Bonde på Öfver Ölmås (Kimito äldsta HFL)",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Upptagen som husbonde ('Jöran Simonsson B.') med hustrun Carin Hindriksdotter, döttrarna samt mågen Pehr och hustrun Lisa Jöransdotter.",
+          "artifactId": "art-fi-kimito-1699-olmas-rk"
+        },
+        {
+          "date": "1702",
+          "year": 1702,
+          "type": "Död",
+          "title": "Avliden på Öfver Ölmås ('ob. 1702')",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Antecknad avliden 1702 ('ob. 1702') i marginalen till Kimito kommunionbok 1699–1716 (s. 8).",
+          "artifactId": "art-fi-kimito-1699-olmas-rk"
+        }
+      ]
+    },
+    {
+      "id": "carin-henriksdotter-olmas",
+      "name": "Carin Hindriksdotter (Öfver Ölmås)",
+      "shortName": "Carin Hindriksdotter",
+      "initials": "CH",
+      "gender": "F",
+      "birthYear": 1648,
+      "birthDate": "ca 1645–1658",
+      "birthPlace": "Kimito / Dragsfjärd, Åboland, Finland",
+      "deathYear": null,
+      "deathDate": "",
+      "deathPlace": "Öfver Ölmås, Kimito / Dragsfjärd, Finland",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "joran-simonsson-olmas"
+      ],
+      "branch": "mm",
+      "summary": "Anmoder (gen. 11 på mormors sida). Hustru till bonden Jöran Simonsson (d. 1702) på Öfver Ölmås i Kimito/Dragsfjärd och mor till Lisa Jöransdotter.",
+      "notes": "Direkt belagd som 'H. Carin Hindricsd.' vid maken Jöran Simonsson B. (ob. 1702) på Öfver Ölmås i Kimito kommunionbok 1699–1716 (SSHY JK598, Kuva 9, s. 8), i samma hushåll som mågen Pehr och dottern Lisa Jöransdotter.",
+      "sources": [
+        "SSHY: Kimito (Kemiö) Rippikirja 1699–1716 (JK598), Kuva 9, s. 8 (Dragsfjärd Bol, Öfver Ölmås: H. Carin Hindricsd.)"
+      ],
+      "events": [
+        {
+          "date": "1699–1716",
+          "year": 1699,
+          "type": "Boende",
+          "title": "Hustru och änka på Öfver Ölmås",
+          "placeId": "dragsfjard",
+          "place": "Öfver Ölmås, Dragsfjärd",
+          "description": "Upptagen i Kimito kommunionbok 1699–1716 (s. 8) tillsammans med maken Jöran Simonsson (ob. 1702), döttrarna samt mågen Pehr och dottern Lisa Jöransdotter.",
+          "artifactId": "art-fi-kimito-1699-olmas-rk"
         }
       ]
     }
@@ -27389,6 +27629,331 @@ window.FAMILY_DATA_DEFAULT = {
       "parsedText": {
         "sv": "KETTRUP SOGN COPULEREDE 1805 (fol. 204, bild 94776722)\n\nSøndagen d. 7de Julii 1805 meldte sig til Ægteskab:\nUngkarl Lars Christensen Thorup fra Aggersborg og Pigen Maren Jeppesdatter i Øster Kjeldgaard.\nHans Forlover var Sognefogeden Christen Benzen i Ørlen [?]; Hendes Forlover var Gaardmand Rasmus Madsen i Kiettrup.\nDette Ægteskab blev fuldbyrdet den 9 August 1805 i Kiettrup Kirke.",
         "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 94776722)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1699-olmas-rk",
+      "title": "Originalscan · Kimito kommunionbok 1699–1716: Öfver Ölmås (Jöran Simonsson d. 1702 & mågen Pehr)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1699–1716",
+      "year": 1699,
+      "imageUrl": "assets/images/fi_kimito_1699_olmas_rk.jpg",
+      "archiveRef": "Kimito (Kemiö) Rippikirja 1699–1716, JK598, Kuva 9, s. 8 (Dragsfjärd Bol, Öfver Ölmås) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/rippikirja_1699-1716_jk598/9.htm",
+      "summary": "1600-talets slut i Dragsfjärds bol, Kimito: på Öfver Ölmås (s. 8) bor bonden Jöran Simonsson ('ob. 1702') och hustrun Carin Hindriksdotter i samma gårdsfamilj som mågen 'M: Pehr Reinholss.' och hustrun 'M. H: Lisa Jöransdtr' — ett nyckelfynd som förlänger mormors Ölmås-linje till generation 11.",
+      "peopleIds": [
+        "joran-simonsson-olmas",
+        "carin-henriksdotter-olmas",
+        "pehr-olmas",
+        "lisa-joransdotter-olmas"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Jöran Simonsson B. (ob. 1702) & H. Carin Hindricsd.",
+          "x": 0.22,
+          "y": 0.44,
+          "zoom": 2.1,
+          "note": "Husbondeparet på Öfver Ölmås (gen. 11) med dödsnotisen 'ob. 1702' i höger marginal."
+        },
+        {
+          "id": "h2",
+          "label": "M: [Måg] Pehr Reinholss. & M. H: Lisa Jöransdtr",
+          "x": 0.22,
+          "y": 0.62,
+          "zoom": 2.1,
+          "note": "Mågen Pehr Reinholdsson/Reiniksson och dottern Lisa Jöransdotter (gen. 10) direkt i föräldrarnas hushåll."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO KOMMUNIONBOK 1699–1716 · DRAGSFJÄRD BOL · ÖFVER ÖLMÅS (s. 8, Kuva 9)\n\nJöran Simonsson B. [marginal: ob. 1702]\nH. Carin Hindricsd.\n[...]\nDott. Maria Jöransdtr\nD. Walborg Jöransdtr [Kyrkby]\nM: [Måg] Pehr Reinholss.\nM. H: [Mågs Hustru] Lisa Jöransdtr\nD. Margeta Jöransdtr",
+        "notes": "Originalscan från SSHY (JK598, Kuva 9)."
+      }
+    },
+    {
+      "id": "art-fi-kimito-1700-marten-langnas-dop",
+      "title": "Originalscan · Kimito/Dragsfjärd dopbok 1700: Mårten Carlsson i Långnäs (19 april 1700)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "19 april 1700",
+      "year": 1700,
+      "imageUrl": "assets/images/fi_kimito_1700_marten_langnas_dop.jpg",
+      "archiveRef": "Kimito (Kemiö) Syntyneet 1695–1753, JK609, Kuva 5 (Åhr 1700, 19 april & 4 maj) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kemio/syntyneet-vihityt-kuolleet_1695-1753_jk609/5.htm",
+      "summary": "Dubbelfynd på samma sida från år 1700: den 19 april föds Mårten i Långnäs till 'Carl Carlss.' (rättar tidigare felläsning 'Carl Olofsson') och 'Carin Henrichsdtr'. Två rader nedanför, 4 maj 1700, föds en yngre bror Anders i Galtarby till våra anfäder Eric Eriksson d.ä. & Brita Eriksdotter.",
+      "peopleIds": [
+        "marten-carlsson-langnas",
+        "carl-olofsson-langnas",
+        "carin-henriksdotter-langnas",
+        "eric-eriksson-galtarby-da",
+        "brita-eriksdotter-galtarby-1688"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "19 april 1700: Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr",
+          "x": 0.42,
+          "y": 0.64,
+          "zoom": 2.2,
+          "note": "Styrker både Mårtens exakta födelsedatum 19 april 1700 och faderns riktiga patronymikon Carlsson."
+        },
+        {
+          "id": "h2",
+          "label": "4 maj 1700: Galtarby Eric Erss. B. Anders; M: Brita Ericsdtr",
+          "x": 0.42,
+          "y": 0.72,
+          "zoom": 2.2,
+          "note": "Två rader under Mårten: våra anfäder i Galtarby får sonen Anders (yngre bror till vår Eric f. 1688)."
+        }
+      ],
+      "parsedText": {
+        "sv": "KIMITO / DRAGSFJÄRD DOPBOK ÅHR 1700 (SSHY JK609, Kuva 5)\n\nApril d. 19: Långnäs Carl Carlss. B. Mårten; M: Carin Henrichsdtr.\nMaj d. 4: Galtarby Eric Erss. B. Anders; M: Brita Ericsdtr.",
+        "notes": "Originalscan från SSHY (JK609, Kuva 5)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1733-erik-nordana-dop",
+      "title": "Originalscan · Dragsfjärd dopbok 1733: Erik Johansson på Nordanå Bergas (15 april 1733)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "15 april 1733",
+      "year": 1733,
+      "imageUrl": "assets/images/fi_dragsfjard_1733_erik_nordana_dop.jpg",
+      "archiveRef": "Dragsfjärd Syntyneet 1730–1782, JK626, Kuva 8 (Anno 1733, 15 april, Nordanå) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt-kuolleet_1730-1782_jk626/8.htm",
+      "summary": "Originalnotisen från 15 april 1733 i Dragsfjärd som visar att Erik Johansson (senare måg på Tynglax) föddes på hemmanet Nordanå Bergas till bonden Johan Andersson och Kirstin Carlsdotter.",
+      "peopleIds": [
+        "erik-johansson-tynglax",
+        "johan-andersson-nordana",
+        "kirstin-carlsdotter-nordana"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "April d. 15 Nordanå: Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, K. Ericus",
+          "x": 0.48,
+          "y": 0.56,
+          "zoom": 2.0,
+          "note": "Anger uttryckligen gårdsnamnet 'på Bergas' i Nordanå."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD SYNTYNEET ANNO 1733 (SSHY JK626, Kuva 8)\n\nApril d. 15 · Nordanå:\nFöddes Bondens Johan Anderssons och Kirstin Carlsdotters Barn på Bergas, döptes d. samma dagen, K. Ericus.\nWittnen: ... Eric Hansson, Styrman Jöran Jönsson, Caisa Andersdotter och Beata Johansdotter i Nordanå.",
+        "notes": "Originalscan från SSHY (JK626, Kuva 8)."
+      }
+    },
+    {
+      "id": "art-fi-dragsfjard-1763-nordana-bergas-rk",
+      "title": "Originalscan · Dragsfjärd kommunionbok 1763–1768: Nordanå Bergas (Johan Andersson 1699–1766)",
+      "branch": "mm",
+      "category": "documents",
+      "type": "Originalkyrkbok · SSHY Finland",
+      "date": "1763–1768",
+      "year": 1766,
+      "imageUrl": "assets/images/fi_dragsfjard_1763_nordana_bergas_rk.jpg",
+      "archiveRef": "Dragsfjärd Rippikirja 1746–1768, JK623, Kuva 118, s. 42 (Nordanå Bergas) · SSHY",
+      "credit": "SSHY / Finlands Släkthistoriska Förening (Public domain)",
+      "sourceUrl": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/rippikirja_1746-1768_jk623/118.htm",
+      "summary": "Sidan för Nordanå Bergas (s. 42) i Dragsfjärds kommunionbok med exakta födelse- och dödsdatum: husbonden Anders Johansson (f. 8/2 1727) och hans far 'Fad. Johan Andersson' (f. 1699, död 20 februari 1766).",
+      "peopleIds": [
+        "johan-andersson-nordana"
+      ],
+      "placeId": "dragsfjard",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "Fad. Johan Andersson — Natus 1699, Obiit 20/2 1766",
+          "x": 0.45,
+          "y": 0.46,
+          "zoom": 2.0,
+          "note": "Ger Johan Anderssons exakta födelseår 1699 och dödsdatum 20 februari 1766."
+        }
+      ],
+      "parsedText": {
+        "sv": "DRAGSFJÄRD KOMMUNIONBOK 1763–1768 · NORDANÅ BERGAS (s. 42, Kuva 118)\n\nBd. Anders Johanss. | Natus 8/2 1727\nHr. Maria Andersdr | Natus 11/2 1728\nFad. Johan Andersson | Natus 1699 | Obiit 20/2 1766",
+        "notes": "Originalscan från SSHY (JK623, Kuva 118)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1724-jens-mette-vigsel",
+      "title": "Originalscan · Horsens Viede 1724: Jens Jensen (Blok) & Mette Marie Christensdatter",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok · Rigsarkivet Danmark",
+      "date": "8 oktober 1724",
+      "year": 1724,
+      "imageUrl": "assets/images/dk_horsens_1724_jens_mette_vigsel.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) 1657–1732, bsid=509145, opslag 121/186, fol. 157 (bild 27439548) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/27439548",
+      "summary": "Trolovning 11 juni och vigsel 8 oktober 1724 i Horsens kirke (Kær herred) för morfars gen. 10-anfäder Jens Jensen Blok d.ä. och Mette Marie Christensdatter, med Henrich Christensen som förste forlover.",
+      "peopleIds": [
+        "jens-jensen-blok-da",
+        "mette-marie-christensdatter-horsens"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "11 Jun trol. / 8 Octob 1724 viedt: Jens Jensen & Mette Marie Christensdatter",
+          "x": 0.45,
+          "y": 0.37,
+          "zoom": 2.0,
+          "note": "Forlofsmænd: Henrich Christensen og Niels Pedersen i Sønder Gaarde."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN VIEDE 1724 (fol. 157, bsid=509145 op 121)\n\n1724 d. 11 Jun: Jens Jenss[en] og Mette Marie Christensdr i Horsens trol: d. 8 Octob: viedt.\nForlofsmænd: Henrich Christens[en] og Niels Peders[en] i Sønder Gaarde.",
+        "notes": "Originalscan från Rigsarkivet Arkivalieronline (bild 27439548)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1763-jens-blok-dod",
+      "title": "Färgscan · Horsens Døde 1763: Jens Blok d.ä., 67 år (9 oktober 1763)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "9 oktober 1763",
+      "year": 1763,
+      "imageUrl": "assets/images/dk_horsens_1763_jens_blok_dod.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) 1733–1769, bsid=719357, opslag 88/120, fol. 111 (bild 97149491) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97149491",
+      "summary": "Högupplöst färgscan av begravningsnotisen 9 oktober 1763 i Horsens kirke: 'd. 9de Octobr begr: Jens Blok gl. 67 Aar' — vilket daterar hans födelse till ca 1696.",
+      "peopleIds": [
+        "jens-jensen-blok-da"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 9de Octobr [1763] begr: Jens Blok gl. 67 Aar",
+          "x": 0.45,
+          "y": 0.77,
+          "zoom": 2.0,
+          "note": "Ger födelseåret ca 1696 (1763 − 67 år)."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN DØDE 1763 (fol. 111, bsid=719357 op 88)\n\nd. 9de Octobr begr: Jens Blok gl. 67 Aar.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97149491)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1766-mette-marie-dod",
+      "title": "Färgscan · Horsens Døde 1766: Jens Bloks Enke (Mette Marie Christensdatter, 7 dec 1766)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "7 december 1766",
+      "year": 1766,
+      "imageUrl": "assets/images/dk_horsens_1766_mette_marie_dod.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) 1733–1769, bsid=719357, opslag 94/120, fol. 117 (bild 97149497) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97149497",
+      "summary": "Högupplöst färgscan av begravningen 7 december 1766 i Horsens sogn för 'Jens Bloks Enke i Horsens' (Mette Marie Christensdatter), tre år efter maken Jens Bloks död 1763.",
+      "peopleIds": [
+        "mette-marie-christensdatter-horsens",
+        "jens-jensen-blok-da"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 7 Dec [1766] begr. Jens Bloks Enke i Horsens",
+          "x": 0.42,
+          "y": 0.72,
+          "zoom": 2.0,
+          "note": "Mette Marie Christensdatter överlevde maken Jens Blok med tre år."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN DØDE 1766 (fol. 117, bsid=719357 op 94)\n\nd. 7 Dec begr. Jens Bloks Enke i Horsens.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97149497)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1735-jorgen-johanne-vigsel",
+      "title": "Färgscan · Horsens Viede 1735: Jørgen Andersen & Johanne Pedersdatter af Kinderup",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "16 oktober 1735",
+      "year": 1735,
+      "imageUrl": "assets/images/dk_horsens_1735_jorgen_johanne_vigsel.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) 1733–1769, bsid=719357, opslag 99/120 (bild 97149502) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97149502",
+      "summary": "Högupplöst färgscan av vigseln 16 oktober 1735 i Horsens kirke mellan änklingen Jørgen Andersen och Johanne Pedersdatter af Kinderup — föräldrar till Søren Jørgensen (f. 1747).",
+      "peopleIds": [
+        "jorgen-andersen-kinderup",
+        "johanne-pedersdatter-kinderup"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 16 Octob [1735]: Copuleret Jørgen Andersen og Johanne Pedersdatter af Kienderup",
+          "x": 0.45,
+          "y": 0.72,
+          "zoom": 1.9,
+          "note": "Sponsorer: Chresten Pedersen af Horsens og Søren Poulsen i Kinderup."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN COPULEREDE 1735 (bsid=719357 op 99)\n\n1735 d. 16 Octob: Copuleret Jørgen Andersen og Johanne Pedersdatter af Kienderup.\nSp: Chresten Peders[en] af Horsens og Søren Pouls[en] i Kienderup.",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97149502)."
+      }
+    },
+    {
+      "id": "art-dk-horsens-1760-jorgen-kinderup-dod",
+      "title": "Färgscan · Horsens Døde 1760: Jørgen Andersen i Kinderup, 62½ år (28 dec 1760)",
+      "branch": "mf",
+      "category": "documents",
+      "type": "Originalkyrkbok (färg) · Rigsarkivet Danmark",
+      "date": "28 december 1760",
+      "year": 1760,
+      "imageUrl": "assets/images/dk_horsens_1760_jorgen_kinderup_dod.jpg",
+      "archiveRef": "Horsens Sogn (Kær herred) 1733–1769, bsid=719357, opslag 86/120 (bild 97149489) · Rigsarkivet AO",
+      "credit": "Rigsarkivet Danmark / Arkivalieronline (Public domain)",
+      "sourceUrl": "https://api.rigsarkivet.dk/ao/v1/images/97149489",
+      "summary": "Högupplöst färgscan av begravningsnotisen 28 december 1760 i Horsens sogn: 'begr: Jørgen Andresen i Kinderup gl: 62½ [Aar]', vilket daterar hans födelse till ca 1698.",
+      "peopleIds": [
+        "jorgen-andersen-kinderup"
+      ],
+      "placeId": "hals",
+      "compareWith": [],
+      "hotspots": [
+        {
+          "id": "h1",
+          "label": "d. 28de ditto [Dec 1760] begr: Jørgen Andres[en] i Kinderup gl: 62½",
+          "x": 0.45,
+          "y": 0.85,
+          "zoom": 1.9,
+          "note": "Ger födelseåret ca 1698 (62½ år gammal i dec 1760)."
+        }
+      ],
+      "parsedText": {
+        "sv": "HORSENS SOGN DØDE 1760 (bsid=719357 op 86)\n\nd. 28de ditto [Dec. 1760] begr: Jørgen Andres[en] i Kinderup gl: 62½ [Aar].",
+        "notes": "Original färgscan från Rigsarkivet Arkivalieronline (bild 97149489)."
       }
     }
   ],
