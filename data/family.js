@@ -8950,7 +8950,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Stamfar för den uradliga svenska ätten Forstenasläkten (nr 2 på Riddarhuset), belagd år 1440 i Västergötland! Upptagen i Riddarhusets och Elgenstiernas ättartavlor.",
-      "notes": "Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
+      "notes": "Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original. Märkt som trolig linje: dessa 1300–1400-talsled vilar på Elgenstiernas Svenska adelns ättartavlor (1925–1936) och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Forstenasläkten nr 2)",
         "Riddarhuset"
@@ -8965,7 +8965,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Västergötland",
           "description": "Stamfar för en av Sveriges äldsta på Riddarhuset introducerade ätter (nr 2)."
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "valdemar-i-danmark",
@@ -9712,12 +9714,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Dotter till väpnaren Karl Haraldsson Lake och sondotter till Harald Lake till Malma (1389–1412). Gift med häradshövdingen Bengt Björnsson (sparre) och mor till Cecilia Bengtsdotter.",
-      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258). Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
+      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258). Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original. Märkt som trolig linje: dessa 1300–1400-talsled vilar på Elgenstiernas Svenska adelns ättartavlor (1925–1936) och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53 & Svenske nr 258)",
         "Adelsvapen-Wiki"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "karl-haraldsson-lake",
@@ -9735,7 +9739,7 @@ window.FAMILY_DATA_DEFAULT = {
       "spouses": [],
       "branch": "fm",
       "summary": "Väpnare i Västergötland, son till Harald Lake till Malma och Märta Bengtsdotter (tre stjärnor); belagd vid arvskiftet 1432. Far till Ingrid Carlsdotter Lake.",
-      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki).",
+      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki). Märkt som trolig linje: dessa 1300–1400-talsled vilar på Elgenstiernas Svenska adelns ättartavlor (1925–1936) och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)",
         "Adelsvapen-Wiki"
@@ -9750,7 +9754,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Malma, Västergötland",
           "description": "Belagd som väpnare och son till Harald Lake vid arvskiftet 1432."
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "harald-lake-malma",
@@ -9771,7 +9777,7 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Väl belagd medeltida västgötsk frälseman och äldste stamfar för adelsätten Lake (nr 53)! Omtalas första gången den 8 maj 1389 (urfejdabrev av Erengisle Bonde) och förvärvade sätesgården Malma i Skaraborg genom jordabyte bekräftat 21 jan 1396. Död före 10 februari 1412 efter en blodig fejd med Magnus Bengtssons släkt!",
-      "notes": "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar. Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
+      "notes": "Väl belagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53, Adelsvapen-Wiki): urfejdabrev 8 maj 1389, byte om Malma 21 jan 1396, urfejdabrev 10 feb 1412 från Magnus Bengtsson mot Harald Lakes arvingar. Källkritisk not: Dessa 1300–1400-talsled vilar på Elgenstiernas ättartavlor och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original. Märkt som trolig linje: dessa 1300–1400-talsled vilar på Elgenstiernas Svenska adelns ättartavlor (1925–1936) och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)",
         "Adelsvapen-Wiki"
@@ -9795,7 +9801,9 @@ window.FAMILY_DATA_DEFAULT = {
           "place": "Västergötland",
           "description": "Magnus Bengtsson (tre liljor) utfärdade urfejdabrev mot Harald Lakes arvingar 10 feb 1412 efter att Harald dräpt hans far."
         }
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "marta-bengtsdotter-bjelke",
@@ -9815,12 +9823,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Gift med Harald Lake till Malma (1389–1412) och mor till väpnaren Karl Haraldsson Lake (belagd 1432).",
-      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53).",
+      "notes": "Källbelagd i Elgenstiernas Svenska adelns ättartavlor (Lake nr 53). Märkt som trolig linje: dessa 1300–1400-talsled vilar på Elgenstiernas Svenska adelns ättartavlor (1925–1936) och har ännu inte korskontrollerats mot ÄSF/SBL/SDHK i original.",
       "sources": [
         "Gustaf Elgenstierna: Svenska adelns ättartavlor (Lake nr 53)",
         "Adelsvapen-Wiki"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "karin-dansdotter",
@@ -11547,11 +11557,13 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Engelsk prinsessa (dotter till Harald Godwinson)",
       "summary": "Generation 30 — dotter till Englands kung Harald Godwinson! Flydde efter faderns död vid slaget vid Hastings 1066 till Skandinavien (kung Sven Estridsen) och giftes bort med Vladimir Monomach av Kiev.",
-      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Valdemar II Sejr & Mstislav I av Kiev. Källnotis: St. Pantaleon-klostrets nekrologium i Köln styrker 'Gida regina' i Rus och hennes son Harald (Mstislav I), medan själva identifieringen som kung Harald Godwinsons dotter vilar på Saxo Grammaticus (ca 1200) och de nordiska sagorna (bl.a. Knýtlinga saga).",
+      "notes": "Trolig medeltidslinje (krönikebaserad via Saxo ~1200) via Valdemar II Sejr & Mstislav I av Kiev. Källnotis: St. Pantaleon-klostrets nekrologium i Köln styrker 'Gida regina' i Rus och hennes son Harald (Mstislav I), medan själva identifieringen som kung Harald Godwinsons dotter vilar på Saxo Grammaticus (ca 1200) och de nordiska sagorna (bl.a. Knýtlinga saga). Märkt som trolig linje: St. Pantaleon-klostrets nekrologium i Köln styrker samtida 'Gida regina' i Rus och sonen Harald (Mstislav I), men själva kopplingen till engelske kung Harald Godwinson kommer först från Saxo Grammaticus (ca 1200) och de nordiska sagorna — inte från någon samtida engelsk eller rysk krönika.",
       "sources": [
         "Wikipedia (Gytha of Wessex)",
-        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Mstislav I & Ingeborg av Kiev"
-      ]
+        "Trolig medeltidslinje (Saxo ~1200 & sagorna) via Mstislav I & Ingeborg av Kiev"
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "harald-godwinson",
@@ -11571,12 +11583,14 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "gytha-thorkelsdotter",
       "occupation": "Kung av England (stupade vid Hastings 1066)",
       "summary": "Generation 31 — Englands siste anglosaxiske kung, som stupade i det världsberömda slaget vid Hastings den 14 oktober 1066 mot Vilhelm Erövraren! Far till Gytha av Wessex och morfar till Mstislav I av Kiev.",
-      "notes": "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia.",
+      "notes": "Trolig medeltidslinje (krönikebaserad via Saxo ~1200) via Present → Bille → Skarsholm → Valdemar Sejr → Ingeborg av Kiev → Mstislav I → Gytha av Wessex. Källa: Wikipedia. Märkt som trolig linje: St. Pantaleon-klostrets nekrologium i Köln styrker samtida 'Gida regina' i Rus och sonen Harald (Mstislav I), men själva kopplingen till engelske kung Harald Godwinson kommer först från Saxo Grammaticus (ca 1200) och de nordiska sagorna — inte från någon samtida engelsk eller rysk krönika.",
       "sources": [
         "Wikipedia (Harold Godwinson, slaget vid Hastings 1066)",
         "Bayeux-tapeten (Scen 57)",
-        "Anfader (vedertagen medeltidsgenealogi, indirekta/krönikebaserade led) via Gytha av Wessex & Mstislav I"
-      ]
+        "Trolig medeltidslinje (Saxo ~1200 & sagorna) via Gytha av Wessex & Mstislav I"
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "vsevolod-i-av-kiev",
@@ -12003,8 +12017,8 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": "peder-torbernsen-galen",
       "motherId": "gyde-lagesdatter",
       "occupation": "Riddare till Lyngbygaard",
-      "summary": "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; öppnar den väl underbyggda (vedertagen medeltidsgenealogi) vägen till Skjalm Hvide.",
-      "notes": "Huvudvägen till Skjalm Hvide (vedertagen medeltidsgenealogi). Bör i likhet med övriga Hvide-led på sikt kontrolleras i original mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
+      "summary": "Generation 21 — riddare till Lyngbygaard, nämnd från 1364. Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen; ovanför honom löper den troliga medeltidslinjen mot Skjalm Hvide.",
+      "notes": "Gift med Kirstine Eriksdatter Skarsholm och far till Inger Torbensdatter Galen. Länken vidare uppåt till föräldrarna Peder Torbernsen Galen & Gyde Lagesdatter (och därifrån till Skjalm Hvide) är markerad som trolig linje tills den kontrollerats i originalbrev eller mot Michael Kræmmers stamtavla i Danmarks Adels Aarbog 2009–2011.",
       "sources": [
         "Danmarks Adels Aarbog (Galen / Hvide)",
         "Corpus Nobiliorum & Claus Bechgaard / Finn Holbek (avskrift ur DAA)"
@@ -12027,11 +12041,13 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Adelsman (ätten Galen)",
       "summary": "Generation 22 — nämnd från 1316, död före 1364. Gift med Gyde Lagesdatter och far till Torben Pedersen Galen.",
-      "notes": "Primärkällebelagd 24 mars 1316 på Själlands landsting i Ringsted (Diplomatarium Danicum 2. rk. VII nr. 361), där modern fru Kristine (dotter av herr Jens Sjællandsfar d.ä.) med samtycke av sonen 'Petro Thørbænsun filio suo' och svärsonen Anders Jensen skötte sitt gods i Vindinge (Sværdborg sogn, Hammer herred) till S:t Agnete kloster i Roskilde. Redovisad i Danmarks Adels Aarbog 1893, s. 157–158.",
+      "notes": "Primärkällebelagd 24 mars 1316 på Själlands landsting i Ringsted (Diplomatarium Danicum 2. rk. VII nr. 361), där modern fru Kristine (dotter av herr Jens Sjællandsfar d.ä.) med samtycke av sonen 'Petro Thørbænsun filio suo' och svärsonen Anders Jensen skötte sitt gods i Vindinge (Sværdborg sogn, Hammer herred) till S:t Agnete kloster i Roskilde. Redovisad i Danmarks Adels Aarbog 1893, s. 157–158. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Diplomatarium Danicum 2. rk. VII nr. 361 (24 mars 1316, Ringsted): https://tekstnet.dk/books/dipdan/1316/dd_13160324001/",
         "Danmarks Adels Aarbog 1893, s. 157–158 & 1897, s. 500 (Galen)"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "torbern-jonsen-galen",
@@ -12050,12 +12066,14 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Dansk storman",
       "summary": "Generation 23 — nämnd 1299–1306, son till kungliga rådet och gældkern Jon Jonsen Litle och far till Peder Torbernsen Galen.",
-      "notes": "Primärkällebelagd som son till Jon Jonsen Litle i gåvobrevet till Esrum kloster 25 mars 1299 (Diplomatarium Danicum 2. rk. V nr. 27: 'ac filiorum nostrorum Thorberni, Iohannis et Iacobi'). Nämns 2 okt 1306 (Dipl. Dan. 2. rk. VI nr. 27) som tidigare ägare av gods i Vindinge (Sværdborg sogn, Hammer herred) — samma gods som änkan fru Kristine (Jens Sjællandsfars dotter) skötte 1316 med samtycke av sonen Peder Torbernsen. Torbern dog sannolikt före sin far 1307 (vilket förklarar att DBL kallar systern Cæcilie faderns enda efterlevande barn 1307).",
+      "notes": "Primärkällebelagd som son till Jon Jonsen Litle i gåvobrevet till Esrum kloster 25 mars 1299 (Diplomatarium Danicum 2. rk. V nr. 27: 'ac filiorum nostrorum Thorberni, Iohannis et Iacobi'). Nämns 2 okt 1306 (Dipl. Dan. 2. rk. VI nr. 27) som tidigare ägare av gods i Vindinge (Sværdborg sogn, Hammer herred) — samma gods som änkan fru Kristine (Jens Sjællandsfars dotter) skötte 1316 med samtycke av sonen Peder Torbernsen. Torbern dog sannolikt före sin far 1307 (vilket förklarar att DBL kallar systern Cæcilie faderns enda efterlevande barn 1307). Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Diplomatarium Danicum 2. rk. V nr. 27 (25 mars 1299, Slangerup): https://tekstnet.dk/books/dipdan/1299/dd_12990325001/",
         "Diplomatarium Danicum 2. rk. VI nr. 27 (2 okt 1306, Vordingborg): https://tekstnet.dk/books/dipdan/1306/dd_13061002001/",
         "Danmarks Adels Aarbog 1893, s. 157–158 (Galen, Litle-linien)"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "jon-jonsen-litle",
@@ -12074,13 +12092,15 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": "cecilie-ebbesdatter-hvide",
       "occupation": "Kungligt råd & gældker i Skåne (1264)",
       "summary": "Generation 24 — en av Danmarks mäktigaste stormän under 1200-talets slut: kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264. Ärvde stora Hvide-gods (bl.a. Hørningsholm) genom sin mor Cecilie Ebbesdatter.",
-      "notes": "Kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264 enligt Dansk Biografisk Leksikon. Primärkällebelagd i Diplomatarium Danicum: 18 nov 1248 (nr. 289) som son till Jon Reinmodsen och Cecilie (med morbrodern Peder Ebbesen), 25 mars 1299 (nr. 27) då han med hustrun Ingefred och sönerna Thorbern, Johannes och Jacob beseglar sin donation till Esrum kloster, samt 25 juli 1306 (nr. 17) då han skänker byn Uvelse och nämner kusinen fru Cecilie, dotter till herr Peder Ebbesen.",
+      "notes": "Kungligt råd och utnämnd till gældker (kunglig ståthållare i Skåne) 1264 enligt Dansk Biografisk Leksikon. Primärkällebelagd i Diplomatarium Danicum: 18 nov 1248 (nr. 289) som son till Jon Reinmodsen och Cecilie (med morbrodern Peder Ebbesen), 25 mars 1299 (nr. 27) då han med hustrun Ingefred och sönerna Thorbern, Johannes och Jacob beseglar sin donation till Esrum kloster, samt 25 juli 1306 (nr. 17) då han skänker byn Uvelse och nämner kusinen fru Cecilie, dotter till herr Peder Ebbesen. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Diplomatarium Danicum 1. rk. VII nr. 289 (18 nov 1248): https://tekstnet.dk/books/dipdan/1248/dd_12481118001/",
         "Diplomatarium Danicum 2. rk. V nr. 27 (25 mars 1299): https://tekstnet.dk/books/dipdan/1299/dd_12990325001/",
         "Diplomatarium Danicum 2. rk. VI nr. 17 (25 juli 1306): https://tekstnet.dk/books/dipdan/1306/dd_13060725002/",
         "Dansk Biografisk Leksikon (Jon Jonsen Litle): https://biografiskleksikon.lex.dk/Jon_Jonsen_Litle"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "cecilie-ebbesdatter-hvide",
@@ -12099,12 +12119,14 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Adelsdam (Hvide-ätten)",
       "summary": "Generation 25 — dotter till Ebbe Sunesen Hvide (som stupade vid Lena 1208), gift med den skånske stormannen Jon Reimodsen och mor till Jon Jonsen Litle.",
-      "notes": "Primärkällebekräftad i medeltidsbrev: i mageskiftet 18 november 1248 i Ringsted (Diplomatarium Danicum 1. rk. VII nr. 289) uppger sonen Jon Jonsen ('Ion, filius Ion filii Ræynmoth') att han ärvt jord i Lille Værløse efter sin avlidna mor Cecilie ('post mortem matris nostre pie recordacionis Cecilie') och kallar samtidigt Peder Ebbesen (son till Ebbe Sunesen Hvide) för 'vår käraste morbror' ('domini Petri filii Ebbonis karissimi auunculi nostri'). Tidigare notis om frågetecken på Vikingekonger.dk avsåg i själva verket namneopkald på sondottern Cecilie (#432.711), inte denna länk.",
+      "notes": "Primärkällebekräftad i medeltidsbrev: i mageskiftet 18 november 1248 i Ringsted (Diplomatarium Danicum 1. rk. VII nr. 289) uppger sonen Jon Jonsen ('Ion, filius Ion filii Ræynmoth') att han ärvt jord i Lille Værløse efter sin avlidna mor Cecilie ('post mortem matris nostre pie recordacionis Cecilie') och kallar samtidigt Peder Ebbesen (son till Ebbe Sunesen Hvide) för 'vår käraste morbror' ('domini Petri filii Ebbonis karissimi auunculi nostri'). Tidigare notis om frågetecken på Vikingekonger.dk avsåg i själva verket namneopkald på sondottern Cecilie (#432.711), inte denna länk. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Diplomatarium Danicum 1. rk. VII nr. 289 (18 nov 1248, Ringsted): https://tekstnet.dk/books/dipdan/1248/dd_12481118001/",
         "Dansk Biografisk Leksikon (Jon Jonsen Litle): https://biografiskleksikon.lex.dk/Jon_Jonsen_Litle",
         "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, efterslægtstavle för Skjalm Hvide, i referat)"
-      ]
+      ],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "ebbe-sunesen-hvide",
@@ -12123,13 +12145,15 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Dansk storman & härförare (Hvide-ätten)",
       "summary": "Generation 26 — bror till ärkebiskop Anders Sunesen och en av ledarna för den danska hären till stöd för kung Sverker den yngre i Sverige. Stupade den 31 januari 1208 i det berömda slaget vid Lena i Västergötland!",
-      "notes": "En av Danmarks mest kända medeltida stormän (son till ärkebiskop Absalons kusin Sune Ebbesen). Far till drottning Benedikta (Sverker d.y:s hustru — sidogrenssläkting) och till din anmoder Cecilie Ebbesdatter.",
+      "notes": "En av Danmarks mest kända medeltida stormän (son till ärkebiskop Absalons kusin Sune Ebbesen). Far till drottning Benedikta (Sverker d.y:s hustru — sidogrenssläkting) och till din anmoder Cecilie Ebbesdatter. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Dansk Biografisk Leksikon / Danmarks Adels Aarbog (Hvide)",
         "Corpus Nobiliorum & Finn Holbek"
       ],
       "photoUrl": "assets/images/hvide-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "sune-ebbesen-hvide",
@@ -12148,13 +12172,15 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Dansk storman & fältherre under Valdemar den store",
       "summary": "Generation 27 — en av kung Valdemar I den stores närmaste förtrogna, kusin till ärkebiskop Absalon och en av Danmarks rikaste jordägare. Begravd i Sorø Klosterkirke.",
-      "notes": "Hvide-ättens ledande man i generationen efter Skjalm Hvide; far till sju söner, däribland ärkebiskop Anders Sunesen och Ebbe Sunesen.",
+      "notes": "Hvide-ättens ledande man i generationen efter Skjalm Hvide; far till sju söner, däribland ärkebiskop Anders Sunesen och Ebbe Sunesen. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Dansk Biografisk Leksikon (Sune Ebbesen)",
         "Danmarks Adels Aarbog (Hvide)"
       ],
       "photoUrl": "assets/images/hvide-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "ebbe-skjalmsen-hvide",
@@ -12173,13 +12199,15 @@ window.FAMILY_DATA_DEFAULT = {
       "motherId": null,
       "occupation": "Dansk storman & klostergrundare (Sorø)",
       "summary": "Generation 28 — son till Skjalm Hvide och bror till Asser Rig (ärkebiskop Absalons far). Grundade tillsammans med sina bröder benediktinklostret i Sorø på Själland.",
-      "notes": "Även en andra trolig väg till Ebbe Skjalmsen & Skjalm Hvide löper via Barnum Eriksens namnlösa hustru → Peder Tygesen till Vedby → Tyge Jurisen (d. 1280, \"antaget\") → Juris Stigsen → Stig Tokesen → Toke Ebbesen → Ebbe Skjalmsen.",
+      "notes": "Även en andra trolig väg till Ebbe Skjalmsen & Skjalm Hvide löper via Barnum Eriksens namnlösa hustru → Peder Tygesen till Vedby → Tyge Jurisen (d. 1280, \"antaget\") → Juris Stigsen → Stig Tokesen → Toke Ebbesen → Ebbe Skjalmsen. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Dansk Biografisk Leksikon (Ebbe Skjalmsen)",
         "Danmarks Adels Aarbog (Hvide)"
       ],
       "photoUrl": "assets/images/hvide-vapen.jpg",
-      "photoFit": "contain"
+      "photoFit": "contain",
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "skjalm-hvide",
@@ -12198,14 +12226,16 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": null,
       "motherId": null,
       "occupation": "Själlands mäktigaste hövding & Knud Lavards fosterfar",
-      "summary": "Generation 29 — stamfar för Danmarks mäktigaste medeltida stormannasläkt (Hvideslægten) och fosterfar till din andre anfader Sankt Knud Lavard! Hans grav flyttades till Sorø Klosterkirke.",
-      "notes": "Anfader (vedertagen medeltidsgenealogi) via Galen → Jon Jonsen Litle → Cecilie Ebbesdatter → Ebbe Sunesen → Sune Ebbesen → Ebbe Skjalmsen. Notera att ärkebiskop Absalon (Köpenhamns grundare) och drottning Benedikta är sidogrenssläktingar via Skjalm Hvide, inte raka anfäder. En andra trolig väg går via Barnum Eriksens hustru → Peder Tygesen → Toke Ebbesen.",
+      "summary": "Generation 29 — stamfar för Danmarks mäktigaste medeltida stormannasläkt (Hvideslægten) och fosterfar till Sankt Knud Lavard — här redovisad som trolig linje tills Galen-skarven kontrollerats i original! Hans grav flyttades till Sorø Klosterkirke.",
+      "notes": "Trolig medeltidslinje (vedertagen DAA-genealogi) via Galen → Jon Jonsen Litle → Cecilie Ebbesdatter → Ebbe Sunesen → Sune Ebbesen → Ebbe Skjalmsen. Notera att ärkebiskop Absalon (Köpenhamns grundare) och drottning Benedikta är sidogrenssläktingar via Skjalm Hvide, inte raka anfäder. En andra trolig väg går via Barnum Eriksens hustru → Peder Tygesen → Toke Ebbesen. Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Danmarks Adels Aarbog 2009–2011 (Michael Kræmmer, i referat)",
         "Dansk Wikipedia & Lex.dk (Hvideslægten)",
         "Corpus Nobiliorum & Vikingekonger.dk"
       ],
-      "photoFit": "cover"
+      "photoFit": "cover",
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "vladimir-den-store",
@@ -17017,11 +17047,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Gift med Peder Torbernsen Galen till Lyngbygaard och mor till Torben Pedersen Galen. Död före 1379, då barnen skiftade hennes gods i Skåne emellan sig.",
-      "notes": "",
+      "notes": "Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Danmarks Adels Aarbog (Galen, via avskrift clausbechgaard.dk/1860.htm)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "jon-reinmodsen",
@@ -17042,11 +17074,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Själländsk storman (död före 1248), gift med Cecilie Ebbesdatter av Hvidesläkten och far till det kungliga rådet Jon Jonsen Litle (d. 1307).",
-      "notes": "",
+      "notes": "Märkt som trolig linje: stegen 1248–1316 längre upp (Jon Jonsen Litle → Torbern Jonsen → Peder Torbernsen) är primärkällebelagda i Diplomatarium Danicum, men själva skarven Torben Pedersen Galen → Peder Torbernsen Galen & Gyde Lagesdatter bygger ännu på sekundära avskrifter ur DAA 1893 och har inte kontrollerats i originalbrev eller Michael Kræmmers DAA 2009–2011.",
       "sources": [
         "Dansk Biografisk Leksikon: Jon Jonsen Litle (lex.dk)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "christiern-daa",
@@ -17641,12 +17675,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Englands mäktigaste storman under kung Knut den store och Edvard Bekännaren, earl av Wessex, gift med den danska stormannadottern Gytha Thorkelsdotter (Ulf jarls syster) och far till kung Harald Godwinson!",
-      "notes": "",
+      "notes": "Märkt som trolig linje: St. Pantaleon-klostrets nekrologium i Köln styrker samtida 'Gida regina' i Rus och sonen Harald (Mstislav I), men själva kopplingen till engelske kung Harald Godwinson kommer först från Saxo Grammaticus (ca 1200) och de nordiska sagorna — inte från någon samtida engelsk eller rysk krönika.",
       "sources": [
         "Encyclopedia.com / Oxford DNB: Harold II & Godwin",
         "Anglo-Saxon Chronicle"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "gytha-thorkelsdotter",
@@ -17667,12 +17703,14 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Syster till Ulf jarl (Sven Estridsens far — därmed skapas en mäktig koppling mellan dina danska och engelska anor!), gift med earl Godwin av Wessex och mor till Englands siste anglosaxiske kung Harald Godwinson (stupad vid Hastings 1066).",
-      "notes": "",
+      "notes": "Märkt som trolig linje: St. Pantaleon-klostrets nekrologium i Köln styrker samtida 'Gida regina' i Rus och sonen Harald (Mstislav I), men själva kopplingen till engelske kung Harald Godwinson kommer först från Saxo Grammaticus (ca 1200) och de nordiska sagorna — inte från någon samtida engelsk eller rysk krönika.",
       "sources": [
         "Dansk Biografisk Leksikon: Ulf – jarl (lex.dk)",
         "Oxford DNB / Historic UK: Harold II Godwinson"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "salomea-av-berg",
@@ -18323,11 +18361,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Adelsman av frankisk börd, gift med Aeda och far till Oda av Sachsen (enligt Hrotsvits krönika om klostret Gandersheim).",
-      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna.",
+      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna. Märkt som trolig linje eftersom namnen saknas hos den samtida släktingen Agius (874) och endast återges hos Hrotsvit av Gandersheim ca 100 år senare (ca 973).",
       "sources": [
         "Deutsche Biographie (ADB): Liudolf (sfz53551)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "aeda",
@@ -18348,11 +18388,13 @@ window.FAMILY_DATA_DEFAULT = {
       ],
       "branch": "fm",
       "summary": "Gift med Billung och mor till Oda av Sachsen (nämnd i Gandersheims grundningskrönika).",
-      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna.",
+      "notes": "Källnotis: De exakta föräldranamnen Billung och Aeda är enbart kända genom Hrotsvit av Gandersheim (ca 973, vid det kloster dottern Oda själv grundade) — den samtide munken Agius (ca 874) omtalar enbart Odas förnäma frankiska börd utan att namnge föräldrarna. Märkt som trolig linje eftersom namnen saknas hos den samtida släktingen Agius (874) och endast återges hos Hrotsvit av Gandersheim ca 100 år senare (ca 973).",
       "sources": [
         "Deutsche Biographie (ADB): Liudolf (sfz53551)"
       ],
-      "events": []
+      "events": [],
+      "isProbable": true,
+      "certainty": "probable"
     },
     {
       "id": "dietrich-av-westfalen",
@@ -27192,7 +27234,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Sorø Klosterkirke, Själland, Danmark",
       "credit": "Wikimedia Commons · CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sor%C3%B8_Klosterkirke.jpg",
-      "summary": "Den monumentala tegelkyrkan i Sorø på Själland — grundad av din anfader Ebbe Skjalmsen och hans bröder, och gravkyrka för både Skjalm Hvide (d. ca 1113), Sune Ebbesen (d. 1186) och ärkebiskop Absalon.",
+      "summary": "Den monumentala tegelkyrkan i Sorø på Själland — grundad av Ebbe Skjalmsen (i den troliga Galen/Hvide-linjen) och hans bröder, och gravkyrka för både Skjalm Hvide (d. ca 1113), Sune Ebbesen (d. 1186) och ärkebiskop Absalon.",
       "peopleIds": [
         "skjalm-hvide",
         "ebbe-skjalmsen-hvide",
@@ -27216,7 +27258,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "SORØ KLOSTERKIRKE — HVIDESLÆGTENS KÄRNA\n\nKlostret grundades av Skjalm Hvides söner (bl.a. din anfader Ebbe Skjalmsen) och byggdes ut till Danmarks största klosterkyrka.\n\nKedjan (vedertagen medeltidsgenealogi): Inger Galen → Torben Pedersen Galen → Peder Torbernsen → Torbern Jonsen → Jon Jonsen Litle (gældker 1264) → Cecilie Ebbesdatter → Ebbe Sunesen (Lena 1208) → Sune Ebbesen → Ebbe Skjalmsen → Skjalm Hvide.",
+        "sv": "SORØ KLOSTERKIRKE — HVIDESLÆGTENS KÄRNA\n\nKlostret grundades av Skjalm Hvides söner (bl.a. Ebbe Skjalmsen) och byggdes ut till Danmarks största klosterkyrka.\n\nKedjan (trolig medeltidslinje tills Galen-skarven kontrollerats i original): Inger Galen → Torben Pedersen Galen → Peder Torbernsen → Torbern Jonsen → Jon Jonsen Litle (gældker 1264) → Cecilie Ebbesdatter → Ebbe Sunesen (Lena 1208) → Sune Ebbesen → Ebbe Skjalmsen → Skjalm Hvide.",
         "notes": "Ärkebiskop Absalon vilar bakom högaltaret (sidogrenssläkting, ej anfader)."
       }
     },
@@ -27752,7 +27794,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Danmarks Adels Aarbog · Hvidesläkten",
       "credit": "Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coatofarms-Hvide.jpg",
-      "summary": "En sjuuddig stjärna i silver på blå sköld — ett av Hvidesläktens heraldiska märken (senare även fört i olika grenar under medeltiden). Via Inger Galens far Torben Pedersen Galen, kungliga rådet Jon Jonsen Litle, Cecilie Ebbesdatter, Ebbe Sunesen (stupad vid Lena 1208), Sune Ebbesen och Ebbe Skjalmsen når din släkt (vedertagen medeltidsgenealogi) ända upp till Skjalm Hvide (d. ca 1113), Knud Lavards fosterfar.",
+      "summary": "En sjuuddig stjärna i silver på blå sköld — ett av Hvidesläktens heraldiska märken (senare även fört i olika grenar under medeltiden). Via Inger Galens far Torben Pedersen Galen, kungliga rådet Jon Jonsen Litle, Cecilie Ebbesdatter, Ebbe Sunesen (stupad vid Lena 1208), Sune Ebbesen och Ebbe Skjalmsen löper en trolig medeltidslinje ända upp till Skjalm Hvide (d. ca 1113), Knud Lavards fosterfar.",
       "peopleIds": [
         "skjalm-hvide",
         "ebbe-skjalmsen-hvide",
@@ -27776,7 +27818,7 @@ window.FAMILY_DATA_DEFAULT = {
         }
       ],
       "parsedText": {
-        "sv": "HVIDESLÄKTEN (SKJALM HVIDES ÄTT)\n\nGenom Inger Torbensdatter Galens far Torben Pedersen Galen leder en väl belagd kedja (vedertagen medeltidsgenealogi) via Jon Jonsen Litle och Ebbe Sunesen (stupad 1208) upp till Skjalm Hvide (d. ca 1113).",
+        "sv": "HVIDESLÄKTEN (SKJALM HVIDES ÄTT)\n\nGenom Inger Torbensdatter Galens far Torben Pedersen Galen leder en trolig medeltidslinje (ej ännu originalkontrollerad i Galen-skarven) via Jon Jonsen Litle och Ebbe Sunesen (stupad 1208) upp till Skjalm Hvide (d. ca 1113).",
         "notes": "Äldre dansk vapenlitografi, Public domain."
       }
     },
@@ -28437,7 +28479,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Sorø Klosterkirke / Nationalmuseet · Inskrift: HIC IACET SCELMO AVVS DOMI ABSALONI ARCHIEPI",
       "credit": "Wikimedia Commons (CC BY 3.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skjalm_(blyplade).jpg",
-      "summary": "Den äkta medeltida blyplattan från din anfar Skjalm Hvides (d. ca 1113) egen grav i Sorø Klosterkirke! När sonsonen ärkebiskop Absalon flyttade Skjalms kvarlevor till det nybyggda släktklostret i Sorø lades denna platta i graven med inskriften: 'HIC IACET SCELMO AVVS DOMI ABSALONI ARCHIEPI' ('Här vilar Skjalm, ärkebiskop herr Absalons farfar').",
+      "summary": "Den äkta medeltida blyplattan från Skjalm Hvides (d. ca 1113, trolig medeltidslinje via Galen) egen grav i Sorø Klosterkirke! När sonsonen ärkebiskop Absalon flyttade Skjalms kvarlevor till det nybyggda släktklostret i Sorø lades denna platta i graven med inskriften: 'HIC IACET SCELMO AVVS DOMI ABSALONI ARCHIEPI' ('Här vilar Skjalm, ärkebiskop herr Absalons farfar').",
       "peopleIds": [
         "skjalm-hvide",
         "ebbe-skjalmsen-hvide"
@@ -28662,7 +28704,7 @@ window.FAMILY_DATA_DEFAULT = {
       "archiveRef": "Radziwiłł-krönikan (1400-tal, kopia efter 1200-talsförlaga)",
       "credit": "Wikimedia Commons (CC BY-SA 4.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mstislav1.jpg",
-      "summary": "Medeltida bokminiatyr ur den illustrerade Radziwiłł-krönikan föreställande storfursten Mstislav I den store av Kiev (1076–1132) på sin tron. Mstislav var son till Vladimir Monomach & Gytha av Wessex (Harald Godwinsons dotter), gift med svenska kungadottern Kristina Ingesdotter och far till Ingeborg av Kiev (Valdemar den stores mor)!",
+      "summary": "Medeltida bokminiatyr ur den illustrerade Radziwiłł-krönikan föreställande storfursten Mstislav I den store av Kiev (1076–1132) på sin tron. Mstislav var son till Vladimir Monomach & Gytha av Wessex (enligt Saxo ~1200 dotter till Harald Godwinson — trolig linje), gift med svenska kungadottern Kristina Ingesdotter och far till Ingeborg av Kiev (Valdemar den stores mor)!",
       "peopleIds": [
         "mstislav-i-av-kiev",
         "kristina-ingesdotter",
@@ -33327,10 +33369,10 @@ window.FAMILY_DATA_DEFAULT = {
       "id": "story-1066",
       "yearLabel": "1066",
       "year": 1066,
-      "certainty": "strong",
-      "certaintyLabel": "Vedertagen medeltidsgenealogi",
+      "certainty": "probable",
+      "certaintyLabel": "Trolig medeltidslinje (Saxo ~1200)",
       "title": "Slaget vid Hastings: Kung Harald Godwinson",
-      "text": "Den 14 oktober 1066 stupar Englands siste anglosaxiske kung Harald Godwinson mot Vilhelm Erövraren vid Hastings — förevigat på Bayeux-tapeten. Hans dotter Gytha av Wessex flyr till Skandinavien, gifter sig med Vladimir Monomach av Kiev och blir via Mstislav I (gift med svenske kung Inge den äldres dotter Kristina) och Ingeborg av Kiev morfars mor till kung Valdemar I den store.",
+      "text": "Den 14 oktober 1066 stupar Englands siste anglosaxiske kung Harald Godwinson mot Vilhelm Erövraren vid Hastings — förevigat på Bayeux-tapeten. Enligt Saxo Grammaticus (ca 1200) och de nordiska sagorna flydde hans dotter Gytha av Wessex till Norden, gifte sig med Vladimir Monomach av Kiev och blev mor till Mstislav I (som i Köln-nekrologiet faktiskt kallas son till 'Gida regina'). Eftersom kopplingen till kung Harald saknas i samtida engelska och ryska källor är grenen markerad som trolig linje.",
       "peopleIds": [
         "harald-godwinson",
         "gytha-av-wessex",
@@ -33345,10 +33387,10 @@ window.FAMILY_DATA_DEFAULT = {
       "id": "story-1102",
       "yearLabel": "ca 1102–1161",
       "year": 1102,
-      "certainty": "strong",
-      "certaintyLabel": "Vedertagen medeltidsgenealogi",
+      "certainty": "probable",
+      "certaintyLabel": "Trolig medeltidslinje (Galen-skarven)",
       "title": "Skjalm Hvide & Sorø Klosterkirke",
-      "text": "Själlands mäktigaste hövding Skjalm Hvide (fosterfar till Sankt Knud Lavard) blir stamfar för Danmarks största medeltida stormannaätt. Hans söner (bl.a. din anfader Ebbe Skjalmsen) grundar Sorø kloster, och via Sune Ebbesen, Ebbe Sunesen, Cecilie och skånske gældkern Jon Jonsen Litle (d. 1307) löper linjen direkt in i ätten Galen.",
+      "text": "Själlands mäktigaste hövding Skjalm Hvide (fosterfar till Sankt Knud Lavard) blir stamfar för Danmarks största medeltida stormannaätt. Hans söner (bl.a. Ebbe Skjalmsen) grundar Sorø kloster, och via Sune Ebbesen, Ebbe Sunesen, Cecilie och skånske gældkern Jon Jonsen Litle (d. 1307) löper linjen in i ätten Galen (märkt som trolig linje tills skarven Torben Pedersen Galen → Peder Torbernsen kontrollerats i original eller DAA 2009–2011).",
       "peopleIds": [
         "skjalm-hvide",
         "ebbe-skjalmsen-hvide",
@@ -34105,7 +34147,7 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactCaption": "Samtida silverbrakteat från 1157 (Nationalmuseet) präglad vid Valdemar I den stores och drottning Sofia av Minsks bröllop — två av dina direkta anor i generation 27.",
       "paragraphs": [
         {
-          "text": "När man följer adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] öppnar sig både svensk medeltidsadel och det danska kungahuset. På Kerstins fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — leder [[hakan-larsson-dufva|Håkan Larsson Dufva]], [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], [[bengt-pedersson-svenske|Bengt Pedersson Svenske]] (dömd till döden 1567 men levde i 30 år till!) och [[torsten-brunsson-forstena|Torsten Brunsson]] till [[sven-brynjulfsson-forstena|Forstenasläkten (nr 2)]], [[lindorm-jonsson|Lindorm Jönsson]] (1377–1415), [[jons-abjornsson|Jöns Abjörnsson]] (trolig anförlust med Krummegrenen till [[gisle-i-vallersten|Gisle i Vällersten]] år 1310) samt [[harald-lake-malma|Harald Lake till Malma]] år 1389."
+          "text": "När man följer adelslinjerna bakom [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] öppnar sig både svensk medeltidsadel och det danska kungahuset. På Kerstins fäderne — väl belagt i Elgenstiernas ättartavlor och hos Tjörns släktforskare — leder [[hakan-larsson-dufva|Håkan Larsson Dufva]], [[brita-svensdotter-stalhandske|Brita Svensdotter (Stålhandske)]], [[bengt-pedersson-svenske|Bengt Pedersson Svenske]] (dömd till döden 1567 men levde i 30 år till!) och [[torsten-brunsson-forstena|Torsten Brunsson]] till [[lindorm-jonsson|Lindorm Jönsson]] (1377–1415) samt — märkta som troliga linjer eftersom 1300- och tidigt 1400-tal i Elgenstierna ännu inte korskontrollerats i original mot ÄSF/SDHK — [[sven-brynjulfsson-forstena|Sven Brynjulfsson (Forstenasläkten nr 2)]], [[jons-abjornsson|Jöns Abjörnsson]] (trolig anförlust med Krummegrenen till [[gisle-i-vallersten|Gisle i Vällersten]] år 1310) och [[harald-lake-malma|Harald Lake till Malma]] år 1389."
         },
         {
           "text": "På Kerstins möderne går den väl underbyggda huvudvägen (vedertagen i adelsforskningen) till det danska kungahuset via [[else-jorgensdatter-daa|Else Daa]], [[jorgen-eriksen-daa|Jørgen Daa]] (gift med [[kirsten-joachimsdatter-beck|Kirsten Beck]]), [[inger-torbensdatter-present|Inger Present]] och hennes far [[torben-nielsen-present|Torben Nielsen Present]] (domen 18 aug 1537). Genom gåvobrevet i Malmö den 27 mars 1471 (Lunds ärkestifts urkundsbok 4:152) knyts Torbens far [[niels-jensen-present|Niels Jensen Present]] direkt till syskonen Bille — via hustrun [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] → [[erik-bentsen-bille|Erik Bille]] → [[inger-torbensdatter-galen|Inger Galen]] → [[kirstine-eriksdatter-skarsholm|Kirstine Skarsholm]] (arvskiftet 1401) → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (brev 1407) → [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-knudsen-skarsholm|hertig Erik Knudsen]] (påven Johannes XXII:s brev 2 juni 1329!) → [[hertig-knud-valdemarsen|hertig Knud]] → kung [[valdemar-ii-sejr|Valdemar II Sejr]]!"
@@ -34114,10 +34156,10 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "Bakom Valdemar II Sejr löper den historiskt välkända danska kungalängden rakt in i vikingatiden: [[valdemar-i-danmark|Valdemar I den store]] (som tillsammans med [[sofia-av-minsk|Sofia av Minsk]] och sonen vilar i S:t Bendts Kirke i Ringsted), hans helgonförklarade far [[knud-lavard|Knud Lavard]] (mördad i Haraldsted skog 1131), [[erik-ejegod|Erik Ejegod]], [[sven-estridsen|Sven Estridsen]], [[estrid-svensdotter|Estrid Svensdotter]], [[sven-tveskagg|Sven Tveskägg]] (som ca 995 slog Nordens äldsta kungamynt med inskriften ZVEN REX AD DENER), [[harald-blatand|Harald Blåtand]] och [[gorm-den-gamle|Gorm den gamle]] (d. ca 958) vid Jellingstenarna."
         },
         {
-          "text": "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra stor dansk medeltidslinje (vedertagen medeltidsgenealogi): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (som stupade den 31 januari 1208 i slaget vid Lena i Västergötland!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon tillhörde en sidogren)."
+          "text": "Via Inger Galens far [[torben-pedersen-galen|Torben Pedersen Galen]] öppnar sig samtidigt en andra stor dansk medeltidslinje (märkt som trolig linje tills skarven Torben Pedersen → Peder Torbernsen kontrollerats mot originalbrev eller Kræmmers DAA 2009–2011): via [[peder-torbernsen-galen|Peder Torbernsen]], [[torbern-jonsen-galen|Torbern Jonsen]], kungliga rådet och gældkern [[jon-jonsen-litle|Jon Jonsen Litle]] (d. 1307), [[cecilie-ebbesdatter-hvide|Cecilie Ebbesdatter]], [[ebbe-sunesen-hvide|Ebbe Sunesen]] (som stupade den 31 januari 1208 i slaget vid Lena i Västergötland!), [[sune-ebbesen-hvide|Sune Ebbesen]] och [[ebbe-skjalmsen-hvide|Ebbe Skjalmsen]] upp till [[skjalm-hvide|Skjalm Hvide]] (d. ca 1113) — Knud Lavards fosterfar och stamfar för Danmarks mäktigaste stormannasläkt (ärkebiskop Absalon tillhörde en sidogren)."
         },
         {
-          "text": "Källkritisk överblick — fyra smala flaskhalsar: Alla de europeiska kunga- och kejsarlinjerna, Skjalm Hvide och hela den västgötska adelsgruppen (Dufva, Stålhandske, Svenske, Forstena, Lake, Ruuth och Byting) passerar fyra smala medeltida knutpunkter: (1) [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] (där 1647 års dombok lästs i referat via Sture Svengren 2003 och Elgenstierna — avgör både Västergötlandsadeln och hela den danska adels- och kungakedjan); (2) [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] som mor till [[torben-nielsen-present|Torben Nielsen Present]] (starkt stödd av 1471 års Malmöbrev, 1486 års släktskapsuppgift och Karen Ruds gravsten 1622, men inget bevarat brev nämner uttryckligen att just hon var Torbens mor — avgör Valdemar Sejr och Skjalm Hvide); (3) [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (indirekt slutledning via namn, vapen och godset Skarsholm); samt (4) [[torbern-jonsen-galen|Torbern Jonsen]] → [[peder-torbernsen-galen|Peder Torbernsen]] → [[torben-pedersen-galen|Torben Pedersen Galen]] (indirekta gods- och patronymikonlänkar som ännu ej kontrollerats mot Kræmmers DAA 2009–2011 — avgör Skjalm Hvide).",
+          "text": "Källkritisk överblick — fyra smala flaskhalsar: Alla de europeiska kunga- och kejsarlinjerna, Skjalm Hvide och hela den västgötska adelsgruppen (Dufva, Stålhandske, Svenske, Forstena, Lake, Ruuth och Byting) passerar fyra smala medeltida knutpunkter: (1) [[kerstin-larsdotter-dufva|Kerstin Larsdotter Dufva]] (där 1647 års dombok lästs i referat via Sture Svengren 2003 och Elgenstierna — avgör både Västergötlandsadeln och hela den danska adels- och kungakedjan); (2) [[inger-eriksdatter-bille|Inger Eriksdatter Bille]] som mor till [[torben-nielsen-present|Torben Nielsen Present]] (starkt stödd av 1471 års Malmöbrev, 1486 års släktskapsuppgift och Karen Ruds gravsten 1622, men inget bevarat brev nämner uttryckligen att just hon var Torbens mor — avgör Valdemar Sejr och Skjalm Hvide); (3) [[barnum-eriksen-skarsholm|Barnum Eriksen]] → [[erik-barnumsen-skarsholm|Erik Barnumsen]] (indirekt slutledning via namn, vapen och godset Skarsholm); samt (4) [[torbern-jonsen-galen|Torbern Jonsen]] → [[peder-torbernsen-galen|Peder Torbernsen]] → [[torben-pedersen-galen|Torben Pedersen Galen]] (stegen 1248–1316 längre upp har originalbrev i Diplomatarium Danicum, men skarven Torben Pedersen → Peder Torbernsen & Gyde Lagesdatter har ännu ej kontrollerats i original eller mot Kræmmers DAA 2009–2011 — därför är de 10 personerna från Peder & Gyde upp till Skjalm Hvide nu markerade som trolig linje).",
           "footnote": "Samtliga fyra länkar räknas som vedertagna i nordisk adels- och medeltidsgenealogi, men eftersom de vilar på indirekta medeltida indicier redovisas de öppet här i stället för med påhittade procentsiffror."
         }
       ],
@@ -34131,7 +34173,7 @@ window.FAMILY_DATA_DEFAULT = {
       "artifactCaption": "Samtida bysantinsk elfenbensrelief (982–983, Musée de Cluny): Kristus kröner dina förfäder kejsar Otto II och kejsarinnan Theophanu av Bysans.",
       "paragraphs": [
         {
-          "text": "Genom två kungabröllop på 1100-talet breder släktträdet bakom [[valdemar-i-danmark|Valdemar I den store]] och [[valdemar-ii-sejr|Valdemar II Sejr]] ut sig över hela Europa (vedertagen medeltidsgenealogi med indirekta och krönikebaserade led). Via Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] och hennes far [[mstislav-i-av-kiev|Mstislav I av Kiev]] går tre berömda grenar åt skilda väderstreck: till Sveriges medeltidskungar [[inge-den-aldre|Inge den äldre]], [[olof-skotkonung|Olof Skötkonung]] (Sigtunamynten ca 995) och [[erik-segersall|Erik Segersäll]] via [[kristina-ingesdotter|Kristina Ingesdotter]] och [[ingegerd-olofsdotter|Ingegerd Olofsdotter]]; samt till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]], som stupade vid slaget vid Hastings den 14 oktober 1066 och vars dotter [[gytha-av-wessex|Gytha av Wessex]] flydde till Norden och (enligt Saxo och nordiska källor) giftes bort med storfursten [[vladimir-monomach|Vladimir Monomach]]!"
+          "text": "Genom två kungabröllop på 1100-talet breder släktträdet bakom [[valdemar-i-danmark|Valdemar I den store]] och [[valdemar-ii-sejr|Valdemar II Sejr]] ut sig över hela Europa (vedertagen medeltidsgenealogi med indirekta och krönikebaserade led). Via Valdemar den stores mor [[ingeborg-av-kiev|Ingeborg av Kiev]] och hennes far [[mstislav-i-av-kiev|Mstislav I av Kiev]] går tre berömda grenar åt skilda väderstreck: till Sveriges medeltidskungar [[inge-den-aldre|Inge den äldre]], [[olof-skotkonung|Olof Skötkonung]] (Sigtunamynten ca 995) och [[erik-segersall|Erik Segersäll]] via [[kristina-ingesdotter|Kristina Ingesdotter]] och [[ingegerd-olofsdotter|Ingegerd Olofsdotter]]; samt till Englands siste anglosaxiske kung [[harald-godwinson|Harald Godwinson]], som stupade vid slaget vid Hastings den 14 oktober 1066 och vars dotter [[gytha-av-wessex|Gytha av Wessex]] enligt Saxo Grammaticus (ca 1200) och nordiska sagor flydde till Norden och giftes bort med storfursten [[vladimir-monomach|Vladimir Monomach]] (eftersom kopplingen till kung Harald saknas i samtida engelska och ryska krönikor är de fyra Hastings-leden nu markerade som trolig linje)."
         },
         {
           "text": "På fädernet löper Kievrikets furstehus vidare genom [[vsevolod-i-av-kiev|Vsevolod I]], [[jaroslav-den-vise|Jaroslav den vise]] (vars 1000-talsfresk med familjen ännu finns i Sofiakatedralen i Kiev) och [[vladimir-den-store|Vladimir den store]] (som kristnade Kievriket 988) ända till [[svjatoslav-i-kiev|Svjatoslav I]], [[igor-av-kiev|Igor]] och [[olga-av-kiev|Heliga Olga av Kiev]] (d. 969) — en av 900-talets mest omskrivna regenter i Östeuropa."
@@ -34381,7 +34423,7 @@ window.FAMILY_DATA_DEFAULT = {
           "text": "En bra släktkrönika skiljer alltid på väl belagda källor och släkttradition. De allra första sidorna i den gamla släktpärmen bygger på Magda Måneskjölds bok Våra vikingaförfäder (1959), som förväxlade den dansk-norska ätten Månesköld med den svenska Bjälboättens Magnus Minnesköld (Birger Jarls far) och hävdade härstamning från både Heliga Birgitta och Harald Hårfager. Den kedjan saknar samtida belägg — men den riktiga, källbelagda historien ner till 1300-talets Småland och Danmark är minst lika dramatisk."
         },
         {
-          "text": "I dag omfattar släktträdet 673 personer i den direkta antavlan (totalt 677 personer) och 210 arkivbilder och historiska dokument — och precis lika viktiga som de nya fynden är alla de fel som originalkyrkböckerna har räddat oss från! På mormors finska sida visade det sig t.ex. att 1700-talets präster i Dragsfjärd skrev födelsedatum som bråk med månaden överst (så '4/10 1731' var 10 april, inte 4 oktober, och '7/2 1700' var 2 juli, inte 7 februari), att 'Carl Olofsson' i Långnäs egentligen hette [[carl-olofsson-langnas|Carl Carlsson]], och att [[eva-laxell|Eva Laxell]] föddes utom äktenskapet 1839 så att styvfadern Gustaf Adolf Laxells präst- och länsmanssläkt (Ullner) inte skulle in bland anorna. På morfars danska sida avslöjade originalböckerna i Horsens att [[marie-jensdatter-horsens|Maren Jepsdatter]] felaktigt skrivits 'Marie Jensdatter' i folkräkningen 1801. Samtidigt markeras varje ännu olåst steg öppet i trädet — som Väini Holmströms födelse 1900 i Västanfjärd (där kyrkböckerna efter 1864 inte ligger fritt utlagda ännu) och de två omstridda 900-talsleden på vägen till Karl den store. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror. I de medeltida adels- och kungagrenarna redovisas även de smala nyckellänkarna (bl.a. Kerstin Larsdotter Dufva, Inger Eriksdatter Bille, Barnum Eriksen och Galen-leden) öppet utan påhittade procentsiffror."
+          "text": "I dag omfattar släktträdet 673 personer i den direkta antavlan (totalt 677 personer) och 210 arkivbilder och historiska dokument — och precis lika viktiga som de nya fynden är alla de fel som originalkyrkböckerna har räddat oss från! På mormors finska sida visade det sig t.ex. att 1700-talets präster i Dragsfjärd skrev födelsedatum som bråk med månaden överst (så '4/10 1731' var 10 april, inte 4 oktober, och '7/2 1700' var 2 juli, inte 7 februari), att 'Carl Olofsson' i Långnäs egentligen hette [[carl-olofsson-langnas|Carl Carlsson]], och att [[eva-laxell|Eva Laxell]] föddes utom äktenskapet 1839 så att styvfadern Gustaf Adolf Laxells präst- och länsmanssläkt (Ullner) inte skulle in bland anorna. På morfars danska sida avslöjade originalböckerna i Horsens att [[marie-jensdatter-horsens|Maren Jepsdatter]] felaktigt skrivits 'Marie Jensdatter' i folkräkningen 1801. Samtidigt markeras varje ännu olåst steg öppet i trädet — som Väini Holmströms födelse 1900 i Västanfjärd (där kyrkböckerna efter 1864 inte ligger fritt utlagda ännu) och de två omstridda 900-talsleden på vägen till Karl den store. I de medeltida adels- och kungagrenarna redovisas de smala nyckellänkarna (Kerstin Larsdotter Dufva, Inger Eriksdatter Bille och Barnum Eriksen) öppet utan påhittade procentsiffror, medan okontrollerade eller sent krönikebaserade sidotoppar — bl.a. Elgenstiernas 1300-talsled, Galen/Skjalm Hvide-skarven, Hastings/Harald Godwinson (Saxo ca 1200) samt Billung & Aeda (Hrotsvit ca 973) — nu är tydligt märkta som troliga linjer."
         }
       ],
       "showCritiqueCards": true
