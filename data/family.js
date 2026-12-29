@@ -23560,69 +23560,89 @@ window.FAMILY_DATA_DEFAULT = {
       "shortName": "Per Jonsson",
       "initials": "PJ",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1700-tal",
+      "birthYear": 1732,
+      "birthDate": "ca 1731–1732",
       "birthPlace": "Sifvetorp, Krokstads församling, Bohuslän",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1799,
+      "deathDate": "20 mars 1799",
+      "deathPlace": "Sifvetorp, Krokstads församling, Bohuslän",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "anna-gretha-sahlholm"
       ],
       "branch": "ff",
-      "summary": "Rusthållare på Sifvetorp i Krokstads socken, Bohuslän. Vigdes den 17 april 1774 i Krokstad med 'Jungfru' Anna Gretha Sahlholm från Dinglegårdarne och blev far till bl.a. Andreas Persson (1781–1846) på Allmuntorp.",
-      "notes": "Originalbelagd i Krokstads vigselbok C/3 s. 53 (C0041363_00035: 17 april 1774, 'Per Jonsson från Sifvetorp & Jungfru Anna Gretha Sahlholm från Dinglegårdarne') och sonen Andreas födelsenotis i C/4 (C0041364_00056: 26/28 jan 1781, 'Rusthållaren Per Jonsson & H. Anna Gretha Sahlholm').",
+      "summary": "Rusthållare på Sifvetorp i Krokstads socken, född omkring 1731–1732 (67 år vid sin död). Gift 1:o före 1765 med Anna Rasmusdotter (som avled i barnsbörd den 9 januari 1771, 33 år gammal, samma dag som sonen Jöns föddes) och 2:o den 17 april 1774 med 'Jungfru' Anna Gretha Sahlholm / Niclasdotter Dalström från Dinglegårdarne. Far till bl.a. Andreas Persson (1781–1846) på Allmuntorp. Avled som änkling i Sifvetorp den 20 mars 1799 i kräfta.",
+      "notes": "Originalbelagd i Krokstads vigselbok C/3 s. 53 (C0041363_00035: 17 april 1774, 'Per Jonsson från Sifvetorp & Jungfru Anna Gretha Sahlholm från Dinglegårdarne') och sonen Andreas födelsenotis i C/4 (C0041364_00056: 26/28 jan 1781, 'Rusthållaren Per Jonsson & H. Anna Gretha Sahlholm'). Död 20 mars 1799 (begr. 31 mars) i Sifvetorp, 67 år, kräfta (Krokstad C/4 s. 631, C0041364_00337). Första hustrun Anna Rasmusdotters död i barnsbörd 9 jan 1771 belagd i C/3 (C0041363_00328 & s. 399). Inflyttade till Sifvetorp som rusthållare omkring 1764–1765.",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 53 (vigsel 17 apr 1774, bild C0041363_00035)",
-        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 631 (död 20 mars 1799, bild C0041364_00337) & C/3 (1:a hustrun 1771, C0041363_00328)"
       ],
       "events": [
         {
           "date": "17 april 1774",
           "year": 1774,
           "type": "Vigsel",
-          "title": "Vigd i Krokstad med Jungfru Anna Gretha Sahlholm",
+          "title": "Vigd 2:o med Jungfru Anna Gretha Sahlholm",
           "placeId": "krokstad",
           "place": "Krokstad, Bohuslän",
-          "description": "Vigdes 17 april 1774 med Jungfru Anna Gretha Sahlholm från Dinglegårdarne (C/3 s. 53)."
+          "description": "Vigdes som änkling och rusthållare i Sifvetorp med Anna Gretha Sahlholm från Dinglegårdarne (C/3 s. 53)."
+        },
+        {
+          "date": "20 mars 1799",
+          "year": 1799,
+          "type": "Död",
+          "title": "Avlider i Sifvetorp, 67 år gammal",
+          "placeId": "krokstad",
+          "place": "Sifvetorp, Krokstad, Bohuslän",
+          "description": "Avled 20 mars och begravdes 31 mars 1799 i kräfta (Krokstad C/4 s. 631)."
         }
       ]
     },
     {
       "id": "anna-gretha-sahlholm",
-      "name": "Jungfru Anna Gretha Sahlholm (Dinglegårdarne & Sifvetorp)",
-      "shortName": "Anna Gretha Sahlholm",
+      "name": "Anna Gretha Niclasdotter Dalström (Sahlholm · Sifvetorp)",
+      "shortName": "Anna Gretha Sahlholm / Dalström",
       "initials": "AS",
       "gender": "F",
-      "birthYear": null,
-      "birthDate": "1700-tal",
+      "birthYear": 1744,
+      "birthDate": "ca 1744",
       "birthPlace": "Dinglegårdarne, Bohuslän",
-      "deathYear": null,
-      "deathDate": "",
-      "deathPlace": "",
+      "deathYear": 1797,
+      "deathDate": "3 december 1797",
+      "deathPlace": "Sifvetorp, Krokstads församling, Bohuslän",
       "fatherId": null,
       "motherId": null,
       "spouses": [
         "per-jonsson-sifvetorp"
       ],
       "branch": "ff",
-      "summary": "Ståndspersonsdotter ('Jungfru') från Dinglegårdarne i Bohuslän som den 17 april 1774 vigdes i Krokstad med rusthållaren Per Jonsson i Sifvetorp. Mor till arrendatorn Andreas Persson (1781–1846) på Allmuntorp.",
-      "notes": "Originalbelagd i Krokstads vigselbok C/3 s. 53 (C0041363_00035: 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne') och sonen Andreas födelsenotis i C/4 1781 (C0041364_00056). Titeln 'Jungfru' 1774 markerar ståndspersonsbakgrund (t.ex. präst-, militär- eller borgarsläkt).",
+      "summary": "Född omkring 1744 (53 år vid sin död). Vigdes den 17 april 1774 i Krokstad som ståndspersonsdottern 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne' med änklingen och rusthållaren Per Jonsson i Sifvetorp, och blev mor till bl.a. Andreas Persson (1781–1846) på Allmuntorp. Avled i Sifvetorp den 3 december 1797 av 'Håll och styng' — och där avslöjade dödboken hennes egentliga fadersnamn och släktnamn: 'Anna Gretha Niclas dotter Dalström'!",
+      "notes": "Originalbelagd i Krokstad C/3 s. 53 (vigsel 17 apr 1774, C0041363_00035: 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne'), C/4 1781 (sonen Andreas dop, C0041364_00056) och Krokstads dödbok C/4 s. 627 (C0041364_00335: död 3 dec, begr. 17 dec 1797, 'Bonden Per Jonssons i Sivetorps Hustru Anna Gretha Niclas dotter Dalström', 53 år, Håll och styng). Dop ca 1744 ej funnet i Svarteborg, Foss, Bärfendal, Håby eller Krokstad — inflyttad till Dinglegårdarne utifrån före 1774.",
       "sources": [
         "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 53 (vigsel 17 apr 1774, bild C0041363_00035)",
-        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 (1780–1822), dop 26/28 jan 1781 (bild C0041364_00056)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 627 (död 3 dec 1797 som Niclasdotter Dalström, bild C0041364_00335)"
       ],
       "events": [
         {
           "date": "17 april 1774",
           "year": 1774,
           "type": "Vigsel",
-          "title": "Vigd med rusthållaren Per Jonsson i Sifvetorp",
+          "title": "Vigd som 'Jungfru Anna Gretha Sahlholm' i Krokstad",
           "placeId": "krokstad",
           "place": "Krokstad, Bohuslän",
-          "description": "Skriven 'Jungfru Anna Gretha Sahlholm från Dinglegårdarne' i Krokstads vigselbok 1774."
+          "description": "Vigdes från Dinglegårdarne med rusthållaren Per Jonsson i Sifvetorp (C/3 s. 53)."
+        },
+        {
+          "date": "3 december 1797",
+          "year": 1797,
+          "type": "Död",
+          "title": "Avlider i Sifvetorp ('Anna Gretha Niclasdotter Dalström')",
+          "placeId": "krokstad",
+          "place": "Sifvetorp, Krokstad, Bohuslän",
+          "description": "Avled 3 december och begravdes 17 december 1797 i 'Håll och styng', 53 år gammal (C/4 s. 627)."
         }
       ]
     },
@@ -23772,29 +23792,59 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "anders-akerman-sandaker",
-      "name": "Klockare Anders Åkerman (Sandåker, Krokstad)",
+      "name": "Klockare Anders Aslagsson Åkerman (Sandåker, Krokstad)",
       "shortName": "Anders Åkerman",
       "initials": "AÅ",
       "gender": "M",
-      "birthYear": null,
-      "birthDate": "1700-tal",
+      "birthYear": 1712,
+      "birthDate": "döpt jan/feb 1712 (4:e s.e.T.)",
       "birthPlace": "Sandåker, Krokstads församling, Bohuslän",
-      "deathYear": null,
-      "deathDate": "efter 1786",
-      "deathPlace": "Sandåker, Krokstad, Bohuslän",
-      "fatherId": null,
-      "motherId": null,
+      "deathYear": 1793,
+      "deathDate": "16 oktober 1793",
+      "deathPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "fatherId": "aslag-andersson-sandaker",
+      "motherId": "ingela-torbiornsdotter-sandaker",
       "spouses": [
         "borta-jonsdotter-sandaker"
       ],
       "branch": "ff",
-      "summary": "Sockenklockare på gården Sandåker i Krokstads socken, Bohuslän (släktnamnet Åkerman är troligen taget efter just gårdsnamnet Sandåker!). Gift med Börta Jonsdotter och far till bl.a. klockaren och skolmästaren Jonas Andersson Åkerman (f. 8 jan 1749). Stod som första fadder vid barnbarnet Sara Sophias dop på Hede den 14 augusti 1786.",
-      "notes": "Originalbelagd i Krokstads födelsebok C/3 s. 151 (C0041363_00084: 8 jan 1749 i Sandåker, 'Klockaren Anders Åkerman & Börta Jonsdotter') och som dopvittne 'Klockaren Anders Åkerman i Sandåker' den 14 aug 1786 (C/4 s. 155, C0041364_00088).",
+      "summary": "Mannen som skapade släktnamnet Åkerman efter hemgården Sandåker! Döpt 4:e söndagen efter trettondagen (jan/feb) 1712 på Sandåker i Krokstad som 'Anders', son till dannemannen Aslag Andersson och Ingela Torbiörnsdotter. Blev sockenklockare vid Krokstads och Hede församlingar och antog namnet Åkerman (först belagt 25 juni 1736: 'Klockaren Anders Aslagsson Åkerman'). Vigd 1:o 14 januari 1739 med Börta Jonsdotter från Holt (mor till sonen Jonas Åkerman f. 1749), 2:o 27 dec 1757 med Cecilia Jacobsdotter och 3:o före 1778 med Börta Håkansdotter. Avled på Sandåker den 16 oktober 1793, 81 1/4 år gammal.",
+      "notes": "Obrutet bevisad i Krokstads kyrkoarkiv: dop 4:e s.e.T. 1712 (C/1 s. 231, C0041361_00126: 'Aslag Andersohns och Ingela Torbiörnsdotters barn från Sandåcker christnat wid namn Anders'), fadder 25 juni 1736 som 'Klockaren Anders Aslagsson Åkerman' (C/2, C0041362_00153), vigsel 14 jan 1739 (C/2 s. 45, C0041362_00032: 'And. Aslagsson ifrån Sandåcker med P. Börta Jonsd:r på Holt'), sonen Jonas dop 8 jan 1749 (C/3 s. 151), omgifte 27 dec 1757 (C/3, C0041363_00025), samt död 16 okt 1793 (begr. 3 nov, 81 1/4 år, C/4 s. 611, C0041364_00327).",
       "sources": [
-        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 151 (sonen Jonas född 8 jan 1749, bild C0041363_00084)",
-        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (fadder 14 aug 1786, bild C0041364_00088)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/1 (1688–1718) s. 231 (dop 1712, bild C0041361_00126)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/2 (1719–1740) s. 45 (vigsel 14 jan 1739, C0041362_00032) & fadder 1736 (C0041362_00153)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 s. 151 (sonen Jonas 1749, C0041363_00084) & vigsel 1757 (C0041363_00025)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/4 s. 155 (fadder 1786, C0041364_00088) & s. 611 (död 16 okt 1793, C0041364_00327)"
       ],
-      "events": []
+      "events": [
+        {
+          "date": "Jan/feb 1712",
+          "year": 1712,
+          "type": "Dop",
+          "title": "Döps på Sandåker i Krokstad",
+          "placeId": "krokstad",
+          "place": "Sandåker, Krokstad, Bohuslän",
+          "description": "Döpt 4:e söndagen efter trettondagen 1712 som son till Aslag Andersson och Ingela Torbiörnsdotter på Sandåker (C/1 s. 231)."
+        },
+        {
+          "date": "14 januari 1739",
+          "year": 1739,
+          "type": "Vigsel",
+          "title": "Vigd 1:o med Börta Jonsdotter från Holt",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Vigdes som 'And. Aslagsson ifrån Sandåcker med P. Börta Jonsd:r på Holt' (C/2 s. 45)."
+        },
+        {
+          "date": "16 oktober 1793",
+          "year": 1793,
+          "type": "Död",
+          "title": "Avlider på Sandåker, 81 1/4 år gammal",
+          "placeId": "krokstad",
+          "place": "Sandåker, Krokstad, Bohuslän",
+          "description": "Avled 16 oktober och begravdes 3 november 1793 som 'Klåckaren wid Krogstads och Hede församlingar Anders Åkerman från Sandåker' (C/4 s. 611)."
+        }
+      ]
     },
     {
       "id": "borta-jonsdotter-sandaker",
@@ -23804,6 +23854,67 @@ window.FAMILY_DATA_DEFAULT = {
       "gender": "F",
       "birthYear": null,
       "birthDate": "1700-tal",
+      "birthPlace": "Holt, Krokstads församling, Bohuslän",
+      "deathYear": null,
+      "deathDate": "1753–1757",
+      "deathPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "fatherId": null,
+      "motherId": "sophia-andersdotter-sandaker",
+      "spouses": [
+        "anders-akerman-sandaker"
+      ],
+      "branch": "ff",
+      "summary": "Från Holt i Krokstads socken, dotter till den nästan 100-åriga änkan Sophia Andersdotter (ca 1657–1757). Vigdes den 14 januari 1739 i Krokstad med klockaren Anders Aslagsson Åkerman på Sandåker och blev mor till bl.a. klockaren och skolmästaren Jonas Andersson Åkerman (f. 8 jan 1749). Levde ännu i september 1753 men avled före makens omgifte i december 1757.",
+      "notes": "Originalbelagd i Krokstad C/2 s. 45 (vigsel 14 jan 1739, C0041362_00032: 'P. Börta Jonsd:r på Holt'), C/3 s. 151 (sonen Jonas 1749), C/3 s. 551 (C0041363_00284: levde 30 sep 1753 då sonen Anders 1 mån begravdes) samt C/3 april 1757 (C0041363_00296: moderns begravning på Sandåker som 'Klåckarens Anders Åkermans Hustrus moder Sophia Andersdr' nio månader före Anders omgifte 27 dec 1757).",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/2 s. 45 (vigsel 14 jan 1739, bild C0041362_00032)",
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 s. 151 (1749, C0041363_00084), s. 551 (sep 1753, C0041363_00284) & april 1757 (moderns död, C0041363_00296)"
+      ],
+      "events": []
+    },
+    {
+      "id": "aslag-andersson-sandaker",
+      "name": "Danneman Aslag Andersson (Sandåker, Krokstad)",
+      "shortName": "Aslag Andersson",
+      "initials": "AA",
+      "gender": "M",
+      "birthYear": 1659,
+      "birthDate": "ca 1658–1659",
+      "birthPlace": "Bohuslän (Krokstad-trakten)",
+      "deathYear": 1717,
+      "deathDate": "begr. januari 1717 (1:a s.e.T.)",
+      "deathPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "ingela-torbiornsdotter-sandaker"
+      ],
+      "branch": "ff",
+      "summary": "Danneman (självägande bonde) på gården Sandåker i Krokstads socken, född omkring 1658–1659 — precis när Bohuslän blev svenskt efter freden i Roskilde! Gift före 1689 med Ingela Torbiörnsdotter och far till bl.a. klockaren Anders Aslagsson Åkerman (1712–1793) och Jon Aslagsson. Begravdes 1:a söndagen efter trettondagen i januari 1717, 58 år gammal.",
+      "notes": "Originalbelagd i Krokstads äldsta kyrkobok C/1 (1688–1718): gift före 1689 (C0041361_00164), sonen Anders dop på Sandåker 4:e s.e.T. 1712 (s. 231, C0041361_00126) och egen begravning 1:a s.e.T. 1717 (s. 461, C0041361_00241: 'Dannemannen Aslag Andersohn, af ålder 58 åhr'). Bar inte själv namnet Åkerman — det antogs av sonen Anders.",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/1 (1688–1718) s. 231 (sonen Anders 1712, C0041361_00126) & s. 461 (begr. jan 1717, 58 år, C0041361_00241)"
+      ],
+      "events": [
+        {
+          "date": "Januari 1717",
+          "year": 1717,
+          "type": "Begravning",
+          "title": "Dannemannen Aslag Andersson begravs, 58 år",
+          "placeId": "krokstad",
+          "place": "Krokstad, Bohuslän",
+          "description": "Begravd 1:a söndagen efter trettondagen 1717 (C/1 s. 461)."
+        }
+      ]
+    },
+    {
+      "id": "ingela-torbiornsdotter-sandaker",
+      "name": "Ingela Torbiörnsdotter (Sandåker, Krokstad)",
+      "shortName": "Ingela Torbiörnsdotter",
+      "initials": "IT",
+      "gender": "F",
+      "birthYear": null,
+      "birthDate": "1600-tal",
       "birthPlace": "Bohuslän (Krokstad-trakten)",
       "deathYear": null,
       "deathDate": "",
@@ -23811,15 +23922,48 @@ window.FAMILY_DATA_DEFAULT = {
       "fatherId": null,
       "motherId": null,
       "spouses": [
-        "anders-akerman-sandaker"
+        "aslag-andersson-sandaker"
       ],
       "branch": "ff",
-      "summary": "Hustru till klockaren Anders Åkerman på Sandåker i Krokstads socken och mor till klockaren och skolmästaren Jonas Andersson Åkerman (f. 8 jan 1749).",
-      "notes": "Originalbelagd i Krokstads födelsebok C/3 s. 151 (C0041363_00084, 8 jan 1749 i Sandåker).",
+      "summary": "Gift före 1689 med dannemannen Aslag Andersson (ca 1658–1717) på gården Sandåker i Krokstads socken, Bohuslän, och mor till bl.a. klockaren Anders Aslagsson Åkerman (1712–1793).",
+      "notes": "Originalbelagd i Krokstad C/1 (1688–1718): år 1689 (C0041361_00164) samt sonen Anders dop 4:e s.e.T. 1712 på Sandåker (s. 231, C0041361_00126).",
       "sources": [
-        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), s. 151 (bild C0041363_00084)"
+        "Riksarkivet: Krokstads kyrkoarkiv C/1 (1688–1718) s. 231 (1712, bild C0041361_00126) & 1689 (C0041361_00164)"
       ],
       "events": []
+    },
+    {
+      "id": "sophia-andersdotter-sandaker",
+      "name": "Sophia Andersdotter (Sandåker · ca 1657–1757)",
+      "shortName": "Sophia Andersdotter",
+      "initials": "SA",
+      "gender": "F",
+      "birthYear": 1657,
+      "birthDate": "ca 1657",
+      "birthPlace": "Bohuslän (dansk-norska tiden före 1658)",
+      "deathYear": 1757,
+      "deathDate": "25 mars 1757",
+      "deathPlace": "Sandåker, Krokstads församling, Bohuslän",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "branch": "ff",
+      "summary": "En av de äldsta individerna i hela släktträdet! Född omkring 1657 — precis innan Bohuslän blev svenskt 1658 — och mor till klockarhustrun Börta Jonsdotter (från Holt, gift 1739 med klockaren Anders Åkerman). Tillbringade ålderdomen som änka hos mågen på Sandåker i Krokstad och avled där den 25 mars 1757 (begr. 8 april), enligt kyrkoboken 'nästan 100 år gammal'!",
+      "notes": "Originalbelagd i Krokstad C/3 april 1757 (bild C0041363_00296): död 25 mars, begravd 8 april 1757, 'Enckan på Sandåcker Klåckarens Anders Åkermans Hustrus moder Sophia Andersdr', nästan 100 år gammal. Eftersom Anders Åkerman gifte om sig först 9 månader senare (27 dec 1757) är det 100 % säkert att hon var första hustrun Börta Jonsdotters mor.",
+      "sources": [
+        "Riksarkivet: Krokstads kyrkoarkiv C/3 (1741–1780), april 1757 (död 25 mars, begr. 8 april 1757, bild C0041363_00296)"
+      ],
+      "events": [
+        {
+          "date": "25 mars 1757",
+          "year": 1757,
+          "type": "Död",
+          "title": "Avlider på Sandåker, nästan 100 år gammal",
+          "placeId": "krokstad",
+          "place": "Sandåker, Krokstad, Bohuslän",
+          "description": "Avled 25 mars och begravdes 8 april 1757 som klockaren Anders Åkermans svärmor på Sandåker (C/3)."
+        }
+      ]
     }
   ],
   "places": [
@@ -24009,11 +24153,11 @@ window.FAMILY_DATA_DEFAULT = {
     },
     {
       "id": "krokstad",
-      "name": "Krokstad (Österbön, Åseröd, Hoffoss & Röd Lilla · 1728–2022)",
+      "name": "Krokstad (Sandåker, Österbön, Åseröd, Hoffoss & Röd Lilla · ca 1657–2022)",
       "region": "Sörbygden, Munkedals kommun, Bohuslän",
       "lat": 58.659,
       "lng": 11.779,
-      "yearSpan": "1728 – 2022",
+      "yearSpan": "ca 1657 – 2022",
       "branch": "ff",
       "description": "Kärnsocknen för farfar Sandbloms släkt i hela nio generationer! Från rusthållaren Rasmus Svensson Fiman (1728–1785) och Engelbrecht Rasmusson (1775–1812) i Österbön samt Jakob Bönberg på Bergane Hög, via Elin Engelbrechtsdotter (1803–1837) på Ältnäs, kusinernas gemensamma morfar/farfar Nils Pehrsson & Catharina Andersdotter på Prästgården/Bodilsröd, torparen Tobias Andersson (1833–1899) på Hoffoss och Johannes Eriksson (1822–1891) på Åseröd, till indelte soldaten Edvin Tobiasson Sandblom (1866–1950), Anders Ragnar Sandblom (1901–1991) på Röd Lilla, Herder Natanael Sandblom (1925–1994) och farfar Tommy Sandblom (1949–2022)!",
       "peopleIds": [
@@ -24050,7 +24194,10 @@ window.FAMILY_DATA_DEFAULT = {
         "rebecka-sophia-andersdotter-hede",
         "jonas-andersson-akerman",
         "anders-akerman-sandaker",
-        "borta-jonsdotter-sandaker"
+        "borta-jonsdotter-sandaker",
+        "aslag-andersson-sandaker",
+        "ingela-torbiornsdotter-sandaker",
+        "sophia-andersdotter-sandaker"
       ],
       "artifactIds": [
         "art-edvin-dop-1866",
@@ -34643,8 +34790,8 @@ window.FAMILY_DATA_DEFAULT = {
           "footnote": "Riksarkivet: Krokstad A I/13 s. 62, A I/17 s. 2 & 48, A I/21 s. 35 & 38, A I/25 s. 68, A I/26 s. 418, 430 & 439, A II a/1 s. 74, C/5 s. 148, C/8 nr 12 & 37, E/2 nr 14; Sanne C/4 s. 185 & A I/1 s. 9; Mo C/5 s. 507; Naverstad/Mo C/4 1792 & A I/5–A I/7."
         },
         {
-          "text": "Spåret på Allmuntorp i Krokstad ledde i nästa steg rakt in i två spännande 1700-talsmiljöer på farfars sida: [[andreas-persson-allmuntorp|Andreas Persson]] (1781–1846) visade sig vara son till [[per-jonsson-sifvetorp|rusthållaren Per Jonsson]] i Sifvetorp och ståndspersonsdottern [[anna-gretha-sahlholm|'Jungfru' Anna Gretha Sahlholm]] från Dinglegårdarne (vigda 17 april 1774) — medan hans hustru [[sara-akerman-allmuntorp|Sara Sophia Åkerman]] (f. 13 aug 1786) kom ur den gamla klockarsläkten Åkerman på Sandåker i Krokstad! Hennes far var skolmästaren och klockaren [[jonas-andersson-akerman|Jonas Andersson Åkerman]] (f. 8 jan 1749, gift med [[rebecka-sophia-andersdotter-hede|Rebecka Sophia Andersdotter]], d. 19 okt 1810) och hennes farfar var klockaren [[anders-akerman-sandaker|Anders Åkerman]] & [[borta-jonsdotter-sandaker|Börta Jonsdotter]] på Sandåker.",
-          "footnote": "Riksarkivet: Krokstad C/3 s. 53 (vigsel 17 apr 1774), s. 55 (vigsel 13 nov 1774) & s. 151 (Jonas f. 8 jan 1749); Krokstad C/4 s. 69 (vigsel 29 jan 1815), s. 155 ('Kloc. Jonas' 13 aug 1786), s. 171 (1789) & s. 687 (Rebecka Sophia d. 19 okt 1810)."
+          "text": "Spåret på Allmuntorp i Krokstad ledde i nästa steg rakt in i två spännande 1700-talsmiljöer på farfars sida: [[andreas-persson-allmuntorp|Andreas Persson]] (1781–1846) visade sig vara son till [[per-jonsson-sifvetorp|rusthållaren Per Jonsson]] i Sifvetorp och ståndspersonsdottern [[anna-gretha-sahlholm|'Jungfru' Anna Gretha Sahlholm]] från Dinglegårdarne (vigda 17 april 1774) — medan hans hustru [[sara-akerman-allmuntorp|Sara Sophia Åkerman]] (f. 13 aug 1786) kom ur den gamla klockarsläkten Åkerman på Sandåker i Krokstad! Hennes far var skolmästaren och klockaren [[jonas-andersson-akerman|Jonas Andersson Åkerman]] (f. 8 jan 1749, gift med [[rebecka-sophia-andersdotter-hede|Rebecka Sophia Andersdotter]], d. 19 okt 1810) och hennes farfar var klockaren [[anders-akerman-sandaker|Anders Åkerman]] & [[borta-jonsdotter-sandaker|Börta Jonsdotter]] på Sandåker (döpt 1712, död 16 okt 1793, 81 år) — som ursprungligen hette Anders Aslagsson, tog namnet Åkerman efter gården Sandåker, och var son till [[aslag-andersson-sandaker|dannemannen Aslag Andersson]] (ca 1658–1717) och [[ingela-torbiornsdotter-sandaker|Ingela Torbiörnsdotter]]! Hans svärmor [[sophia-andersdotter-sandaker|Sophia Andersdotter]] (ca 1657–25 mars 1757) levde ända till nästan 100 års ålder på Sandåker, och dödboken 1797 avslöjade dessutom att 'Jungfru' Anna Gretha Sahlholm (ca 1744–1797, gift med Per Jonsson d. 1799) egentligen hette Niclasdotter Dalström!",
+          "footnote": "Riksarkivet: Krokstad C/3 s. 53 (vigsel 17 apr 1774), s. 55 (vigsel 13 nov 1774) & s. 151 (Jonas f. 8 jan 1749); Krokstad C/4 s. 69 (vigsel 29 jan 1815), s. 155 ('Kloc. Jonas' 13 aug 1786), s. 171 (1789) & s. 687 (Rebecka Sophia d. 19 okt 1810); Krokstad C/1 s. 231 (1712) & s. 461 (1717); C/2 s. 45 (1739); C/3 apr 1757 (Sophia Andersdotter); C/4 s. 611 (Anders Åkerman 1793), s. 627 (Anna Gretha Niclasdotter Dalström 1797) & s. 631 (Per Jonsson 1799)."
         }
       ]
     },
