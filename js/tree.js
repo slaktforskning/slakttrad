@@ -519,7 +519,19 @@
         }
         if (hit) {
           const life = Store.formatLifespan(hit.person);
-          this.tooltip.innerHTML = `${hit.person.name}${life ? `<small>${life}</small>` : ""}`;
+          const certTag = hit.person.isMyth
+            ? "Släktmyt"
+            : hit.person.certainty === "keylink"
+            ? "Nyckellänk · indirekt"
+            : hit.person.certainty === "secondary"
+            ? (hit.person.isProbable ? "Sekundärkälla · Geni" : "Sekundärkälla · Avskrift")
+            : hit.person.isProbable
+            ? "Trolig linje"
+            : hit.person.certainty === "established"
+            ? "Medeltidsgenealogi"
+            : "";
+          const meta = [life, certTag].filter(Boolean).join(" · ");
+          this.tooltip.innerHTML = `${hit.person.name}${meta ? `<small>${meta}</small>` : ""}`;
           this.tooltip.style.left = `${e.clientX}px`;
           this.tooltip.style.top = `${e.clientY - 10}px`;
           this.tooltip.hidden = false;
@@ -647,9 +659,21 @@
     },
 
     renderPedigree() {
+      const activeBranch = Store.state.pedigreeBranch || "all";
+      const allCounts = { all: this.cells.length, ff: 0, fm: 0, mm: 0, mf: 0 };
+      this.cells.forEach((cell) => {
+        const bk = cell.branchKey || cell.person.branch;
+        if (allCounts[bk] !== undefined) allCounts[bk]++;
+      });
+
+      const filteredCells =
+        activeBranch === "all"
+          ? this.cells
+          : this.cells.filter((cell) => cell.gen === 1 || (cell.branchKey || cell.person.branch) === activeBranch);
+
       // Group ancestors by generation from root
       const byGen = new Map();
-      this.cells.forEach((cell) => {
+      filteredCells.forEach((cell) => {
         if (!byGen.has(cell.gen)) byGen.set(cell.gen, []);
         byGen.get(cell.gen).push(cell);
       });
@@ -661,12 +685,31 @@
         4: "Generation 4 · Gammelföräldrar"
       };
 
-      let html = '<div class="pedigree-grid">';
-      Array.from(byGen.entries())
-        .sort((a, b) => a[0] - b[0])
-        .forEach(([gen, list]) => {
+      const sortedGens = Array.from(byGen.entries()).sort((a, b) => a[0] - b[0]);
+      const jumpTargets = [
+        { label: "Gen 1–5", min: 1 },
+        { label: "Gen 6–12", min: 6 },
+        { label: "Gen 13–20", min: 13 },
+        { label: "Medeltid (21+)", min: 21 }
+      ].filter((j) => sortedGens.some(([g]) => g >= j.min));
+
+      let html = `<div class="pedigree-toolbar">
+        ${Store.renderBranchTabs(activeBranch, {
+          allLabel: "Alla grenar",
+          counts: allCounts,
+          dataAttr: "data-ped-branch"
+        })}
+        ${
+          jumpTargets.length > 1
+            ? `<div class="pedigree-jump-row">${jumpTargets
+                .map((j) => `<button class="filter-chip" data-ped-jump="${j.min}" type="button">${j.label}</button>`)
+                .join("")}</div>`
+            : ""
+        }
+      </div><div class="pedigree-grid">`;
+      sortedGens.forEach(([gen, list]) => {
           const title = genTitles[gen] || `Generation ${gen}`;
-          html += `<section class="pedigree-gen-group">
+          html += `<section class="pedigree-gen-group" data-ped-gen="${gen}">
             <div class="pedigree-gen-header">
               <div class="pedigree-gen-title">${title}</div>
               <div class="pedigree-gen-count">${list.length} ${list.length === 1 ? "person" : "personer"}</div>
@@ -704,6 +747,20 @@
 
       this.pedigreeEl.querySelectorAll("[data-open-person]").forEach((btn) => {
         btn.addEventListener("click", () => window.PersonDrawer.open(btn.dataset.openPerson));
+      });
+      this.pedigreeEl.querySelectorAll("[data-ped-branch]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          Store.state.pedigreeBranch = btn.dataset.pedBranch;
+          this.renderPedigree();
+        });
+      });
+      this.pedigreeEl.querySelectorAll("[data-ped-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const minGen = Number(btn.dataset.pedJump);
+          const groups = Array.from(this.pedigreeEl.querySelectorAll("[data-ped-gen]"));
+          const target = groups.find((el) => Number(el.dataset.pedGen) >= minGen);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
       });
     }
   };

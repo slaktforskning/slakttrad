@@ -9,7 +9,9 @@
     comparePaneEl: null,
 
     galleryZoom: 1,
-    activeCategory: "all", // 'all' | 'heraldry' | 'places' | 'documents'
+    activeCategory: "all", // 'all' | 'heraldry' | 'portraits' | 'places' | 'documents'
+    onlyOriginalScans: false,
+    searchQuery: "",
     currentIdx: 0,
     infoOpen: false,
     parsedMode: false,
@@ -73,16 +75,31 @@
         Store.matchesBranch(Store.getEntityBranchInfo(a.peopleIds, a.branch || null), activeBranch)
       );
 
+      const q = (this.searchQuery || "").trim().toLowerCase();
+      const matchesQuery = (a) => {
+        if (!q) return true;
+        return (
+          (a.title || "").toLowerCase().includes(q) ||
+          (a.date || "").toLowerCase().includes(q) ||
+          (a.archiveRef || "").toLowerCase().includes(q) ||
+          (a.summary || "").toLowerCase().includes(q)
+        );
+      };
+      const isOrigScan = (a) => Boolean(a.imageUrl && !a.isReconstructed && (a.category || "documents") === "documents");
+
       const items = branchFiltered.filter((a) => {
-        if (cat === "all") return true;
-        return (a.category || "documents") === cat;
+        if (cat !== "all" && (a.category || "documents") !== cat) return false;
+        if (this.onlyOriginalScans && !isOrigScan(a)) return false;
+        return matchesQuery(a);
       });
 
       const counts = {
         all: branchFiltered.length,
         heraldry: branchFiltered.filter((a) => a.category === "heraldry").length,
+        portraits: branchFiltered.filter((a) => a.category === "portraits").length,
         places: branchFiltered.filter((a) => a.category === "places").length,
-        documents: branchFiltered.filter((a) => (a.category || "documents") === "documents").length
+        documents: branchFiltered.filter((a) => (a.category || "documents") === "documents").length,
+        origScans: branchFiltered.filter(isOrigScan).length
       };
 
       // Branch sub-tabs above gallery/index
@@ -111,12 +128,13 @@
         filterBar.className = "artifacts-filter-bar";
         this.galleryEl.parentElement.insertBefore(filterBar, this.galleryEl);
       }
-      filterBar.hidden = Store.state.artifactsMode !== "gallery";
-      filterBar.innerHTML = [
+      filterBar.hidden = false;
+      const chipHtml = [
         ["all", `Alla (${counts.all})`],
-        ["heraldry", `Vapensköldar & tavlor (${counts.heraldry})`],
-        ["places", `Historiska platser (${counts.places})`],
-        ["documents", `Källor & dokument (${counts.documents})`]
+        ["documents", `Källor & dokument (${counts.documents})`],
+        ["places", `Platser (${counts.places})`],
+        ["heraldry", `Vapen & tavlor (${counts.heraldry})`],
+        ["portraits", `Porträtt, mynt & sigill (${counts.portraits})`]
       ]
         .map(
           ([k, label]) =>
@@ -124,19 +142,43 @@
         )
         .join("");
 
+      const existingInput = filterBar.querySelector("#artifactsSearchInput");
+      const hadFocus = existingInput && document.activeElement === existingInput;
+      const selStart = existingInput ? existingInput.selectionStart : null;
+
+      filterBar.innerHTML =
+        chipHtml +
+        `<button class="filter-chip ${this.onlyOriginalScans ? "active" : ""}" id="artifactsOrigToggle" type="button" title="Visa endast skannade originalhandlingar">Endast originalscans (${counts.origScans})</button>` +
+        `<input type="search" id="artifactsSearchInput" class="artifacts-search-input" placeholder="Filtrera arkiv (ort, namn, år)…" value="${String(this.searchQuery || "").replace(/"/g, "&quot;")}" />`;
+
       filterBar.querySelectorAll("[data-art-cat]").forEach((btn) => {
         btn.addEventListener("click", () => {
           this.activeCategory = btn.dataset.artCat;
           this.render();
         });
       });
+      filterBar.querySelector("#artifactsOrigToggle")?.addEventListener("click", () => {
+        this.onlyOriginalScans = !this.onlyOriginalScans;
+        this.render();
+      });
+      const newInput = filterBar.querySelector("#artifactsSearchInput");
+      newInput?.addEventListener("input", (e) => {
+        this.searchQuery = e.target.value;
+        this.render();
+      });
+      if (hadFocus && newInput) {
+        newInput.focus();
+        if (selStart !== null) newInput.setSelectionRange(selStart, selStart);
+      }
 
       // Gallery wall
       this.galleryEl.innerHTML =
         items
           .map((art) => {
             const isHeraldry = art.category === "heraldry";
-            const tall = isHeraldry || (art.template && art.template !== "obituary-1969");
+            const isPortrait = art.category === "portraits";
+            const isContain = isHeraldry || isPortrait || art.thumbFit === "contain";
+            const tall = isHeraldry || isPortrait || (art.template && art.template !== "obituary-1969");
             const bInfo = Store.getEntityBranchInfo(art.peopleIds, art.branch || null);
             const badgesHtml = bInfo.branches
               .map((k) => {
@@ -145,7 +187,7 @@
               })
               .join(" ");
             return `<button class="artifact-wall-item" data-open-art="${art.id}" type="button">
-              <div class="artifact-paper ${tall ? "tall" : ""} ${isHeraldry ? "heraldry" : ""}">
+              <div class="artifact-paper ${tall ? "tall" : ""} ${isHeraldry ? "heraldry" : ""} ${isPortrait ? "portraits" : ""} ${isContain ? "media-contain" : ""}">
                 ${window.Facsimile.renderArtifactVisual(art)}
               </div>
               <div class="artifact-wall-label">${art.title}</div>
@@ -180,7 +222,7 @@
             </tr>
           </thead>
           <tbody>
-            ${branchFiltered
+            ${items
               .map((art) => {
                 const bm = Store.getEntityBranchInfo(art.peopleIds, art.branch || null).meta;
                 return `<tr data-open-art="${art.id}">

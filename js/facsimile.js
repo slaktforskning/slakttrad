@@ -69,13 +69,12 @@
 
   <g font-family="Georgia,serif" font-style="italic" font-size="13.5" fill="#322C24">
     <text x="74" y="290">†  1. Greta Maria — 20/9 1921</text>
-    <text x="74" y="318">   2. Gertrud Elise — 27/8 1923 (tvilling)</text>
-    <text x="74" y="344">   3. Gunnel Elvira — 27/8 1923 (tvilling)</text>
+    <text x="74" y="318">   2. Gertrud Elise — 27/8 1923 (tvilling, d. 2017)</text>
+    <text x="74" y="344">   3. Tvillingsyster — f. 1923 (namn dolt av integritetsskäl)</text>
     <text x="74" y="372">   4. Gunnar Erland — 9/1 1926 (d. 6/4 1976)</text>
-    <text x="74" y="400">†  5. Gunvor Elisabeth — 6/4 1927</text>
-    <text x="74" y="428">   6. Gretel Linnea (1928) · 7. Allan Erik (1929)</text>
-    <text x="74" y="456">   8. Karl Gustav (1930) · 9. Göta Ingeborg (1931)</text>
-    <text x="74" y="484">  10. Svea Marita (1933) · 11. Östen Edvard (1935)</text>
+    <text x="74" y="400">†  5. Gunvor Elisabeth — 6/4 1927 (d. 1995)</text>
+    <text x="74" y="432" fill="#6D6659">   6–11. Sex syskon födda 1928–1935</text>
+    <text x="74" y="458" font-size="12" fill="#7A7263">   (namn och exakta datum dolda av integritetsskäl)</text>
   </g>
 
   <line x1="72" y1="510" x2="528" y2="510" stroke="#B6AB91" stroke-dasharray="4 4"/>

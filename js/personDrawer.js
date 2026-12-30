@@ -212,12 +212,13 @@
           </div>
           <div class="artifact-strip">
             ${artifacts
-              .map(
-                (a) => `
-              <button class="artifact-thumb-card" data-open-artifact="${a.id}" type="button" title="${a.title}">
+              .map((a) => {
+                const mc = a.category === "heraldry" || a.category === "portraits" || a.thumbFit === "contain";
+                return `
+              <button class="artifact-thumb-card ${mc ? "media-contain" : ""}" data-open-artifact="${a.id}" type="button" title="${a.title}">
                 ${window.Facsimile.renderArtifactVisual(a)}
-              </button>`
-              )
+              </button>`;
+              })
               .join("")}
           </div>`
         : "";

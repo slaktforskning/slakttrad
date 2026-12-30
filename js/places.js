@@ -82,13 +82,51 @@
           if (info.branches.includes(k)) counts[k]++;
         });
       });
-      bar.innerHTML = Store.renderBranchTabs(Store.state.placesBranch, {
-        allLabel: "Alla platser",
-        counts,
-        dataAttr: "data-places-branch"
-      });
+      const sortedPlaces = [...allPlaces].sort((a, b) => a.name.localeCompare(b.name, "sv"));
+      bar.innerHTML =
+        Store.renderBranchTabs(Store.state.placesBranch, {
+          allLabel: "Alla platser",
+          counts,
+          dataAttr: "data-places-branch"
+        }) +
+        `<select id="placesQuickJump" class="places-jump-select" aria-label="Hoppa till region eller plats">
+          <option value="">Hoppa till region / plats…</option>
+          <optgroup label="Regioner">
+            <option value="region:tjorn">Tjörn &amp; Bohuslän</option>
+            <option value="region:dk-north">Nordjylland &amp; Læsø</option>
+            <option value="region:fi">Kimitoön &amp; Åboland</option>
+            <option value="region:dalarna">Älvdalen &amp; Eda</option>
+            <option value="region:europe">Medeltida Europa</option>
+          </optgroup>
+          <optgroup label="Alla platser (${sortedPlaces.length})">
+            ${sortedPlaces.map((pl) => `<option value="place:${pl.id}">${pl.name}</option>`).join("")}
+          </optgroup>
+        </select>`;
       bar.querySelectorAll("[data-places-branch]").forEach((btn) => {
         btn.addEventListener("click", () => this.setBranch(btn.dataset.placesBranch));
+      });
+      bar.querySelector("#placesQuickJump")?.addEventListener("change", (e) => {
+        const val = e.target.value;
+        e.target.value = "";
+        if (!val || !this.map) return;
+        const regionViews = {
+          "region:tjorn": { lat: 58.18, lng: 11.68, z: 9 },
+          "region:dk-north": { lat: 57.18, lng: 10.15, z: 8 },
+          "region:fi": { lat: 60.05, lng: 22.52, z: 9 },
+          "region:dalarna": { lat: 60.6, lng: 13.1, z: 7 },
+          "region:europe": { lat: 52.5, lng: 15.0, z: 4 }
+        };
+        if (regionViews[val]) {
+          const rv = regionViews[val];
+          this.map.flyTo([rv.lat, rv.lng], rv.z, { duration: 0.65 });
+        } else if (val.startsWith("place:")) {
+          const pid = val.slice(6);
+          const pl = Store.getPlace(pid);
+          if (pl) {
+            this.map.flyTo([pl.lat, pl.lng], Math.max(this.map.getZoom(), 10), { duration: 0.65 });
+            this.openPlaceDrawer(pid);
+          }
+        }
       });
     },
 
@@ -152,7 +190,7 @@
       if (places.length <= 1) return main.name;
       const ids = new Set(places.map((p) => p.id));
       const tjornIds = ["tolleby", "bo-tjorn", "olsnas", "sunna", "sundsby", "stenkyrka", "hovlanda", "tyfta", "valla-tjorn"];
-      const westSeIds = [...tjornIds, "krokstad", "sanne", "rannelanda", "hedekas", "bohus", "dragsmark", "surte", "masthugget", "kallandso", "kartorp", "forstena", "falkenberg", "arlosa"];
+      const westSeIds = [...tjornIds, "krokstad", "sanne", "rannelanda", "mo-bohuslan", "hedekas", "bohus", "dragsmark", "surte", "masthugget", "kallandso", "kartorp", "forstena", "falkenberg", "arlosa"];
       const dkNorthIds = ["orum", "fjerritslev", "lild", "hellevad", "hals", "laeso"];
       const dkZealandIds = ["soro", "snedinge", "ravnstrup-sj", "kopenhamn", "skarsholm", "malmo"];
       const fiAbolandIds = ["vastanfjard", "dragsfjard", "kimito", "hitis", "nagu", "dalsbruk", "pusula"];
@@ -264,8 +302,17 @@
 
       const drawerEl = document.getElementById("detailDrawer");
       const contentEl = document.getElementById("drawerContent");
-      const people = (place.peopleIds || []).map((id) => Store.getPerson(id)).filter(Boolean);
-      const artifacts = (place.artifactIds || []).map((id) => Store.getArtifact(id)).filter(Boolean);
+      const pSet = new Set(place.peopleIds || []);
+      (Store.data.people || []).forEach((p) => {
+        if (p.birthPlaceId === place.id) pSet.add(p.id);
+      });
+      const people = Array.from(pSet).map((id) => Store.getPerson(id)).filter(Boolean);
+
+      const aSet = new Set(place.artifactIds || []);
+      (Store.data.artifacts || []).forEach((a) => {
+        if (a.placeId === place.id) aSet.add(a.id);
+      });
+      const artifacts = Array.from(aSet).map((id) => Store.getArtifact(id)).filter(Boolean);
 
       // Find nearby places within 45 km
       const nearby =
@@ -354,9 +401,12 @@
             ? `<div class="artifact-strip" style="margin-bottom:18px">
                 ${artifacts
                   .map(
-                    (a) => `<button class="artifact-thumb-card" data-place-art="${a.id}" type="button" title="${a.title}">
+                    (a) => {
+                      const mc = a.category === "heraldry" || a.category === "portraits" || a.thumbFit === "contain";
+                      return `<button class="artifact-thumb-card ${mc ? "media-contain" : ""}" data-place-art="${a.id}" type="button" title="${a.title}">
                       ${window.Facsimile.renderArtifactVisual(a)}
-                    </button>`
+                    </button>`;
+                    }
                   )
                   .join("")}
               </div>`

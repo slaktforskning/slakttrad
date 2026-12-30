@@ -83,6 +83,11 @@
             const mediaInner = art
               ? window.Facsimile.renderArtifactVisual(art)
               : ICONS[s.icon] || ICONS.scroll;
+            const mediaContain = art && (art.category === "heraldry" || art.category === "portraits" || art.thumbFit === "contain");
+            const mediaInnerStyled =
+              art && art.thumbPos && !mediaContain
+                ? mediaInner.replace("<img ", `<img style="object-position:${art.thumbPos}" `)
+                : mediaInner;
             const people = (s.peopleIds || []).map((id) => Store.getPerson(id)).filter(Boolean);
             const bInfo = Store.getEntityBranchInfo(s.peopleIds, s.branch || null);
             const dotColor = activeBranch !== "all" && Store.BRANCHES[activeBranch] ? Store.BRANCHES[activeBranch].color : bInfo.meta.color;
@@ -100,8 +105,8 @@
             return `<article class="timeline-row">
               <div class="timeline-year">${s.yearLabel || s.year}</div>
               <div class="timeline-dot-col"><span class="timeline-dot" style="background:${dotColor};border-color:${dotColor}"></span></div>
-              <button class="timeline-media-card" ${art ? `data-tl-art="${art.id}"` : people[0] ? `data-tl-person="${people[0].id}"` : ""} type="button">
-                ${mediaInner}
+              <button class="timeline-media-card ${mediaContain ? "media-contain" : ""}" ${art ? `data-tl-art="${art.id}"` : people[0] ? `data-tl-person="${people[0].id}"` : ""} type="button">
+                ${mediaInnerStyled}
               </button>
               <div class="timeline-content">
                 <div class="timeline-branch-header">${badgesHtml}${certBadgeHtml}</div>
