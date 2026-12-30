@@ -1209,16 +1209,20 @@ body.drawer-open .tree-legend {
 
 .places-jump-select {
   height: 32px;
+  max-width: min(240px, calc(100vw - 32px));
   padding: 0 12px;
   border-radius: var(--radius-pill);
-  background: rgba(246, 244, 240, 0.90);
+  background: rgba(255, 253, 249, 0.94);
   border: 1px solid var(--border-glass);
   font-size: 12px;
   font-weight: 500;
   color: var(--ink-primary);
   cursor: pointer;
   outline: none;
-  box-shadow: 0 2px 8px rgba(20, 18, 15, 0.08);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(29, 28, 25, 0.12);
 }
 
 .pedigree-toolbar {
@@ -2661,6 +2665,10 @@ body.drawer-open .tree-legend {
   left: 50%;
   transform: translateX(-50%);
   z-index: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
   max-width: calc(100vw - 24px);
 }
 
@@ -2721,6 +2729,13 @@ body.drawer-open .tree-legend {
 @media (max-width: 720px) {
   .places-branch-overlay {
     top: 64px;
+    gap: 6px;
+    width: calc(100vw - 20px);
+  }
+  .places-jump-select {
+    max-width: min(230px, 100%);
+    height: 30px;
+    font-size: 11.5px;
   }
   .branch-subtabs {
     border-radius: 16px;

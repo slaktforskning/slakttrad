@@ -99,7 +99,7 @@
             <option value="region:europe">Medeltida Europa</option>
           </optgroup>
           <optgroup label="Alla platser (${sortedPlaces.length})">
-            ${sortedPlaces.map((pl) => `<option value="place:${pl.id}">${pl.name}</option>`).join("")}
+            ${sortedPlaces.map((pl) => `<option value="place:${pl.id}">${this.cleanClusterName(pl.name)}</option>`).join("")}
           </optgroup>
         </select>`;
       bar.querySelectorAll("[data-places-branch]").forEach((btn) => {
